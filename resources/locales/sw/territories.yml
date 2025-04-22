@@ -1,267 +1,604 @@
 ---
 :sw:
   :territories:
-    :ac: Kisiwa cha Ascension
-    :ad: Andorra
-    :ae: Falme za Kiarabu
-    :af: Afghanistan
-    :ag: Antigua na Barbuda
-    :ai: Anguilla
-    :al: Albania
-    :am: Armenia
-    :ao: Angola
-    :aq: Antaktiki
-    :ar: Ajentina
-    :as: Samoa ya Marekani
-    :at: Austria
-    :au: Australia
-    :aw: Aruba
-    :ax: Visiwa vya Aland
-    :az: Azerbaijani
-    :ba: Bosnia na Hezegovina
-    :bb: Babadosi
-    :bd: Bangladeshi
-    :be: Ubelgiji
-    :bf: Bukinafaso
-    :bg: Bulgaria
-    :bh: Bahareni
-    :bi: Burundi
-    :bj: Benini
-    :bl: St. Barthelemy
-    :bm: Bermuda
-    :bn: Brunei
-    :bo: Bolivia
-    :bq: Uholanzi ya Karibiani
-    :br: Brazili
-    :bs: Bahama
-    :bt: Bhutan
-    :bv: Kisiwa cha Bouvet
-    :bw: Botswana
-    :by: Belarusi
-    :bz: Belize
-    :ca: Kanada
-    :cc: Visiwa vya Cocos (Keeling)
-    :cd: Kongo - Kinshasa
-    :cf: Jamhuri ya Afrika ya Kati
-    :cg: Kongo - Brazzaville
-    :ch: Uswisi
-    :ci: Cote d’Ivoire
-    :ck: Visiwa vya Cook
-    :cl: Chile
-    :cm: Kameruni
-    :cn: Uchina
-    :co: Kolombia
-    :cp: Kisiwa cha Clipperton
-    :cq: Sark
-    :cr: Kostarika
-    :cu: Kuba
-    :cv: Cape Verde
-    :cw: Curacao
-    :cx: Kisiwa cha Krismasi
-    :cy: Saiprasi
-    :cz: Chechia
-    :de: Ujerumani
-    :dg: Diego Garcia
-    :dj: Jibuti
-    :dk: Denmaki
-    :dm: Dominika
-    :do: Jamhuri ya Dominika
-    :dz: Aljeria
-    :ea: Ceuta na Melilla
-    :ec: Ekwado
-    :ee: Estonia
-    :eg: Misri
-    :eh: Sahara Magharibi
-    :er: Eritrea
-    :es: Uhispania
-    :et: Ethiopia
-    :eu: Umoja wa Ulaya
-    :ez: Jumuiya ya Ulaya
-    :fi: Ufini
-    :fj: Fiji
-    :fk: Visiwa vya Falkland
-    :fm: Mikronesia
-    :fo: Visiwa vya Faroe
-    :fr: Ufaransa
-    :ga: Goboni
-    :gb: Ufalme wa Muungano
-    :gd: Grenada
-    :ge: Jojia
-    :gf: Guiana ya Ufaransa
-    :gg: Guernsey
-    :gh: Ghana
-    :gi: Gibraltar
-    :gl: Greenland
-    :gm: Gambia
-    :gn: Gine
-    :gp: Guadeloupe
-    :gq: Guinea ya Ikweta
-    :gr: Ugiriki
-    :gs: Visiwa vya Georgia Kusini na Sandwich Kusini
-    :gt: Guatemala
-    :gu: Guam
-    :gw: Ginebisau
-    :gy: Guyana
-    :hk: Hong Kong SAR China
-    :hm: Kisiwa cha Heard na Visiwa vya McDonald
-    :hn: Honduras
-    :hr: Croatia
-    :ht: Haiti
-    :hu: Hungaria
-    :ic: Visiwa vya Kanari
-    :id: Indonesia
-    :ie: Ayalandi
-    :il: Israeli
-    :im: Kisiwa cha Man
-    :in: India
-    :io: Eneo la Uingereza katika Bahari Hindi
-    :iq: Iraki
-    :ir: Iran
-    :is: Aisilandi
-    :it: Italia
-    :je: Jersey
-    :jm: Jamaika
-    :jo: Jordan
-    :jp: Japani
-    :ke: Kenya
-    :kg: Kirigizistani
-    :kh: Kambodia
-    :ki: Kiribati
-    :km: Komoro
-    :kn: St. Kitts na Nevis
-    :kp: Korea Kaskazini
-    :kr: Korea Kusini
-    :kw: Kuwait
-    :ky: Visiwa vya Cayman
-    :kz: Kazakistani
-    :la: Laos
-    :lb: Lebanon
-    :lc: St. Lucia
-    :li: Liechtenstein
-    :lk: Sri Lanka
-    :lr: Liberia
-    :ls: Lesoto
-    :lt: Lithuania
-    :lu: Lasembagi
-    :lv: Latvia
-    :ly: Libya
-    :ma: Moroko
-    :mc: Monako
-    :md: Moldova
-    :me: Montenegro
-    :mf: St. Martin
-    :mg: Madagaska
-    :mh: Visiwa vya Marshall
-    :mk: Masedonia ya Kaskazini
-    :ml: Mali
-    :mm: Myanmar (Burma)
-    :mn: Mongolia
-    :mo: Makau SAR China
-    :mp: Visiwa vya Mariana vya Kaskazini
-    :mq: Martinique
-    :mr: Moritania
-    :ms: Montserrat
-    :mt: Malta
-    :mu: Morisi
-    :mv: Maldivi
-    :mw: Malawi
-    :mx: Meksiko
-    :my: Malesia
-    :mz: Msumbiji
-    :na: Namibia
-    :nc: New Caledonia
-    :ne: Niger
-    :nf: Kisiwa cha Norfolk
-    :ng: Nigeria
-    :ni: Nikaragwa
-    :nl: Uholanzi
-    :no: Norway
-    :np: Nepal
-    :nr: Nauru
-    :nu: Niue
-    :nz: Nyuzilandi
-    :om: Omani
-    :pa: Panama
-    :pe: Peru
-    :pf: Polynesia ya Ufaransa
-    :pg: Papua New Guinea
-    :ph: Ufilipino
-    :pk: Pakistani
-    :pl: Polandi
-    :pm: Santapierre na Miquelon
-    :pn: Visiwa vya Pitcairn
-    :pr: Puerto Rico
-    :ps: Maeneo ya Palestina
-    :pt: Ureno
-    :pw: Palau
-    :py: Paragwai
-    :qa: Katari
-    :qo: Oceania ya Nje
-    :re: Reunion
-    :ro: Romania
-    :rs: Serbia
-    :ru: Urusi
-    :rw: Rwanda
-    :sa: Saudia
-    :sb: Visiwa vya Solomon
-    :sc: Ushelisheli
-    :sd: Sudani
-    :se: Uswidi
-    :sg: Singapore
-    :sh: St. Helena
-    :si: Slovenia
-    :sj: Svalbard na Jan Mayen
-    :sk: Slovakia
-    :sl: Siera Leoni
-    :sm: San Marino
-    :sn: Senegali
-    :so: Somalia
-    :sr: Suriname
-    :ss: Sudan Kusini
-    :st: Sao Tome na Principe
-    :sv: El Salvador
-    :sx: Sint Maarten
-    :sy: Siria
-    :sz: Eswatini
-    :ta: Tristan da Cunha
-    :tc: Visiwa vya Turks na Caicos
-    :td: Chadi
-    :tf: Himaya za Kusini za Kifaranza
-    :tg: Togo
-    :th: Tailandi
-    :tj: Tajikistani
-    :tk: Tokelau
-    :tl: Timor-Leste
-    :tm: Turkmenistan
-    :tn: Tunisia
-    :to: Tonga
-    :tr: Uturuki
-    :tt: Trinidad na Tobago
-    :tv: Tuvalu
-    :tw: Taiwan
-    :tz: Tanzania
-    :ua: Ukraine
-    :ug: Uganda
-    :um: Visiwa Vidogo vya Nje vya Marekani
-    :un: Umoja wa Mataifa
-    :us: Marekani
-    :uy: Urugwai
-    :uz: Uzibekistani
-    :va: Mji wa Vatican
-    :vc: St. Vincent na Grenadines
-    :ve: Venezuela
-    :vg: Visiwa vya Virgin, Uingereza
-    :vi: Visiwa vya Virgin, Marekani
-    :vn: Vietnamu
-    :vu: Vanuatu
-    :wf: Wallis na Futuna
-    :ws: Samoa
-    :xa: Lafudhi Bandia
-    :xb: Lafudhi Bidi
-    :xk: Kosovo
-    :ye: Yemeni
-    :yt: Mayotte
-    :za: Afrika Kusini
-    :zm: Zambia
-    :zw: Zimbabwe
-    :zz: Eneo lisilojulikana
+    :001:
+      :default: dunia
+    :002:
+      :default: Afrika
+    :003:
+      :default: Amerika Kaskazini
+    :005:
+      :default: Amerika Kusini
+    :009:
+      :default: Oceania
+    :011:
+      :default: Afrika ya Magharibi
+    :013:
+      :default: Amerika ya Kati
+    :014:
+      :default: Afrika ya Mashariki
+    :015:
+      :default: Afrika ya Kaskazini
+    :017:
+      :default: Afrika ya Kati
+    :018:
+      :default: Afrika ya Kusini
+    :019:
+      :default: Amerika
+    :021:
+      :default: Amerika ya Kaskazini
+    :029:
+      :default: Karibiani
+    :030:
+      :default: Asia ya Mashariki
+    :034:
+      :default: Asia ya Kusini
+    :035:
+      :default: Asia ya Kusini Mashariki
+    :039:
+      :default: Ulaya ya Kusini
+    :053:
+      :default: Australasia
+    :054:
+      :default: Melanesia
+    :057:
+      :default: Eneo la Mikronesia
+    :061:
+      :default: Polinesia
+    :142:
+      :default: Asia
+    :143:
+      :default: Asia ya Kati
+    :145:
+      :default: Asia ya Magharibi
+    :150:
+      :default: Ulaya
+    :151:
+      :default: Ulaya ya Mashariki
+    :154:
+      :default: Ulaya ya Kaskazini
+    :155:
+      :default: Ulaya ya Magharibi
+    :202:
+      :default: Afrika ya Kusini mwa Jangwa la Sahara
+    :419:
+      :default: Amerika ya Kilatini
+    :ac:
+      :default: Kisiwa cha Ascension
+    :ad:
+      :default: Andorra
+    :ae:
+      :default: Falme za Kiarabu
+    :af:
+      :default: Afghanistan
+    :ag:
+      :default: Antigua na Barbuda
+    :ai:
+      :default: Anguilla
+    :al:
+      :default: Albania
+    :am:
+      :default: Armenia
+    :ao:
+      :default: Angola
+    :aq:
+      :default: Antaktiki
+    :ar:
+      :default: Ajentina
+    :as:
+      :default: Samoa ya Marekani
+    :at:
+      :default: Austria
+    :au:
+      :default: Australia
+    :aw:
+      :default: Aruba
+    :ax:
+      :default: Visiwa vya Aland
+    :az:
+      :default: Azerbaijani
+    :ba:
+      :default: Bosnia na Hezegovina
+    :bb:
+      :default: Babadosi
+    :bd:
+      :default: Bangladeshi
+    :be:
+      :default: Ubelgiji
+    :bf:
+      :default: Bukinafaso
+    :bg:
+      :default: Bulgaria
+    :bh:
+      :default: Bahareni
+    :bi:
+      :default: Burundi
+    :bj:
+      :default: Benini
+    :bl:
+      :default: St. Barthelemy
+    :bm:
+      :default: Bermuda
+    :bn:
+      :default: Brunei
+    :bo:
+      :default: Bolivia
+    :bq:
+      :default: Uholanzi ya Karibiani
+    :br:
+      :default: Brazili
+    :bs:
+      :default: Bahama
+    :bt:
+      :default: Bhutan
+    :bv:
+      :default: Kisiwa cha Bouvet
+    :bw:
+      :default: Botswana
+    :by:
+      :default: Belarusi
+    :bz:
+      :default: Belize
+    :ca:
+      :default: Kanada
+    :cc:
+      :default: Visiwa vya Cocos (Keeling)
+    :cd:
+      :default: Kongo - Kinshasa
+      :variant: Kongo (DRC)
+    :cf:
+      :default: Jamhuri ya Afrika ya Kati
+    :cg:
+      :default: Kongo - Brazzaville
+      :variant: Jamhuri ya Kongo
+    :ch:
+      :default: Uswisi
+    :ci:
+      :default: Cote d’Ivoire
+      :variant: Kodivaa
+    :ck:
+      :default: Visiwa vya Cook
+    :cl:
+      :default: Chile
+    :cm:
+      :default: Kameruni
+    :cn:
+      :default: Uchina
+    :co:
+      :default: Kolombia
+    :cp:
+      :default: Kisiwa cha Clipperton
+    :cq:
+      :default: Sark
+    :cr:
+      :default: Kostarika
+    :cu:
+      :default: Kuba
+    :cv:
+      :default: Cape Verde
+    :cw:
+      :default: Curacao
+    :cx:
+      :default: Kisiwa cha Krismasi
+    :cy:
+      :default: Saiprasi
+    :cz:
+      :default: Chechia
+      :variant: Jamhuri ya Cheki
+    :de:
+      :default: Ujerumani
+    :dg:
+      :default: Diego Garcia
+    :dj:
+      :default: Jibuti
+    :dk:
+      :default: Denmaki
+    :dm:
+      :default: Dominika
+    :do:
+      :default: Jamhuri ya Dominika
+    :dz:
+      :default: Aljeria
+    :ea:
+      :default: Ceuta na Melilla
+    :ec:
+      :default: Ekwado
+    :ee:
+      :default: Estonia
+    :eg:
+      :default: Misri
+    :eh:
+      :default: Sahara Magharibi
+    :er:
+      :default: Eritrea
+    :es:
+      :default: Uhispania
+    :et:
+      :default: Ethiopia
+    :eu:
+      :default: Umoja wa Ulaya
+    :ez:
+      :default: Jumuiya ya Ulaya
+    :fi:
+      :default: Ufini
+    :fj:
+      :default: Fiji
+    :fk:
+      :default: Visiwa vya Falkland
+      :variant: Visiwa vya Falkland (Islas Malvinas)
+    :fm:
+      :default: Mikronesia
+    :fo:
+      :default: Visiwa vya Faroe
+    :fr:
+      :default: Ufaransa
+    :ga:
+      :default: Goboni
+    :gb:
+      :default: Ufalme wa Muungano
+    :gd:
+      :default: Grenada
+    :ge:
+      :default: Jojia
+    :gf:
+      :default: Guiana ya Ufaransa
+    :gg:
+      :default: Guernsey
+    :gh:
+      :default: Ghana
+    :gi:
+      :default: Gibraltar
+    :gl:
+      :default: Greenland
+    :gm:
+      :default: Gambia
+    :gn:
+      :default: Gine
+    :gp:
+      :default: Guadeloupe
+    :gq:
+      :default: Guinea ya Ikweta
+    :gr:
+      :default: Ugiriki
+    :gs:
+      :default: Visiwa vya Georgia Kusini na Sandwich Kusini
+    :gt:
+      :default: Guatemala
+    :gu:
+      :default: Guam
+    :gw:
+      :default: Ginebisau
+    :gy:
+      :default: Guyana
+    :hk:
+      :default: Hong Kong SAR China
+      :short: Hong Kong
+    :hm:
+      :default: Kisiwa cha Heard na Visiwa vya McDonald
+    :hn:
+      :default: Honduras
+    :hr:
+      :default: Croatia
+    :ht:
+      :default: Haiti
+    :hu:
+      :default: Hungaria
+    :ic:
+      :default: Visiwa vya Kanari
+    :id:
+      :default: Indonesia
+    :ie:
+      :default: Ayalandi
+    :il:
+      :default: Israeli
+    :im:
+      :default: Kisiwa cha Man
+    :in:
+      :default: India
+    :io:
+      :default: Eneo la Uingereza katika Bahari Hindi
+    :iq:
+      :default: Iraki
+    :ir:
+      :default: Iran
+    :is:
+      :default: Aisilandi
+    :it:
+      :default: Italia
+    :je:
+      :default: Jersey
+    :jm:
+      :default: Jamaika
+    :jo:
+      :default: Jordan
+    :jp:
+      :default: Japani
+    :ke:
+      :default: Kenya
+    :kg:
+      :default: Kirigizistani
+    :kh:
+      :default: Kambodia
+    :ki:
+      :default: Kiribati
+    :km:
+      :default: Komoro
+    :kn:
+      :default: St. Kitts na Nevis
+    :kp:
+      :default: Korea Kaskazini
+    :kr:
+      :default: Korea Kusini
+    :kw:
+      :default: Kuwait
+    :ky:
+      :default: Visiwa vya Cayman
+    :kz:
+      :default: Kazakistani
+    :la:
+      :default: Laos
+    :lb:
+      :default: Lebanon
+    :lc:
+      :default: St. Lucia
+    :li:
+      :default: Liechtenstein
+    :lk:
+      :default: Sri Lanka
+    :lr:
+      :default: Liberia
+    :ls:
+      :default: Lesoto
+    :lt:
+      :default: Lithuania
+    :lu:
+      :default: Lasembagi
+    :lv:
+      :default: Latvia
+    :ly:
+      :default: Libya
+    :ma:
+      :default: Moroko
+    :mc:
+      :default: Monako
+    :md:
+      :default: Moldova
+    :me:
+      :default: Montenegro
+    :mf:
+      :default: St. Martin
+    :mg:
+      :default: Madagaska
+    :mh:
+      :default: Visiwa vya Marshall
+    :mk:
+      :default: Masedonia ya Kaskazini
+    :ml:
+      :default: Mali
+    :mm:
+      :default: Myanmar (Burma)
+    :mn:
+      :default: Mongolia
+    :mo:
+      :default: Makau SAR China
+      :short: Makau
+    :mp:
+      :default: Visiwa vya Mariana vya Kaskazini
+    :mq:
+      :default: Martinique
+    :mr:
+      :default: Moritania
+    :ms:
+      :default: Montserrat
+    :mt:
+      :default: Malta
+    :mu:
+      :default: Morisi
+    :mv:
+      :default: Maldivi
+    :mw:
+      :default: Malawi
+    :mx:
+      :default: Meksiko
+    :my:
+      :default: Malesia
+    :mz:
+      :default: Msumbiji
+    :na:
+      :default: Namibia
+    :nc:
+      :default: New Caledonia
+    :ne:
+      :default: Niger
+    :nf:
+      :default: Kisiwa cha Norfolk
+    :ng:
+      :default: Nigeria
+    :ni:
+      :default: Nikaragwa
+    :nl:
+      :default: Uholanzi
+    :no:
+      :default: Norway
+    :np:
+      :default: Nepal
+    :nr:
+      :default: Nauru
+    :nu:
+      :default: Niue
+    :nz:
+      :default: Nyuzilandi
+      :variant: Aotearoa Nyuzilandi
+    :om:
+      :default: Omani
+    :pa:
+      :default: Panama
+    :pe:
+      :default: Peru
+    :pf:
+      :default: Polynesia ya Ufaransa
+    :pg:
+      :default: Papua New Guinea
+    :ph:
+      :default: Ufilipino
+    :pk:
+      :default: Pakistani
+    :pl:
+      :default: Polandi
+    :pm:
+      :default: Santapierre na Miquelon
+    :pn:
+      :default: Visiwa vya Pitcairn
+    :pr:
+      :default: Puerto Rico
+    :ps:
+      :default: Maeneo ya Palestina
+      :short: Palestina
+    :pt:
+      :default: Ureno
+    :pw:
+      :default: Palau
+    :py:
+      :default: Paragwai
+    :qa:
+      :default: Katari
+    :qo:
+      :default: Oceania ya Nje
+    :re:
+      :default: Reunion
+    :ro:
+      :default: Romania
+    :rs:
+      :default: Serbia
+    :ru:
+      :default: Urusi
+    :rw:
+      :default: Rwanda
+    :sa:
+      :default: Saudia
+    :sb:
+      :default: Visiwa vya Solomon
+    :sc:
+      :default: Ushelisheli
+    :sd:
+      :default: Sudani
+    :se:
+      :default: Uswidi
+    :sg:
+      :default: Singapore
+    :sh:
+      :default: St. Helena
+    :si:
+      :default: Slovenia
+    :sj:
+      :default: Svalbard na Jan Mayen
+    :sk:
+      :default: Slovakia
+    :sl:
+      :default: Siera Leoni
+    :sm:
+      :default: San Marino
+    :sn:
+      :default: Senegali
+    :so:
+      :default: Somalia
+    :sr:
+      :default: Suriname
+    :ss:
+      :default: Sudan Kusini
+    :st:
+      :default: Sao Tome na Principe
+    :sv:
+      :default: El Salvador
+    :sx:
+      :default: Sint Maarten
+    :sy:
+      :default: Siria
+    :sz:
+      :default: Eswatini
+      :variant: Uswazi
+    :ta:
+      :default: Tristan da Cunha
+    :tc:
+      :default: Visiwa vya Turks na Caicos
+    :td:
+      :default: Chadi
+    :tf:
+      :default: Himaya za Kusini za Kifaranza
+    :tg:
+      :default: Togo
+    :th:
+      :default: Tailandi
+    :tj:
+      :default: Tajikistani
+    :tk:
+      :default: Tokelau
+    :tl:
+      :default: Timor-Leste
+      :variant: Timor ya Mashariki
+    :tm:
+      :default: Turkmenistan
+    :tn:
+      :default: Tunisia
+    :to:
+      :default: Tonga
+    :tr:
+      :default: Uturuki
+    :tt:
+      :default: Trinidad na Tobago
+    :tv:
+      :default: Tuvalu
+    :tw:
+      :default: Taiwan
+    :tz:
+      :default: Tanzania
+    :ua:
+      :default: Ukraine
+    :ug:
+      :default: Uganda
+    :um:
+      :default: Visiwa Vidogo vya Nje vya Marekani
+    :un:
+      :default: Umoja wa Mataifa
+    :us:
+      :default: Marekani
+    :uy:
+      :default: Urugwai
+    :uz:
+      :default: Uzibekistani
+    :va:
+      :default: Mji wa Vatican
+    :vc:
+      :default: St. Vincent na Grenadines
+    :ve:
+      :default: Venezuela
+    :vg:
+      :default: Visiwa vya Virgin, Uingereza
+    :vi:
+      :default: Visiwa vya Virgin, Marekani
+    :vn:
+      :default: Vietnamu
+    :vu:
+      :default: Vanuatu
+    :wf:
+      :default: Wallis na Futuna
+    :ws:
+      :default: Samoa
+    :xa:
+      :default: Lafudhi Bandia
+    :xb:
+      :default: Lafudhi Bidi
+    :xk:
+      :default: Kosovo
+    :ye:
+      :default: Yemeni
+    :yt:
+      :default: Mayotte
+    :za:
+      :default: Afrika Kusini
+    :zm:
+      :default: Zambia
+    :zw:
+      :default: Zimbabwe
+    :zz:
+      :default: Eneo lisilojulikana

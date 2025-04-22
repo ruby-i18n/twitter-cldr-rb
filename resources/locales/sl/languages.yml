@@ -1,559 +1,1125 @@
 ---
 :sl:
   :languages:
-    :aa: afarščina
-    :ab: abhaščina
-    :ace: ačejščina
-    :ach: ačolijščina
-    :ada: adangmejščina
-    :ady: adigejščina
-    :ae: avestijščina
-    :af: afrikanščina
-    :afh: afrihili
-    :agq: aghemščina
-    :ain: ainujščina
-    :ak: akanščina
-    :akk: akadščina
-    :ale: aleutščina
-    :alt: južna altajščina
-    :am: amharščina
-    :an: aragonščina
-    :ang: stara angleščina
-    :ann: obolo
-    :anp: angikaščina
-    :ar: arabščina
-    :ar-001: sodobna standardna arabščina
-    :arc: aramejščina
-    :arn: mapudungunščina
-    :arp: arapaščina
-    :ars: nadždska arabščina
-    :arw: aravaščina
-    :as: asamščina
-    :asa: asujščina
-    :ast: asturijščina
-    :atj: atikamekwščina
-    :av: avarščina
-    :awa: avadščina
-    :ay: ajmarščina
-    :az: azerbajdžanščina
-    :ba: baškirščina
-    :bal: beludžijščina
-    :ban: balijščina
-    :bas: basa
-    :be: beloruščina
-    :bej: bedža
-    :bem: bemba
-    :bez: benajščina
-    :bg: bolgarščina
-    :bgc: harjanščina
-    :bgn: zahodnobalučijščina
-    :bho: bodžpuri
-    :bi: bislamščina
-    :bik: bikolski jezik
-    :bin: edo
-    :bla: siksika
-    :blo: anii
-    :bm: bambarščina
-    :bn: bengalščina
-    :bo: tibetanščina
-    :br: bretonščina
-    :bra: bradžbakanščina
-    :brx: bodojščina
-    :bs: bosanščina
-    :bua: burjatščina
-    :bug: buginščina
-    :byn: blinščina
-    :ca: katalonščina
-    :cad: kadoščina
-    :car: karibski jezik
-    :cay: kajuščina
-    :ccp: chakma
-    :ce: čečenščina
-    :ceb: sebuanščina
-    :cgg: čigajščina
-    :ch: čamorščina
-    :chb: čibčevščina
-    :chg: čagatajščina
-    :chk: trukeščina
-    :chm: marijščina
-    :chn: činuški žargon
-    :cho: čoktavščina
-    :chp: čipevščina
-    :chr: čerokeščina
-    :chy: čejenščina
-    :ckb: osrednja kurdščina
-    :clc: čilkotinščina
-    :co: korziščina
-    :cop: koptščina
-    :cr: krijščina
-    :crg: mičifščina
-    :crh: krimska tatarščina
-    :crj: jugovzhodna krijščina
-    :crk: nižinska krijščina
-    :crl: severovzhodna krijščina
-    :crm: moose-krijščina
-    :crr: karolinska algonkinščina
-    :crs: sejšelska francoska kreolščina
-    :cs: češčina
-    :csb: kašubščina
-    :csw: močvirska krijščina
-    :cu: stara cerkvena slovanščina
-    :cv: čuvaščina
-    :cy: valižanščina
-    :da: danščina
-    :dak: dakotščina
-    :dar: darginščina
-    :dav: taitajščina
-    :de: nemščina
-    :de-AT: avstrijska nemščina
-    :de-CH: visoka nemščina (Švica)
-    :del: delavarščina
-    :den: slavejščina
-    :dgr: dogrib
-    :din: dinka
-    :dje: zarmajščina
-    :doi: dogri
-    :dsb: dolnja lužiška srbščina
-    :dua: duala
-    :dum: srednja nizozemščina
-    :dv: diveščina
-    :dyo: jola-fonjiščina
-    :dyu: diula
-    :dz: dzonka
-    :dzg: dazaga
-    :ebu: embujščina
-    :ee: evenščina
-    :efi: efiščina
-    :egy: stara egipčanščina
-    :eka: ekajuk
-    :el: grščina
-    :elx: elamščina
-    :en: angleščina
-    :en-AU: avstralska angleščina
-    :en-CA: kanadska angleščina
-    :en-GB: britanska angleščina
-    :en-US: ameriška angleščina
-    :enm: srednja angleščina
-    :eo: esperanto
-    :es: španščina
-    :es-419: latinskoameriška španščina
-    :es-ES: evropska španščina
-    :es-MX: mehiška španščina
-    :et: estonščina
-    :eu: baskovščina
-    :ewo: evondovščina
-    :fa: perzijščina
-    :fa-AF: darijščina
-    :fan: fangijščina
-    :fat: fantijščina
-    :ff: fulščina
-    :fi: finščina
-    :fil: filipinščina
-    :fj: fidžijščina
-    :fo: ferščina
-    :fon: fonščina
-    :fr: francoščina
-    :fr-CA: kanadska francoščina
-    :fr-CH: švicarska francoščina
-    :frc: cajunska francoščina
-    :frm: srednja francoščina
-    :fro: stara francoščina
-    :frr: severna frizijščina
-    :frs: vzhodna frizijščina
-    :fur: furlanščina
-    :fy: zahodna frizijščina
-    :ga: irščina
-    :gaa: ga
-    :gag: gagavščina
-    :gay: gajščina
-    :gba: gbajščina
-    :gd: škotska gelščina
-    :gez: etiopščina
-    :gil: kiribatščina
-    :gl: galicijščina
-    :gmh: srednja visoka nemščina
-    :gn: gvaranijščina
-    :goh: stara visoka nemščina
-    :gon: gondi
-    :gor: gorontalščina
-    :got: gotščina
-    :grb: grebščina
-    :grc: stara grščina
-    :gsw: nemščina (Švica)
-    :gu: gudžaratščina
-    :guz: gusijščina
-    :gv: manščina
-    :gwi: gvičin
-    :ha: havščina
-    :hai: haidščina
-    :haw: havajščina
-    :hax: južna haidščina
-    :he: hebrejščina
-    :hi: hindijščina
-    :hil: hiligajnonščina
-    :hit: hetitščina
-    :hmn: hmonščina
-    :ho: hiri motu
-    :hr: hrvaščina
-    :hsb: gornja lužiška srbščina
-    :ht: haitijska kreolščina
-    :hu: madžarščina
-    :hup: hupa
-    :hur: halkomelenščina
-    :hy: armenščina
-    :hz: herero
-    :ia: interlingva
-    :iba: ibanščina
-    :ibb: ibibijščina
-    :id: indonezijščina
-    :ie: interlingve
-    :ig: igboščina
-    :ii: sečuanska jiščina
-    :ik: inupiaščina
-    :ikt: zahodna kanadska inuktituščina
-    :ilo: ilokanščina
-    :inh: inguščina
-    :io: ido
-    :is: islandščina
-    :it: italijanščina
-    :iu: inuktitutščina
-    :ja: japonščina
-    :jbo: lojban
-    :jgo: ngomba
-    :jmc: mačamejščina
-    :jpr: judovska perzijščina
-    :jrb: judovska arabščina
-    :jv: javanščina
-    :ka: gruzijščina
-    :kaa: karakalpaščina
-    :kab: kabilščina
-    :kac: kačinščina
-    :kaj: jju
-    :kam: kambaščina
-    :kaw: kavi
-    :kbd: kabardinščina
-    :kcg: tjapska nigerijščina
-    :kde: makondščina
-    :kea: zelenortskootoška kreolščina
-    :kfo: koro
-    :kg: kongovščina
-    :kgp: kaingangščina
-    :kha: kasi
-    :kho: kotanščina
-    :khq: koyra chiini
-    :ki: kikujščina
-    :kj: kvanjama
-    :kk: kazaščina
-    :kkj: kako
-    :kl: grenlandščina
-    :kln: kalenjinščina
-    :km: kmerščina
-    :kmb: kimbundu
-    :kn: kanareščina
-    :ko: korejščina
-    :koi: komi-permjaščina
-    :kok: konkanščina
-    :kos: kosrajščina
-    :kpe: kpelejščina
-    :kr: kanurščina
-    :krc: karačaj-balkarščina
-    :krl: karelščina
-    :kru: kuruk
-    :ks: kašmirščina
-    :ksb: šambala
-    :ksf: bafia
-    :ksh: kölnsko narečje
-    :ku: kurmanščina
-    :kum: kumiščina
-    :kut: kutenajščina
-    :kv: komijščina
-    :kw: kornijščina
-    :kwk: kvakvala
-    :kxv: kuvi
-    :ky: kirgiščina
-    :la: latinščina
-    :lad: ladinščina
-    :lag: langijščina
-    :lah: landa
-    :lam: lamba
-    :lb: luksemburščina
-    :lez: lezginščina
-    :lg: ganda
-    :li: limburščina
-    :lij: ligurščina
-    :lil: lilovetščina
-    :lkt: lakotščina
-    :lmo: lombardščina
-    :ln: lingala
-    :lo: laoščina
-    :lol: mongo
-    :lou: louisianska kreolščina
-    :loz: lozi
-    :lrc: severna lurijščina
-    :lsm: saamijščina
-    :lt: litovščina
-    :lu: luba-katanga
-    :lua: luba-lulua
-    :lui: luisenščina
-    :lun: lunda
-    :lus: mizojščina
-    :luy: luhijščina
-    :lv: latvijščina
-    :mad: madurščina
-    :mag: magadščina
-    :mai: maitili
-    :mak: makasarščina
-    :man: mandingo
-    :mas: masajščina
-    :mdf: mokšavščina
-    :mdr: mandarščina
-    :men: mende
-    :mer: meru
-    :mfe: morisjenščina
-    :mg: malgaščina
-    :mga: srednja irščina
-    :mgh: makuva-meto
-    :mgo: meta
-    :mh: marshallovščina
-    :mi: maorščina
-    :mic: mikmaščina
-    :min: minangkabau
-    :mk: makedonščina
-    :ml: malajalamščina
-    :mn: mongolščina
-    :mnc: mandžurščina
-    :mni: manipurščina
-    :moe: inuaimunščina
-    :moh: mohoščina
-    :mos: mosijščina
-    :mr: maratščina
-    :ms: malajščina
-    :mt: malteščina
-    :mua: mundang
-    :mul: več jezikov
-    :mus: creekovščina
-    :mwl: mirandeščina
-    :mwr: marvarščina
-    :my: burmanščina
-    :myv: erzjanščina
-    :mzn: mazanderanščina
-    :na: naurujščina
-    :nan: min nan kitajščina
-    :nap: napolitanščina
-    :naq: khoekhoe
-    :nb: knjižna norveščina
-    :nd: severna ndebelščina
-    :nds: nizka nemščina
-    :nds-NL: nizka saščina
-    :ne: nepalščina
-    :new: nevarščina
-    :ng: ndonga
-    :nia: niaščina
-    :niu: niuejščina
-    :nl: nizozemščina
-    :nl-BE: flamščina
-    :nmg: kwasio
-    :nn: novonorveščina
-    :nnh: ngiemboonščina
-    :no: norveščina
-    :nog: nogajščina
-    :non: stara nordijščina
-    :nqo: n’ko
-    :nr: južna ndebelščina
-    :nso: severna sotščina
-    :nus: nuerščina
-    :nv: navajščina
-    :nwc: klasična nevarščina
-    :ny: njanščina
-    :nym: njamveščina
-    :nyn: njankole
-    :nyo: njoro
-    :nzi: nzima
-    :oc: okcitanščina
-    :oj: anašinabščina
-    :ojb: severozahodna očipvejščina
-    :ojc: osrednja očipvejščina
-    :ojs: oči-krijščina
-    :ojw: zahodna očipvejščina
-    :oka: okanaganščina
-    :om: oromo
-    :or: odijščina
-    :os: osetinščina
-    :osa: osage
-    :ota: otomanska turščina
-    :pa: pandžabščina
-    :pag: pangasinanščina
-    :pam: pampanščina
-    :pap: papiamentu
-    :pau: palavanščina
-    :pcm: nigerijski pidžin
-    :peo: stara perzijščina
-    :phn: feničanščina
-    :pi: palijščina
-    :pis: pidžin
-    :pl: poljščina
-    :pms: piemontščina
-    :pon: ponpejščina
-    :pqm: maliseet-passamaquoddščina
-    :prg: stara pruščina
-    :pro: stara provansalščina
-    :ps: paštunščina
-    :pt: portugalščina
-    :pt-BR: brazilska portugalščina
-    :pt-PT: evropska portugalščina
-    :qu: kečuanščina
-    :quc: quiche
-    :raj: radžastanščina
-    :rap: rapanujščina
-    :rar: rarotongščina
-    :rhg: rohinščina
-    :rm: retoromanščina
-    :rn: rundščina
-    :ro: romunščina
-    :ro-MD: moldavščina
-    :rof: rombo
-    :rom: romščina
-    :ru: ruščina
-    :rup: aromunščina
-    :rw: ruandščina
-    :rwk: rwa
-    :sa: sanskrt
-    :sad: sandavščina
-    :sah: jakutščina
-    :sam: samaritanska aramejščina
-    :saq: samburščina
-    :sas: sasaščina
-    :sat: santalščina
-    :sba: ngambajščina
-    :sbp: sangujščina
-    :sc: sardinščina
-    :scn: sicilijanščina
-    :sco: škotščina
-    :sd: sindščina
-    :sdh: južna kurdščina
-    :se: severna samijščina
-    :seh: sena
-    :sel: selkupščina
-    :ses: koyraboro senni
-    :sg: sango
-    :sga: stara irščina
-    :sh: srbohrvaščina
-    :shi: tahelitska berberščina
-    :shn: šanščina
-    :si: sinhalščina
-    :sid: sidamščina
-    :sk: slovaščina
-    :sl: slovenščina
-    :slh: južna lušucidščina
-    :sm: samoanščina
-    :sma: južna samijščina
-    :smj: luleška samijščina
-    :smn: inarska samijščina
-    :sms: skoltska samijščina
-    :sn: šonščina
-    :snk: soninke
-    :so: somalščina
-    :sq: albanščina
-    :sr: srbščina
-    :srn: surinamska kreolščina
-    :srr: sererščina
-    :ss: svazijščina
-    :ssy: saho
-    :st: sesoto
-    :str: ožinska sališčina
-    :su: sundanščina
-    :suk: sukuma
-    :sus: susujščina
-    :sux: sumerščina
-    :sv: švedščina
-    :sw: svahili
-    :sw-CD: kongoški svahili
-    :swb: šikomor
-    :syc: klasična sirščina
-    :syr: sirščina
-    :szl: šlezijščina
-    :ta: tamilščina
-    :tce: južna tučonščina
-    :te: telugijščina
-    :tem: temnejščina
-    :teo: teso
-    :tet: tetumščina
-    :tg: tadžiščina
-    :tgx: tagiščina
-    :th: tajščina
-    :tht: taltanščina
-    :ti: tigrajščina
-    :tig: tigrejščina
-    :tiv: tivščina
-    :tk: turkmenščina
-    :tkl: tokelavščina
-    :tl: tagalogščina
-    :tlh: klingonščina
-    :tli: tlingitščina
-    :tmh: tamajaščina
-    :tn: cvanščina
-    :to: tongščina
-    :tog: malavijska tongščina
-    :tok: toki pona
-    :tpi: tok pisin
-    :tr: turščina
-    :trv: taroko
-    :ts: congščina
-    :tsi: tsimščina
-    :tt: tatarščina
-    :ttm: severna tučonščina
-    :tum: tumbukščina
-    :tvl: tuvalujščina
-    :tw: tvi
-    :twq: tasawaq
-    :ty: tahitščina
-    :tyv: tuvinščina
-    :tzm: tamašek (Srednji Atlas)
-    :udm: udmurtščina
-    :ug: ujgurščina
-    :uga: ugaritski jezik
-    :uk: ukrajinščina
-    :umb: umbundščina
-    :und: neznan jezik
-    :ur: urdujščina
-    :uz: uzbeščina
-    :vai: vajščina
-    :ve: venda
-    :vec: beneščina
-    :vi: vietnamščina
-    :vmw: makuva
-    :vo: volapik
-    :vot: votjaščina
-    :vun: vunjo
-    :wa: valonščina
-    :wae: walser
-    :wal: valamščina
-    :war: varajščina
-    :was: vašajščina
-    :wbp: varlpirščina
-    :wo: volofščina
-    :wuu: wu-kitajščina
-    :xal: kalmiščina
-    :xh: koščina
-    :xnr: kangri
-    :xog: sogščina
-    :yao: jaojščina
-    :yap: japščina
-    :yav: jangben
-    :ybb: jembajščina
-    :yi: jidiš
-    :yo: jorubščina
-    :yrl: nheengatu
-    :yue: kantonščina
-    :za: džuangščina
-    :zap: zapoteščina
-    :zbl: znakovni jezik Bliss
-    :zen: zenaščina
-    :zgh: standardni maroški tamazig
-    :zh: kitajščina
-    :zh-Hans: poenostavljena kitajščina
-    :zh-Hant: tradicionalna kitajščina
-    :zu: zulujščina
-    :zun: zunijščina
-    :zxx: brez jezikoslovne vsebine
-    :zza: zazajščina
+    :aa:
+      :default: afarščina
+    :ab:
+      :default: abhaščina
+    :ace:
+      :default: ačejščina
+    :ach:
+      :default: ačolijščina
+    :ada:
+      :default: adangmejščina
+    :ady:
+      :default: adigejščina
+    :ae:
+      :default: avestijščina
+    :af:
+      :default: afrikanščina
+    :afh:
+      :default: afrihili
+    :agq:
+      :default: aghemščina
+    :ain:
+      :default: ainujščina
+    :ak:
+      :default: akanščina
+    :akk:
+      :default: akadščina
+    :ale:
+      :default: aleutščina
+    :alt:
+      :default: južna altajščina
+    :am:
+      :default: amharščina
+    :an:
+      :default: aragonščina
+    :ang:
+      :default: stara angleščina
+    :ann:
+      :default: obolo
+    :anp:
+      :default: angikaščina
+    :ar:
+      :default: arabščina
+    :ar-001:
+      :default: sodobna standardna arabščina
+    :arc:
+      :default: aramejščina
+    :arn:
+      :default: mapudungunščina
+    :arp:
+      :default: arapaščina
+    :ars:
+      :default: nadždska arabščina
+    :arw:
+      :default: aravaščina
+    :as:
+      :default: asamščina
+    :asa:
+      :default: asujščina
+    :ast:
+      :default: asturijščina
+    :atj:
+      :default: atikamekwščina
+    :av:
+      :default: avarščina
+    :awa:
+      :default: avadščina
+    :ay:
+      :default: ajmarščina
+    :az:
+      :default: azerbajdžanščina
+      :short: azerščina
+    :ba:
+      :default: baškirščina
+    :bal:
+      :default: beludžijščina
+    :ban:
+      :default: balijščina
+    :bas:
+      :default: basa
+    :be:
+      :default: beloruščina
+    :bej:
+      :default: bedža
+    :bem:
+      :default: bemba
+    :bez:
+      :default: benajščina
+    :bg:
+      :default: bolgarščina
+    :bgc:
+      :default: harjanščina
+    :bgn:
+      :default: zahodnobalučijščina
+    :bho:
+      :default: bodžpuri
+    :bi:
+      :default: bislamščina
+    :bik:
+      :default: bikolski jezik
+    :bin:
+      :default: edo
+    :bla:
+      :default: siksika
+    :blo:
+      :default: anii
+    :bm:
+      :default: bambarščina
+    :bn:
+      :default: bengalščina
+    :bo:
+      :default: tibetanščina
+    :br:
+      :default: bretonščina
+    :bra:
+      :default: bradžbakanščina
+    :brx:
+      :default: bodojščina
+    :bs:
+      :default: bosanščina
+    :bua:
+      :default: burjatščina
+    :bug:
+      :default: buginščina
+    :byn:
+      :default: blinščina
+    :ca:
+      :default: katalonščina
+    :cad:
+      :default: kadoščina
+    :car:
+      :default: karibski jezik
+    :cay:
+      :default: kajuščina
+    :ccp:
+      :default: chakma
+    :ce:
+      :default: čečenščina
+    :ceb:
+      :default: sebuanščina
+    :cgg:
+      :default: čigajščina
+    :ch:
+      :default: čamorščina
+    :chb:
+      :default: čibčevščina
+    :chg:
+      :default: čagatajščina
+    :chk:
+      :default: trukeščina
+    :chm:
+      :default: marijščina
+    :chn:
+      :default: činuški žargon
+    :cho:
+      :default: čoktavščina
+    :chp:
+      :default: čipevščina
+    :chr:
+      :default: čerokeščina
+    :chy:
+      :default: čejenščina
+    :ckb:
+      :default: osrednja kurdščina
+      :variant: soranska kurdščina
+    :clc:
+      :default: čilkotinščina
+    :co:
+      :default: korziščina
+    :cop:
+      :default: koptščina
+    :cr:
+      :default: krijščina
+    :crg:
+      :default: mičifščina
+    :crh:
+      :default: krimska tatarščina
+    :crj:
+      :default: jugovzhodna krijščina
+    :crk:
+      :default: nižinska krijščina
+    :crl:
+      :default: severovzhodna krijščina
+    :crm:
+      :default: moose-krijščina
+    :crr:
+      :default: karolinska algonkinščina
+    :crs:
+      :default: sejšelska francoska kreolščina
+    :cs:
+      :default: češčina
+    :csb:
+      :default: kašubščina
+    :csw:
+      :default: močvirska krijščina
+    :cu:
+      :default: stara cerkvena slovanščina
+    :cv:
+      :default: čuvaščina
+    :cy:
+      :default: valižanščina
+    :da:
+      :default: danščina
+    :dak:
+      :default: dakotščina
+    :dar:
+      :default: darginščina
+    :dav:
+      :default: taitajščina
+    :de:
+      :default: nemščina
+    :de-AT:
+      :default: avstrijska nemščina
+    :de-CH:
+      :default: visoka nemščina (Švica)
+    :del:
+      :default: delavarščina
+    :den:
+      :default: slavejščina
+    :dgr:
+      :default: dogrib
+    :din:
+      :default: dinka
+    :dje:
+      :default: zarmajščina
+    :doi:
+      :default: dogri
+    :dsb:
+      :default: dolnja lužiška srbščina
+    :dua:
+      :default: duala
+    :dum:
+      :default: srednja nizozemščina
+    :dv:
+      :default: diveščina
+    :dyo:
+      :default: jola-fonjiščina
+    :dyu:
+      :default: diula
+    :dz:
+      :default: dzonka
+    :dzg:
+      :default: dazaga
+    :ebu:
+      :default: embujščina
+    :ee:
+      :default: evenščina
+    :efi:
+      :default: efiščina
+    :egy:
+      :default: stara egipčanščina
+    :eka:
+      :default: ekajuk
+    :el:
+      :default: grščina
+    :elx:
+      :default: elamščina
+    :en:
+      :default: angleščina
+    :en-AU:
+      :default: avstralska angleščina
+    :en-CA:
+      :default: kanadska angleščina
+    :en-GB:
+      :default: britanska angleščina
+      :short: angleščina (ZK)
+    :en-US:
+      :default: ameriška angleščina
+      :short: angleščina (ZDA)
+    :enm:
+      :default: srednja angleščina
+    :eo:
+      :default: esperanto
+    :es:
+      :default: španščina
+    :es-419:
+      :default: latinskoameriška španščina
+    :es-ES:
+      :default: evropska španščina
+    :es-MX:
+      :default: mehiška španščina
+    :et:
+      :default: estonščina
+    :eu:
+      :default: baskovščina
+    :ewo:
+      :default: evondovščina
+    :fa:
+      :default: perzijščina
+    :fa-AF:
+      :default: darijščina
+    :fan:
+      :default: fangijščina
+    :fat:
+      :default: fantijščina
+    :ff:
+      :default: fulščina
+    :fi:
+      :default: finščina
+    :fil:
+      :default: filipinščina
+    :fj:
+      :default: fidžijščina
+    :fo:
+      :default: ferščina
+    :fon:
+      :default: fonščina
+    :fr:
+      :default: francoščina
+    :fr-CA:
+      :default: kanadska francoščina
+    :fr-CH:
+      :default: švicarska francoščina
+    :frc:
+      :default: cajunska francoščina
+    :frm:
+      :default: srednja francoščina
+    :fro:
+      :default: stara francoščina
+    :frr:
+      :default: severna frizijščina
+    :frs:
+      :default: vzhodna frizijščina
+    :fur:
+      :default: furlanščina
+    :fy:
+      :default: zahodna frizijščina
+    :ga:
+      :default: irščina
+    :gaa:
+      :default: ga
+    :gag:
+      :default: gagavščina
+    :gay:
+      :default: gajščina
+    :gba:
+      :default: gbajščina
+    :gd:
+      :default: škotska gelščina
+    :gez:
+      :default: etiopščina
+    :gil:
+      :default: kiribatščina
+    :gl:
+      :default: galicijščina
+    :gmh:
+      :default: srednja visoka nemščina
+    :gn:
+      :default: gvaranijščina
+    :goh:
+      :default: stara visoka nemščina
+    :gon:
+      :default: gondi
+    :gor:
+      :default: gorontalščina
+    :got:
+      :default: gotščina
+    :grb:
+      :default: grebščina
+    :grc:
+      :default: stara grščina
+    :gsw:
+      :default: nemščina (Švica)
+    :gu:
+      :default: gudžaratščina
+    :guz:
+      :default: gusijščina
+    :gv:
+      :default: manščina
+    :gwi:
+      :default: gvičin
+    :ha:
+      :default: havščina
+    :hai:
+      :default: haidščina
+    :haw:
+      :default: havajščina
+    :hax:
+      :default: južna haidščina
+    :he:
+      :default: hebrejščina
+    :hi:
+      :default: hindijščina
+    :hi-Latn:
+      :variant: hingleščina
+    :hil:
+      :default: hiligajnonščina
+    :hit:
+      :default: hetitščina
+    :hmn:
+      :default: hmonščina
+    :ho:
+      :default: hiri motu
+    :hr:
+      :default: hrvaščina
+    :hsb:
+      :default: gornja lužiška srbščina
+    :ht:
+      :default: haitijska kreolščina
+    :hu:
+      :default: madžarščina
+    :hup:
+      :default: hupa
+    :hur:
+      :default: halkomelenščina
+    :hy:
+      :default: armenščina
+    :hz:
+      :default: herero
+    :ia:
+      :default: interlingva
+    :iba:
+      :default: ibanščina
+    :ibb:
+      :default: ibibijščina
+    :id:
+      :default: indonezijščina
+    :ie:
+      :default: interlingve
+    :ig:
+      :default: igboščina
+    :ii:
+      :default: sečuanska jiščina
+    :ik:
+      :default: inupiaščina
+    :ikt:
+      :default: zahodna kanadska inuktituščina
+    :ilo:
+      :default: ilokanščina
+    :inh:
+      :default: inguščina
+    :io:
+      :default: ido
+    :is:
+      :default: islandščina
+    :it:
+      :default: italijanščina
+    :iu:
+      :default: inuktitutščina
+    :ja:
+      :default: japonščina
+    :jbo:
+      :default: lojban
+    :jgo:
+      :default: ngomba
+    :jmc:
+      :default: mačamejščina
+    :jpr:
+      :default: judovska perzijščina
+    :jrb:
+      :default: judovska arabščina
+    :jv:
+      :default: javanščina
+    :ka:
+      :default: gruzijščina
+    :kaa:
+      :default: karakalpaščina
+    :kab:
+      :default: kabilščina
+    :kac:
+      :default: kačinščina
+    :kaj:
+      :default: jju
+    :kam:
+      :default: kambaščina
+    :kaw:
+      :default: kavi
+    :kbd:
+      :default: kabardinščina
+    :kcg:
+      :default: tjapska nigerijščina
+    :kde:
+      :default: makondščina
+    :kea:
+      :default: zelenortskootoška kreolščina
+    :kfo:
+      :default: koro
+    :kg:
+      :default: kongovščina
+    :kgp:
+      :default: kaingangščina
+    :kha:
+      :default: kasi
+    :kho:
+      :default: kotanščina
+    :khq:
+      :default: koyra chiini
+    :ki:
+      :default: kikujščina
+    :kj:
+      :default: kvanjama
+    :kk:
+      :default: kazaščina
+    :kkj:
+      :default: kako
+    :kl:
+      :default: grenlandščina
+    :kln:
+      :default: kalenjinščina
+    :km:
+      :default: kmerščina
+    :kmb:
+      :default: kimbundu
+    :kn:
+      :default: kanareščina
+    :ko:
+      :default: korejščina
+    :koi:
+      :default: komi-permjaščina
+    :kok:
+      :default: konkanščina
+    :kos:
+      :default: kosrajščina
+    :kpe:
+      :default: kpelejščina
+    :kr:
+      :default: kanurščina
+    :krc:
+      :default: karačaj-balkarščina
+    :krl:
+      :default: karelščina
+    :kru:
+      :default: kuruk
+    :ks:
+      :default: kašmirščina
+    :ksb:
+      :default: šambala
+    :ksf:
+      :default: bafia
+    :ksh:
+      :default: kölnsko narečje
+    :ku:
+      :default: kurmanščina
+    :kum:
+      :default: kumiščina
+    :kut:
+      :default: kutenajščina
+    :kv:
+      :default: komijščina
+    :kw:
+      :default: kornijščina
+    :kwk:
+      :default: kvakvala
+    :kxv:
+      :default: kuvi
+    :ky:
+      :default: kirgiščina
+    :la:
+      :default: latinščina
+    :lad:
+      :default: ladinščina
+    :lag:
+      :default: langijščina
+    :lah:
+      :default: landa
+    :lam:
+      :default: lamba
+    :lb:
+      :default: luksemburščina
+    :lez:
+      :default: lezginščina
+    :lg:
+      :default: ganda
+    :li:
+      :default: limburščina
+    :lij:
+      :default: ligurščina
+    :lil:
+      :default: lilovetščina
+    :lkt:
+      :default: lakotščina
+    :lmo:
+      :default: lombardščina
+    :ln:
+      :default: lingala
+    :lo:
+      :default: laoščina
+    :lol:
+      :default: mongo
+    :lou:
+      :default: louisianska kreolščina
+    :loz:
+      :default: lozi
+    :lrc:
+      :default: severna lurijščina
+    :lsm:
+      :default: saamijščina
+    :lt:
+      :default: litovščina
+    :lu:
+      :default: luba-katanga
+    :lua:
+      :default: luba-lulua
+    :lui:
+      :default: luisenščina
+    :lun:
+      :default: lunda
+    :lus:
+      :default: mizojščina
+    :luy:
+      :default: luhijščina
+    :lv:
+      :default: latvijščina
+    :mad:
+      :default: madurščina
+    :mag:
+      :default: magadščina
+    :mai:
+      :default: maitili
+    :mak:
+      :default: makasarščina
+    :man:
+      :default: mandingo
+    :mas:
+      :default: masajščina
+    :mdf:
+      :default: mokšavščina
+    :mdr:
+      :default: mandarščina
+    :men:
+      :default: mende
+    :mer:
+      :default: meru
+    :mfe:
+      :default: morisjenščina
+    :mg:
+      :default: malgaščina
+    :mga:
+      :default: srednja irščina
+    :mgh:
+      :default: makuva-meto
+    :mgo:
+      :default: meta
+    :mh:
+      :default: marshallovščina
+    :mi:
+      :default: maorščina
+    :mic:
+      :default: mikmaščina
+    :min:
+      :default: minangkabau
+    :mk:
+      :default: makedonščina
+    :ml:
+      :default: malajalamščina
+    :mn:
+      :default: mongolščina
+    :mnc:
+      :default: mandžurščina
+    :mni:
+      :default: manipurščina
+    :moe:
+      :default: inuaimunščina
+    :moh:
+      :default: mohoščina
+    :mos:
+      :default: mosijščina
+    :mr:
+      :default: maratščina
+    :ms:
+      :default: malajščina
+    :mt:
+      :default: malteščina
+    :mua:
+      :default: mundang
+    :mul:
+      :default: več jezikov
+    :mus:
+      :default: creekovščina
+    :mwl:
+      :default: mirandeščina
+    :mwr:
+      :default: marvarščina
+    :my:
+      :default: burmanščina
+    :myv:
+      :default: erzjanščina
+    :mzn:
+      :default: mazanderanščina
+    :na:
+      :default: naurujščina
+    :nan:
+      :default: min nan kitajščina
+    :nap:
+      :default: napolitanščina
+    :naq:
+      :default: khoekhoe
+    :nb:
+      :default: knjižna norveščina
+    :nd:
+      :default: severna ndebelščina
+    :nds:
+      :default: nizka nemščina
+    :nds-NL:
+      :default: nizka saščina
+    :ne:
+      :default: nepalščina
+    :new:
+      :default: nevarščina
+    :ng:
+      :default: ndonga
+    :nia:
+      :default: niaščina
+    :niu:
+      :default: niuejščina
+    :nl:
+      :default: nizozemščina
+    :nl-BE:
+      :default: flamščina
+    :nmg:
+      :default: kwasio
+    :nn:
+      :default: novonorveščina
+    :nnh:
+      :default: ngiemboonščina
+    :no:
+      :default: norveščina
+    :nog:
+      :default: nogajščina
+    :non:
+      :default: stara nordijščina
+    :nqo:
+      :default: n’ko
+    :nr:
+      :default: južna ndebelščina
+    :nso:
+      :default: severna sotščina
+    :nus:
+      :default: nuerščina
+    :nv:
+      :default: navajščina
+    :nwc:
+      :default: klasična nevarščina
+    :ny:
+      :default: njanščina
+    :nym:
+      :default: njamveščina
+    :nyn:
+      :default: njankole
+    :nyo:
+      :default: njoro
+    :nzi:
+      :default: nzima
+    :oc:
+      :default: okcitanščina
+    :oj:
+      :default: anašinabščina
+    :ojb:
+      :default: severozahodna očipvejščina
+    :ojc:
+      :default: osrednja očipvejščina
+    :ojs:
+      :default: oči-krijščina
+    :ojw:
+      :default: zahodna očipvejščina
+    :oka:
+      :default: okanaganščina
+    :om:
+      :default: oromo
+    :or:
+      :default: odijščina
+    :os:
+      :default: osetinščina
+    :osa:
+      :default: osage
+    :ota:
+      :default: otomanska turščina
+    :pa:
+      :default: pandžabščina
+    :pag:
+      :default: pangasinanščina
+    :pam:
+      :default: pampanščina
+    :pap:
+      :default: papiamentu
+    :pau:
+      :default: palavanščina
+    :pcm:
+      :default: nigerijski pidžin
+    :peo:
+      :default: stara perzijščina
+    :phn:
+      :default: feničanščina
+    :pi:
+      :default: palijščina
+    :pis:
+      :default: pidžin
+    :pl:
+      :default: poljščina
+    :pms:
+      :default: piemontščina
+    :pon:
+      :default: ponpejščina
+    :pqm:
+      :default: maliseet-passamaquoddščina
+    :prg:
+      :default: stara pruščina
+    :pro:
+      :default: stara provansalščina
+    :ps:
+      :default: paštunščina
+    :pt:
+      :default: portugalščina
+    :pt-BR:
+      :default: brazilska portugalščina
+    :pt-PT:
+      :default: evropska portugalščina
+    :qu:
+      :default: kečuanščina
+    :quc:
+      :default: quiche
+    :raj:
+      :default: radžastanščina
+    :rap:
+      :default: rapanujščina
+    :rar:
+      :default: rarotongščina
+    :rhg:
+      :default: rohinščina
+    :rm:
+      :default: retoromanščina
+    :rn:
+      :default: rundščina
+    :ro:
+      :default: romunščina
+    :ro-MD:
+      :default: moldavščina
+    :rof:
+      :default: rombo
+    :rom:
+      :default: romščina
+    :ru:
+      :default: ruščina
+    :rup:
+      :default: aromunščina
+    :rw:
+      :default: ruandščina
+    :rwk:
+      :default: rwa
+    :sa:
+      :default: sanskrt
+    :sad:
+      :default: sandavščina
+    :sah:
+      :default: jakutščina
+    :sam:
+      :default: samaritanska aramejščina
+    :saq:
+      :default: samburščina
+    :sas:
+      :default: sasaščina
+    :sat:
+      :default: santalščina
+    :sba:
+      :default: ngambajščina
+    :sbp:
+      :default: sangujščina
+    :sc:
+      :default: sardinščina
+    :scn:
+      :default: sicilijanščina
+    :sco:
+      :default: škotščina
+    :sd:
+      :default: sindščina
+    :sdh:
+      :default: južna kurdščina
+    :se:
+      :default: severna samijščina
+    :seh:
+      :default: sena
+    :sel:
+      :default: selkupščina
+    :ses:
+      :default: koyraboro senni
+    :sg:
+      :default: sango
+    :sga:
+      :default: stara irščina
+    :sh:
+      :default: srbohrvaščina
+    :shi:
+      :default: tahelitska berberščina
+    :shn:
+      :default: šanščina
+    :si:
+      :default: sinhalščina
+    :sid:
+      :default: sidamščina
+    :sk:
+      :default: slovaščina
+    :sl:
+      :default: slovenščina
+    :slh:
+      :default: južna lušucidščina
+    :sm:
+      :default: samoanščina
+    :sma:
+      :default: južna samijščina
+    :smj:
+      :default: luleška samijščina
+    :smn:
+      :default: inarska samijščina
+    :sms:
+      :default: skoltska samijščina
+    :sn:
+      :default: šonščina
+    :snk:
+      :default: soninke
+    :so:
+      :default: somalščina
+    :sq:
+      :default: albanščina
+    :sr:
+      :default: srbščina
+    :srn:
+      :default: surinamska kreolščina
+    :srr:
+      :default: sererščina
+    :ss:
+      :default: svazijščina
+    :ssy:
+      :default: saho
+    :st:
+      :default: sesoto
+    :str:
+      :default: ožinska sališčina
+    :su:
+      :default: sundanščina
+    :suk:
+      :default: sukuma
+    :sus:
+      :default: susujščina
+    :sux:
+      :default: sumerščina
+    :sv:
+      :default: švedščina
+    :sw:
+      :default: svahili
+    :sw-CD:
+      :default: kongoški svahili
+    :swb:
+      :default: šikomor
+    :syc:
+      :default: klasična sirščina
+    :syr:
+      :default: sirščina
+    :szl:
+      :default: šlezijščina
+    :ta:
+      :default: tamilščina
+    :tce:
+      :default: južna tučonščina
+    :te:
+      :default: telugijščina
+    :tem:
+      :default: temnejščina
+    :teo:
+      :default: teso
+    :tet:
+      :default: tetumščina
+    :tg:
+      :default: tadžiščina
+    :tgx:
+      :default: tagiščina
+    :th:
+      :default: tajščina
+    :tht:
+      :default: taltanščina
+    :ti:
+      :default: tigrajščina
+    :tig:
+      :default: tigrejščina
+    :tiv:
+      :default: tivščina
+    :tk:
+      :default: turkmenščina
+    :tkl:
+      :default: tokelavščina
+    :tl:
+      :default: tagalogščina
+    :tlh:
+      :default: klingonščina
+    :tli:
+      :default: tlingitščina
+    :tmh:
+      :default: tamajaščina
+    :tn:
+      :default: cvanščina
+    :to:
+      :default: tongščina
+    :tog:
+      :default: malavijska tongščina
+    :tok:
+      :default: toki pona
+    :tpi:
+      :default: tok pisin
+    :tr:
+      :default: turščina
+    :trv:
+      :default: taroko
+    :ts:
+      :default: congščina
+    :tsi:
+      :default: tsimščina
+    :tt:
+      :default: tatarščina
+    :ttm:
+      :default: severna tučonščina
+    :tum:
+      :default: tumbukščina
+    :tvl:
+      :default: tuvalujščina
+    :tw:
+      :default: tvi
+    :twq:
+      :default: tasawaq
+    :ty:
+      :default: tahitščina
+    :tyv:
+      :default: tuvinščina
+    :tzm:
+      :default: tamašek (Srednji Atlas)
+    :udm:
+      :default: udmurtščina
+    :ug:
+      :default: ujgurščina
+    :uga:
+      :default: ugaritski jezik
+    :uk:
+      :default: ukrajinščina
+    :umb:
+      :default: umbundščina
+    :und:
+      :default: neznan jezik
+    :ur:
+      :default: urdujščina
+    :uz:
+      :default: uzbeščina
+    :vai:
+      :default: vajščina
+    :ve:
+      :default: venda
+    :vec:
+      :default: beneščina
+    :vi:
+      :default: vietnamščina
+    :vmw:
+      :default: makuva
+    :vo:
+      :default: volapik
+    :vot:
+      :default: votjaščina
+    :vun:
+      :default: vunjo
+    :wa:
+      :default: valonščina
+    :wae:
+      :default: walser
+    :wal:
+      :default: valamščina
+    :war:
+      :default: varajščina
+    :was:
+      :default: vašajščina
+    :wbp:
+      :default: varlpirščina
+    :wo:
+      :default: volofščina
+    :wuu:
+      :default: wu-kitajščina
+    :xal:
+      :default: kalmiščina
+    :xh:
+      :default: koščina
+    :xnr:
+      :default: kangri
+    :xog:
+      :default: sogščina
+    :yao:
+      :default: jaojščina
+    :yap:
+      :default: japščina
+    :yav:
+      :default: jangben
+    :ybb:
+      :default: jembajščina
+    :yi:
+      :default: jidiš
+    :yo:
+      :default: jorubščina
+    :yrl:
+      :default: nheengatu
+    :yue:
+      :default: kantonščina
+      :menu: kitajščina (kantonščina)
+    :za:
+      :default: džuangščina
+    :zap:
+      :default: zapoteščina
+    :zbl:
+      :default: znakovni jezik Bliss
+    :zen:
+      :default: zenaščina
+    :zgh:
+      :default: standardni maroški tamazig
+    :zh:
+      :default: kitajščina
+      :menu: kitajščina (mandarinščina)
+    :zh-Hans:
+      :default: poenostavljena kitajščina
+      :long: poenostavljena mandarinska kitajščina
+    :zh-Hant:
+      :default: tradicionalna kitajščina
+      :long: tradicionalna mandarinska kitajščina
+    :zu:
+      :default: zulujščina
+    :zun:
+      :default: zunijščina
+    :zxx:
+      :default: brez jezikoslovne vsebine
+    :zza:
+      :default: zazajščina

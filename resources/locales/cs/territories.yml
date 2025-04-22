@@ -1,267 +1,608 @@
 ---
 :cs:
   :territories:
-    :ac: Ascension
-    :ad: Andorra
-    :ae: Spojené arabské emiráty
-    :af: Afghánistán
-    :ag: Antigua a Barbuda
-    :ai: Anguilla
-    :al: Albánie
-    :am: Arménie
-    :ao: Angola
-    :aq: Antarktida
-    :ar: Argentina
-    :as: Americká Samoa
-    :at: Rakousko
-    :au: Austrálie
-    :aw: Aruba
-    :ax: Ålandy
-    :az: Ázerbájdžán
-    :ba: Bosna a Hercegovina
-    :bb: Barbados
-    :bd: Bangladéš
-    :be: Belgie
-    :bf: Burkina Faso
-    :bg: Bulharsko
-    :bh: Bahrajn
-    :bi: Burundi
-    :bj: Benin
-    :bl: Svatý Bartoloměj
-    :bm: Bermudy
-    :bn: Brunej
-    :bo: Bolívie
-    :bq: Karibské Nizozemsko
-    :br: Brazílie
-    :bs: Bahamy
-    :bt: Bhútán
-    :bv: Bouvetův ostrov
-    :bw: Botswana
-    :by: Bělorusko
-    :bz: Belize
-    :ca: Kanada
-    :cc: Kokosové ostrovy
-    :cd: Kongo – Kinshasa
-    :cf: Středoafrická republika
-    :cg: Kongo – Brazzaville
-    :ch: Švýcarsko
-    :ci: Pobřeží slonoviny
-    :ck: Cookovy ostrovy
-    :cl: Chile
-    :cm: Kamerun
-    :cn: Čína
-    :co: Kolumbie
-    :cp: Clippertonův ostrov
-    :cq: Sark
-    :cr: Kostarika
-    :cu: Kuba
-    :cv: Kapverdy
-    :cw: Curaçao
-    :cx: Vánoční ostrov
-    :cy: Kypr
-    :cz: Česko
-    :de: Německo
-    :dg: Diego García
-    :dj: Džibutsko
-    :dk: Dánsko
-    :dm: Dominika
-    :do: Dominikánská republika
-    :dz: Alžírsko
-    :ea: Ceuta a Melilla
-    :ec: Ekvádor
-    :ee: Estonsko
-    :eg: Egypt
-    :eh: Západní Sahara
-    :er: Eritrea
-    :es: Španělsko
-    :et: Etiopie
-    :eu: Evropská unie
-    :ez: eurozóna
-    :fi: Finsko
-    :fj: Fidži
-    :fk: Falklandské ostrovy
-    :fm: Mikronésie
-    :fo: Faerské ostrovy
-    :fr: Francie
-    :ga: Gabon
-    :gb: Spojené království
-    :gd: Grenada
-    :ge: Gruzie
-    :gf: Francouzská Guyana
-    :gg: Guernsey
-    :gh: Ghana
-    :gi: Gibraltar
-    :gl: Grónsko
-    :gm: Gambie
-    :gn: Guinea
-    :gp: Guadeloupe
-    :gq: Rovníková Guinea
-    :gr: Řecko
-    :gs: Jižní Georgie a Jižní Sandwichovy ostrovy
-    :gt: Guatemala
-    :gu: Guam
-    :gw: Guinea-Bissau
-    :gy: Guyana
-    :hk: Hongkong – ZAO Číny
-    :hm: Heardův ostrov a McDonaldovy ostrovy
-    :hn: Honduras
-    :hr: Chorvatsko
-    :ht: Haiti
-    :hu: Maďarsko
-    :ic: Kanárské ostrovy
-    :id: Indonésie
-    :ie: Irsko
-    :il: Izrael
-    :im: Ostrov Man
-    :in: Indie
-    :io: Britské indickooceánské území
-    :iq: Irák
-    :ir: Írán
-    :is: Island
-    :it: Itálie
-    :je: Jersey
-    :jm: Jamajka
-    :jo: Jordánsko
-    :jp: Japonsko
-    :ke: Keňa
-    :kg: Kyrgyzstán
-    :kh: Kambodža
-    :ki: Kiribati
-    :km: Komory
-    :kn: Svatý Kryštof a Nevis
-    :kp: Severní Korea
-    :kr: Jižní Korea
-    :kw: Kuvajt
-    :ky: Kajmanské ostrovy
-    :kz: Kazachstán
-    :la: Laos
-    :lb: Libanon
-    :lc: Svatá Lucie
-    :li: Lichtenštejnsko
-    :lk: Srí Lanka
-    :lr: Libérie
-    :ls: Lesotho
-    :lt: Litva
-    :lu: Lucembursko
-    :lv: Lotyšsko
-    :ly: Libye
-    :ma: Maroko
-    :mc: Monako
-    :md: Moldavsko
-    :me: Černá Hora
-    :mf: Svatý Martin (Francie)
-    :mg: Madagaskar
-    :mh: Marshallovy ostrovy
-    :mk: Severní Makedonie
-    :ml: Mali
-    :mm: Myanmar (Barma)
-    :mn: Mongolsko
-    :mo: Macao – ZAO Číny
-    :mp: Severní Mariany
-    :mq: Martinik
-    :mr: Mauritánie
-    :ms: Montserrat
-    :mt: Malta
-    :mu: Mauricius
-    :mv: Maledivy
-    :mw: Malawi
-    :mx: Mexiko
-    :my: Malajsie
-    :mz: Mosambik
-    :na: Namibie
-    :nc: Nová Kaledonie
-    :ne: Niger
-    :nf: Norfolk
-    :ng: Nigérie
-    :ni: Nikaragua
-    :nl: Nizozemsko
-    :no: Norsko
-    :np: Nepál
-    :nr: Nauru
-    :nu: Niue
-    :nz: Nový Zéland
-    :om: Omán
-    :pa: Panama
-    :pe: Peru
-    :pf: Francouzská Polynésie
-    :pg: Papua-Nová Guinea
-    :ph: Filipíny
-    :pk: Pákistán
-    :pl: Polsko
-    :pm: Saint-Pierre a Miquelon
-    :pn: Pitcairnovy ostrovy
-    :pr: Portoriko
-    :ps: Palestinská území
-    :pt: Portugalsko
-    :pw: Palau
-    :py: Paraguay
-    :qa: Katar
-    :qo: vnější Oceánie
-    :re: Réunion
-    :ro: Rumunsko
-    :rs: Srbsko
-    :ru: Rusko
-    :rw: Rwanda
-    :sa: Saúdská Arábie
-    :sb: Šalamounovy ostrovy
-    :sc: Seychely
-    :sd: Súdán
-    :se: Švédsko
-    :sg: Singapur
-    :sh: Svatá Helena
-    :si: Slovinsko
-    :sj: Špicberky a Jan Mayen
-    :sk: Slovensko
-    :sl: Sierra Leone
-    :sm: San Marino
-    :sn: Senegal
-    :so: Somálsko
-    :sr: Surinam
-    :ss: Jižní Súdán
-    :st: Svatý Tomáš a Princův ostrov
-    :sv: Salvador
-    :sx: Svatý Martin (Nizozemsko)
-    :sy: Sýrie
-    :sz: Eswatini
-    :ta: Tristan da Cunha
-    :tc: Turks a Caicos
-    :td: Čad
-    :tf: Francouzská jižní území
-    :tg: Togo
-    :th: Thajsko
-    :tj: Tádžikistán
-    :tk: Tokelau
-    :tl: Východní Timor
-    :tm: Turkmenistán
-    :tn: Tunisko
-    :to: Tonga
-    :tr: Turecko
-    :tt: Trinidad a Tobago
-    :tv: Tuvalu
-    :tw: Tchaj-wan
-    :tz: Tanzanie
-    :ua: Ukrajina
-    :ug: Uganda
-    :um: Menší odlehlé ostrovy USA
-    :un: Organizace spojených národů
-    :us: Spojené státy
-    :uy: Uruguay
-    :uz: Uzbekistán
-    :va: Vatikán
-    :vc: Svatý Vincenc a Grenadiny
-    :ve: Venezuela
-    :vg: Britské Panenské ostrovy
-    :vi: Americké Panenské ostrovy
-    :vn: Vietnam
-    :vu: Vanuatu
-    :wf: Wallis a Futuna
-    :ws: Samoa
-    :xa: simulovaná diakritika
-    :xb: simulovaný obousměrný zápis
-    :xk: Kosovo
-    :ye: Jemen
-    :yt: Mayotte
-    :za: Jihoafrická republika
-    :zm: Zambie
-    :zw: Zimbabwe
-    :zz: neznámá oblast
+    :001:
+      :default: svět
+    :002:
+      :default: Afrika
+    :003:
+      :default: Severní Amerika
+    :005:
+      :default: Jižní Amerika
+    :009:
+      :default: Oceánie
+    :011:
+      :default: západní Afrika
+    :013:
+      :default: Střední Amerika
+    :014:
+      :default: východní Afrika
+    :015:
+      :default: severní Afrika
+    :017:
+      :default: střední Afrika
+    :018:
+      :default: jižní Afrika
+    :019:
+      :default: Amerika
+    :021:
+      :default: Severní Amerika (oblast)
+    :029:
+      :default: Karibik
+    :030:
+      :default: východní Asie
+    :034:
+      :default: jižní Asie
+    :035:
+      :default: jihovýchodní Asie
+    :039:
+      :default: jižní Evropa
+    :053:
+      :default: Australasie
+    :054:
+      :default: Melanésie
+    :057:
+      :default: Mikronésie (region)
+    :061:
+      :default: Polynésie
+    :142:
+      :default: Asie
+    :143:
+      :default: Střední Asie
+    :145:
+      :default: západní Asie
+    :150:
+      :default: Evropa
+    :151:
+      :default: východní Evropa
+    :154:
+      :default: severní Evropa
+    :155:
+      :default: západní Evropa
+    :202:
+      :default: subsaharská Afrika
+    :419:
+      :default: Latinská Amerika
+    :ac:
+      :default: Ascension
+    :ad:
+      :default: Andorra
+    :ae:
+      :default: Spojené arabské emiráty
+    :af:
+      :default: Afghánistán
+    :ag:
+      :default: Antigua a Barbuda
+    :ai:
+      :default: Anguilla
+    :al:
+      :default: Albánie
+    :am:
+      :default: Arménie
+    :ao:
+      :default: Angola
+    :aq:
+      :default: Antarktida
+    :ar:
+      :default: Argentina
+    :as:
+      :default: Americká Samoa
+    :at:
+      :default: Rakousko
+    :au:
+      :default: Austrálie
+    :aw:
+      :default: Aruba
+    :ax:
+      :default: Ålandy
+    :az:
+      :default: Ázerbájdžán
+    :ba:
+      :default: Bosna a Hercegovina
+    :bb:
+      :default: Barbados
+    :bd:
+      :default: Bangladéš
+    :be:
+      :default: Belgie
+    :bf:
+      :default: Burkina Faso
+    :bg:
+      :default: Bulharsko
+    :bh:
+      :default: Bahrajn
+    :bi:
+      :default: Burundi
+    :bj:
+      :default: Benin
+    :bl:
+      :default: Svatý Bartoloměj
+    :bm:
+      :default: Bermudy
+    :bn:
+      :default: Brunej
+    :bo:
+      :default: Bolívie
+    :bq:
+      :default: Karibské Nizozemsko
+    :br:
+      :default: Brazílie
+    :bs:
+      :default: Bahamy
+    :bt:
+      :default: Bhútán
+    :bv:
+      :default: Bouvetův ostrov
+    :bw:
+      :default: Botswana
+    :by:
+      :default: Bělorusko
+    :bz:
+      :default: Belize
+    :ca:
+      :default: Kanada
+    :cc:
+      :default: Kokosové ostrovy
+    :cd:
+      :default: Kongo – Kinshasa
+      :variant: Kongo (DRK)
+    :cf:
+      :default: Středoafrická republika
+    :cg:
+      :default: Kongo – Brazzaville
+      :variant: Kongo (republika)
+    :ch:
+      :default: Švýcarsko
+    :ci:
+      :default: Pobřeží slonoviny
+      :variant: Côte d’Ivoire
+    :ck:
+      :default: Cookovy ostrovy
+    :cl:
+      :default: Chile
+    :cm:
+      :default: Kamerun
+    :cn:
+      :default: Čína
+    :co:
+      :default: Kolumbie
+    :cp:
+      :default: Clippertonův ostrov
+    :cq:
+      :default: Sark
+    :cr:
+      :default: Kostarika
+    :cu:
+      :default: Kuba
+    :cv:
+      :default: Kapverdy
+    :cw:
+      :default: Curaçao
+    :cx:
+      :default: Vánoční ostrov
+    :cy:
+      :default: Kypr
+    :cz:
+      :default: Česko
+      :variant: Česká republika
+    :de:
+      :default: Německo
+    :dg:
+      :default: Diego García
+    :dj:
+      :default: Džibutsko
+    :dk:
+      :default: Dánsko
+    :dm:
+      :default: Dominika
+    :do:
+      :default: Dominikánská republika
+    :dz:
+      :default: Alžírsko
+    :ea:
+      :default: Ceuta a Melilla
+    :ec:
+      :default: Ekvádor
+    :ee:
+      :default: Estonsko
+    :eg:
+      :default: Egypt
+    :eh:
+      :default: Západní Sahara
+    :er:
+      :default: Eritrea
+    :es:
+      :default: Španělsko
+    :et:
+      :default: Etiopie
+    :eu:
+      :default: Evropská unie
+    :ez:
+      :default: eurozóna
+    :fi:
+      :default: Finsko
+    :fj:
+      :default: Fidži
+    :fk:
+      :default: Falklandské ostrovy
+      :variant: Falklandské ostrovy (Malvíny)
+    :fm:
+      :default: Mikronésie
+    :fo:
+      :default: Faerské ostrovy
+    :fr:
+      :default: Francie
+    :ga:
+      :default: Gabon
+    :gb:
+      :default: Spojené království
+      :short: GB
+    :gd:
+      :default: Grenada
+    :ge:
+      :default: Gruzie
+    :gf:
+      :default: Francouzská Guyana
+    :gg:
+      :default: Guernsey
+    :gh:
+      :default: Ghana
+    :gi:
+      :default: Gibraltar
+    :gl:
+      :default: Grónsko
+    :gm:
+      :default: Gambie
+    :gn:
+      :default: Guinea
+    :gp:
+      :default: Guadeloupe
+    :gq:
+      :default: Rovníková Guinea
+    :gr:
+      :default: Řecko
+    :gs:
+      :default: Jižní Georgie a Jižní Sandwichovy ostrovy
+    :gt:
+      :default: Guatemala
+    :gu:
+      :default: Guam
+    :gw:
+      :default: Guinea-Bissau
+    :gy:
+      :default: Guyana
+    :hk:
+      :default: Hongkong – ZAO Číny
+      :short: Hongkong
+    :hm:
+      :default: Heardův ostrov a McDonaldovy ostrovy
+    :hn:
+      :default: Honduras
+    :hr:
+      :default: Chorvatsko
+    :ht:
+      :default: Haiti
+    :hu:
+      :default: Maďarsko
+    :ic:
+      :default: Kanárské ostrovy
+    :id:
+      :default: Indonésie
+    :ie:
+      :default: Irsko
+    :il:
+      :default: Izrael
+    :im:
+      :default: Ostrov Man
+    :in:
+      :default: Indie
+    :io:
+      :default: Britské indickooceánské území
+      :chagos: Čagoské ostrovy
+    :iq:
+      :default: Irák
+    :ir:
+      :default: Írán
+    :is:
+      :default: Island
+    :it:
+      :default: Itálie
+    :je:
+      :default: Jersey
+    :jm:
+      :default: Jamajka
+    :jo:
+      :default: Jordánsko
+    :jp:
+      :default: Japonsko
+    :ke:
+      :default: Keňa
+    :kg:
+      :default: Kyrgyzstán
+    :kh:
+      :default: Kambodža
+    :ki:
+      :default: Kiribati
+    :km:
+      :default: Komory
+    :kn:
+      :default: Svatý Kryštof a Nevis
+    :kp:
+      :default: Severní Korea
+    :kr:
+      :default: Jižní Korea
+    :kw:
+      :default: Kuvajt
+    :ky:
+      :default: Kajmanské ostrovy
+    :kz:
+      :default: Kazachstán
+    :la:
+      :default: Laos
+    :lb:
+      :default: Libanon
+    :lc:
+      :default: Svatá Lucie
+    :li:
+      :default: Lichtenštejnsko
+    :lk:
+      :default: Srí Lanka
+    :lr:
+      :default: Libérie
+    :ls:
+      :default: Lesotho
+    :lt:
+      :default: Litva
+    :lu:
+      :default: Lucembursko
+    :lv:
+      :default: Lotyšsko
+    :ly:
+      :default: Libye
+    :ma:
+      :default: Maroko
+    :mc:
+      :default: Monako
+    :md:
+      :default: Moldavsko
+    :me:
+      :default: Černá Hora
+    :mf:
+      :default: Svatý Martin (Francie)
+    :mg:
+      :default: Madagaskar
+    :mh:
+      :default: Marshallovy ostrovy
+    :mk:
+      :default: Severní Makedonie
+    :ml:
+      :default: Mali
+    :mm:
+      :default: Myanmar (Barma)
+    :mn:
+      :default: Mongolsko
+    :mo:
+      :default: Macao – ZAO Číny
+      :short: Macao
+    :mp:
+      :default: Severní Mariany
+    :mq:
+      :default: Martinik
+    :mr:
+      :default: Mauritánie
+    :ms:
+      :default: Montserrat
+    :mt:
+      :default: Malta
+    :mu:
+      :default: Mauricius
+    :mv:
+      :default: Maledivy
+    :mw:
+      :default: Malawi
+    :mx:
+      :default: Mexiko
+    :my:
+      :default: Malajsie
+    :mz:
+      :default: Mosambik
+    :na:
+      :default: Namibie
+    :nc:
+      :default: Nová Kaledonie
+    :ne:
+      :default: Niger
+    :nf:
+      :default: Norfolk
+    :ng:
+      :default: Nigérie
+    :ni:
+      :default: Nikaragua
+    :nl:
+      :default: Nizozemsko
+    :no:
+      :default: Norsko
+    :np:
+      :default: Nepál
+    :nr:
+      :default: Nauru
+    :nu:
+      :default: Niue
+    :nz:
+      :default: Nový Zéland
+      :variant: Aotearoa – Nový Zéland
+    :om:
+      :default: Omán
+    :pa:
+      :default: Panama
+    :pe:
+      :default: Peru
+    :pf:
+      :default: Francouzská Polynésie
+    :pg:
+      :default: Papua-Nová Guinea
+    :ph:
+      :default: Filipíny
+    :pk:
+      :default: Pákistán
+    :pl:
+      :default: Polsko
+    :pm:
+      :default: Saint-Pierre a Miquelon
+    :pn:
+      :default: Pitcairnovy ostrovy
+    :pr:
+      :default: Portoriko
+    :ps:
+      :default: Palestinská území
+      :short: Palestina
+    :pt:
+      :default: Portugalsko
+    :pw:
+      :default: Palau
+    :py:
+      :default: Paraguay
+    :qa:
+      :default: Katar
+    :qo:
+      :default: vnější Oceánie
+    :re:
+      :default: Réunion
+    :ro:
+      :default: Rumunsko
+    :rs:
+      :default: Srbsko
+    :ru:
+      :default: Rusko
+    :rw:
+      :default: Rwanda
+    :sa:
+      :default: Saúdská Arábie
+    :sb:
+      :default: Šalamounovy ostrovy
+    :sc:
+      :default: Seychely
+    :sd:
+      :default: Súdán
+    :se:
+      :default: Švédsko
+    :sg:
+      :default: Singapur
+    :sh:
+      :default: Svatá Helena
+    :si:
+      :default: Slovinsko
+    :sj:
+      :default: Špicberky a Jan Mayen
+    :sk:
+      :default: Slovensko
+    :sl:
+      :default: Sierra Leone
+    :sm:
+      :default: San Marino
+    :sn:
+      :default: Senegal
+    :so:
+      :default: Somálsko
+    :sr:
+      :default: Surinam
+    :ss:
+      :default: Jižní Súdán
+    :st:
+      :default: Svatý Tomáš a Princův ostrov
+    :sv:
+      :default: Salvador
+    :sx:
+      :default: Svatý Martin (Nizozemsko)
+    :sy:
+      :default: Sýrie
+    :sz:
+      :default: Eswatini
+      :variant: Svazijsko
+    :ta:
+      :default: Tristan da Cunha
+    :tc:
+      :default: Turks a Caicos
+    :td:
+      :default: Čad
+    :tf:
+      :default: Francouzská jižní území
+    :tg:
+      :default: Togo
+    :th:
+      :default: Thajsko
+    :tj:
+      :default: Tádžikistán
+    :tk:
+      :default: Tokelau
+    :tl:
+      :default: Východní Timor
+      :variant: Timor-Leste
+    :tm:
+      :default: Turkmenistán
+    :tn:
+      :default: Tunisko
+    :to:
+      :default: Tonga
+    :tr:
+      :default: Turecko
+    :tt:
+      :default: Trinidad a Tobago
+    :tv:
+      :default: Tuvalu
+    :tw:
+      :default: Tchaj-wan
+    :tz:
+      :default: Tanzanie
+    :ua:
+      :default: Ukrajina
+    :ug:
+      :default: Uganda
+    :um:
+      :default: Menší odlehlé ostrovy USA
+    :un:
+      :default: Organizace spojených národů
+      :short: OSN
+    :us:
+      :default: Spojené státy
+      :short: USA
+    :uy:
+      :default: Uruguay
+    :uz:
+      :default: Uzbekistán
+    :va:
+      :default: Vatikán
+    :vc:
+      :default: Svatý Vincenc a Grenadiny
+    :ve:
+      :default: Venezuela
+    :vg:
+      :default: Britské Panenské ostrovy
+    :vi:
+      :default: Americké Panenské ostrovy
+    :vn:
+      :default: Vietnam
+    :vu:
+      :default: Vanuatu
+    :wf:
+      :default: Wallis a Futuna
+    :ws:
+      :default: Samoa
+    :xa:
+      :default: simulovaná diakritika
+    :xb:
+      :default: simulovaný obousměrný zápis
+    :xk:
+      :default: Kosovo
+    :ye:
+      :default: Jemen
+    :yt:
+      :default: Mayotte
+    :za:
+      :default: Jihoafrická republika
+    :zm:
+      :default: Zambie
+    :zw:
+      :default: Zimbabwe
+    :zz:
+      :default: neznámá oblast

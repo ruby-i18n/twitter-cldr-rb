@@ -1,648 +1,1301 @@
 ---
 :lt:
   :languages:
-    :aa: afarų
-    :ab: abchazų
-    :ace: ačinezų
-    :ach: akolių
-    :ada: adangmų
-    :ady: adygėjų
-    :ae: avestų
-    :aeb: Tuniso arabų
-    :af: afrikanų
-    :afh: afrihili
-    :agq: aghemų
-    :ain: ainų
-    :ak: akanų
-    :akk: akadianų
-    :akz: alabamiečių
-    :ale: aleutų
-    :aln: albanų kalbos gegų tarmė
-    :alt: pietų Altajaus
-    :am: amharų
-    :an: aragonesų
-    :ang: senoji anglų
-    :ann: obolų
-    :anp: angikų
-    :ar: arabų
-    :ar-001: šiuolaikinė standartinė arabų
-    :arc: aramaikų
-    :arn: mapudungunų
-    :aro: araonų
-    :arp: arapahų
-    :arq: Alžyro arabų
-    :ars: arabų najdi
-    :arw: aravakų
-    :ary: Maroko arabų
-    :arz: Egipto arabų
-    :as: asamų
-    :asa: asu
-    :ase: Amerikos ženklų kalba
-    :ast: asturianų
-    :atj: atikamekų
-    :av: avarikų
-    :avk: kotava
-    :awa: avadhi
-    :ay: aimarų
-    :az: azerbaidžaniečių
-    :ba: baškirų
-    :bal: baluči
-    :ban: baliečių
-    :bar: bavarų
-    :bas: basų
-    :bax: bamunų
-    :bbc: batak toba
-    :bbj: ghomalų
-    :be: baltarusių
-    :bej: bėjų
-    :bem: bembų
-    :bew: betavi
-    :bez: benų
-    :bfd: bafutų
-    :bfq: badaga
-    :bg: bulgarų
-    :bgc: harijanvi
-    :bgn: vakarų beludžių
-    :bho: baučpuri
-    :bi: bislama
-    :bik: bikolų
-    :bin: bini
-    :bjn: bandžarų
-    :bkm: komų
-    :bla: siksikų
-    :blo: guanų
-    :bm: bambarų
-    :bn: bengalų
-    :bo: tibetiečių
-    :bpy: bišnuprijos
-    :bqi: bakhtiari
-    :br: bretonų
-    :bra: brajų
-    :brh: brahujų
-    :brx: bodo
-    :bs: bosnių
-    :bss: akūsų
-    :bua: buriatų
-    :bug: buginezų
-    :bum: bulu
-    :byn: blin
-    :byv: medumbų
-    :ca: katalonų
-    :cad: kado
-    :car: karibų
-    :cay: kaijūgų
-    :cch: atsamų
-    :ccp: Čakma
-    :ce: čečėnų
-    :ceb: sebuanų
-    :cgg: čigų
-    :ch: čamorų
-    :chb: čibčų
-    :chg: čagatų
-    :chk: čukesų
-    :chm: marių
-    :chn: činuk žargonas
-    :cho: čoktau
-    :chp: čipvėjų
-    :chr: čerokių
-    :chy: čajenų
-    :ckb: soranių kurdų
-    :clc: čilkotinų
-    :co: korsikiečių
-    :cop: koptų
-    :cps: capiznon
-    :cr: kry
-    :crg: metisų
-    :crh: Krymo turkų
-    :crj: pietryčių kri
-    :crk: supraprastinta kri
-    :crl: šiaurės rytų kri
-    :crm: muskri
-    :crr: pamlikų
-    :crs: Seišelių kreolų ir prancūzų
-    :cs: čekų
-    :csb: kašubų
-    :csw: pelkynų kri
-    :cu: bažnytinė slavų
-    :cv: čiuvašų
-    :cy: valų
-    :da: danų
-    :dak: dakotų
-    :dar: dargva
-    :dav: taitų
-    :de: vokiečių
-    :de-AT: Austrijos vokiečių
-    :de-CH: Šveicarijos aukštutinė vokiečių
-    :del: delavero
-    :den: slave
-    :dgr: dogribų
-    :din: dinkų
-    :dje: zarmų
-    :doi: dogri
-    :dsb: žemutinių sorbų
-    :dtp: centrinio Dusuno
-    :dua: dualų
-    :dum: Vidurio Vokietijos
-    :dv: divehų
-    :dyo: džiola-foni
-    :dyu: dyulų
-    :dz: botijų
-    :dzg: dazagų
-    :ebu: embu
-    :ee: evių
-    :efi: efik
-    :egl: italų kalbos Emilijos tarmė
-    :egy: senovės egiptiečių
-    :eka: ekajuk
-    :el: graikų
-    :elx: elamitų
-    :en: anglų
-    :en-AU: Australijos anglų
-    :en-CA: Kanados anglų
-    :en-GB: Didžiosios Britanijos anglų
-    :en-US: Jungtinių Valstijų anglų
-    :enm: Vidurio Anglijos
-    :eo: esperanto
-    :es: ispanų
-    :esu: centrinės Aliaskos jupikų
-    :et: estų
-    :eu: baskų
-    :ewo: evondo
-    :ext: ispanų kalbos Ekstremadūros tarmė
-    :fa: persų
-    :fan: fangų
-    :fat: fanti
-    :ff: fulahų
-    :fi: suomių
-    :fil: filipiniečių
-    :fit: suomių kalbos Tornedalio tarmė
-    :fj: fidžių
-    :fo: farerų
-    :fon: fon
-    :fr: prancūzų
-    :fr-CA: Kanados prancūzų
-    :fr-CH: Šveicarijos prancūzų
-    :frc: kadžunų prancūzų
-    :frm: Vidurio Prancūzijos
-    :fro: senoji prancūzų
-    :frp: arpitano
-    :frr: šiaurinių fryzų
-    :frs: rytų fryzų
-    :fur: friulių
-    :fy: vakarų fryzų
-    :ga: airių
-    :gaa: ga
-    :gag: gagaūzų
-    :gan: kinų kalbos dziangsi tarmė
-    :gay: gajo
-    :gba: gbaja
-    :gbz: zoroastrų dari
-    :gd: škotų (gėlų)
-    :gez: gyz
-    :gil: kiribati
-    :gl: galisų
-    :glk: gilaki
-    :gmh: Vidurio Aukštosios Vokietijos
-    :gn: gvaranių
-    :goh: senoji Aukštosios Vokietijos
-    :gon: gondi
-    :gor: gorontalo
-    :got: gotų
-    :grb: grebo
-    :grc: senovės graikų
-    :gsw: Šveicarijos vokiečių
-    :gu: gudžaratų
-    :guc: vajų
-    :gur: frafra
-    :guz: gusi
-    :gv: meniečių
-    :gwi: gvičino
-    :ha: hausų
-    :hai: haido
-    :hak: kinų kalbos hakų tarmė
-    :haw: havajiečių
-    :hax: Pietų Haidos
-    :he: hebrajų
-    :hi: hindi
-    :hif: Fidžio hindi
-    :hil: hiligainonų
-    :hit: hititų
-    :hmn: hmong
-    :ho: hiri motu
-    :hr: kroatų
-    :hsb: aukštutinių sorbų
-    :hsn: kinų kalbos hunano tarmė
-    :ht: Haičio
-    :hu: vengrų
-    :hup: hupa
-    :hur: halkomelemų
-    :hy: armėnų
-    :hz: hererų
-    :ia: tarpinė
-    :iba: iban
-    :ibb: ibibijų
-    :id: indoneziečių
-    :ie: interkalba
-    :ig: igbų
-    :ii: sičuan ji
-    :ik: inupiakų
-    :ikt: vakarų kanadiečių inuktitutas
-    :ilo: ilokų
-    :inh: ingušų
-    :io: ido
-    :is: islandų
-    :it: italų
-    :iu: inukitut
-    :izh: ingrų
-    :ja: japonų
-    :jam: Jamaikos kreolų anglų
-    :jbo: loiban
-    :jgo: ngombų
-    :jmc: mačamų
-    :jpr: judėjų persų
-    :jrb: judėjų arabų
-    :jut: danų kalbos jutų tarmė
-    :jv: javiečių
-    :ka: gruzinų
-    :kaa: karakalpakų
-    :kab: kebailų
-    :kac: kačinų
-    :kaj: ju
-    :kam: kembų
-    :kaw: kavių
-    :kbd: kabardinų
-    :kbl: kanembų
-    :kcg: tyap
-    :kde: makondų
-    :kea: Žaliojo Kyšulio kreolų
-    :ken: kenyang
-    :kfo: koro
-    :kg: Kongo
-    :kgp: kaingang
-    :kha: kasi
-    :kho: kotanezų
-    :khq: kojra čini
-    :khw: khovarų
-    :ki: kikujų
-    :kiu: kirmanjki
-    :kj: kuaniama
-    :kk: kazachų
-    :kkj: kako
-    :kl: kalalisut
-    :kln: kalenjinų
-    :km: khmerų
-    :kmb: kimbundu
-    :kn: kanadų
-    :ko: korėjiečių
-    :koi: komių-permių
-    :kok: konkanių
-    :kos: kosreanų
-    :kpe: kpelių
-    :kr: kanurių
-    :krc: karačiajų balkarijos
-    :kri: krio
-    :krj: kinaray-a
-    :krl: karelų
-    :kru: kuruk
-    :ks: kašmyrų
-    :ksb: šambalų
-    :ksf: bafų
-    :ksh: kolognų
-    :ku: šiaurės kurdų
-    :kum: kumikų
-    :kut: kutenai
-    :kv: komi
-    :kw: kornų
-    :kwk: kvakvalų
-    :kxv: kuvi
-    :ky: kirgizų
-    :la: lotynų
-    :lad: ladino
-    :lag: langi
-    :lah: landa
-    :lam: lamba
-    :lb: liuksemburgiečių
-    :lez: lezginų
-    :lfn: naujoji frankų kalba
-    :lg: ganda
-    :li: limburgiečių
-    :lij: ligūrų
-    :lil: liluetų
-    :liv: lyvių
-    :lkt: lakotų
-    :lmo: lombardų
-    :ln: ngalų
-    :lo: laosiečių
-    :lol: mongų
-    :lou: Luizianos kreolų
-    :loz: lozių
-    :lrc: šiaurės luri
-    :lsm: samių
-    :lt: lietuvių
-    :ltg: latgalių
-    :lu: luba katanga
-    :lua: luba lulua
-    :lui: luiseno
-    :lun: Lundos
-    :lus: mizo
-    :luy: luja
-    :lv: latvių
-    :lzh: klasikinė kinų
-    :lzz: laz
-    :mad: madurezų
-    :maf: mafų
-    :mag: magahi
-    :mai: maithili
-    :mak: Makasaro
-    :man: mandingų
-    :mas: masajų
-    :mde: mabų
-    :mdf: mokša
-    :mdr: mandarų
-    :men: mende
-    :mer: merų
-    :mfe: morisijų
-    :mg: malagasų
-    :mga: Vidurio Airijos
-    :mgh: makua-maeto
-    :mgo: meta
-    :mh: Maršalo Salų
-    :mi: maorių
-    :mic: mikmakų
-    :min: minangkabau
-    :mk: makedonų
-    :ml: malajalių
-    :mn: mongolų
-    :mnc: manču
-    :mni: manipurių
-    :moe: montanjų
-    :moh: mohok
-    :mos: mosi
-    :mr: maratų
-    :mrj: vakarų mari
-    :ms: malajiečių
-    :mt: maltiečių
-    :mua: mundangų
-    :mul: kelios kalbos
-    :mus: krykų
-    :mwl: mirandezų
-    :mwr: marvari
-    :mwv: mentavai
-    :my: birmiečių
-    :mye: mjenų
-    :myv: erzyjų
-    :mzn: mazenderanių
-    :na: naurų
-    :nan: kinų kalbos pietų minų tarmė
-    :nap: neapoliečių
-    :naq: nama
-    :nb: norvegų bukmolas
-    :nd: šiaurės ndebelų
-    :nds: Žemutinės Vokietijos
-    :nds-NL: Žemutinės Saksonijos (Nyderlandai)
-    :ne: nepaliečių
-    :new: nevari
-    :ng: ndongų
-    :nia: nias
-    :niu: niujiečių
-    :njo: ao naga
-    :nl: olandų
-    :nl-BE: flamandų
-    :nmg: kvasių
-    :nn: naujoji norvegų
-    :nnh: ngiembūnų
-    :no: norvegų
-    :nog: nogų
-    :non: senoji norsų
-    :nov: novial
-    :nqo: enko
-    :nr: pietų ndebele
-    :nso: šiaurės Soto
-    :nus: nuerų
-    :nv: navajų
-    :nwc: klasikinė nevari
-    :ny: nianjų
-    :nym: niamvezi
-    :nyn: niankolų
-    :nyo: niorų
-    :nzi: nzima
-    :oc: očitarų
-    :oj: ojibva
-    :ojb: šiaurės vakarų odžibvių
-    :ojc: ojibvų
-    :ojs: odži kri
-    :ojw: vakarų odžibvių
-    :oka: okanaganų
-    :om: oromų
-    :or: odijų
-    :os: osetinų
-    :osa: osage
-    :ota: osmanų turkų
-    :pa: pendžabų
-    :pag: pangasinanų
-    :pal: vidurinė persų kalba
-    :pam: pampangų
-    :pap: papiamento
-    :pau: palauliečių
-    :pcd: pikardų
-    :pcm: Nigerijos pidžinų
-    :pdc: Pensilvanijos vokiečių
-    :pdt: vokiečių kalbos žemaičių tarmė
-    :peo: senoji persų
-    :pfl: vokiečių kalbos Pfalco tarmė
-    :phn: finikiečių
-    :pi: pali
-    :pis: pidžinų
-    :pl: lenkų
-    :pms: italų kalbos Pjemonto tarmė
-    :pnt: Ponto
-    :pon: Ponapės
-    :pqm: Maliset-Pasamakvodžio
-    :prg: prūsų
-    :pro: senovės provansalų
-    :ps: puštūnų
-    :pt: portugalų
-    :qu: kečujų
-    :quc: kičių
-    :qug: Čimboraso aukštumų kečujų
-    :raj: Radžastano
-    :rap: rapanui
-    :rar: rarotonganų
-    :rgn: italų kalbos Romanijos tarmė
-    :rhg: rochindža
-    :rif: rifų
-    :rm: retoromanų
-    :rn: rundi
-    :ro: rumunų
-    :ro-MD: moldavų
-    :rof: rombo
-    :rom: romų
-    :rtm: rotumanų
-    :ru: rusų
-    :rue: rusinų
-    :rug: Rovianos
-    :rup: aromanių
-    :rw: kinjaruandų
-    :rwk: rua
-    :sa: sanskritas
-    :sad: sandavių
-    :sah: jakutų
-    :sam: samarėjų aramių
-    :saq: sambūrų
-    :sas: sasak
-    :sat: santalių
-    :saz: sauraštrų
-    :sba: ngambajų
-    :sbp: sangų
-    :sc: sardiniečių
-    :scn: siciliečių
-    :sco: škotų
-    :sd: sindų
-    :sdc: sasaresų sardinų
-    :sdh: pietų kurdų
-    :se: šiaurės samių
-    :see: senecų
-    :seh: senų
-    :sei: seri
-    :sel: selkup
-    :ses: kojraboro seni
-    :sg: sango
-    :sga: senoji airių
-    :sgs: žemaičių
-    :sh: serbų-kroatų
-    :shi: tachelhitų
-    :shn: šan
-    :shu: chadian arabų
-    :si: sinhalų
-    :sid: sidamų
-    :sk: slovakų
-    :sl: slovėnų
-    :slh: pietų lushusidų
-    :sli: sileziečių žemaičių
-    :sly: selajarų
-    :sm: Samoa
-    :sma: pietų samių
-    :smj: Liuleo samių
-    :smn: Inario samių
-    :sms: Skolto samių
-    :sn: šonų
-    :snk: soninke
-    :so: somaliečių
-    :sog: sogdien
-    :sq: albanų
-    :sr: serbų
-    :srn: sranan tongo
-    :srr: sererų
-    :ss: svatų
-    :ssy: saho
-    :st: pietų Soto
-    :stq: Saterlendo fryzų
-    :str: Sališo sąsiaurio
-    :su: sundų
-    :suk: sukuma
-    :sus: susu
-    :sux: šumerų
-    :sv: švedų
-    :sw: suahilių
-    :sw-CD: Kongo suahilių
-    :swb: komorų
-    :syc: klasikinė sirų
-    :syr: sirų
-    :szl: sileziečių
-    :ta: tamilų
-    :tce: pietų tučonų
-    :tcy: tulų
-    :te: telugų
-    :tem: timne
-    :teo: teso
-    :ter: Tereno
-    :tet: tetum
-    :tg: tadžikų
-    :tgx: tagišų
-    :th: tajų
-    :tht: taltanų
-    :ti: tigrajų
-    :tig: tigre
-    :tiv: tiv
-    :tk: turkmėnų
-    :tkl: Tokelau
-    :tkr: tsakurų
-    :tl: tagalogų
-    :tlh: klingonų
-    :tli: tlingitų
-    :tly: talyšų
-    :tmh: tamašek
-    :tn: tsvanų
-    :to: tonganų
-    :tog: niasa tongų
-    :tok: Toki Pona
-    :tpi: Papua pidžinų
-    :tr: turkų
-    :tru: turoyo
-    :trv: Taroko
-    :ts: tsongų
-    :tsd: tsakonų
-    :tsi: tsimšian
-    :tt: totorių
-    :ttm: šiaurės tutsonų
-    :ttt: musulmonų tatų
-    :tum: tumbukų
-    :tvl: Tuvalu
-    :tw: tvi
-    :twq: tasavakų
-    :ty: taitiečių
-    :tyv: tuvių
-    :tzm: Centrinio Maroko tamazitų
-    :udm: udmurtų
-    :ug: uigūrų
-    :uga: ugaritų
-    :uk: ukrainiečių
-    :umb: umbundu
-    :und: nežinoma kalba
-    :ur: urdų
-    :uz: uzbekų
-    :ve: vendų
-    :vec: venetų
-    :vep: vepsų
-    :vi: vietnamiečių
-    :vls: vakarų flamandų
-    :vmf: pagrindinė frankonų
-    :vmw: makua
-    :vo: volapiuko
-    :vot: Votik
-    :vro: veru
-    :vun: vunjo
-    :wa: valonų
-    :wae: valserų
-    :wal: valamo
-    :war: varai
-    :was: Vašo
-    :wbp: valrpiri
-    :wo: volofų
-    :wuu: kinų kalbos vu tarmė
-    :xal: kalmukų
-    :xh: kosų
-    :xmf: megrelų
-    :xnr: kangri
-    :xog: sogų
-    :yao: jao
-    :yap: japezų
-    :yav: jangbenų
-    :ybb: jembų
-    :yi: jidiš
-    :yo: jorubų
-    :yrl: njengatu
-    :yue: kinų kalbos Kantono tarmė
-    :za: chuang
-    :zap: zapotekų
-    :zbl: BLISS simbolių
-    :zea: zelandų
-    :zen: zenaga
-    :zgh: standartinė Maroko tamazigtų
-    :zh: kinų
-    :zh-Hans: supaprastintoji kinų
-    :zh-Hant: tradicinė kinų
-    :zu: zulų
-    :zun: Zuni
-    :zxx: nėra kalbinio turinio
-    :zza: zaza
+    :aa:
+      :default: afarų
+    :ab:
+      :default: abchazų
+    :ace:
+      :default: ačinezų
+    :ach:
+      :default: akolių
+    :ada:
+      :default: adangmų
+    :ady:
+      :default: adygėjų
+    :ae:
+      :default: avestų
+    :aeb:
+      :default: Tuniso arabų
+    :af:
+      :default: afrikanų
+    :afh:
+      :default: afrihili
+    :agq:
+      :default: aghemų
+    :ain:
+      :default: ainų
+    :ak:
+      :default: akanų
+    :akk:
+      :default: akadianų
+    :akz:
+      :default: alabamiečių
+    :ale:
+      :default: aleutų
+    :aln:
+      :default: albanų kalbos gegų tarmė
+    :alt:
+      :default: pietų Altajaus
+    :am:
+      :default: amharų
+    :an:
+      :default: aragonesų
+    :ang:
+      :default: senoji anglų
+    :ann:
+      :default: obolų
+    :anp:
+      :default: angikų
+    :ar:
+      :default: arabų
+    :ar-001:
+      :default: šiuolaikinė standartinė arabų
+    :arc:
+      :default: aramaikų
+    :arn:
+      :default: mapudungunų
+    :aro:
+      :default: araonų
+    :arp:
+      :default: arapahų
+    :arq:
+      :default: Alžyro arabų
+    :ars:
+      :default: arabų najdi
+    :arw:
+      :default: aravakų
+    :ary:
+      :default: Maroko arabų
+    :arz:
+      :default: Egipto arabų
+    :as:
+      :default: asamų
+    :asa:
+      :default: asu
+    :ase:
+      :default: Amerikos ženklų kalba
+    :ast:
+      :default: asturianų
+    :atj:
+      :default: atikamekų
+    :av:
+      :default: avarikų
+    :avk:
+      :default: kotava
+    :awa:
+      :default: avadhi
+    :ay:
+      :default: aimarų
+    :az:
+      :default: azerbaidžaniečių
+      :short: azeri
+    :ba:
+      :default: baškirų
+    :bal:
+      :default: baluči
+    :ban:
+      :default: baliečių
+    :bar:
+      :default: bavarų
+    :bas:
+      :default: basų
+    :bax:
+      :default: bamunų
+    :bbc:
+      :default: batak toba
+    :bbj:
+      :default: ghomalų
+    :be:
+      :default: baltarusių
+    :bej:
+      :default: bėjų
+    :bem:
+      :default: bembų
+    :bew:
+      :default: betavi
+    :bez:
+      :default: benų
+    :bfd:
+      :default: bafutų
+    :bfq:
+      :default: badaga
+    :bg:
+      :default: bulgarų
+    :bgc:
+      :default: harijanvi
+    :bgn:
+      :default: vakarų beludžių
+    :bho:
+      :default: baučpuri
+    :bi:
+      :default: bislama
+    :bik:
+      :default: bikolų
+    :bin:
+      :default: bini
+    :bjn:
+      :default: bandžarų
+    :bkm:
+      :default: komų
+    :bla:
+      :default: siksikų
+    :blo:
+      :default: guanų
+    :bm:
+      :default: bambarų
+    :bn:
+      :default: bengalų
+    :bo:
+      :default: tibetiečių
+    :bpy:
+      :default: bišnuprijos
+    :bqi:
+      :default: bakhtiari
+    :br:
+      :default: bretonų
+    :bra:
+      :default: brajų
+    :brh:
+      :default: brahujų
+    :brx:
+      :default: bodo
+    :bs:
+      :default: bosnių
+    :bss:
+      :default: akūsų
+    :bua:
+      :default: buriatų
+    :bug:
+      :default: buginezų
+    :bum:
+      :default: bulu
+    :byn:
+      :default: blin
+    :byv:
+      :default: medumbų
+    :ca:
+      :default: katalonų
+    :cad:
+      :default: kado
+    :car:
+      :default: karibų
+    :cay:
+      :default: kaijūgų
+    :cch:
+      :default: atsamų
+    :ccp:
+      :default: Čakma
+    :ce:
+      :default: čečėnų
+    :ceb:
+      :default: sebuanų
+    :cgg:
+      :default: čigų
+    :ch:
+      :default: čamorų
+    :chb:
+      :default: čibčų
+    :chg:
+      :default: čagatų
+    :chk:
+      :default: čukesų
+    :chm:
+      :default: marių
+    :chn:
+      :default: činuk žargonas
+    :cho:
+      :default: čoktau
+    :chp:
+      :default: čipvėjų
+    :chr:
+      :default: čerokių
+    :chy:
+      :default: čajenų
+    :ckb:
+      :default: soranių kurdų
+    :clc:
+      :default: čilkotinų
+    :co:
+      :default: korsikiečių
+    :cop:
+      :default: koptų
+    :cps:
+      :default: capiznon
+    :cr:
+      :default: kry
+    :crg:
+      :default: metisų
+    :crh:
+      :default: Krymo turkų
+    :crj:
+      :default: pietryčių kri
+    :crk:
+      :default: supraprastinta kri
+    :crl:
+      :default: šiaurės rytų kri
+    :crm:
+      :default: muskri
+    :crr:
+      :default: pamlikų
+    :crs:
+      :default: Seišelių kreolų ir prancūzų
+    :cs:
+      :default: čekų
+    :csb:
+      :default: kašubų
+    :csw:
+      :default: pelkynų kri
+    :cu:
+      :default: bažnytinė slavų
+    :cv:
+      :default: čiuvašų
+    :cy:
+      :default: valų
+    :da:
+      :default: danų
+    :dak:
+      :default: dakotų
+    :dar:
+      :default: dargva
+    :dav:
+      :default: taitų
+    :de:
+      :default: vokiečių
+    :de-AT:
+      :default: Austrijos vokiečių
+    :de-CH:
+      :default: Šveicarijos aukštutinė vokiečių
+    :del:
+      :default: delavero
+    :den:
+      :default: slave
+    :dgr:
+      :default: dogribų
+    :din:
+      :default: dinkų
+    :dje:
+      :default: zarmų
+    :doi:
+      :default: dogri
+    :dsb:
+      :default: žemutinių sorbų
+    :dtp:
+      :default: centrinio Dusuno
+    :dua:
+      :default: dualų
+    :dum:
+      :default: Vidurio Vokietijos
+    :dv:
+      :default: divehų
+    :dyo:
+      :default: džiola-foni
+    :dyu:
+      :default: dyulų
+    :dz:
+      :default: botijų
+    :dzg:
+      :default: dazagų
+    :ebu:
+      :default: embu
+    :ee:
+      :default: evių
+    :efi:
+      :default: efik
+    :egl:
+      :default: italų kalbos Emilijos tarmė
+    :egy:
+      :default: senovės egiptiečių
+    :eka:
+      :default: ekajuk
+    :el:
+      :default: graikų
+    :elx:
+      :default: elamitų
+    :en:
+      :default: anglų
+    :en-AU:
+      :default: Australijos anglų
+    :en-CA:
+      :default: Kanados anglų
+    :en-GB:
+      :default: Didžiosios Britanijos anglų
+      :short: anglų (JK)
+    :en-US:
+      :default: Jungtinių Valstijų anglų
+      :short: anglų (JAV)
+    :enm:
+      :default: Vidurio Anglijos
+    :eo:
+      :default: esperanto
+    :es:
+      :default: ispanų
+    :esu:
+      :default: centrinės Aliaskos jupikų
+    :et:
+      :default: estų
+    :eu:
+      :default: baskų
+    :ewo:
+      :default: evondo
+    :ext:
+      :default: ispanų kalbos Ekstremadūros tarmė
+    :fa:
+      :default: persų
+    :fan:
+      :default: fangų
+    :fat:
+      :default: fanti
+    :ff:
+      :default: fulahų
+    :fi:
+      :default: suomių
+    :fil:
+      :default: filipiniečių
+    :fit:
+      :default: suomių kalbos Tornedalio tarmė
+    :fj:
+      :default: fidžių
+    :fo:
+      :default: farerų
+    :fon:
+      :default: fon
+    :fr:
+      :default: prancūzų
+    :fr-CA:
+      :default: Kanados prancūzų
+    :fr-CH:
+      :default: Šveicarijos prancūzų
+    :frc:
+      :default: kadžunų prancūzų
+    :frm:
+      :default: Vidurio Prancūzijos
+    :fro:
+      :default: senoji prancūzų
+    :frp:
+      :default: arpitano
+    :frr:
+      :default: šiaurinių fryzų
+    :frs:
+      :default: rytų fryzų
+    :fur:
+      :default: friulių
+    :fy:
+      :default: vakarų fryzų
+    :ga:
+      :default: airių
+    :gaa:
+      :default: ga
+    :gag:
+      :default: gagaūzų
+    :gan:
+      :default: kinų kalbos dziangsi tarmė
+    :gay:
+      :default: gajo
+    :gba:
+      :default: gbaja
+    :gbz:
+      :default: zoroastrų dari
+    :gd:
+      :default: škotų (gėlų)
+    :gez:
+      :default: gyz
+    :gil:
+      :default: kiribati
+    :gl:
+      :default: galisų
+    :glk:
+      :default: gilaki
+    :gmh:
+      :default: Vidurio Aukštosios Vokietijos
+    :gn:
+      :default: gvaranių
+    :goh:
+      :default: senoji Aukštosios Vokietijos
+    :gon:
+      :default: gondi
+    :gor:
+      :default: gorontalo
+    :got:
+      :default: gotų
+    :grb:
+      :default: grebo
+    :grc:
+      :default: senovės graikų
+    :gsw:
+      :default: Šveicarijos vokiečių
+    :gu:
+      :default: gudžaratų
+    :guc:
+      :default: vajų
+    :gur:
+      :default: frafra
+    :guz:
+      :default: gusi
+    :gv:
+      :default: meniečių
+    :gwi:
+      :default: gvičino
+    :ha:
+      :default: hausų
+    :hai:
+      :default: haido
+    :hak:
+      :default: kinų kalbos hakų tarmė
+    :haw:
+      :default: havajiečių
+    :hax:
+      :default: Pietų Haidos
+    :he:
+      :default: hebrajų
+    :hi:
+      :default: hindi
+    :hi-Latn:
+      :variant: hindi anglų
+    :hif:
+      :default: Fidžio hindi
+    :hil:
+      :default: hiligainonų
+    :hit:
+      :default: hititų
+    :hmn:
+      :default: hmong
+    :ho:
+      :default: hiri motu
+    :hr:
+      :default: kroatų
+    :hsb:
+      :default: aukštutinių sorbų
+    :hsn:
+      :default: kinų kalbos hunano tarmė
+    :ht:
+      :default: Haičio
+    :hu:
+      :default: vengrų
+    :hup:
+      :default: hupa
+    :hur:
+      :default: halkomelemų
+    :hy:
+      :default: armėnų
+    :hz:
+      :default: hererų
+    :ia:
+      :default: tarpinė
+    :iba:
+      :default: iban
+    :ibb:
+      :default: ibibijų
+    :id:
+      :default: indoneziečių
+    :ie:
+      :default: interkalba
+    :ig:
+      :default: igbų
+    :ii:
+      :default: sičuan ji
+    :ik:
+      :default: inupiakų
+    :ikt:
+      :default: vakarų kanadiečių inuktitutas
+    :ilo:
+      :default: ilokų
+    :inh:
+      :default: ingušų
+    :io:
+      :default: ido
+    :is:
+      :default: islandų
+    :it:
+      :default: italų
+    :iu:
+      :default: inukitut
+    :izh:
+      :default: ingrų
+    :ja:
+      :default: japonų
+    :jam:
+      :default: Jamaikos kreolų anglų
+    :jbo:
+      :default: loiban
+    :jgo:
+      :default: ngombų
+    :jmc:
+      :default: mačamų
+    :jpr:
+      :default: judėjų persų
+    :jrb:
+      :default: judėjų arabų
+    :jut:
+      :default: danų kalbos jutų tarmė
+    :jv:
+      :default: javiečių
+    :ka:
+      :default: gruzinų
+    :kaa:
+      :default: karakalpakų
+    :kab:
+      :default: kebailų
+    :kac:
+      :default: kačinų
+    :kaj:
+      :default: ju
+    :kam:
+      :default: kembų
+    :kaw:
+      :default: kavių
+    :kbd:
+      :default: kabardinų
+    :kbl:
+      :default: kanembų
+    :kcg:
+      :default: tyap
+    :kde:
+      :default: makondų
+    :kea:
+      :default: Žaliojo Kyšulio kreolų
+    :ken:
+      :default: kenyang
+    :kfo:
+      :default: koro
+    :kg:
+      :default: Kongo
+    :kgp:
+      :default: kaingang
+    :kha:
+      :default: kasi
+    :kho:
+      :default: kotanezų
+    :khq:
+      :default: kojra čini
+    :khw:
+      :default: khovarų
+    :ki:
+      :default: kikujų
+    :kiu:
+      :default: kirmanjki
+    :kj:
+      :default: kuaniama
+    :kk:
+      :default: kazachų
+    :kkj:
+      :default: kako
+    :kl:
+      :default: kalalisut
+    :kln:
+      :default: kalenjinų
+    :km:
+      :default: khmerų
+    :kmb:
+      :default: kimbundu
+    :kn:
+      :default: kanadų
+    :ko:
+      :default: korėjiečių
+    :koi:
+      :default: komių-permių
+    :kok:
+      :default: konkanių
+    :kos:
+      :default: kosreanų
+    :kpe:
+      :default: kpelių
+    :kr:
+      :default: kanurių
+    :krc:
+      :default: karačiajų balkarijos
+    :kri:
+      :default: krio
+    :krj:
+      :default: kinaray-a
+    :krl:
+      :default: karelų
+    :kru:
+      :default: kuruk
+    :ks:
+      :default: kašmyrų
+    :ksb:
+      :default: šambalų
+    :ksf:
+      :default: bafų
+    :ksh:
+      :default: kolognų
+    :ku:
+      :default: šiaurės kurdų
+    :kum:
+      :default: kumikų
+    :kut:
+      :default: kutenai
+    :kv:
+      :default: komi
+    :kw:
+      :default: kornų
+    :kwk:
+      :default: kvakvalų
+    :kxv:
+      :default: kuvi
+    :ky:
+      :default: kirgizų
+    :la:
+      :default: lotynų
+    :lad:
+      :default: ladino
+    :lag:
+      :default: langi
+    :lah:
+      :default: landa
+    :lam:
+      :default: lamba
+    :lb:
+      :default: liuksemburgiečių
+    :lez:
+      :default: lezginų
+    :lfn:
+      :default: naujoji frankų kalba
+    :lg:
+      :default: ganda
+    :li:
+      :default: limburgiečių
+    :lij:
+      :default: ligūrų
+    :lil:
+      :default: liluetų
+    :liv:
+      :default: lyvių
+    :lkt:
+      :default: lakotų
+    :lmo:
+      :default: lombardų
+    :ln:
+      :default: ngalų
+    :lo:
+      :default: laosiečių
+    :lol:
+      :default: mongų
+    :lou:
+      :default: Luizianos kreolų
+    :loz:
+      :default: lozių
+    :lrc:
+      :default: šiaurės luri
+    :lsm:
+      :default: samių
+    :lt:
+      :default: lietuvių
+    :ltg:
+      :default: latgalių
+    :lu:
+      :default: luba katanga
+    :lua:
+      :default: luba lulua
+    :lui:
+      :default: luiseno
+    :lun:
+      :default: Lundos
+    :lus:
+      :default: mizo
+    :luy:
+      :default: luja
+    :lv:
+      :default: latvių
+    :lzh:
+      :default: klasikinė kinų
+    :lzz:
+      :default: laz
+    :mad:
+      :default: madurezų
+    :maf:
+      :default: mafų
+    :mag:
+      :default: magahi
+    :mai:
+      :default: maithili
+    :mak:
+      :default: Makasaro
+    :man:
+      :default: mandingų
+    :mas:
+      :default: masajų
+    :mde:
+      :default: mabų
+    :mdf:
+      :default: mokša
+    :mdr:
+      :default: mandarų
+    :men:
+      :default: mende
+    :mer:
+      :default: merų
+    :mfe:
+      :default: morisijų
+    :mg:
+      :default: malagasų
+    :mga:
+      :default: Vidurio Airijos
+    :mgh:
+      :default: makua-maeto
+    :mgo:
+      :default: meta
+    :mh:
+      :default: Maršalo Salų
+    :mi:
+      :default: maorių
+    :mic:
+      :default: mikmakų
+    :min:
+      :default: minangkabau
+    :mk:
+      :default: makedonų
+    :ml:
+      :default: malajalių
+    :mn:
+      :default: mongolų
+    :mnc:
+      :default: manču
+    :mni:
+      :default: manipurių
+    :moe:
+      :default: montanjų
+    :moh:
+      :default: mohok
+    :mos:
+      :default: mosi
+    :mr:
+      :default: maratų
+    :mrj:
+      :default: vakarų mari
+    :ms:
+      :default: malajiečių
+    :mt:
+      :default: maltiečių
+    :mua:
+      :default: mundangų
+    :mul:
+      :default: kelios kalbos
+    :mus:
+      :default: krykų
+    :mwl:
+      :default: mirandezų
+    :mwr:
+      :default: marvari
+    :mwv:
+      :default: mentavai
+    :my:
+      :default: birmiečių
+    :mye:
+      :default: mjenų
+    :myv:
+      :default: erzyjų
+    :mzn:
+      :default: mazenderanių
+    :na:
+      :default: naurų
+    :nan:
+      :default: kinų kalbos pietų minų tarmė
+    :nap:
+      :default: neapoliečių
+    :naq:
+      :default: nama
+    :nb:
+      :default: norvegų bukmolas
+    :nd:
+      :default: šiaurės ndebelų
+    :nds:
+      :default: Žemutinės Vokietijos
+    :nds-NL:
+      :default: Žemutinės Saksonijos (Nyderlandai)
+    :ne:
+      :default: nepaliečių
+    :new:
+      :default: nevari
+    :ng:
+      :default: ndongų
+    :nia:
+      :default: nias
+    :niu:
+      :default: niujiečių
+    :njo:
+      :default: ao naga
+    :nl:
+      :default: olandų
+    :nl-BE:
+      :default: flamandų
+    :nmg:
+      :default: kvasių
+    :nn:
+      :default: naujoji norvegų
+    :nnh:
+      :default: ngiembūnų
+    :no:
+      :default: norvegų
+    :nog:
+      :default: nogų
+    :non:
+      :default: senoji norsų
+    :nov:
+      :default: novial
+    :nqo:
+      :default: enko
+    :nr:
+      :default: pietų ndebele
+    :nso:
+      :default: šiaurės Soto
+    :nus:
+      :default: nuerų
+    :nv:
+      :default: navajų
+    :nwc:
+      :default: klasikinė nevari
+    :ny:
+      :default: nianjų
+    :nym:
+      :default: niamvezi
+    :nyn:
+      :default: niankolų
+    :nyo:
+      :default: niorų
+    :nzi:
+      :default: nzima
+    :oc:
+      :default: očitarų
+    :oj:
+      :default: ojibva
+    :ojb:
+      :default: šiaurės vakarų odžibvių
+    :ojc:
+      :default: ojibvų
+    :ojs:
+      :default: odži kri
+    :ojw:
+      :default: vakarų odžibvių
+    :oka:
+      :default: okanaganų
+    :om:
+      :default: oromų
+    :or:
+      :default: odijų
+    :os:
+      :default: osetinų
+    :osa:
+      :default: osage
+    :ota:
+      :default: osmanų turkų
+    :pa:
+      :default: pendžabų
+    :pag:
+      :default: pangasinanų
+    :pal:
+      :default: vidurinė persų kalba
+    :pam:
+      :default: pampangų
+    :pap:
+      :default: papiamento
+    :pau:
+      :default: palauliečių
+    :pcd:
+      :default: pikardų
+    :pcm:
+      :default: Nigerijos pidžinų
+    :pdc:
+      :default: Pensilvanijos vokiečių
+    :pdt:
+      :default: vokiečių kalbos žemaičių tarmė
+    :peo:
+      :default: senoji persų
+    :pfl:
+      :default: vokiečių kalbos Pfalco tarmė
+    :phn:
+      :default: finikiečių
+    :pi:
+      :default: pali
+    :pis:
+      :default: pidžinų
+    :pl:
+      :default: lenkų
+    :pms:
+      :default: italų kalbos Pjemonto tarmė
+    :pnt:
+      :default: Ponto
+    :pon:
+      :default: Ponapės
+    :pqm:
+      :default: Maliset-Pasamakvodžio
+    :prg:
+      :default: prūsų
+    :pro:
+      :default: senovės provansalų
+    :ps:
+      :default: puštūnų
+    :pt:
+      :default: portugalų
+    :qu:
+      :default: kečujų
+    :quc:
+      :default: kičių
+    :qug:
+      :default: Čimboraso aukštumų kečujų
+    :raj:
+      :default: Radžastano
+    :rap:
+      :default: rapanui
+    :rar:
+      :default: rarotonganų
+    :rgn:
+      :default: italų kalbos Romanijos tarmė
+    :rhg:
+      :default: rochindža
+    :rif:
+      :default: rifų
+    :rm:
+      :default: retoromanų
+    :rn:
+      :default: rundi
+    :ro:
+      :default: rumunų
+    :ro-MD:
+      :default: moldavų
+    :rof:
+      :default: rombo
+    :rom:
+      :default: romų
+    :rtm:
+      :default: rotumanų
+    :ru:
+      :default: rusų
+    :rue:
+      :default: rusinų
+    :rug:
+      :default: Rovianos
+    :rup:
+      :default: aromanių
+    :rw:
+      :default: kinjaruandų
+    :rwk:
+      :default: rua
+    :sa:
+      :default: sanskritas
+    :sad:
+      :default: sandavių
+    :sah:
+      :default: jakutų
+    :sam:
+      :default: samarėjų aramių
+    :saq:
+      :default: sambūrų
+    :sas:
+      :default: sasak
+    :sat:
+      :default: santalių
+    :saz:
+      :default: sauraštrų
+    :sba:
+      :default: ngambajų
+    :sbp:
+      :default: sangų
+    :sc:
+      :default: sardiniečių
+    :scn:
+      :default: siciliečių
+    :sco:
+      :default: škotų
+    :sd:
+      :default: sindų
+    :sdc:
+      :default: sasaresų sardinų
+    :sdh:
+      :default: pietų kurdų
+    :se:
+      :default: šiaurės samių
+    :see:
+      :default: senecų
+    :seh:
+      :default: senų
+    :sei:
+      :default: seri
+    :sel:
+      :default: selkup
+    :ses:
+      :default: kojraboro seni
+    :sg:
+      :default: sango
+    :sga:
+      :default: senoji airių
+    :sgs:
+      :default: žemaičių
+    :sh:
+      :default: serbų-kroatų
+    :shi:
+      :default: tachelhitų
+    :shn:
+      :default: šan
+    :shu:
+      :default: chadian arabų
+    :si:
+      :default: sinhalų
+    :sid:
+      :default: sidamų
+    :sk:
+      :default: slovakų
+    :sl:
+      :default: slovėnų
+    :slh:
+      :default: pietų lushusidų
+    :sli:
+      :default: sileziečių žemaičių
+    :sly:
+      :default: selajarų
+    :sm:
+      :default: Samoa
+    :sma:
+      :default: pietų samių
+    :smj:
+      :default: Liuleo samių
+    :smn:
+      :default: Inario samių
+    :sms:
+      :default: Skolto samių
+    :sn:
+      :default: šonų
+    :snk:
+      :default: soninke
+    :so:
+      :default: somaliečių
+    :sog:
+      :default: sogdien
+    :sq:
+      :default: albanų
+    :sr:
+      :default: serbų
+    :srn:
+      :default: sranan tongo
+    :srr:
+      :default: sererų
+    :ss:
+      :default: svatų
+    :ssy:
+      :default: saho
+    :st:
+      :default: pietų Soto
+    :stq:
+      :default: Saterlendo fryzų
+    :str:
+      :default: Sališo sąsiaurio
+    :su:
+      :default: sundų
+    :suk:
+      :default: sukuma
+    :sus:
+      :default: susu
+    :sux:
+      :default: šumerų
+    :sv:
+      :default: švedų
+    :sw:
+      :default: suahilių
+    :sw-CD:
+      :default: Kongo suahilių
+    :swb:
+      :default: komorų
+    :syc:
+      :default: klasikinė sirų
+    :syr:
+      :default: sirų
+    :szl:
+      :default: sileziečių
+    :ta:
+      :default: tamilų
+    :tce:
+      :default: pietų tučonų
+    :tcy:
+      :default: tulų
+    :te:
+      :default: telugų
+    :tem:
+      :default: timne
+    :teo:
+      :default: teso
+    :ter:
+      :default: Tereno
+    :tet:
+      :default: tetum
+    :tg:
+      :default: tadžikų
+    :tgx:
+      :default: tagišų
+    :th:
+      :default: tajų
+    :tht:
+      :default: taltanų
+    :ti:
+      :default: tigrajų
+    :tig:
+      :default: tigre
+    :tiv:
+      :default: tiv
+    :tk:
+      :default: turkmėnų
+    :tkl:
+      :default: Tokelau
+    :tkr:
+      :default: tsakurų
+    :tl:
+      :default: tagalogų
+    :tlh:
+      :default: klingonų
+    :tli:
+      :default: tlingitų
+    :tly:
+      :default: talyšų
+    :tmh:
+      :default: tamašek
+    :tn:
+      :default: tsvanų
+    :to:
+      :default: tonganų
+    :tog:
+      :default: niasa tongų
+    :tok:
+      :default: Toki Pona
+    :tpi:
+      :default: Papua pidžinų
+    :tr:
+      :default: turkų
+    :tru:
+      :default: turoyo
+    :trv:
+      :default: Taroko
+    :ts:
+      :default: tsongų
+    :tsd:
+      :default: tsakonų
+    :tsi:
+      :default: tsimšian
+    :tt:
+      :default: totorių
+    :ttm:
+      :default: šiaurės tutsonų
+    :ttt:
+      :default: musulmonų tatų
+    :tum:
+      :default: tumbukų
+    :tvl:
+      :default: Tuvalu
+    :tw:
+      :default: tvi
+    :twq:
+      :default: tasavakų
+    :ty:
+      :default: taitiečių
+    :tyv:
+      :default: tuvių
+    :tzm:
+      :default: Centrinio Maroko tamazitų
+    :udm:
+      :default: udmurtų
+    :ug:
+      :default: uigūrų
+    :uga:
+      :default: ugaritų
+    :uk:
+      :default: ukrainiečių
+    :umb:
+      :default: umbundu
+    :und:
+      :default: nežinoma kalba
+    :ur:
+      :default: urdų
+    :uz:
+      :default: uzbekų
+    :ve:
+      :default: vendų
+    :vec:
+      :default: venetų
+    :vep:
+      :default: vepsų
+    :vi:
+      :default: vietnamiečių
+    :vls:
+      :default: vakarų flamandų
+    :vmf:
+      :default: pagrindinė frankonų
+    :vmw:
+      :default: makua
+    :vo:
+      :default: volapiuko
+    :vot:
+      :default: Votik
+    :vro:
+      :default: veru
+    :vun:
+      :default: vunjo
+    :wa:
+      :default: valonų
+    :wae:
+      :default: valserų
+    :wal:
+      :default: valamo
+    :war:
+      :default: varai
+    :was:
+      :default: Vašo
+    :wbp:
+      :default: valrpiri
+    :wo:
+      :default: volofų
+    :wuu:
+      :default: kinų kalbos vu tarmė
+    :xal:
+      :default: kalmukų
+    :xh:
+      :default: kosų
+    :xmf:
+      :default: megrelų
+    :xnr:
+      :default: kangri
+    :xog:
+      :default: sogų
+    :yao:
+      :default: jao
+    :yap:
+      :default: japezų
+    :yav:
+      :default: jangbenų
+    :ybb:
+      :default: jembų
+    :yi:
+      :default: jidiš
+    :yo:
+      :default: jorubų
+    :yrl:
+      :default: njengatu
+    :yue:
+      :default: kinų kalbos Kantono tarmė
+    :za:
+      :default: chuang
+    :zap:
+      :default: zapotekų
+    :zbl:
+      :default: BLISS simbolių
+    :zea:
+      :default: zelandų
+    :zen:
+      :default: zenaga
+    :zgh:
+      :default: standartinė Maroko tamazigtų
+    :zh:
+      :default: kinų
+      :menu: kinų, mandarinų
+    :zh-Hans:
+      :default: supaprastintoji kinų
+      :long: supaprastintoji mandarinų kinų
+    :zh-Hant:
+      :default: tradicinė kinų
+      :long: tradicinė mandarinų kinų
+    :zu:
+      :default: zulų
+    :zun:
+      :default: Zuni
+    :zxx:
+      :default: nėra kalbinio turinio
+    :zza:
+      :default: zaza

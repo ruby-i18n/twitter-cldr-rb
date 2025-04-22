@@ -14,10 +14,11 @@ describe TwitterCldr::Shared::Territories do
       expect(described_class.translate_territory("España", :es, :ru)).to match_normalized("Испания")
     end
 
-    it "should use alternate/short names" do
-      expect(described_class.translate_territory("Switzerland", :en, :es)).to match_normalized("Suiza")
-      expect(described_class.translate_territory("Hong Kong SAR China", :en, :es)).to match_normalized("RAE de Hong Kong (China)")
-      expect(described_class.translate_territory("North Macedonia", :en, :es)).to match_normalized("Macedonia del Norte")
+    it "should return alternate names when requested" do
+      expect(described_class.translate_territory("Côte d’Ivoire", :en, :es)).to match_normalized("Côte d’Ivoire")
+      expect(described_class.translate_territory("Côte d’Ivoire", :en, :es, alt: :variant)).to match_normalized("Costa de Marfil")
+      expect(described_class.translate_territory("Ivory Coast", :en, :es)).to match_normalized("Côte d’Ivoire")
+      expect(described_class.translate_territory("Ivory Coast", :en, :es, alt: :variant)).to match_normalized("Costa de Marfil")
     end
 
     it "should be capitalization agnostic" do
@@ -25,20 +26,15 @@ describe TwitterCldr::Shared::Territories do
       expect(described_class.translate_territory("RUSSIA", :en, :es)).to match_normalized("Rusia")
     end
 
-    it "defaults the destination language to English (or whatever the global locale is)" do
+    it "defaults the destination language to the global locale (en by default)" do
       expect(described_class.translate_territory("Rusia", :es)).to match_normalized("Russia")
       expect(described_class.translate_territory("Россия", :ru)).to match_normalized("Russia")
     end
 
-    it "defaults source and destination language to English if not given" do
+    it "defaults source and destination language to the global locale (en by default) if not given" do
       expect(described_class.translate_territory("Russia")).to match_normalized("Russia")
       TwitterCldr.locale = :es
       expect(described_class.translate_territory("Russia")).to match_normalized("Rusia")
-    end
-
-    it "successfully translates locale codes that are and are not in the CLDR using the locale map" do
-      expect(described_class.translate_territory("Russia", :en, :'zh-cn')).to match_normalized("俄罗斯")
-      expect(described_class.translate_territory("Russia", :en, :'zh')).to match_normalized("俄罗斯")
     end
 
     it "should return nil if no translation was found" do
@@ -47,18 +43,14 @@ describe TwitterCldr::Shared::Territories do
   end
 
   describe "#from_territory_code_for_locale" do
-    it "should return the territory in the correct locale for the given locale code (i.e. RU in English should be Russia)" do
+    it "should return the territory in the correct locale for the given locale code" do
       expect(described_class.from_territory_code_for_locale(:ES, :en)).to match_normalized("Spain")
       expect(described_class.from_territory_code_for_locale(:GB, :es)).to match_normalized("Reino Unido")
     end
 
-    it "should work with lower-case country codes as well" do
+    it "should work with lower-case country codes" do
       expect(described_class.from_territory_code_for_locale(:es, :en)).to match_normalized("Spain")
       expect(described_class.from_territory_code_for_locale(:gb, :es)).to match_normalized("Reino Unido")
-    end
-
-    it "should work with Traditional Chinese" do
-      expect(described_class.from_territory_code_for_locale(:US, :"zh-Hant")).to match_normalized("美國")
     end
   end
 
@@ -99,16 +91,6 @@ describe TwitterCldr::Shared::Territories do
     end
   end
 
-  describe "the lack of knowledge about three-digit UN area codes" do
-    it "should not be able to translate three-digit UN area codes" do
-      expect(described_class.translate_territory("Southern Africa", :en, :es)).to eq(nil)
-    end
-
-    it "should not be able to name three-digit UN area codes" do
-      expect(described_class.from_territory_code_for_locale(:"18", :es)).to eq(nil)
-    end
-  end
-
   describe "#deep_normalize_territory_code_keys" do
     it 'normalizes correctly' do
       normalized = described_class.deep_normalize_territory_code_keys({
@@ -118,7 +100,7 @@ describe TwitterCldr::Shared::Territories do
         ]
       })
 
-      expect(normalized).to eq({ is: [{ us: "United States" }, {}] })
+      expect(normalized).to eq({ is: [{ "5": "Suður-Ameríka", us: "United States" }, { "009": "Eyjaálfa" }] })
     end
   end
 end

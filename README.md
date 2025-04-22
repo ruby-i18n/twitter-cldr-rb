@@ -33,6 +33,63 @@ TwitterCldr.supported_locale?(:xx)        # false
 
 TwitterCldr patches core Ruby objects like `Integer` and `Date` to make localization as straightforward as possible.
 
+### Locales
+
+In most cases, it's acceptable to pass locales as Ruby symbols to TwitterCLDR methods that accept locales. However, the library also features a fully compliant locale parsing and normalization implementation, the `TwitterCldr::Shared::Locale` class. Instances of this class can be passed in place of locale symbols throughout the library.
+
+`Locale`s can be created via their constituent parts (language, script, region, and variants), or parsed from a string.
+
+```ruby
+# Creating from parts
+# sr (language) = Serbia, Cyrl (script) = cyrillic, ME (region) = Montenegro
+TwitterCldr::Shared::Locale.new("sr", "Cyrl", "ME")  
+
+# Creating by parsing a string
+TwitterCldr::Shared::Locale.parse("sr-Cyrl-ME")  
+```
+
+Note that strings passed to `.parse` _must_ start with a valid language code or the special string "und" for an undefined language. Underscores or hyphens (or a combination of the two) may be used to separate the parts (called "subtags" in CLDR parlance). Character case is generally not important.
+
+#### Maximizing Locales
+
+TwitterCLDR can "maximize" a locale, which is the process of adding the most likely subtags for the locale information provided. The most likely subtags data is algorithmically derived by counting the number of speakers and writers, and is maintained by the CLDR contributors.
+
+For example, maximizing the locale "pt" (Portuguese) adds a script subtag of "Latn" (Latin script) and a region subtag of "BR" (Brazil).
+
+```ruby
+# #<TwitterCldr::Shared::Locale:0x00000001229e4e90 @language="pt", @script="Latn", @region="BR", @variants=[]>
+TwitterCldr::Shared::Locale.parse("pt").maximize
+```
+
+#### Locale Display Names
+
+Get a human-readable display name for a locale via the `Locale#display_name` method.
+
+```ruby
+TwitterCldr::Shared::Locale.parse("es-ES").display_name  # Spanish (Spain)
+```
+
+Pass the `dialect: true` option to combine the language and region name (where available):
+
+```ruby
+TwitterCldr::Shared::Locale.parse("es-ES").display_name(dialect: true)  # European Spanish
+```
+
+Pass the `language_alt:`, `script_alt:`, and/or `region_alt:` options to select subtag alternatives (where available). The following table indicates which alt values are allowed:
+
+| Option           | Alt values |
+|------------------|------------|
+| `language_alt:`  | `:default`, `:short`, `:variant`, `:menu`, `:long`, `:official`, `:secondary` |
+| `script_alt:`    | `:default`, `:variant`, `:"stand-alone"`, `:short`, `:secondary` |
+| `region_alt:`    | `:default`, `:variant`, `:short`, `:chagos`, `:biot` |
+
+For example:
+
+```ruby
+TwitterCldr::Shared::Locale.parse("az").display_name                        # Azerbaijani
+TwitterCldr::Shared::Locale.parse("az").display_name(language_alt: :short)  # Azeri
+```
+
 ### Numbers
 
 `Integer` and `Float` objects are supported (as well as `Fixnum` and `Bignum` for Ruby versions < 2.4).  Here are some examples:
@@ -247,6 +304,9 @@ The `format` method can accept arbitrary format patterns and will do its best to
 | GyMMM      | Feb 2014 AD            |
 | GyMMMd     | Feb 14, 2014 AD        |
 | GyMMMEd    | Fri, Feb 14, 2014 AD   |
+| GyMMMM     | February 2014 AD       |
+| GyMMMMd    | February 14, 2014 AD   |
+| GyMMMMEd   | Fri, February 14, 2014 AD |
 | h          | 12                     |
 | H          | 12                     |
 | hm         | 12:20 PM               |
@@ -266,6 +326,7 @@ The `format` method can accept arbitrary format patterns and will do its best to
 | MMMd       | Feb 14                 |
 | MMMEd      | Fri, Feb 14            |
 | MMMMd      | February 14            |
+| MMMMEd     | Fri, February 14       |
 | MMMMW      | week 3 of February     |
 | ms         | 20:05                  |
 | y          | 2014                   |
@@ -279,8 +340,24 @@ The `format` method can accept arbitrary format patterns and will do its best to
 | yQQQ       | Q1 2014                |
 | yQQQQ      | 1st quarter 2014       |
 | yw         | week 7 of 2014         |
-| yMMMMEEEEd | Friday, February 14, 2014 |
+| GyMMMddd   | Feb 14, 2014 AD        |
+| GyMMMEddd  | Fri, Feb 14, 2014 AD   |
+| GyMMMMddd  | February 14, 2014 AD   |
+| GyMMMMEddd | Fri, February 14, 2014 AD |
+| MMMddd     | Feb 14                 |
+| MMMEddd    | Fri, Feb 14            |
+| MMMMddd    | February 14            |
+| MMMMEddd   | Fri, February 14       |
+| yMMMddd    | Feb 14, 2014           |
+| yMMMEddd   | Fri, Feb 14, 2014      |
 | yMMMMd     | February 14, 2014      |
+| yMMMMddd   | February 14, 2014      |
+| yMMMMEd    | Fri, February 14, 2014 |
+| yMMMMEddd  | Fri, February 14, 2014 |
+| yy         | 14                     |
+| yyMMM      | Feb ’14                |
+| yyMMMd     | Feb 14, ’14            |
+| yMMMMEEEEd | Friday, February 14, 2014 |
 | yyMd       | 2/14/14                |
 | ahmmsszzzz | 12:20:05 PM Coordinated Universal Time |
 | ahmmssz    | 12:20:05 PM UTC        |
@@ -607,7 +684,7 @@ postal_code.regexp  # /(\d{5})(?:[ \-](\d{4}))?/
 Get a sample of valid postal codes with the `#sample` method:
 
 ```ruby
-postal_code.sample(5)  # ["49455", "54791", "09329-1278", "58462-7787", "06996"]
+postal_code.sample(5)  # ["98179-8765", "98567-3815", "91895", "12906", "79839-1716"]
 ```
 
 ### Language Codes

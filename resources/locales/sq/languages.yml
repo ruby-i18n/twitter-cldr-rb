@@ -1,462 +1,929 @@
 ---
 :sq:
   :languages:
-    :aa: afarisht
-    :ab: abkazisht
-    :ace: akinezisht
-    :ada: andangmeisht
-    :ady: adigisht
-    :af: afrikanisht
-    :agq: agemisht
-    :ain: ajnuisht
-    :ak: akanisht
-    :ale: aleutisht
-    :alt: altaishte jugore
-    :am: amarisht
-    :an: aragonezisht
-    :ann: oboloisht
-    :anp: angikisht
-    :ar: arabisht
-    :ar-001: arabishte standarde moderne
-    :arn: mapuçisht
-    :arp: arapahoisht
-    :ars: arabishte naxhdi
-    :as: asamezisht
-    :asa: asuisht
-    :ast: asturisht
-    :atj: atikamekisht
-    :av: avarikisht
-    :awa: auadhisht
-    :ay: ajmarisht
-    :az: azerbajxhanisht
-    :ba: bashkirisht
-    :bal: balukisht
-    :ban: balinezisht
-    :bas: basaisht
-    :be: bjellorusisht
-    :bem: bembaisht
-    :bez: benaisht
-    :bg: bullgarisht
-    :bgc: harjanvisht
-    :bgn: balokishte perëndimore
-    :bho: boxhpurisht
-    :bi: bislamisht
-    :bin: binisht
-    :bla: siksikaisht
-    :blo: anisht
-    :bm: bambarisht
-    :bn: bengalisht
-    :bo: tibetisht
-    :br: bretonisht
-    :brx: bodoisht
-    :bs: boshnjakisht
-    :bug: buginezisht
-    :byn: blinisht
-    :ca: katalonisht
-    :cay: kajugaisht
-    :ccp: çakmaisht
-    :ce: çeçenisht
-    :ceb: sebuanisht
-    :cgg: çigisht
-    :ch: kamoroisht
-    :chk: çukezisht
-    :chm: marisht
-    :cho: çoktauisht
-    :chp: çipeuajanisht
-    :chr: çerokisht
-    :chy: çejenisht
-    :ckb: kurdishte qendrore
-    :clc: çilkotinisht
-    :co: korsikisht
-    :crg: miçifisht
-    :crj: krijishte juglindore
-    :crk: krijishte fusharake
-    :crl: krijishte verilindore
-    :crm: krijishte e Muzit
-    :crr: algonkuianishte e Karolinës
-    :crs: frëngjishte kreole seselve
-    :cs: çekisht
-    :csw: krijishte e moçaleve (Ontario)
-    :cu: sllavishte kishtare
-    :cv: çuvashisht
-    :cy: uellsisht
-    :da: danisht
-    :dak: dakotisht
-    :dar: darguaisht
-    :dav: tajtaisht
-    :de: gjermanisht
-    :de-AT: gjermanishte austriake
-    :de-CH: gjermanishte zvicerane (dialekti i Alpeve)
-    :dgr: dogribisht
-    :dje: zarmaisht
-    :doi: dogrisht
-    :dsb: sorbishte e poshtme
-    :dua: dualaisht
-    :dv: divehisht
-    :dyo: xhulafonjisht
-    :dz: xhongaisht
-    :dzg: dazagauisht
-    :ebu: embuisht
-    :ee: eveisht
-    :efi: efikisht
-    :eka: ekajukisht
-    :el: greqisht
-    :en: anglisht
-    :en-AU: anglishte australiane
-    :en-CA: anglishte kanadeze
-    :en-GB: anglishte britanike
-    :en-US: anglishte amerikane
-    :eo: esperanto
-    :es: spanjisht
-    :es-419: spanjishte amerikano-latine
-    :es-ES: spanjishte evropiane
-    :es-MX: spanjishte meksikane
-    :et: estonisht
-    :eu: baskisht
-    :ewo: euondoisht
-    :fa: persisht
-    :fa-AF: darisht
-    :ff: fulaisht
-    :fi: finlandisht
-    :fil: filipinisht
-    :fj: fixhianisht
-    :fo: faroisht
-    :fon: fonisht
-    :fr: frëngjisht
-    :fr-CA: frëngjishte kanadeze
-    :fr-CH: frëngjishte zvicerane
-    :frc: frëngjishte kajune
-    :frr: frisianishte veriore
-    :fur: friulianisht
-    :fy: frizianishte perëndimore
-    :ga: irlandisht
-    :gaa: gaisht
-    :gag: gagauzisht
-    :gd: galishte skoceze
-    :gez: gizisht
-    :gil: gilbertazisht
-    :gl: galicisht
-    :gn: guaranisht
-    :gor: gorontaloisht
-    :gsw: gjermanishte zvicerane
-    :gu: guxharatisht
-    :guz: gusisht
-    :gv: manksisht
-    :gwi: guiçinisht
-    :ha: hausisht
-    :hai: haidaisht
-    :haw: havaisht
-    :hax: haidaishte jugore
-    :he: hebraisht
-    :hi: indisht
-    :hi-Latn: hindisht (latine)
-    :hil: hiligajnonisht
-    :hmn: hmongisht
-    :hr: kroatisht
-    :hsb: sorbishte e sipërme
-    :ht: kreolishte e Haitit
-    :hu: hungarisht
-    :hup: hupaisht
-    :hur: halkemejlemisht
-    :hy: armenisht
-    :hz: hereroisht
-    :ia: interlingua
-    :iba: ibanisht
-    :ibb: ibibioisht
-    :id: indonezisht
-    :ie: gjuha oksidentale
-    :ig: igboisht
-    :ii: sishuanisht
-    :ikt: inuktitutishte kanadeze perëndimore
-    :ilo: ilokoisht
-    :inh: ingushisht
-    :io: idoisht
-    :is: islandisht
-    :it: italisht
-    :iu: inuktitutisht
-    :ja: japonisht
-    :jbo: lojbanisht
-    :jgo: ngombisht
-    :jmc: maçamisht
-    :jv: javanisht
-    :ka: gjeorgjisht
-    :kab: kabilisht
-    :kac: kaçinisht
-    :kaj: kajeisht
-    :kam: kambaisht
-    :kbd: kabardianisht
-    :kcg: tjapisht
-    :kde: makondisht
-    :kea: kreolishte e Kepit të Gjelbër
-    :kfo: koroisht
-    :kgp: kaingangisht
-    :kha: kasisht
-    :khq: kojraçinisht
-    :ki: kikujuisht
-    :kj: kuanjamaisht
-    :kk: kazakisht
-    :kkj: kakoisht
-    :kl: kalalisutisht
-    :kln: kalenxhinisht
-    :km: kmerisht
-    :kmb: kimbunduisht
-    :kn: kanadisht
-    :ko: koreanisht
-    :koi: komi-parmjakisht
-    :kok: konkanisht
-    :kpe: kpeleisht
-    :kr: kanurisht
-    :krc: karaçaj-balkarisht
-    :krl: karelianisht
-    :kru: kurukisht
-    :ks: kashmirisht
-    :ksb: shambalisht
-    :ksf: bafianisht
-    :ksh: këlnisht
-    :ku: kurmanjisht
-    :kum: kumikisht
-    :kv: komisht
-    :kw: kornisht
-    :kwk: kuakualaisht
-    :kxv: kuvisht
-    :ky: kirgizisht
-    :la: latinisht
-    :lad: ladinoisht
-    :lag: langisht
-    :lb: luksemburgisht
-    :lez: lezgianisht
-    :lg: gandaisht
-    :li: limburgisht
-    :lij: ligurisht
-    :lil: lilluetisht
-    :lkt: lakotisht
-    :lmo: lombardisht
-    :ln: lingalisht
-    :lo: laosisht
-    :lou: kreolishte e Luizianës
-    :loz: lozisht
-    :lrc: lurishte veriore
-    :lsm: samisht
-    :lt: lituanisht
-    :lu: luba-katangaisht
-    :lua: luba-luluaisht
-    :lun: lundaisht
-    :luo: luoisht
-    :lus: mizoisht
-    :luy: lujaisht
-    :lv: letonisht
-    :mad: madurezisht
-    :mag: magaisht
-    :mai: maitilisht
-    :mak: makasarisht
-    :mas: masaisht
-    :mdf: mokshaisht
-    :men: mendisht
-    :mer: meruisht
-    :mfe: morisjenisht
-    :mg: madagaskarisht
-    :mgh: makua-mitoisht
-    :mgo: metaisht
-    :mh: marshallisht
-    :mi: maorisht
-    :mic: mikmakisht
-    :min: minangkabauisht
-    :mk: maqedonisht
-    :ml: malajalamisht
-    :mn: mongolisht
-    :mni: manipurisht
-    :moe: inuaimunisht
-    :moh: mohokisht
-    :mos: mosisht
-    :mr: maratisht
-    :ms: malajisht
-    :mt: maltisht
-    :mua: mundangisht
-    :mul: gjuhë të shumëfishta
-    :mus: krikisht
-    :mwl: mirandisht
-    :my: birmanisht
-    :myv: erzjaisht
-    :mzn: mazanderanisht
-    :na: nauruisht
-    :nap: napoletanisht
-    :naq: namaisht
-    :nb: norvegjishte letrare
-    :nd: ndebelishte veriore
-    :nds: gjermanishte e vendeve të ulëta
-    :nds-NL: gjermanishte saksone e vendeve të ulëta
-    :ne: nepalisht
-    :new: neuarisht
-    :ng: ndongaisht
-    :nia: niasisht
-    :niu: niueanisht
-    :nl: holandisht
-    :nl-BE: flamandisht
-    :nmg: kuasisht
-    :nn: norvegjishte nynorsk
-    :nnh: ngiembunisht
-    :no: norvegjisht
-    :nog: nogajisht
-    :nqo: nkoisht
-    :nr: ndebelishte jugore
-    :nso: sotoishte veriore
-    :nus: nuerisht
-    :nv: navahoisht
-    :ny: nianjisht
-    :nyn: niankolisht
-    :oc: oksitanisht
-    :ojb: oxhibuaishte verilindore
-    :ojc: oxhibuaishte qendrore
-    :ojs: oxhikrijisht
-    :ojw: oxhibuaishte perëndimore
-    :oka: okanaganisht
-    :om: oromoisht
-    :or: odisht
-    :os: osetisht
-    :pa: punxhabisht
-    :pag: pangasinanisht
-    :pam: pampangaisht
-    :pap: papiamentisht
-    :pau: paluanisht
-    :pcm: pixhinishte nigeriane
-    :pis: pixhinisht
-    :pl: polonisht
-    :pms: piedmontezisht
-    :pqm: malisit-pasamakuadisht
-    :prg: prusisht
-    :ps: pashtoisht
-    :pt: portugalisht
-    :pt-BR: portugalishte braziliane
-    :pt-PT: portugalishte evropiane
-    :qu: keçuaisht
-    :quc: kiçeisht
-    :raj: raxhastanisht
-    :rap: rapanuisht
-    :rar: rarontonganisht
-    :rhg: rohingiaisht
-    :rm: retoromanisht
-    :rn: rundisht
-    :ro: rumanisht
-    :ro-MD: moldavisht
-    :rof: romboisht
-    :ru: rusisht
-    :rup: vllahisht
-    :rw: kiniaruandisht
-    :rwk: ruaisht
-    :sa: sanskritisht
-    :sad: sandauisht
-    :sah: sakaisht
-    :saq: samburisht
-    :sat: santalisht
-    :sba: ngambajisht
-    :sbp: sanguisht
-    :sc: sardenjisht
-    :scn: siçilianisht
-    :sco: skotisht
-    :sd: sindisht
-    :sdh: kurdishte jugore
-    :se: samishte veriore
-    :seh: senaisht
-    :ses: senishte kojrabore
-    :sg: sangoisht
-    :sh: serbo-kroatisht
-    :shi: taçelitisht
-    :shn: shanisht
-    :si: sinhalisht
-    :sk: sllovakisht
-    :sl: sllovenisht
-    :slh: lashutsidishte jugore
-    :sm: samoanisht
-    :sma: samishte jugore
-    :smj: samishte lule
-    :smn: samishte inari
-    :sms: samishte skolti
-    :sn: shonisht
-    :snk: soninkisht
-    :so: somalisht
-    :sq: shqip
-    :sr: serbisht
-    :srn: srananisht (sranantongoisht)
-    :ss: suatisht
-    :ssy: sahoisht
-    :st: sotoishte jugore
-    :str: sejlishte e Ngushticave të Rozarios
-    :su: sundanisht
-    :suk: sukumaisht
-    :sv: suedisht
-    :sw: suahilisht
-    :sw-CD: suahilishte kongoleze
-    :swb: kamorianisht
-    :syr: siriakisht
-    :szl: silesisht
-    :ta: tamilisht
-    :tce: tatshonishte jugore
-    :te: teluguisht
-    :tem: timneisht
-    :teo: tesoisht
-    :tet: tetumisht
-    :tg: taxhikisht
-    :tgx: tagishisht
-    :th: tajlandisht
-    :tht: taltanisht
-    :ti: tigrinjaisht
-    :tig: tigreisht
-    :tk: turkmenisht
-    :tlh: klingonisht
-    :tli: tlingitisht
-    :tn: cuanaisht
-    :to: tonganisht
-    :tok: tokiponaisht
-    :tpi: pisinishte toku
-    :tr: turqisht
-    :trv: torokoisht
-    :ts: congaisht
-    :tt: tatarisht
-    :ttm: taçoneishte veriore
-    :tum: tumbukaisht
-    :tvl: tuvaluisht
-    :tw: tuisht
-    :twq: tasavakisht
-    :ty: tahitisht
-    :tyv: tuvinianisht
-    :tzm: tamazajtisht e Atlasit Qendror
-    :udm: udmurtisht
-    :ug: ujgurisht
-    :uk: ukrainisht
-    :umb: umbunduisht
-    :und: E panjohur
-    :ur: urduisht
-    :uz: uzbekisht
-    :vai: vaisht
-    :ve: vendaisht
-    :vec: venetisht
-    :vi: vietnamisht
-    :vmw: makuvaisht
-    :vo: volapykisht
-    :vun: vunxhoisht
-    :wa: ualunisht
-    :wae: ualserisht
-    :wal: ulajtaisht
-    :war: uarajisht
-    :wbp: uarlpirisht
-    :wo: uolofisht
-    :wuu: kinezishte vu
-    :xal: kalmikisht
-    :xh: xhosaisht
-    :xnr: kangrisht
-    :xog: sogisht
-    :yav: jangbenisht
-    :ybb: jembaisht
-    :yi: jidisht
-    :yo: jorubaisht
-    :yrl: nejengatuisht
-    :yue: kantonezisht
-    :za: zhuangisht
-    :zgh: tamaziatishte standarde marokene
-    :zh: kinezisht
-    :zh-Hans: kinezishte e thjeshtuar
-    :zh-Hant: kinezishte tradicionale
-    :zu: zuluisht
-    :zun: zunisht
-    :zxx: nuk ka përmbajtje gjuhësore
-    :zza: zazaisht
+    :aa:
+      :default: afarisht
+    :ab:
+      :default: abkazisht
+    :ace:
+      :default: akinezisht
+    :ada:
+      :default: andangmeisht
+    :ady:
+      :default: adigisht
+    :af:
+      :default: afrikanisht
+    :agq:
+      :default: agemisht
+    :ain:
+      :default: ajnuisht
+    :ak:
+      :default: akanisht
+    :ale:
+      :default: aleutisht
+    :alt:
+      :default: altaishte jugore
+    :am:
+      :default: amarisht
+    :an:
+      :default: aragonezisht
+    :ann:
+      :default: oboloisht
+    :anp:
+      :default: angikisht
+    :ar:
+      :default: arabisht
+    :ar-001:
+      :default: arabishte standarde moderne
+    :arn:
+      :default: mapuçisht
+    :arp:
+      :default: arapahoisht
+    :ars:
+      :default: arabishte naxhdi
+    :as:
+      :default: asamezisht
+    :asa:
+      :default: asuisht
+    :ast:
+      :default: asturisht
+    :atj:
+      :default: atikamekisht
+    :av:
+      :default: avarikisht
+    :awa:
+      :default: auadhisht
+    :ay:
+      :default: ajmarisht
+    :az:
+      :default: azerbajxhanisht
+      :short: azerisht
+    :ba:
+      :default: bashkirisht
+    :bal:
+      :default: balukisht
+    :ban:
+      :default: balinezisht
+    :bas:
+      :default: basaisht
+    :be:
+      :default: bjellorusisht
+    :bem:
+      :default: bembaisht
+    :bez:
+      :default: benaisht
+    :bg:
+      :default: bullgarisht
+    :bgc:
+      :default: harjanvisht
+    :bgn:
+      :default: balokishte perëndimore
+    :bho:
+      :default: boxhpurisht
+    :bi:
+      :default: bislamisht
+    :bin:
+      :default: binisht
+    :bla:
+      :default: siksikaisht
+    :blo:
+      :default: anisht
+    :bm:
+      :default: bambarisht
+    :bn:
+      :default: bengalisht
+    :bo:
+      :default: tibetisht
+    :br:
+      :default: bretonisht
+    :brx:
+      :default: bodoisht
+    :bs:
+      :default: boshnjakisht
+    :bug:
+      :default: buginezisht
+    :byn:
+      :default: blinisht
+    :ca:
+      :default: katalonisht
+    :cay:
+      :default: kajugaisht
+    :ccp:
+      :default: çakmaisht
+    :ce:
+      :default: çeçenisht
+    :ceb:
+      :default: sebuanisht
+    :cgg:
+      :default: çigisht
+    :ch:
+      :default: kamoroisht
+    :chk:
+      :default: çukezisht
+    :chm:
+      :default: marisht
+    :cho:
+      :default: çoktauisht
+    :chp:
+      :default: çipeuajanisht
+    :chr:
+      :default: çerokisht
+    :chy:
+      :default: çejenisht
+    :ckb:
+      :default: kurdishte qendrore
+    :clc:
+      :default: çilkotinisht
+    :co:
+      :default: korsikisht
+    :crg:
+      :default: miçifisht
+    :crj:
+      :default: krijishte juglindore
+    :crk:
+      :default: krijishte fusharake
+    :crl:
+      :default: krijishte verilindore
+    :crm:
+      :default: krijishte e Muzit
+    :crr:
+      :default: algonkuianishte e Karolinës
+    :crs:
+      :default: frëngjishte kreole seselve
+    :cs:
+      :default: çekisht
+    :csw:
+      :default: krijishte e moçaleve (Ontario)
+    :cu:
+      :default: sllavishte kishtare
+    :cv:
+      :default: çuvashisht
+    :cy:
+      :default: uellsisht
+    :da:
+      :default: danisht
+    :dak:
+      :default: dakotisht
+    :dar:
+      :default: darguaisht
+    :dav:
+      :default: tajtaisht
+    :de:
+      :default: gjermanisht
+    :de-AT:
+      :default: gjermanishte austriake
+    :de-CH:
+      :default: gjermanishte zvicerane (dialekti i Alpeve)
+    :dgr:
+      :default: dogribisht
+    :dje:
+      :default: zarmaisht
+    :doi:
+      :default: dogrisht
+    :dsb:
+      :default: sorbishte e poshtme
+    :dua:
+      :default: dualaisht
+    :dv:
+      :default: divehisht
+    :dyo:
+      :default: xhulafonjisht
+    :dz:
+      :default: xhongaisht
+    :dzg:
+      :default: dazagauisht
+    :ebu:
+      :default: embuisht
+    :ee:
+      :default: eveisht
+    :efi:
+      :default: efikisht
+    :eka:
+      :default: ekajukisht
+    :el:
+      :default: greqisht
+    :en:
+      :default: anglisht
+    :en-AU:
+      :default: anglishte australiane
+    :en-CA:
+      :default: anglishte kanadeze
+    :en-GB:
+      :default: anglishte britanike
+      :short: anglishte e Mbretërisë së Bashkuar
+    :en-US:
+      :default: anglishte amerikane
+      :short: anglishte e SHBA-së
+    :eo:
+      :default: esperanto
+    :es:
+      :default: spanjisht
+    :es-419:
+      :default: spanjishte amerikano-latine
+    :es-ES:
+      :default: spanjishte evropiane
+    :es-MX:
+      :default: spanjishte meksikane
+    :et:
+      :default: estonisht
+    :eu:
+      :default: baskisht
+    :ewo:
+      :default: euondoisht
+    :fa:
+      :default: persisht
+    :fa-AF:
+      :default: darisht
+    :ff:
+      :default: fulaisht
+    :fi:
+      :default: finlandisht
+    :fil:
+      :default: filipinisht
+    :fj:
+      :default: fixhianisht
+    :fo:
+      :default: faroisht
+    :fon:
+      :default: fonisht
+    :fr:
+      :default: frëngjisht
+    :fr-CA:
+      :default: frëngjishte kanadeze
+    :fr-CH:
+      :default: frëngjishte zvicerane
+    :frc:
+      :default: frëngjishte kajune
+    :frr:
+      :default: frisianishte veriore
+    :fur:
+      :default: friulianisht
+    :fy:
+      :default: frizianishte perëndimore
+    :ga:
+      :default: irlandisht
+    :gaa:
+      :default: gaisht
+    :gag:
+      :default: gagauzisht
+    :gd:
+      :default: galishte skoceze
+    :gez:
+      :default: gizisht
+    :gil:
+      :default: gilbertazisht
+    :gl:
+      :default: galicisht
+    :gn:
+      :default: guaranisht
+    :gor:
+      :default: gorontaloisht
+    :gsw:
+      :default: gjermanishte zvicerane
+    :gu:
+      :default: guxharatisht
+    :guz:
+      :default: gusisht
+    :gv:
+      :default: manksisht
+    :gwi:
+      :default: guiçinisht
+    :ha:
+      :default: hausisht
+    :hai:
+      :default: haidaisht
+    :haw:
+      :default: havaisht
+    :hax:
+      :default: haidaishte jugore
+    :he:
+      :default: hebraisht
+    :hi:
+      :default: indisht
+    :hi-Latn:
+      :default: hindisht (latine)
+      :variant: hinglisht
+    :hil:
+      :default: hiligajnonisht
+    :hmn:
+      :default: hmongisht
+    :hr:
+      :default: kroatisht
+    :hsb:
+      :default: sorbishte e sipërme
+    :ht:
+      :default: kreolishte e Haitit
+    :hu:
+      :default: hungarisht
+    :hup:
+      :default: hupaisht
+    :hur:
+      :default: halkemejlemisht
+    :hy:
+      :default: armenisht
+    :hz:
+      :default: hereroisht
+    :ia:
+      :default: interlingua
+    :iba:
+      :default: ibanisht
+    :ibb:
+      :default: ibibioisht
+    :id:
+      :default: indonezisht
+    :ie:
+      :default: gjuha oksidentale
+    :ig:
+      :default: igboisht
+    :ii:
+      :default: sishuanisht
+    :ikt:
+      :default: inuktitutishte kanadeze perëndimore
+    :ilo:
+      :default: ilokoisht
+    :inh:
+      :default: ingushisht
+    :io:
+      :default: idoisht
+    :is:
+      :default: islandisht
+    :it:
+      :default: italisht
+    :iu:
+      :default: inuktitutisht
+    :ja:
+      :default: japonisht
+    :jbo:
+      :default: lojbanisht
+    :jgo:
+      :default: ngombisht
+    :jmc:
+      :default: maçamisht
+    :jv:
+      :default: javanisht
+    :ka:
+      :default: gjeorgjisht
+    :kab:
+      :default: kabilisht
+    :kac:
+      :default: kaçinisht
+    :kaj:
+      :default: kajeisht
+    :kam:
+      :default: kambaisht
+    :kbd:
+      :default: kabardianisht
+    :kcg:
+      :default: tjapisht
+    :kde:
+      :default: makondisht
+    :kea:
+      :default: kreolishte e Kepit të Gjelbër
+    :kfo:
+      :default: koroisht
+    :kgp:
+      :default: kaingangisht
+    :kha:
+      :default: kasisht
+    :khq:
+      :default: kojraçinisht
+    :ki:
+      :default: kikujuisht
+    :kj:
+      :default: kuanjamaisht
+    :kk:
+      :default: kazakisht
+    :kkj:
+      :default: kakoisht
+    :kl:
+      :default: kalalisutisht
+    :kln:
+      :default: kalenxhinisht
+    :km:
+      :default: kmerisht
+    :kmb:
+      :default: kimbunduisht
+    :kn:
+      :default: kanadisht
+    :ko:
+      :default: koreanisht
+    :koi:
+      :default: komi-parmjakisht
+    :kok:
+      :default: konkanisht
+    :kpe:
+      :default: kpeleisht
+    :kr:
+      :default: kanurisht
+    :krc:
+      :default: karaçaj-balkarisht
+    :krl:
+      :default: karelianisht
+    :kru:
+      :default: kurukisht
+    :ks:
+      :default: kashmirisht
+    :ksb:
+      :default: shambalisht
+    :ksf:
+      :default: bafianisht
+    :ksh:
+      :default: këlnisht
+    :ku:
+      :default: kurmanjisht
+    :kum:
+      :default: kumikisht
+    :kv:
+      :default: komisht
+    :kw:
+      :default: kornisht
+    :kwk:
+      :default: kuakualaisht
+    :kxv:
+      :default: kuvisht
+    :ky:
+      :default: kirgizisht
+    :la:
+      :default: latinisht
+    :lad:
+      :default: ladinoisht
+    :lag:
+      :default: langisht
+    :lb:
+      :default: luksemburgisht
+    :lez:
+      :default: lezgianisht
+    :lg:
+      :default: gandaisht
+    :li:
+      :default: limburgisht
+    :lij:
+      :default: ligurisht
+    :lil:
+      :default: lilluetisht
+    :lkt:
+      :default: lakotisht
+    :lmo:
+      :default: lombardisht
+    :ln:
+      :default: lingalisht
+    :lo:
+      :default: laosisht
+    :lou:
+      :default: kreolishte e Luizianës
+    :loz:
+      :default: lozisht
+    :lrc:
+      :default: lurishte veriore
+    :lsm:
+      :default: samisht
+    :lt:
+      :default: lituanisht
+    :lu:
+      :default: luba-katangaisht
+    :lua:
+      :default: luba-luluaisht
+    :lun:
+      :default: lundaisht
+    :luo:
+      :default: luoisht
+    :lus:
+      :default: mizoisht
+    :luy:
+      :default: lujaisht
+    :lv:
+      :default: letonisht
+    :mad:
+      :default: madurezisht
+    :mag:
+      :default: magaisht
+    :mai:
+      :default: maitilisht
+    :mak:
+      :default: makasarisht
+    :mas:
+      :default: masaisht
+    :mdf:
+      :default: mokshaisht
+    :men:
+      :default: mendisht
+    :mer:
+      :default: meruisht
+    :mfe:
+      :default: morisjenisht
+    :mg:
+      :default: madagaskarisht
+    :mgh:
+      :default: makua-mitoisht
+    :mgo:
+      :default: metaisht
+    :mh:
+      :default: marshallisht
+    :mi:
+      :default: maorisht
+    :mic:
+      :default: mikmakisht
+    :min:
+      :default: minangkabauisht
+    :mk:
+      :default: maqedonisht
+    :ml:
+      :default: malajalamisht
+    :mn:
+      :default: mongolisht
+    :mni:
+      :default: manipurisht
+    :moe:
+      :default: inuaimunisht
+    :moh:
+      :default: mohokisht
+    :mos:
+      :default: mosisht
+    :mr:
+      :default: maratisht
+    :ms:
+      :default: malajisht
+    :mt:
+      :default: maltisht
+    :mua:
+      :default: mundangisht
+    :mul:
+      :default: gjuhë të shumëfishta
+    :mus:
+      :default: krikisht
+    :mwl:
+      :default: mirandisht
+    :my:
+      :default: birmanisht
+    :myv:
+      :default: erzjaisht
+    :mzn:
+      :default: mazanderanisht
+    :na:
+      :default: nauruisht
+    :nap:
+      :default: napoletanisht
+    :naq:
+      :default: namaisht
+    :nb:
+      :default: norvegjishte letrare
+    :nd:
+      :default: ndebelishte veriore
+    :nds:
+      :default: gjermanishte e vendeve të ulëta
+    :nds-NL:
+      :default: gjermanishte saksone e vendeve të ulëta
+    :ne:
+      :default: nepalisht
+    :new:
+      :default: neuarisht
+    :ng:
+      :default: ndongaisht
+    :nia:
+      :default: niasisht
+    :niu:
+      :default: niueanisht
+    :nl:
+      :default: holandisht
+    :nl-BE:
+      :default: flamandisht
+    :nmg:
+      :default: kuasisht
+    :nn:
+      :default: norvegjishte nynorsk
+    :nnh:
+      :default: ngiembunisht
+    :no:
+      :default: norvegjisht
+    :nog:
+      :default: nogajisht
+    :nqo:
+      :default: nkoisht
+    :nr:
+      :default: ndebelishte jugore
+    :nso:
+      :default: sotoishte veriore
+    :nus:
+      :default: nuerisht
+    :nv:
+      :default: navahoisht
+    :ny:
+      :default: nianjisht
+    :nyn:
+      :default: niankolisht
+    :oc:
+      :default: oksitanisht
+    :ojb:
+      :default: oxhibuaishte verilindore
+    :ojc:
+      :default: oxhibuaishte qendrore
+    :ojs:
+      :default: oxhikrijisht
+    :ojw:
+      :default: oxhibuaishte perëndimore
+    :oka:
+      :default: okanaganisht
+    :om:
+      :default: oromoisht
+    :or:
+      :default: odisht
+    :os:
+      :default: osetisht
+    :pa:
+      :default: punxhabisht
+    :pag:
+      :default: pangasinanisht
+    :pam:
+      :default: pampangaisht
+    :pap:
+      :default: papiamentisht
+    :pau:
+      :default: paluanisht
+    :pcm:
+      :default: pixhinishte nigeriane
+    :pis:
+      :default: pixhinisht
+    :pl:
+      :default: polonisht
+    :pms:
+      :default: piedmontezisht
+    :pqm:
+      :default: malisit-pasamakuadisht
+    :prg:
+      :default: prusisht
+    :ps:
+      :default: pashtoisht
+    :pt:
+      :default: portugalisht
+    :pt-BR:
+      :default: portugalishte braziliane
+    :pt-PT:
+      :default: portugalishte evropiane
+    :qu:
+      :default: keçuaisht
+    :quc:
+      :default: kiçeisht
+    :raj:
+      :default: raxhastanisht
+    :rap:
+      :default: rapanuisht
+    :rar:
+      :default: rarontonganisht
+    :rhg:
+      :default: rohingiaisht
+    :rm:
+      :default: retoromanisht
+    :rn:
+      :default: rundisht
+    :ro:
+      :default: rumanisht
+    :ro-MD:
+      :default: moldavisht
+    :rof:
+      :default: romboisht
+    :ru:
+      :default: rusisht
+    :rup:
+      :default: vllahisht
+    :rw:
+      :default: kiniaruandisht
+    :rwk:
+      :default: ruaisht
+    :sa:
+      :default: sanskritisht
+    :sad:
+      :default: sandauisht
+    :sah:
+      :default: sakaisht
+    :saq:
+      :default: samburisht
+    :sat:
+      :default: santalisht
+    :sba:
+      :default: ngambajisht
+    :sbp:
+      :default: sanguisht
+    :sc:
+      :default: sardenjisht
+    :scn:
+      :default: siçilianisht
+    :sco:
+      :default: skotisht
+    :sd:
+      :default: sindisht
+    :sdh:
+      :default: kurdishte jugore
+    :se:
+      :default: samishte veriore
+    :seh:
+      :default: senaisht
+    :ses:
+      :default: senishte kojrabore
+    :sg:
+      :default: sangoisht
+    :sh:
+      :default: serbo-kroatisht
+    :shi:
+      :default: taçelitisht
+    :shn:
+      :default: shanisht
+    :si:
+      :default: sinhalisht
+    :sk:
+      :default: sllovakisht
+    :sl:
+      :default: sllovenisht
+    :slh:
+      :default: lashutsidishte jugore
+    :sm:
+      :default: samoanisht
+    :sma:
+      :default: samishte jugore
+    :smj:
+      :default: samishte lule
+    :smn:
+      :default: samishte inari
+    :sms:
+      :default: samishte skolti
+    :sn:
+      :default: shonisht
+    :snk:
+      :default: soninkisht
+    :so:
+      :default: somalisht
+    :sq:
+      :default: shqip
+    :sr:
+      :default: serbisht
+    :srn:
+      :default: srananisht (sranantongoisht)
+    :ss:
+      :default: suatisht
+    :ssy:
+      :default: sahoisht
+    :st:
+      :default: sotoishte jugore
+    :str:
+      :default: sejlishte e Ngushticave të Rozarios
+    :su:
+      :default: sundanisht
+    :suk:
+      :default: sukumaisht
+    :sv:
+      :default: suedisht
+    :sw:
+      :default: suahilisht
+    :sw-CD:
+      :default: suahilishte kongoleze
+    :swb:
+      :default: kamorianisht
+    :syr:
+      :default: siriakisht
+    :szl:
+      :default: silesisht
+    :ta:
+      :default: tamilisht
+    :tce:
+      :default: tatshonishte jugore
+    :te:
+      :default: teluguisht
+    :tem:
+      :default: timneisht
+    :teo:
+      :default: tesoisht
+    :tet:
+      :default: tetumisht
+    :tg:
+      :default: taxhikisht
+    :tgx:
+      :default: tagishisht
+    :th:
+      :default: tajlandisht
+    :tht:
+      :default: taltanisht
+    :ti:
+      :default: tigrinjaisht
+    :tig:
+      :default: tigreisht
+    :tk:
+      :default: turkmenisht
+    :tlh:
+      :default: klingonisht
+    :tli:
+      :default: tlingitisht
+    :tn:
+      :default: cuanaisht
+    :to:
+      :default: tonganisht
+    :tok:
+      :default: tokiponaisht
+    :tpi:
+      :default: pisinishte toku
+    :tr:
+      :default: turqisht
+    :trv:
+      :default: torokoisht
+    :ts:
+      :default: congaisht
+    :tt:
+      :default: tatarisht
+    :ttm:
+      :default: taçoneishte veriore
+    :tum:
+      :default: tumbukaisht
+    :tvl:
+      :default: tuvaluisht
+    :tw:
+      :default: tuisht
+    :twq:
+      :default: tasavakisht
+    :ty:
+      :default: tahitisht
+    :tyv:
+      :default: tuvinianisht
+    :tzm:
+      :default: tamazajtisht e Atlasit Qendror
+    :udm:
+      :default: udmurtisht
+    :ug:
+      :default: ujgurisht
+    :uk:
+      :default: ukrainisht
+    :umb:
+      :default: umbunduisht
+    :und:
+      :default: E panjohur
+    :ur:
+      :default: urduisht
+    :uz:
+      :default: uzbekisht
+    :vai:
+      :default: vaisht
+    :ve:
+      :default: vendaisht
+    :vec:
+      :default: venetisht
+    :vi:
+      :default: vietnamisht
+    :vmw:
+      :default: makuvaisht
+    :vo:
+      :default: volapykisht
+    :vun:
+      :default: vunxhoisht
+    :wa:
+      :default: ualunisht
+    :wae:
+      :default: ualserisht
+    :wal:
+      :default: ulajtaisht
+    :war:
+      :default: uarajisht
+    :wbp:
+      :default: uarlpirisht
+    :wo:
+      :default: uolofisht
+    :wuu:
+      :default: kinezishte vu
+    :xal:
+      :default: kalmikisht
+    :xh:
+      :default: xhosaisht
+    :xnr:
+      :default: kangrisht
+    :xog:
+      :default: sogisht
+    :yav:
+      :default: jangbenisht
+    :ybb:
+      :default: jembaisht
+    :yi:
+      :default: jidisht
+    :yo:
+      :default: jorubaisht
+    :yrl:
+      :default: nejengatuisht
+    :yue:
+      :default: kantonezisht
+      :menu: kinezishte kantoneze
+    :za:
+      :default: zhuangisht
+    :zgh:
+      :default: tamaziatishte standarde marokene
+    :zh:
+      :default: kinezisht
+      :menu: kinezishte mandarine
+    :zh-Hans:
+      :default: kinezishte e thjeshtuar
+      :long: kinezishte mandarine (e thjeshtuar)
+    :zh-Hant:
+      :default: kinezishte tradicionale
+      :long: kinezishte mandarine (tradicionale)
+    :zu:
+      :default: zuluisht
+    :zun:
+      :default: zunisht
+    :zxx:
+      :default: nuk ka përmbajtje gjuhësore
+    :zza:
+      :default: zazaisht

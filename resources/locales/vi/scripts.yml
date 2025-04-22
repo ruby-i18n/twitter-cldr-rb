@@ -1,0 +1,336 @@
+---
+:vi:
+  :scripts:
+    :Adlm:
+      :default: Chữ Adlam
+    :Afak:
+      :default: Chữ Afaka
+    :Arab:
+      :default: Chữ Ả Rập
+      :variant: Chữ Ba Tư-Ả Rập
+    :Aran:
+      :default: Chữ Nastaliq
+    :Armi:
+      :default: Chữ Imperial Aramaic
+    :Armn:
+      :default: Chữ Armenia
+    :Avst:
+      :default: Chữ Avestan
+    :Bali:
+      :default: Chữ Bali
+    :Bamu:
+      :default: Chữ Bamum
+    :Bass:
+      :default: Chữ Bassa Vah
+    :Batk:
+      :default: Chữ Batak
+    :Beng:
+      :default: Chữ Bangla
+    :Blis:
+      :default: Chữ Blissymbols
+    :Bopo:
+      :default: Chữ Bopomofo
+    :Brah:
+      :default: Chữ Brahmi
+    :Brai:
+      :default: Chữ nổi Braille
+    :Bugi:
+      :default: Chữ Bugin
+    :Buhd:
+      :default: Chữ Buhid
+    :Cakm:
+      :default: Chữ Chakma
+    :Cans:
+      :default: Âm tiết Thổ dân Canada Hợp nhất
+    :Cari:
+      :default: Chữ Caria
+    :Cham:
+      :default: Chữ Chăm
+    :Cher:
+      :default: Chữ Cherokee
+    :Cirt:
+      :default: Chữ Cirth
+    :Copt:
+      :default: Chữ Coptic
+    :Cprt:
+      :default: Chứ Síp
+    :Cyrl:
+      :default: Chữ Kirin
+    :Cyrs:
+      :default: Chữ Kirin Slavơ Nhà thờ cổ
+    :Deva:
+      :default: Chữ Devanagari
+    :Dsrt:
+      :default: Chữ Deseret
+    :Dupl:
+      :default: Chữ tốc ký Duployan
+    :Egyd:
+      :default: Chữ Ai Cập bình dân
+    :Egyh:
+      :default: Chữ Ai Cập thày tu
+    :Egyp:
+      :default: Chữ tượng hình Ai Cập
+    :Ethi:
+      :default: Chữ Ethiopia
+    :Geok:
+      :default: Chữ Khutsuri Georgia
+    :Geor:
+      :default: Chữ Georgia
+    :Glag:
+      :default: Chữ Glagolitic
+    :Goth:
+      :default: Chữ Gô-tích
+    :Gran:
+      :default: Chữ Grantha
+    :Grek:
+      :default: Chữ Hy Lạp
+    :Gujr:
+      :default: Chữ Gujarati
+    :Guru:
+      :default: Chữ Gurmukhi
+    :Hanb:
+      :default: Chữ Hán có chú âm
+    :Hang:
+      :default: Chữ Hàn
+    :Hani:
+      :default: Chữ Hán
+    :Hano:
+      :default: Chữ Hanunoo
+    :Hans:
+      :default: Giản thể
+      :stand-alone: Chữ Hán giản thể
+    :Hant:
+      :default: Phồn thể
+      :stand-alone: Chữ Hán phồn thể
+    :Hebr:
+      :default: Chữ Do Thái
+    :Hira:
+      :default: Chữ Hiragana
+    :Hluw:
+      :default: Chữ tượng hình Anatolia
+    :Hmng:
+      :default: Chữ Pahawh Hmong
+    :Hrkt:
+      :default: Bảng ký hiệu âm tiết Tiếng Nhật
+    :Hung:
+      :default: Chữ Hungary cổ
+    :Inds:
+      :default: Chữ Indus
+    :Ital:
+      :default: Chữ Italic cổ
+    :Jamo:
+      :default: Chữ Jamo
+    :Java:
+      :default: Chữ Java
+    :Jpan:
+      :default: Chữ Nhật Bản
+    :Jurc:
+      :default: Chữ Jurchen
+    :Kali:
+      :default: Chữ Kayah Li
+    :Kana:
+      :default: Chữ Katakana
+    :Khar:
+      :default: Chữ Kharoshthi
+    :Khmr:
+      :default: Chữ Khơ-me
+    :Khoj:
+      :default: Chữ Khojki
+    :Knda:
+      :default: Chữ Kannada
+    :Kore:
+      :default: Chữ Hàn Quốc
+    :Kpel:
+      :default: Chữ Kpelle
+    :Kthi:
+      :default: Chữ Kaithi
+    :Lana:
+      :default: Chữ Lanna
+    :Laoo:
+      :default: Chữ Lào
+    :Latf:
+      :default: Chữ La-tinh Fraktur
+    :Latg:
+      :default: Chữ La-tinh Xcốt-len
+    :Latn:
+      :default: Chữ La tinh
+    :Lepc:
+      :default: Chữ Lepcha
+    :Limb:
+      :default: Chữ Limbu
+    :Lina:
+      :default: Chữ Linear A
+    :Linb:
+      :default: Chữ Linear B
+    :Lisu:
+      :default: Chữ Fraser
+    :Loma:
+      :default: Chữ Loma
+    :Lyci:
+      :default: Chữ Lycia
+    :Lydi:
+      :default: Chữ Lydia
+    :Mand:
+      :default: Chữ Mandaean
+    :Mani:
+      :default: Chữ Manichaean
+    :Maya:
+      :default: Chữ tượng hình Maya
+    :Mend:
+      :default: Chữ Mende
+    :Merc:
+      :default: Chữ Meroitic Nét thảo
+    :Mero:
+      :default: Chữ Meroitic
+    :Mlym:
+      :default: Chữ Malayalam
+    :Mong:
+      :default: Chữ Mông Cổ
+    :Moon:
+      :default: Chữ nổi Moon
+    :Mroo:
+      :default: Chữ Mro
+    :Mtei:
+      :default: Chữ Meitei Mayek
+    :Mymr:
+      :default: Chữ Myanmar
+    :Narb:
+      :default: Chữ Bắc Ả Rập cổ
+    :Nbat:
+      :default: Chữ Nabataean
+    :Nkgb:
+      :default: Chữ Naxi Geba
+    :Nkoo:
+      :default: Chữ N’Ko
+    :Nshu:
+      :default: Chữ Nüshu
+    :Ogam:
+      :default: Chữ Ogham
+    :Olck:
+      :default: Chữ Ol Chiki
+    :Orkh:
+      :default: Chữ Orkhon
+    :Orya:
+      :default: Chữ Odia
+    :Osma:
+      :default: Chữ Osmanya
+    :Palm:
+      :default: Chữ Palmyrene
+    :Perm:
+      :default: Chữ Permic cổ
+    :Phag:
+      :default: Chữ Phags-pa
+    :Phli:
+      :default: Chữ Pahlavi Văn bia
+    :Phlp:
+      :default: Chữ Pahlavi Thánh ca
+    :Phlv:
+      :default: Chữ Pahlavi Sách
+    :Phnx:
+      :default: Chữ Phoenicia
+    :Plrd:
+      :default: Ngữ âm Pollard
+    :Prti:
+      :default: Chữ Parthia Văn bia
+    :Qaag:
+      :default: Chữ Zawgyi
+    :Rjng:
+      :default: Chữ Rejang
+    :Rohg:
+      :default: Chữ Hanifi
+    :Roro:
+      :default: Chữ Rongorongo
+    :Runr:
+      :default: Chữ Runic
+    :Samr:
+      :default: Chữ Samaritan
+    :Sara:
+      :default: Chữ Sarati
+    :Sarb:
+      :default: Chữ Nam Ả Rập cổ
+    :Saur:
+      :default: Chữ Saurashtra
+    :Sgnw:
+      :default: Chữ viết Ký hiệu
+    :Shaw:
+      :default: Chữ Shavian
+    :Shrd:
+      :default: Chữ Sharada
+    :Sind:
+      :default: Chữ Khudawadi
+    :Sinh:
+      :default: Chữ Sinhala
+    :Sora:
+      :default: Chữ Sora Sompeng
+    :Sund:
+      :default: Chữ Xu-đăng
+    :Sylo:
+      :default: Chữ Syloti Nagri
+    :Syrc:
+      :default: Chữ Syria
+    :Syre:
+      :default: Chữ Estrangelo Syriac
+    :Syrj:
+      :default: Chữ Tây Syria
+    :Syrn:
+      :default: Chữ Đông Syria
+    :Tagb:
+      :default: Chữ Tagbanwa
+    :Takr:
+      :default: Chữ Takri
+    :Tale:
+      :default: Chữ Thái Na
+    :Talu:
+      :default: Chữ Thái Lặc mới
+    :Taml:
+      :default: Chữ Tamil
+    :Tang:
+      :default: Chữ Tangut
+    :Tavt:
+      :default: Chữ Thái Việt
+    :Telu:
+      :default: Chữ Telugu
+    :Teng:
+      :default: Chữ Tengwar
+    :Tfng:
+      :default: Chữ Tifinagh
+    :Tglg:
+      :default: Chữ Tagalog
+    :Thaa:
+      :default: Chữ Thaana
+    :Thai:
+      :default: Chữ Thái
+    :Tibt:
+      :default: Chữ Tây Tạng
+    :Tirh:
+      :default: Chữ Tirhuta
+    :Ugar:
+      :default: Chữ Ugarit
+    :Vaii:
+      :default: Chữ Vai
+    :Visp:
+      :default: Tiếng nói Nhìn thấy được
+    :Wara:
+      :default: Chữ Varang Kshiti
+    :Wole:
+      :default: Chữ Woleai
+    :Xpeo:
+      :default: Chữ Ba Tư cổ
+    :Xsux:
+      :default: Chữ hình nêm Sumero-Akkadian
+    :Yiii:
+      :default: Chữ Di
+    :Zinh:
+      :default: Chữ Kế thừa
+    :Zmth:
+      :default: Ký hiệu Toán học
+    :Zsye:
+      :default: Biểu tượng cảm xúc
+    :Zsym:
+      :default: Biểu tượng | Ký hiệu
+    :Zxxx:
+      :default: Chưa có chữ viết
+    :Zyyy:
+      :default: Chung
+    :Zzzz:
+      :default: Chữ viết không xác định

@@ -1,598 +1,1204 @@
 ---
 :vi:
   :languages:
-    :aa: Tiếng Afar
-    :ab: Tiếng Abkhazia
-    :ace: Tiếng Achinese
-    :ach: Tiếng Acoli
-    :ada: Tiếng Adangme
-    :ady: Tiếng Adyghe
-    :ae: Tiếng Avestan
-    :af: Tiếng Hà Lan (Nam Phi)
-    :afh: Tiếng Afrihili
-    :agq: Tiếng Aghem
-    :ain: Tiếng Ainu
-    :ak: Tiếng Akan
-    :akk: Tiếng Akkadia
-    :akz: Tiếng Alabama
-    :ale: Tiếng Aleut
-    :aln: Tiếng Gheg Albani
-    :alt: Tiếng Altai Miền Nam
-    :am: Tiếng Amharic
-    :an: Tiếng Aragon
-    :ang: Tiếng Anh cổ
-    :ann: Tiếng Obolo
-    :anp: Tiếng Angika
-    :ar: Tiếng Ả Rập
-    :ar-001: Tiếng Ả Rập Hiện đại
-    :arc: Tiếng Aramaic
-    :arn: Tiếng Mapuche
-    :aro: Tiếng Araona
-    :arp: Tiếng Arapaho
-    :arq: Tiếng Ả Rập Algeria
-    :ars: Tiếng Ả Rập Najdi
-    :arw: Tiếng Arawak
-    :arz: Tiếng Ả Rập Ai Cập
-    :as: Tiếng Assam
-    :asa: Tiếng Asu
-    :ase: Ngôn ngữ Ký hiệu Mỹ
-    :ast: Tiếng Asturias
-    :atj: Tiếng Atikamekw
-    :av: Tiếng Avaric
-    :awa: Tiếng Awadhi
-    :ay: Tiếng Aymara
-    :az: Tiếng Azerbaijan
-    :ba: Tiếng Bashkir
-    :bal: Tiếng Baloch
-    :ban: Tiếng Bali
-    :bar: Tiếng Bavaria
-    :bas: Tiếng Basaa
-    :bax: Tiếng Bamun
-    :bbc: Tiếng Batak Toba
-    :bbj: Tiếng Ghomala
-    :be: Tiếng Belarus
-    :bej: Tiếng Beja
-    :bem: Tiếng Bemba
-    :bew: Tiếng Betawi
-    :bez: Tiếng Bena
-    :bfd: Tiếng Bafut
-    :bfq: Tiếng Badaga
-    :bg: Tiếng Bulgaria
-    :bgc: Tiếng Haryana
-    :bgn: Tiếng Tây Balochi
-    :bho: Tiếng Bhojpuri
-    :bi: Tiếng Bislama
-    :bik: Tiếng Bikol
-    :bin: Tiếng Bini
-    :bjn: Tiếng Banjar
-    :bkm: Tiếng Kom
-    :bla: Tiếng Siksika
-    :blo: Anii
-    :bm: Tiếng Bambara
-    :bn: Tiếng Bangla
-    :bo: Tiếng Tây Tạng
-    :bpy: Tiếng Bishnupriya
-    :bqi: Tiếng Bakhtiari
-    :br: Tiếng Breton
-    :bra: Tiếng Braj
-    :brh: Tiếng Brahui
-    :brx: Tiếng Bodo
-    :bs: Tiếng Bosnia
-    :bss: Tiếng Akoose
-    :bua: Tiếng Buriat
-    :bug: Tiếng Bugin
-    :bum: Tiếng Bulu
-    :byn: Tiếng Blin
-    :byv: Tiếng Medumba
-    :ca: Tiếng Catalan
-    :cad: Tiếng Caddo
-    :car: Tiếng Carib
-    :cay: Tiếng Cayuga
-    :cch: Tiếng Atsam
-    :ccp: Tiếng Chakma
-    :ce: Tiếng Chechen
-    :ceb: Tiếng Cebuano
-    :cgg: Tiếng Chiga
-    :ch: Tiếng Chamorro
-    :chb: Tiếng Chibcha
-    :chg: Tiếng Chagatai
-    :chk: Tiếng Chuuk
-    :chm: Tiếng Mari
-    :chn: Biệt ngữ Chinook
-    :cho: Tiếng Choctaw
-    :chp: Tiếng Chipewyan
-    :chr: Tiếng Cherokee
-    :chy: Tiếng Cheyenne
-    :ckb: Tiếng Kurd Miền Trung
-    :clc: Tiếng Chilcotin
-    :co: Tiếng Corsica
-    :cop: Tiếng Coptic
-    :cps: Tiếng Capiznon
-    :cr: Tiếng Cree
-    :crg: Tiếng Michif
-    :crh: Tiếng Thổ Nhĩ Kỳ Crimean
-    :crj: Tiếng Cree Đông Nam
-    :crk: Tiếng Plains Cree
-    :crl: Tiếng Cree Đông Bắc
-    :crm: Tiếng Moose Cree
-    :crr: Tiếng Carolina Algonquian
-    :crs: Tiếng Pháp Seselwa Creole
-    :cs: Tiếng Séc
-    :csb: Tiếng Kashubia
-    :csw: Tiếng Swampy Cree
-    :cu: Tiếng Slavơ Nhà thờ
-    :cv: Tiếng Chuvash
-    :cy: Tiếng Wales
-    :da: Tiếng Đan Mạch
-    :dak: Tiếng Dakota
-    :dar: Tiếng Dargwa
-    :dav: Tiếng Taita
-    :de: Tiếng Đức
-    :de-CH: Tiếng Thượng Giéc-man (Thụy Sĩ)
-    :del: Tiếng Delaware
-    :den: Tiếng Slave
-    :dgr: Tiếng Dogrib
-    :din: Tiếng Dinka
-    :dje: Tiếng Zarma
-    :doi: Tiếng Dogri
-    :dsb: Tiếng Hạ Sorbia
-    :dtp: Tiếng Dusun Miền Trung
-    :dua: Tiếng Duala
-    :dum: Tiếng Hà Lan Trung cổ
-    :dv: Tiếng Divehi
-    :dyo: Tiếng Jola-Fonyi
-    :dyu: Tiếng Dyula
-    :dz: Tiếng Dzongkha
-    :dzg: Tiếng Dazaga
-    :ebu: Tiếng Embu
-    :ee: Tiếng Ewe
-    :efi: Tiếng Efik
-    :egl: Tiếng Emilia
-    :egy: Tiếng Ai Cập cổ
-    :eka: Tiếng Ekajuk
-    :el: Tiếng Hy Lạp
-    :elx: Tiếng Elamite
-    :en: Tiếng Anh
-    :en-GB: Tiếng Anh (Anh)
-    :en-US: Tiếng Anh (Mỹ)
-    :enm: Tiếng Anh Trung cổ
-    :eo: Tiếng Quốc Tế Ngữ
-    :es: Tiếng Tây Ban Nha
-    :es-419: Tiếng Tây Ban Nha (Mỹ La tinh)
-    :es-ES: Tiếng Tây Ban Nha (Châu Âu)
-    :esu: Tiếng Yupik Miền Trung
-    :et: Tiếng Estonia
-    :eu: Tiếng Basque
-    :ewo: Tiếng Ewondo
-    :ext: Tiếng Extremadura
-    :fa: Tiếng Ba Tư
-    :fa-AF: Tiếng Dari
-    :fan: Tiếng Fang
-    :fat: Tiếng Fanti
-    :ff: Tiếng Fulah
-    :fi: Tiếng Phần Lan
-    :fil: Tiếng Philippines
-    :fj: Tiếng Fiji
-    :fo: Tiếng Faroe
-    :fon: Tiếng Fon
-    :fr: Tiếng Pháp
-    :frc: Tiếng Pháp Cajun
-    :frm: Tiếng Pháp Trung cổ
-    :fro: Tiếng Pháp cổ
-    :frp: Tiếng Arpitan
-    :frr: Tiếng Frisia Miền Bắc
-    :frs: Tiếng Frisian Miền Đông
-    :fur: Tiếng Friulian
-    :fy: Tiếng Frisia
-    :ga: Tiếng Ireland
-    :gaa: Tiếng Ga
-    :gag: Tiếng Gagauz
-    :gan: Tiếng Cám
-    :gay: Tiếng Gayo
-    :gba: Tiếng Gbaya
-    :gd: Tiếng Gael Scotland
-    :gez: Tiếng Geez
-    :gil: Tiếng Gilbert
-    :gl: Tiếng Galician
-    :glk: Tiếng Gilaki
-    :gmh: Tiếng Thượng Giéc-man Trung cổ
-    :gn: Tiếng Guarani
-    :goh: Tiếng Thượng Giéc-man cổ
-    :gon: Tiếng Gondi
-    :gor: Tiếng Gorontalo
-    :got: Tiếng Gô-tích
-    :grb: Tiếng Grebo
-    :grc: Tiếng Hy Lạp cổ
-    :gsw: Tiếng Đức (Thụy Sĩ)
-    :gu: Tiếng Gujarati
-    :gur: Tiếng Frafra
-    :guz: Tiếng Gusii
-    :gv: Tiếng Manx
-    :gwi: Tiếng Gwichʼin
-    :ha: Tiếng Hausa
-    :hai: Tiếng Haida
-    :hak: Tiếng Khách Gia
-    :haw: Tiếng Hawaii
-    :hax: Tiếng Haida miền Nam
-    :he: Tiếng Do Thái
-    :hi: Tiếng Hindi
-    :hif: Tiếng Fiji Hindi
-    :hil: Tiếng Hiligaynon
-    :hit: Tiếng Hittite
-    :hmn: Tiếng H’Mông
-    :ho: Tiếng Hiri Motu
-    :hr: Tiếng Croatia
-    :hsb: Tiếng Thượng Sorbia
-    :hsn: Tiếng Tương
-    :ht: Tiếng Haiti
-    :hu: Tiếng Hungary
-    :hup: Tiếng Hupa
-    :hur: Tiếng Halkomelem
-    :hy: Tiếng Armenia
-    :hz: Tiếng Herero
-    :ia: Tiếng Khoa Học Quốc Tế
-    :iba: Tiếng Iban
-    :ibb: Tiếng Ibibio
-    :id: Tiếng Indonesia
-    :ie: Tiếng Interlingue
-    :ig: Tiếng Igbo
-    :ii: Tiếng Di Tứ Xuyên
-    :ik: Tiếng Inupiaq
-    :ikt: Tiếng Inuktitut miền Tây Canada
-    :ilo: Tiếng Iloko
-    :inh: Tiếng Ingush
-    :io: Tiếng Ido
-    :is: Tiếng Iceland
-    :it: Tiếng Ý
-    :iu: Tiếng Inuktitut
-    :izh: Tiếng Ingria
-    :ja: Tiếng Nhật
-    :jam: Tiếng Anh Jamaica Creole
-    :jbo: Tiếng Lojban
-    :jgo: Tiếng Ngomba
-    :jmc: Tiếng Machame
-    :jpr: Tiếng Judeo-Ba Tư
-    :jrb: Tiếng Judeo-Ả Rập
-    :jut: Tiếng Jutish
-    :jv: Tiếng Java
-    :ka: Tiếng Georgia
-    :kaa: Tiếng Kara-Kalpak
-    :kab: Tiếng Kabyle
-    :kac: Tiếng Kachin
-    :kaj: Tiếng Jju
-    :kam: Tiếng Kamba
-    :kaw: Tiếng Kawi
-    :kbd: Tiếng Kabardian
-    :kbl: Tiếng Kanembu
-    :kcg: Tiếng Tyap
-    :kde: Tiếng Makonde
-    :kea: Tiếng Kabuverdianu
-    :kfo: Tiếng Koro
-    :kg: Tiếng Kongo
-    :kgp: Tiếng Kaingang
-    :kha: Tiếng Khasi
-    :kho: Tiếng Khotan
-    :khq: Tiếng Koyra Chiini
-    :ki: Tiếng Kikuyu
-    :kj: Tiếng Kuanyama
-    :kk: Tiếng Kazakh
-    :kkj: Tiếng Kako
-    :kl: Tiếng Kalaallisut
-    :kln: Tiếng Kalenjin
-    :km: Tiếng Khmer
-    :kmb: Tiếng Kimbundu
-    :kn: Tiếng Kannada
-    :ko: Tiếng Hàn
-    :koi: Tiếng Komi-Permyak
-    :kok: Tiếng Konkani
-    :kos: Tiếng Kosrae
-    :kpe: Tiếng Kpelle
-    :kr: Tiếng Kanuri
-    :krc: Tiếng Karachay-Balkar
-    :krl: Tiếng Karelian
-    :kru: Tiếng Kurukh
-    :ks: Tiếng Kashmir
-    :ksb: Tiếng Shambala
-    :ksf: Tiếng Bafia
-    :ksh: Tiếng Cologne
-    :ku: Tiếng Kurmanji
-    :kum: Tiếng Kumyk
-    :kut: Tiếng Kutenai
-    :kv: Tiếng Komi
-    :kw: Tiếng Cornwall
-    :kwk: Tiếng Kwakʼwala
-    :kxv: Tiếng Kuvi
-    :ky: Tiếng Kyrgyz
-    :la: Tiếng La-tinh
-    :lad: Tiếng Ladino
-    :lag: Tiếng Langi
-    :lah: Tiếng Lahnda
-    :lam: Tiếng Lamba
-    :lb: Tiếng Luxembourg
-    :lez: Tiếng Lezghian
-    :lg: Tiếng Ganda
-    :li: Tiếng Limburg
-    :lij: Tiếng Liguria
-    :lil: Tiếng Lillooet
-    :lkt: Tiếng Lakota
-    :lmo: Tiếng Lombard
-    :ln: Tiếng Lingala
-    :lo: Tiếng Lào
-    :lol: Tiếng Mongo
-    :lou: Tiếng Creole Louisiana
-    :loz: Tiếng Lozi
-    :lrc: Tiếng Bắc Luri
-    :lsm: Tiếng Saamia
-    :lt: Tiếng Litva
-    :lu: Tiếng Luba-Katanga
-    :lua: Tiếng Luba-Lulua
-    :lui: Tiếng Luiseno
-    :lun: Tiếng Lunda
-    :luo: Tiếng Luo
-    :lus: Tiếng Lushai
-    :luy: Tiếng Luyia
-    :lv: Tiếng Latvia
-    :mad: Tiếng Madura
-    :maf: Tiếng Mafa
-    :mag: Tiếng Magahi
-    :mai: Tiếng Maithili
-    :mak: Tiếng Makasar
-    :man: Tiếng Mandingo
-    :mas: Tiếng Masai
-    :mde: Tiếng Maba
-    :mdf: Tiếng Moksha
-    :mdr: Tiếng Mandar
-    :men: Tiếng Mende
-    :mer: Tiếng Meru
-    :mfe: Tiếng Morisyen
-    :mg: Tiếng Malagasy
-    :mga: Tiếng Ai-len Trung cổ
-    :mgh: Tiếng Makhuwa-Meetto
-    :mgo: Tiếng Meta’
-    :mh: Tiếng Marshall
-    :mi: Tiếng Māori
-    :mic: Tiếng Micmac
-    :min: Tiếng Minangkabau
-    :mk: Tiếng Macedonia
-    :ml: Tiếng Malayalam
-    :mn: Tiếng Mông Cổ
-    :mnc: Tiếng Mãn Châu
-    :mni: Tiếng Manipuri
-    :moe: Tiếng Innu-aimun
-    :moh: Tiếng Mohawk
-    :mos: Tiếng Mossi
-    :mr: Tiếng Marathi
-    :ms: Tiếng Mã Lai
-    :mt: Tiếng Malta
-    :mua: Tiếng Mundang
-    :mul: Nhiều ngôn ngữ
-    :mus: Tiếng Creek
-    :mwl: Tiếng Miranda
-    :mwr: Tiếng Marwari
-    :my: Tiếng Miến Điện
-    :mye: Tiếng Myene
-    :myv: Tiếng Erzya
-    :mzn: Tiếng Mazanderani
-    :na: Tiếng Nauru
-    :nan: Tiếng Mân Nam
-    :nap: Tiếng Napoli
-    :naq: Tiếng Nama
-    :nb: Tiếng Na Uy (Bokmål)
-    :nd: Tiếng Ndebele Miền Bắc
-    :nds: Tiếng Hạ Đức
-    :nds-NL: Tiếng Hạ Saxon
-    :ne: Tiếng Nepal
-    :new: Tiếng Newari
-    :ng: Tiếng Ndonga
-    :nia: Tiếng Nias
-    :niu: Tiếng Niuean
-    :njo: Tiếng Ao Naga
-    :nl: Tiếng Hà Lan
-    :nmg: Tiếng Kwasio
-    :nn: Tiếng Na Uy (Nynorsk)
-    :nnh: Tiếng Ngiemboon
-    :no: Tiếng Na Uy
-    :nog: Tiếng Nogai
-    :non: Tiếng Na Uy cổ
-    :nqo: Tiếng N’Ko
-    :nr: Tiếng Ndebele Miền Nam
-    :nso: Tiếng Bắc Sotho
-    :nus: Tiếng Nuer
-    :nv: Tiếng Navajo
-    :nwc: Tiếng Newari cổ
-    :ny: Tiếng Nyanja
-    :nym: Tiếng Nyamwezi
-    :nyn: Tiếng Nyankole
-    :nyo: Tiếng Nyoro
-    :nzi: Tiếng Nzima
-    :oc: Tiếng Occitan
-    :oj: Tiếng Ojibwa
-    :ojb: Tiếng Ojibwe Tây Bắc
-    :ojc: Tiếng Ojibwe miền Trung
-    :ojs: Tiếng Oji-Cree
-    :ojw: Tiếng Ojibwe miền Tây
-    :oka: Tiếng Okanagan
-    :om: Tiếng Oromo
-    :or: Tiếng Odia
-    :os: Tiếng Ossetic
-    :osa: Tiếng Osage
-    :ota: Tiếng Thổ Nhĩ Kỳ Ottoman
-    :pa: Tiếng Punjab
-    :pag: Tiếng Pangasinan
-    :pal: Tiếng Pahlavi
-    :pam: Tiếng Pampanga
-    :pap: Tiếng Papiamento
-    :pau: Tiếng Palauan
-    :pcm: Pidgin Nigeria
-    :peo: Tiếng Ba Tư cổ
-    :phn: Tiếng Phoenicia
-    :pi: Tiếng Pali
-    :pis: Tiếng Pijin
-    :pl: Tiếng Ba Lan
-    :pms: Tiếng Piemonte
-    :pon: Tiếng Pohnpeian
-    :pqm: Tiếng Maliseet-Passamaquoddy
-    :prg: Tiếng Prussia
-    :pro: Tiếng Provençal cổ
-    :ps: Tiếng Pashto
-    :pt: Tiếng Bồ Đào Nha
-    :pt-PT: Tiếng Bồ Đào Nha (Châu Âu)
-    :qu: Tiếng Quechua
-    :quc: Tiếng Kʼicheʼ
-    :qug: Tiếng Quechua ở Cao nguyên Chimborazo
-    :raj: Tiếng Rajasthani
-    :rap: Tiếng Rapanui
-    :rar: Tiếng Rarotongan
-    :rhg: Tiếng Rohingya
-    :rm: Tiếng Romansh
-    :rn: Tiếng Rundi
-    :ro: Tiếng Romania
-    :ro-MD: Tiếng Moldova
-    :rof: Tiếng Rombo
-    :rom: Tiếng Romany
-    :ru: Tiếng Nga
-    :rup: Tiếng Aromania
-    :rw: Tiếng Kinyarwanda
-    :rwk: Tiếng Rwa
-    :sa: Tiếng Phạn
-    :sad: Tiếng Sandawe
-    :sah: Tiếng Sakha
-    :sam: Tiếng Samaritan Aramaic
-    :saq: Tiếng Samburu
-    :sas: Tiếng Sasak
-    :sat: Tiếng Santali
-    :sba: Tiếng Ngambay
-    :sbp: Tiếng Sangu
-    :sc: Tiếng Sardinia
-    :scn: Tiếng Sicilia
-    :sco: Tiếng Scots
-    :sd: Tiếng Sindhi
-    :sdh: Tiếng Kurd Miền Nam
-    :se: Tiếng Sami Miền Bắc
-    :see: Tiếng Seneca
-    :seh: Tiếng Sena
-    :sel: Tiếng Selkup
-    :ses: Tiếng Koyraboro Senni
-    :sg: Tiếng Sango
-    :sga: Tiếng Ai-len cổ
-    :sh: Tiếng Serbo-Croatia
-    :shi: Tiếng Tachelhit
-    :shn: Tiếng Shan
-    :shu: Tiếng Ả-Rập Chad
-    :si: Tiếng Sinhala
-    :sid: Tiếng Sidamo
-    :sk: Tiếng Slovak
-    :sl: Tiếng Slovenia
-    :slh: Tiếng Lushootseed miền Nam
-    :sm: Tiếng Samoa
-    :sma: Tiếng Sami Miền Nam
-    :smj: Tiếng Lule Sami
-    :smn: Tiếng Inari Sami
-    :sms: Tiếng Skolt Sami
-    :sn: Tiếng Shona
-    :snk: Tiếng Soninke
-    :so: Tiếng Somali
-    :sog: Tiếng Sogdien
-    :sq: Tiếng Albania
-    :sr: Tiếng Serbia
-    :srn: Tiếng Sranan Tongo
-    :srr: Tiếng Serer
-    :ss: Tiếng Swati
-    :ssy: Tiếng Saho
-    :st: Tiếng Nam Sotho
-    :str: Tiếng Straits Salish
-    :su: Tiếng Sunda
-    :suk: Tiếng Sukuma
-    :sus: Tiếng Susu
-    :sux: Tiếng Sumeria
-    :sv: Tiếng Thụy Điển
-    :sw: Tiếng Swahili
-    :sw-CD: Tiếng Swahili Congo
-    :swb: Tiếng Cômo
-    :syc: Tiếng Syriac cổ
-    :syr: Tiếng Syriac
-    :szl: Tiếng Silesia
-    :ta: Tiếng Tamil
-    :tce: Tiếng Tutchone miền Nam
-    :te: Tiếng Telugu
-    :tem: Tiếng Timne
-    :teo: Tiếng Teso
-    :ter: Tiếng Tereno
-    :tet: Tiếng Tetum
-    :tg: Tiếng Tajik
-    :tgx: Tiếng Tagish
-    :th: Tiếng Thái
-    :tht: Tiếng Tahltan
-    :ti: Tiếng Tigrinya
-    :tig: Tiếng Tigre
-    :tiv: Tiếng Tiv
-    :tk: Tiếng Turkmen
-    :tkl: Tiếng Tokelau
-    :tl: Tiếng Tagalog
-    :tlh: Tiếng Klingon
-    :tli: Tiếng Tlingit
-    :tmh: Tiếng Tamashek
-    :tn: Tiếng Tswana
-    :to: Tiếng Tonga
-    :tog: Tiếng Nyasa Tonga
-    :tok: Tiếng Toki Pona
-    :tpi: Tiếng Tok Pisin
-    :tr: Tiếng Thổ Nhĩ Kỳ
-    :trv: Tiếng Taroko
-    :ts: Tiếng Tsonga
-    :tsi: Tiếng Tsimshian
-    :tt: Tiếng Tatar
-    :ttm: Tiếng Tutchone miền Bắc
-    :tum: Tiếng Tumbuka
-    :tvl: Tiếng Tuvalu
-    :tw: Tiếng Twi
-    :twq: Tiếng Tasawaq
-    :ty: Tiếng Tahiti
-    :tyv: Tiếng Tuvinian
-    :tzm: Tiếng Tamazight Miền Trung Ma-rốc
-    :udm: Tiếng Udmurt
-    :ug: Tiếng Uyghur
-    :uga: Tiếng Ugaritic
-    :uk: Tiếng Ukraina
-    :umb: Tiếng Umbundu
-    :und: Ngôn ngữ không xác định
-    :ur: Tiếng Urdu
-    :uz: Tiếng Uzbek
-    :vai: Tiếng Vai
-    :ve: Tiếng Venda
-    :vec: Tiếng Veneto
-    :vi: Tiếng Việt
-    :vmw: Tiếng Makhuwa
-    :vo: Tiếng Volapük
-    :vot: Tiếng Votic
-    :vun: Tiếng Vunjo
-    :wa: Tiếng Walloon
-    :wae: Tiếng Walser
-    :wal: Tiếng Walamo
-    :war: Tiếng Waray
-    :was: Tiếng Washo
-    :wbp: Tiếng Warlpiri
-    :wo: Tiếng Wolof
-    :wuu: Tiếng Ngô
-    :xal: Tiếng Kalmyk
-    :xh: Tiếng Xhosa
-    :xnr: Tiếng Kangri
-    :xog: Tiếng Soga
-    :yao: Tiếng Yao
-    :yap: Tiếng Yap
-    :yav: Tiếng Yangben
-    :ybb: Tiếng Yemba
-    :yi: Tiếng Yiddish
-    :yo: Tiếng Yoruba
-    :yrl: Tiếng Nheengatu
-    :yue: Tiếng Quảng Đông
-    :za: Tiếng Choang
-    :zap: Tiếng Zapotec
-    :zbl: Ký hiệu Blissymbols
-    :zen: Tiếng Zenaga
-    :zgh: Tiếng Tamazight Chuẩn của Ma-rốc
-    :zh: Tiếng Trung
-    :zu: Tiếng Zulu
-    :zun: Tiếng Zuni
-    :zxx: Không có nội dung ngôn ngữ
-    :zza: Tiếng Zaza
+    :aa:
+      :default: Tiếng Afar
+    :ab:
+      :default: Tiếng Abkhazia
+    :ace:
+      :default: Tiếng Achinese
+    :ach:
+      :default: Tiếng Acoli
+    :ada:
+      :default: Tiếng Adangme
+    :ady:
+      :default: Tiếng Adyghe
+    :ae:
+      :default: Tiếng Avestan
+    :af:
+      :default: Tiếng Hà Lan (Nam Phi)
+    :afh:
+      :default: Tiếng Afrihili
+    :agq:
+      :default: Tiếng Aghem
+    :ain:
+      :default: Tiếng Ainu
+    :ak:
+      :default: Tiếng Akan
+    :akk:
+      :default: Tiếng Akkadia
+    :akz:
+      :default: Tiếng Alabama
+    :ale:
+      :default: Tiếng Aleut
+    :aln:
+      :default: Tiếng Gheg Albani
+    :alt:
+      :default: Tiếng Altai Miền Nam
+    :am:
+      :default: Tiếng Amharic
+    :an:
+      :default: Tiếng Aragon
+    :ang:
+      :default: Tiếng Anh cổ
+    :ann:
+      :default: Tiếng Obolo
+    :anp:
+      :default: Tiếng Angika
+    :ar:
+      :default: Tiếng Ả Rập
+    :ar-001:
+      :default: Tiếng Ả Rập Hiện đại
+    :arc:
+      :default: Tiếng Aramaic
+    :arn:
+      :default: Tiếng Mapuche
+    :aro:
+      :default: Tiếng Araona
+    :arp:
+      :default: Tiếng Arapaho
+    :arq:
+      :default: Tiếng Ả Rập Algeria
+    :ars:
+      :default: Tiếng Ả Rập Najdi
+    :arw:
+      :default: Tiếng Arawak
+    :arz:
+      :default: Tiếng Ả Rập Ai Cập
+    :as:
+      :default: Tiếng Assam
+    :asa:
+      :default: Tiếng Asu
+    :ase:
+      :default: Ngôn ngữ Ký hiệu Mỹ
+    :ast:
+      :default: Tiếng Asturias
+    :atj:
+      :default: Tiếng Atikamekw
+    :av:
+      :default: Tiếng Avaric
+    :awa:
+      :default: Tiếng Awadhi
+    :ay:
+      :default: Tiếng Aymara
+    :az:
+      :default: Tiếng Azerbaijan
+      :short: Tiếng Azeri
+    :ba:
+      :default: Tiếng Bashkir
+    :bal:
+      :default: Tiếng Baloch
+    :ban:
+      :default: Tiếng Bali
+    :bar:
+      :default: Tiếng Bavaria
+    :bas:
+      :default: Tiếng Basaa
+    :bax:
+      :default: Tiếng Bamun
+    :bbc:
+      :default: Tiếng Batak Toba
+    :bbj:
+      :default: Tiếng Ghomala
+    :be:
+      :default: Tiếng Belarus
+    :bej:
+      :default: Tiếng Beja
+    :bem:
+      :default: Tiếng Bemba
+    :bew:
+      :default: Tiếng Betawi
+    :bez:
+      :default: Tiếng Bena
+    :bfd:
+      :default: Tiếng Bafut
+    :bfq:
+      :default: Tiếng Badaga
+    :bg:
+      :default: Tiếng Bulgaria
+    :bgc:
+      :default: Tiếng Haryana
+    :bgn:
+      :default: Tiếng Tây Balochi
+    :bho:
+      :default: Tiếng Bhojpuri
+    :bi:
+      :default: Tiếng Bislama
+    :bik:
+      :default: Tiếng Bikol
+    :bin:
+      :default: Tiếng Bini
+    :bjn:
+      :default: Tiếng Banjar
+    :bkm:
+      :default: Tiếng Kom
+    :bla:
+      :default: Tiếng Siksika
+    :blo:
+      :default: Anii
+    :bm:
+      :default: Tiếng Bambara
+    :bn:
+      :default: Tiếng Bangla
+    :bo:
+      :default: Tiếng Tây Tạng
+    :bpy:
+      :default: Tiếng Bishnupriya
+    :bqi:
+      :default: Tiếng Bakhtiari
+    :br:
+      :default: Tiếng Breton
+    :bra:
+      :default: Tiếng Braj
+    :brh:
+      :default: Tiếng Brahui
+    :brx:
+      :default: Tiếng Bodo
+    :bs:
+      :default: Tiếng Bosnia
+    :bss:
+      :default: Tiếng Akoose
+    :bua:
+      :default: Tiếng Buriat
+    :bug:
+      :default: Tiếng Bugin
+    :bum:
+      :default: Tiếng Bulu
+    :byn:
+      :default: Tiếng Blin
+    :byv:
+      :default: Tiếng Medumba
+    :ca:
+      :default: Tiếng Catalan
+    :cad:
+      :default: Tiếng Caddo
+    :car:
+      :default: Tiếng Carib
+    :cay:
+      :default: Tiếng Cayuga
+    :cch:
+      :default: Tiếng Atsam
+    :ccp:
+      :default: Tiếng Chakma
+    :ce:
+      :default: Tiếng Chechen
+    :ceb:
+      :default: Tiếng Cebuano
+    :cgg:
+      :default: Tiếng Chiga
+    :ch:
+      :default: Tiếng Chamorro
+    :chb:
+      :default: Tiếng Chibcha
+    :chg:
+      :default: Tiếng Chagatai
+    :chk:
+      :default: Tiếng Chuuk
+    :chm:
+      :default: Tiếng Mari
+    :chn:
+      :default: Biệt ngữ Chinook
+    :cho:
+      :default: Tiếng Choctaw
+    :chp:
+      :default: Tiếng Chipewyan
+    :chr:
+      :default: Tiếng Cherokee
+    :chy:
+      :default: Tiếng Cheyenne
+    :ckb:
+      :default: Tiếng Kurd Miền Trung
+      :variant: Tiếng Kurd Sorani
+    :clc:
+      :default: Tiếng Chilcotin
+    :co:
+      :default: Tiếng Corsica
+    :cop:
+      :default: Tiếng Coptic
+    :cps:
+      :default: Tiếng Capiznon
+    :cr:
+      :default: Tiếng Cree
+    :crg:
+      :default: Tiếng Michif
+    :crh:
+      :default: Tiếng Thổ Nhĩ Kỳ Crimean
+    :crj:
+      :default: Tiếng Cree Đông Nam
+    :crk:
+      :default: Tiếng Plains Cree
+    :crl:
+      :default: Tiếng Cree Đông Bắc
+    :crm:
+      :default: Tiếng Moose Cree
+    :crr:
+      :default: Tiếng Carolina Algonquian
+    :crs:
+      :default: Tiếng Pháp Seselwa Creole
+    :cs:
+      :default: Tiếng Séc
+    :csb:
+      :default: Tiếng Kashubia
+    :csw:
+      :default: Tiếng Swampy Cree
+    :cu:
+      :default: Tiếng Slavơ Nhà thờ
+    :cv:
+      :default: Tiếng Chuvash
+    :cy:
+      :default: Tiếng Wales
+    :da:
+      :default: Tiếng Đan Mạch
+    :dak:
+      :default: Tiếng Dakota
+    :dar:
+      :default: Tiếng Dargwa
+    :dav:
+      :default: Tiếng Taita
+    :de:
+      :default: Tiếng Đức
+    :de-CH:
+      :default: Tiếng Thượng Giéc-man (Thụy Sĩ)
+    :del:
+      :default: Tiếng Delaware
+    :den:
+      :default: Tiếng Slave
+    :dgr:
+      :default: Tiếng Dogrib
+    :din:
+      :default: Tiếng Dinka
+    :dje:
+      :default: Tiếng Zarma
+    :doi:
+      :default: Tiếng Dogri
+    :dsb:
+      :default: Tiếng Hạ Sorbia
+    :dtp:
+      :default: Tiếng Dusun Miền Trung
+    :dua:
+      :default: Tiếng Duala
+    :dum:
+      :default: Tiếng Hà Lan Trung cổ
+    :dv:
+      :default: Tiếng Divehi
+    :dyo:
+      :default: Tiếng Jola-Fonyi
+    :dyu:
+      :default: Tiếng Dyula
+    :dz:
+      :default: Tiếng Dzongkha
+    :dzg:
+      :default: Tiếng Dazaga
+    :ebu:
+      :default: Tiếng Embu
+    :ee:
+      :default: Tiếng Ewe
+    :efi:
+      :default: Tiếng Efik
+    :egl:
+      :default: Tiếng Emilia
+    :egy:
+      :default: Tiếng Ai Cập cổ
+    :eka:
+      :default: Tiếng Ekajuk
+    :el:
+      :default: Tiếng Hy Lạp
+    :elx:
+      :default: Tiếng Elamite
+    :en:
+      :default: Tiếng Anh
+    :en-GB:
+      :default: Tiếng Anh (Anh)
+    :en-US:
+      :default: Tiếng Anh (Mỹ)
+    :enm:
+      :default: Tiếng Anh Trung cổ
+    :eo:
+      :default: Tiếng Quốc Tế Ngữ
+    :es:
+      :default: Tiếng Tây Ban Nha
+    :es-419:
+      :default: Tiếng Tây Ban Nha (Mỹ La tinh)
+    :es-ES:
+      :default: Tiếng Tây Ban Nha (Châu Âu)
+    :esu:
+      :default: Tiếng Yupik Miền Trung
+    :et:
+      :default: Tiếng Estonia
+    :eu:
+      :default: Tiếng Basque
+    :ewo:
+      :default: Tiếng Ewondo
+    :ext:
+      :default: Tiếng Extremadura
+    :fa:
+      :default: Tiếng Ba Tư
+    :fa-AF:
+      :default: Tiếng Dari
+    :fan:
+      :default: Tiếng Fang
+    :fat:
+      :default: Tiếng Fanti
+    :ff:
+      :default: Tiếng Fulah
+    :fi:
+      :default: Tiếng Phần Lan
+    :fil:
+      :default: Tiếng Philippines
+    :fj:
+      :default: Tiếng Fiji
+    :fo:
+      :default: Tiếng Faroe
+    :fon:
+      :default: Tiếng Fon
+    :fr:
+      :default: Tiếng Pháp
+    :frc:
+      :default: Tiếng Pháp Cajun
+    :frm:
+      :default: Tiếng Pháp Trung cổ
+    :fro:
+      :default: Tiếng Pháp cổ
+    :frp:
+      :default: Tiếng Arpitan
+    :frr:
+      :default: Tiếng Frisia Miền Bắc
+    :frs:
+      :default: Tiếng Frisian Miền Đông
+    :fur:
+      :default: Tiếng Friulian
+    :fy:
+      :default: Tiếng Frisia
+    :ga:
+      :default: Tiếng Ireland
+    :gaa:
+      :default: Tiếng Ga
+    :gag:
+      :default: Tiếng Gagauz
+    :gan:
+      :default: Tiếng Cám
+    :gay:
+      :default: Tiếng Gayo
+    :gba:
+      :default: Tiếng Gbaya
+    :gd:
+      :default: Tiếng Gael Scotland
+    :gez:
+      :default: Tiếng Geez
+    :gil:
+      :default: Tiếng Gilbert
+    :gl:
+      :default: Tiếng Galician
+    :glk:
+      :default: Tiếng Gilaki
+    :gmh:
+      :default: Tiếng Thượng Giéc-man Trung cổ
+    :gn:
+      :default: Tiếng Guarani
+    :goh:
+      :default: Tiếng Thượng Giéc-man cổ
+    :gon:
+      :default: Tiếng Gondi
+    :gor:
+      :default: Tiếng Gorontalo
+    :got:
+      :default: Tiếng Gô-tích
+    :grb:
+      :default: Tiếng Grebo
+    :grc:
+      :default: Tiếng Hy Lạp cổ
+    :gsw:
+      :default: Tiếng Đức (Thụy Sĩ)
+    :gu:
+      :default: Tiếng Gujarati
+    :gur:
+      :default: Tiếng Frafra
+    :guz:
+      :default: Tiếng Gusii
+    :gv:
+      :default: Tiếng Manx
+    :gwi:
+      :default: Tiếng Gwichʼin
+    :ha:
+      :default: Tiếng Hausa
+    :hai:
+      :default: Tiếng Haida
+    :hak:
+      :default: Tiếng Khách Gia
+    :haw:
+      :default: Tiếng Hawaii
+    :hax:
+      :default: Tiếng Haida miền Nam
+    :he:
+      :default: Tiếng Do Thái
+    :hi:
+      :default: Tiếng Hindi
+    :hi-Latn:
+      :variant: Tiếng Hindi (lai tiếng Anh)
+    :hif:
+      :default: Tiếng Fiji Hindi
+    :hil:
+      :default: Tiếng Hiligaynon
+    :hit:
+      :default: Tiếng Hittite
+    :hmn:
+      :default: Tiếng H’Mông
+    :ho:
+      :default: Tiếng Hiri Motu
+    :hr:
+      :default: Tiếng Croatia
+    :hsb:
+      :default: Tiếng Thượng Sorbia
+    :hsn:
+      :default: Tiếng Tương
+    :ht:
+      :default: Tiếng Haiti
+    :hu:
+      :default: Tiếng Hungary
+    :hup:
+      :default: Tiếng Hupa
+    :hur:
+      :default: Tiếng Halkomelem
+    :hy:
+      :default: Tiếng Armenia
+    :hz:
+      :default: Tiếng Herero
+    :ia:
+      :default: Tiếng Khoa Học Quốc Tế
+    :iba:
+      :default: Tiếng Iban
+    :ibb:
+      :default: Tiếng Ibibio
+    :id:
+      :default: Tiếng Indonesia
+    :ie:
+      :default: Tiếng Interlingue
+    :ig:
+      :default: Tiếng Igbo
+    :ii:
+      :default: Tiếng Di Tứ Xuyên
+    :ik:
+      :default: Tiếng Inupiaq
+    :ikt:
+      :default: Tiếng Inuktitut miền Tây Canada
+    :ilo:
+      :default: Tiếng Iloko
+    :inh:
+      :default: Tiếng Ingush
+    :io:
+      :default: Tiếng Ido
+    :is:
+      :default: Tiếng Iceland
+    :it:
+      :default: Tiếng Ý
+    :iu:
+      :default: Tiếng Inuktitut
+    :izh:
+      :default: Tiếng Ingria
+    :ja:
+      :default: Tiếng Nhật
+    :jam:
+      :default: Tiếng Anh Jamaica Creole
+    :jbo:
+      :default: Tiếng Lojban
+    :jgo:
+      :default: Tiếng Ngomba
+    :jmc:
+      :default: Tiếng Machame
+    :jpr:
+      :default: Tiếng Judeo-Ba Tư
+    :jrb:
+      :default: Tiếng Judeo-Ả Rập
+    :jut:
+      :default: Tiếng Jutish
+    :jv:
+      :default: Tiếng Java
+    :ka:
+      :default: Tiếng Georgia
+    :kaa:
+      :default: Tiếng Kara-Kalpak
+    :kab:
+      :default: Tiếng Kabyle
+    :kac:
+      :default: Tiếng Kachin
+    :kaj:
+      :default: Tiếng Jju
+    :kam:
+      :default: Tiếng Kamba
+    :kaw:
+      :default: Tiếng Kawi
+    :kbd:
+      :default: Tiếng Kabardian
+    :kbl:
+      :default: Tiếng Kanembu
+    :kcg:
+      :default: Tiếng Tyap
+    :kde:
+      :default: Tiếng Makonde
+    :kea:
+      :default: Tiếng Kabuverdianu
+    :kfo:
+      :default: Tiếng Koro
+    :kg:
+      :default: Tiếng Kongo
+    :kgp:
+      :default: Tiếng Kaingang
+    :kha:
+      :default: Tiếng Khasi
+    :kho:
+      :default: Tiếng Khotan
+    :khq:
+      :default: Tiếng Koyra Chiini
+    :ki:
+      :default: Tiếng Kikuyu
+    :kj:
+      :default: Tiếng Kuanyama
+    :kk:
+      :default: Tiếng Kazakh
+    :kkj:
+      :default: Tiếng Kako
+    :kl:
+      :default: Tiếng Kalaallisut
+    :kln:
+      :default: Tiếng Kalenjin
+    :km:
+      :default: Tiếng Khmer
+    :kmb:
+      :default: Tiếng Kimbundu
+    :kn:
+      :default: Tiếng Kannada
+    :ko:
+      :default: Tiếng Hàn
+    :koi:
+      :default: Tiếng Komi-Permyak
+    :kok:
+      :default: Tiếng Konkani
+    :kos:
+      :default: Tiếng Kosrae
+    :kpe:
+      :default: Tiếng Kpelle
+    :kr:
+      :default: Tiếng Kanuri
+    :krc:
+      :default: Tiếng Karachay-Balkar
+    :krl:
+      :default: Tiếng Karelian
+    :kru:
+      :default: Tiếng Kurukh
+    :ks:
+      :default: Tiếng Kashmir
+    :ksb:
+      :default: Tiếng Shambala
+    :ksf:
+      :default: Tiếng Bafia
+    :ksh:
+      :default: Tiếng Cologne
+    :ku:
+      :default: Tiếng Kurmanji
+    :kum:
+      :default: Tiếng Kumyk
+    :kut:
+      :default: Tiếng Kutenai
+    :kv:
+      :default: Tiếng Komi
+    :kw:
+      :default: Tiếng Cornwall
+    :kwk:
+      :default: Tiếng Kwakʼwala
+    :kxv:
+      :default: Tiếng Kuvi
+    :ky:
+      :default: Tiếng Kyrgyz
+    :la:
+      :default: Tiếng La-tinh
+    :lad:
+      :default: Tiếng Ladino
+    :lag:
+      :default: Tiếng Langi
+    :lah:
+      :default: Tiếng Lahnda
+    :lam:
+      :default: Tiếng Lamba
+    :lb:
+      :default: Tiếng Luxembourg
+    :lez:
+      :default: Tiếng Lezghian
+    :lg:
+      :default: Tiếng Ganda
+    :li:
+      :default: Tiếng Limburg
+    :lij:
+      :default: Tiếng Liguria
+    :lil:
+      :default: Tiếng Lillooet
+    :lkt:
+      :default: Tiếng Lakota
+    :lmo:
+      :default: Tiếng Lombard
+    :ln:
+      :default: Tiếng Lingala
+    :lo:
+      :default: Tiếng Lào
+    :lol:
+      :default: Tiếng Mongo
+    :lou:
+      :default: Tiếng Creole Louisiana
+    :loz:
+      :default: Tiếng Lozi
+    :lrc:
+      :default: Tiếng Bắc Luri
+    :lsm:
+      :default: Tiếng Saamia
+    :lt:
+      :default: Tiếng Litva
+    :lu:
+      :default: Tiếng Luba-Katanga
+    :lua:
+      :default: Tiếng Luba-Lulua
+    :lui:
+      :default: Tiếng Luiseno
+    :lun:
+      :default: Tiếng Lunda
+    :luo:
+      :default: Tiếng Luo
+    :lus:
+      :default: Tiếng Lushai
+    :luy:
+      :default: Tiếng Luyia
+    :lv:
+      :default: Tiếng Latvia
+    :mad:
+      :default: Tiếng Madura
+    :maf:
+      :default: Tiếng Mafa
+    :mag:
+      :default: Tiếng Magahi
+    :mai:
+      :default: Tiếng Maithili
+    :mak:
+      :default: Tiếng Makasar
+    :man:
+      :default: Tiếng Mandingo
+    :mas:
+      :default: Tiếng Masai
+    :mde:
+      :default: Tiếng Maba
+    :mdf:
+      :default: Tiếng Moksha
+    :mdr:
+      :default: Tiếng Mandar
+    :men:
+      :default: Tiếng Mende
+    :mer:
+      :default: Tiếng Meru
+    :mfe:
+      :default: Tiếng Morisyen
+    :mg:
+      :default: Tiếng Malagasy
+    :mga:
+      :default: Tiếng Ai-len Trung cổ
+    :mgh:
+      :default: Tiếng Makhuwa-Meetto
+    :mgo:
+      :default: Tiếng Meta’
+    :mh:
+      :default: Tiếng Marshall
+    :mi:
+      :default: Tiếng Māori
+    :mic:
+      :default: Tiếng Micmac
+    :min:
+      :default: Tiếng Minangkabau
+    :mk:
+      :default: Tiếng Macedonia
+    :ml:
+      :default: Tiếng Malayalam
+    :mn:
+      :default: Tiếng Mông Cổ
+    :mnc:
+      :default: Tiếng Mãn Châu
+    :mni:
+      :default: Tiếng Manipuri
+    :moe:
+      :default: Tiếng Innu-aimun
+    :moh:
+      :default: Tiếng Mohawk
+    :mos:
+      :default: Tiếng Mossi
+    :mr:
+      :default: Tiếng Marathi
+    :ms:
+      :default: Tiếng Mã Lai
+    :mt:
+      :default: Tiếng Malta
+    :mua:
+      :default: Tiếng Mundang
+    :mul:
+      :default: Nhiều ngôn ngữ
+    :mus:
+      :default: Tiếng Creek
+    :mwl:
+      :default: Tiếng Miranda
+    :mwr:
+      :default: Tiếng Marwari
+    :my:
+      :default: Tiếng Miến Điện
+    :mye:
+      :default: Tiếng Myene
+    :myv:
+      :default: Tiếng Erzya
+    :mzn:
+      :default: Tiếng Mazanderani
+    :na:
+      :default: Tiếng Nauru
+    :nan:
+      :default: Tiếng Mân Nam
+    :nap:
+      :default: Tiếng Napoli
+    :naq:
+      :default: Tiếng Nama
+    :nb:
+      :default: Tiếng Na Uy (Bokmål)
+    :nd:
+      :default: Tiếng Ndebele Miền Bắc
+    :nds:
+      :default: Tiếng Hạ Đức
+    :nds-NL:
+      :default: Tiếng Hạ Saxon
+    :ne:
+      :default: Tiếng Nepal
+    :new:
+      :default: Tiếng Newari
+    :ng:
+      :default: Tiếng Ndonga
+    :nia:
+      :default: Tiếng Nias
+    :niu:
+      :default: Tiếng Niuean
+    :njo:
+      :default: Tiếng Ao Naga
+    :nl:
+      :default: Tiếng Hà Lan
+    :nmg:
+      :default: Tiếng Kwasio
+    :nn:
+      :default: Tiếng Na Uy (Nynorsk)
+    :nnh:
+      :default: Tiếng Ngiemboon
+    :no:
+      :default: Tiếng Na Uy
+    :nog:
+      :default: Tiếng Nogai
+    :non:
+      :default: Tiếng Na Uy cổ
+    :nqo:
+      :default: Tiếng N’Ko
+    :nr:
+      :default: Tiếng Ndebele Miền Nam
+    :nso:
+      :default: Tiếng Bắc Sotho
+    :nus:
+      :default: Tiếng Nuer
+    :nv:
+      :default: Tiếng Navajo
+    :nwc:
+      :default: Tiếng Newari cổ
+    :ny:
+      :default: Tiếng Nyanja
+    :nym:
+      :default: Tiếng Nyamwezi
+    :nyn:
+      :default: Tiếng Nyankole
+    :nyo:
+      :default: Tiếng Nyoro
+    :nzi:
+      :default: Tiếng Nzima
+    :oc:
+      :default: Tiếng Occitan
+    :oj:
+      :default: Tiếng Ojibwa
+    :ojb:
+      :default: Tiếng Ojibwe Tây Bắc
+    :ojc:
+      :default: Tiếng Ojibwe miền Trung
+    :ojs:
+      :default: Tiếng Oji-Cree
+    :ojw:
+      :default: Tiếng Ojibwe miền Tây
+    :oka:
+      :default: Tiếng Okanagan
+    :om:
+      :default: Tiếng Oromo
+    :or:
+      :default: Tiếng Odia
+    :os:
+      :default: Tiếng Ossetic
+    :osa:
+      :default: Tiếng Osage
+    :ota:
+      :default: Tiếng Thổ Nhĩ Kỳ Ottoman
+    :pa:
+      :default: Tiếng Punjab
+    :pag:
+      :default: Tiếng Pangasinan
+    :pal:
+      :default: Tiếng Pahlavi
+    :pam:
+      :default: Tiếng Pampanga
+    :pap:
+      :default: Tiếng Papiamento
+    :pau:
+      :default: Tiếng Palauan
+    :pcm:
+      :default: Pidgin Nigeria
+    :peo:
+      :default: Tiếng Ba Tư cổ
+    :phn:
+      :default: Tiếng Phoenicia
+    :pi:
+      :default: Tiếng Pali
+    :pis:
+      :default: Tiếng Pijin
+    :pl:
+      :default: Tiếng Ba Lan
+    :pms:
+      :default: Tiếng Piemonte
+    :pon:
+      :default: Tiếng Pohnpeian
+    :pqm:
+      :default: Tiếng Maliseet-Passamaquoddy
+    :prg:
+      :default: Tiếng Prussia
+    :pro:
+      :default: Tiếng Provençal cổ
+    :ps:
+      :default: Tiếng Pashto
+      :variant: Tiếng Pushto
+    :pt:
+      :default: Tiếng Bồ Đào Nha
+    :pt-PT:
+      :default: Tiếng Bồ Đào Nha (Châu Âu)
+    :qu:
+      :default: Tiếng Quechua
+    :quc:
+      :default: Tiếng Kʼicheʼ
+    :qug:
+      :default: Tiếng Quechua ở Cao nguyên Chimborazo
+    :raj:
+      :default: Tiếng Rajasthani
+    :rap:
+      :default: Tiếng Rapanui
+    :rar:
+      :default: Tiếng Rarotongan
+    :rhg:
+      :default: Tiếng Rohingya
+    :rm:
+      :default: Tiếng Romansh
+    :rn:
+      :default: Tiếng Rundi
+    :ro:
+      :default: Tiếng Romania
+    :ro-MD:
+      :default: Tiếng Moldova
+    :rof:
+      :default: Tiếng Rombo
+    :rom:
+      :default: Tiếng Romany
+    :ru:
+      :default: Tiếng Nga
+    :rup:
+      :default: Tiếng Aromania
+    :rw:
+      :default: Tiếng Kinyarwanda
+    :rwk:
+      :default: Tiếng Rwa
+    :sa:
+      :default: Tiếng Phạn
+    :sad:
+      :default: Tiếng Sandawe
+    :sah:
+      :default: Tiếng Sakha
+    :sam:
+      :default: Tiếng Samaritan Aramaic
+    :saq:
+      :default: Tiếng Samburu
+    :sas:
+      :default: Tiếng Sasak
+    :sat:
+      :default: Tiếng Santali
+    :sba:
+      :default: Tiếng Ngambay
+    :sbp:
+      :default: Tiếng Sangu
+    :sc:
+      :default: Tiếng Sardinia
+    :scn:
+      :default: Tiếng Sicilia
+    :sco:
+      :default: Tiếng Scots
+    :sd:
+      :default: Tiếng Sindhi
+    :sdh:
+      :default: Tiếng Kurd Miền Nam
+    :se:
+      :default: Tiếng Sami Miền Bắc
+    :see:
+      :default: Tiếng Seneca
+    :seh:
+      :default: Tiếng Sena
+    :sel:
+      :default: Tiếng Selkup
+    :ses:
+      :default: Tiếng Koyraboro Senni
+    :sg:
+      :default: Tiếng Sango
+    :sga:
+      :default: Tiếng Ai-len cổ
+    :sh:
+      :default: Tiếng Serbo-Croatia
+    :shi:
+      :default: Tiếng Tachelhit
+    :shn:
+      :default: Tiếng Shan
+    :shu:
+      :default: Tiếng Ả-Rập Chad
+    :si:
+      :default: Tiếng Sinhala
+    :sid:
+      :default: Tiếng Sidamo
+    :sk:
+      :default: Tiếng Slovak
+    :sl:
+      :default: Tiếng Slovenia
+    :slh:
+      :default: Tiếng Lushootseed miền Nam
+    :sm:
+      :default: Tiếng Samoa
+    :sma:
+      :default: Tiếng Sami Miền Nam
+    :smj:
+      :default: Tiếng Lule Sami
+    :smn:
+      :default: Tiếng Inari Sami
+    :sms:
+      :default: Tiếng Skolt Sami
+    :sn:
+      :default: Tiếng Shona
+    :snk:
+      :default: Tiếng Soninke
+    :so:
+      :default: Tiếng Somali
+    :sog:
+      :default: Tiếng Sogdien
+    :sq:
+      :default: Tiếng Albania
+    :sr:
+      :default: Tiếng Serbia
+    :srn:
+      :default: Tiếng Sranan Tongo
+    :srr:
+      :default: Tiếng Serer
+    :ss:
+      :default: Tiếng Swati
+    :ssy:
+      :default: Tiếng Saho
+    :st:
+      :default: Tiếng Nam Sotho
+    :str:
+      :default: Tiếng Straits Salish
+    :su:
+      :default: Tiếng Sunda
+    :suk:
+      :default: Tiếng Sukuma
+    :sus:
+      :default: Tiếng Susu
+    :sux:
+      :default: Tiếng Sumeria
+    :sv:
+      :default: Tiếng Thụy Điển
+    :sw:
+      :default: Tiếng Swahili
+    :sw-CD:
+      :default: Tiếng Swahili Congo
+    :swb:
+      :default: Tiếng Cômo
+    :syc:
+      :default: Tiếng Syriac cổ
+    :syr:
+      :default: Tiếng Syriac
+    :szl:
+      :default: Tiếng Silesia
+    :ta:
+      :default: Tiếng Tamil
+    :tce:
+      :default: Tiếng Tutchone miền Nam
+    :te:
+      :default: Tiếng Telugu
+    :tem:
+      :default: Tiếng Timne
+    :teo:
+      :default: Tiếng Teso
+    :ter:
+      :default: Tiếng Tereno
+    :tet:
+      :default: Tiếng Tetum
+    :tg:
+      :default: Tiếng Tajik
+    :tgx:
+      :default: Tiếng Tagish
+    :th:
+      :default: Tiếng Thái
+    :tht:
+      :default: Tiếng Tahltan
+    :ti:
+      :default: Tiếng Tigrinya
+    :tig:
+      :default: Tiếng Tigre
+    :tiv:
+      :default: Tiếng Tiv
+    :tk:
+      :default: Tiếng Turkmen
+    :tkl:
+      :default: Tiếng Tokelau
+    :tl:
+      :default: Tiếng Tagalog
+    :tlh:
+      :default: Tiếng Klingon
+    :tli:
+      :default: Tiếng Tlingit
+    :tmh:
+      :default: Tiếng Tamashek
+    :tn:
+      :default: Tiếng Tswana
+    :to:
+      :default: Tiếng Tonga
+    :tog:
+      :default: Tiếng Nyasa Tonga
+    :tok:
+      :default: Tiếng Toki Pona
+    :tpi:
+      :default: Tiếng Tok Pisin
+    :tr:
+      :default: Tiếng Thổ Nhĩ Kỳ
+    :trv:
+      :default: Tiếng Taroko
+    :ts:
+      :default: Tiếng Tsonga
+    :tsi:
+      :default: Tiếng Tsimshian
+    :tt:
+      :default: Tiếng Tatar
+    :ttm:
+      :default: Tiếng Tutchone miền Bắc
+    :tum:
+      :default: Tiếng Tumbuka
+    :tvl:
+      :default: Tiếng Tuvalu
+    :tw:
+      :default: Tiếng Twi
+    :twq:
+      :default: Tiếng Tasawaq
+    :ty:
+      :default: Tiếng Tahiti
+    :tyv:
+      :default: Tiếng Tuvinian
+    :tzm:
+      :default: Tiếng Tamazight Miền Trung Ma-rốc
+    :udm:
+      :default: Tiếng Udmurt
+    :ug:
+      :default: Tiếng Uyghur
+    :uga:
+      :default: Tiếng Ugaritic
+    :uk:
+      :default: Tiếng Ukraina
+    :umb:
+      :default: Tiếng Umbundu
+    :und:
+      :default: Ngôn ngữ không xác định
+    :ur:
+      :default: Tiếng Urdu
+    :uz:
+      :default: Tiếng Uzbek
+    :vai:
+      :default: Tiếng Vai
+    :ve:
+      :default: Tiếng Venda
+    :vec:
+      :default: Tiếng Veneto
+    :vi:
+      :default: Tiếng Việt
+    :vmw:
+      :default: Tiếng Makhuwa
+    :vo:
+      :default: Tiếng Volapük
+    :vot:
+      :default: Tiếng Votic
+    :vun:
+      :default: Tiếng Vunjo
+    :wa:
+      :default: Tiếng Walloon
+    :wae:
+      :default: Tiếng Walser
+    :wal:
+      :default: Tiếng Walamo
+    :war:
+      :default: Tiếng Waray
+    :was:
+      :default: Tiếng Washo
+    :wbp:
+      :default: Tiếng Warlpiri
+    :wo:
+      :default: Tiếng Wolof
+    :wuu:
+      :default: Tiếng Ngô
+    :xal:
+      :default: Tiếng Kalmyk
+    :xh:
+      :default: Tiếng Xhosa
+    :xnr:
+      :default: Tiếng Kangri
+    :xog:
+      :default: Tiếng Soga
+    :yao:
+      :default: Tiếng Yao
+    :yap:
+      :default: Tiếng Yap
+    :yav:
+      :default: Tiếng Yangben
+    :ybb:
+      :default: Tiếng Yemba
+    :yi:
+      :default: Tiếng Yiddish
+    :yo:
+      :default: Tiếng Yoruba
+    :yrl:
+      :default: Tiếng Nheengatu
+    :yue:
+      :default: Tiếng Quảng Đông
+      :menu: Tiếng Trung (Tiếng Quảng Đông)
+    :za:
+      :default: Tiếng Choang
+    :zap:
+      :default: Tiếng Zapotec
+    :zbl:
+      :default: Ký hiệu Blissymbols
+    :zen:
+      :default: Tiếng Zenaga
+    :zgh:
+      :default: Tiếng Tamazight Chuẩn của Ma-rốc
+    :zh:
+      :default: Tiếng Trung
+      :menu: Tiếng Trung (Phổ thông)
+    :zh-Hans:
+      :long: Tiếng Trung Phổ thông (Giản thể)
+    :zh-Hant:
+      :long: Tiếng Trung Phổ thông (Phồn thể)
+    :zu:
+      :default: Tiếng Zulu
+    :zun:
+      :default: Tiếng Zuni
+    :zxx:
+      :default: Không có nội dung ngôn ngữ
+    :zza:
+      :default: Tiếng Zaza

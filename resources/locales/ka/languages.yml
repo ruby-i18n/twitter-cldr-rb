@@ -1,532 +1,1069 @@
 ---
 :ka:
   :languages:
-    :aa: აფარი
-    :ab: აფხაზური
-    :ace: აჩეხური
-    :ach: აჩოლი
-    :ada: ადანგმე
-    :ady: ადიღეური
-    :ae: ავესტური
-    :af: აფრიკაანსი
-    :agq: აღემი
-    :ain: აინუური
-    :ak: აკანი
-    :akk: აქადური
-    :ale: ალეუტური
-    :alt: სამხრეთ ალთაური
-    :am: ამჰარული
-    :an: არაგონული
-    :ang: ძველი ინგლისური
-    :ann: ობოლო
-    :anp: ანგიკა
-    :ar: არაბული
-    :ar-001: თანამედროვე სტანდარტული არაბული
-    :arc: არამეული
-    :arn: მაპუდუნგუნი
-    :arp: არაპაჰო
-    :ars: ნაჯის არაბული
-    :arw: არავაკი
-    :as: ასამური
-    :asa: ასუ
-    :ast: ასტურიული
-    :atj: ატიკამეკი
-    :av: ხუნძური
-    :awa: ავადი
-    :ay: აიმარა
-    :az: აზერბაიჯანული
-    :ba: ბაშკირული
-    :bal: ბელუჯი
-    :ban: ბალინური
-    :bas: ბასა
-    :bax: ბამუნი
-    :be: ბელარუსული
-    :bej: ბეჯა
-    :bem: ბემბა
-    :bez: ბენა
-    :bg: ბულგარული
-    :bgc: ჰარიანვი
-    :bgn: დასავლეთ ბელუჯი
-    :bho: ბოჯპური
-    :bi: ბისლამა
-    :bin: ბინი
-    :bla: სიკსიკა
-    :blo: ანიი
-    :bm: ბამბარა
-    :bn: ბენგალური
-    :bo: ტიბეტური
-    :br: ბრეტონული
-    :bra: ბრაჯი
-    :brx: ბოდო
-    :bs: ბოსნიური
-    :bua: ბურიატული
-    :bug: ბუგინური
-    :byn: ბილინი
-    :ca: კატალანური
-    :cay: კაიუგა
-    :ccp: ჩაკმა
-    :ce: ჩეჩნური
-    :ceb: სებუანო
-    :cgg: ჩიგა
-    :ch: ჩამორო
-    :chb: ჩიბჩა
-    :chk: ჩუკოტკური
-    :chm: მარიული
-    :chn: ჩინუკის ჟარგონი
-    :cho: ჩოკტო
-    :chp: ჩიპევიანი
-    :chr: ჩეროკი
-    :chy: ჩეიენი
-    :ckb: ცენტრალური ქურთული
-    :clc: ჩილკოტინი
-    :co: კორსიკული
-    :cop: კოპტური
-    :cr: კრი
-    :crg: მიჩიფი
-    :crh: ყირიმულ-თურქული
-    :crj: სამხრეთ-აღმოსავლეთის კრი
-    :crk: დაბლობის კრი
-    :crl: ჩრდილო-აღმოსავლეთის კრი
-    :crm: მუსური კრი
-    :crr: კაროლინური ალგონკინი
-    :crs: სესელვა-კრეოლური ფრანგული
-    :cs: ჩეხური
-    :csb: კაშუბური
-    :csw: ჭაობის კრი
-    :cu: საეკლესიო სლავური
-    :cv: ჩუვაშური
-    :cy: უელსური
-    :da: დანიური
-    :dak: დაკოტური
-    :dar: დარგუული
-    :dav: ტაიტა
-    :de: გერმანული
-    :de-AT: ავსტრიული გერმანული
-    :de-CH: შვეიცარიული ზემოგერმანული
-    :del: დელავერული
-    :den: სლეივი
-    :dgr: დოგრიბი
-    :din: დინკა
-    :dje: ზარმა
-    :doi: დოგრი
-    :dsb: ქვემოსორბული
-    :dua: დუალა
-    :dum: საშუალო ჰოლანდიური
-    :dv: დივეჰი
-    :dyo: დიოლა
-    :dyu: დიულა
-    :dz: ძონგკხა
-    :dzg: დაზაგა
-    :ebu: ემბუ
-    :ee: ევე
-    :efi: ეფიკი
-    :egy: ძველეგვიპტური
-    :eka: ეკაჯუკი
-    :el: ბერძნული
-    :en: ინგლისური
-    :en-AU: ავსტრალიური ინგლისური
-    :en-CA: კანადური ინგლისური
-    :en-GB: ბრიტანული ინგლისური
-    :en-US: ამერიკული ინგლისური
-    :enm: საშუალო ინგლისური
-    :eo: ესპერანტო
-    :es: ესპანური
-    :es-419: ლათინურ ამერიკული ესპანური
-    :es-ES: ევროპული ესპანური
-    :es-MX: მექსიკური ესპანური
-    :et: ესტონური
-    :eu: ბასკური
-    :ewo: ევონდო
-    :fa: სპარსული
-    :fa-AF: დარი
-    :ff: ფულა
-    :fi: ფინური
-    :fil: ფილიპინური
-    :fj: ფიჯი
-    :fo: ფარერული
-    :fon: ფონი
-    :fr: ფრანგული
-    :fr-CA: კანადური ფრანგული
-    :fr-CH: შვეიცარიული ფრანგული
-    :frc: კაჟუნური ფრანგული
-    :frm: საშუალო ფრანგული
-    :fro: ძველი ფრანგული
-    :frr: ჩრდილოფრიზიული
-    :frs: აღმოსავლეთფრიზიული
-    :fur: ფრიულური
-    :fy: დასავლეთფრიზიული
-    :ga: ირლანდიური
-    :gaa: გა
-    :gag: გაგაუზური
-    :gba: გბაია
-    :gd: შოტლანდიური გელური
-    :gez: გეეზი
-    :gil: გილბერტული
-    :gl: გალისიური
-    :gmh: საშუალო ზემოგერმანული
-    :gn: გუარანი
-    :goh: ძველი ზემოგერმანული
-    :gon: გონდი
-    :gor: გორონტალო
-    :got: გოთური
-    :grc: ძველი ბერძნული
-    :gsw: შვეიცარიული გერმანული
-    :gu: გუჯარათი
-    :guz: გუსიი
-    :gv: მენური
-    :gwi: გვიჩინი
-    :ha: ჰაუსა
-    :hai: ჰაიდა
-    :haw: ჰავაიური
-    :hax: სამხრეთული ჰაიდა
-    :he: ებრაული
-    :hi: ჰინდი
-    :hil: ჰილიგაინონი
-    :hit: ხეთური
-    :hmn: ჰმონგი
-    :hr: ხორვატული
-    :hsb: ზემოსორბული
-    :ht: ჰაიტიური კრეოლი
-    :hu: უნგრული
-    :hup: ჰუპა
-    :hur: ჰალკომელემი
-    :hy: სომხური
-    :hz: ჰერერო
-    :ia: ინტერლინგუალური
-    :iba: იბანი
-    :ibb: იბიბიო
-    :id: ინდონეზიური
-    :ie: ინტერლინგი
-    :ig: იგბო
-    :ii: სიჩუანის ი
-    :ikt: დასავლეთ-კანადური ინუკტიტუტი
-    :ilo: ილოკო
-    :inh: ინგუშური
-    :io: იდო
-    :is: ისლანდიური
-    :it: იტალიური
-    :iu: ინუკტიტუტი
-    :ja: იაპონური
-    :jbo: ლოჟბანი
-    :jgo: ნგომბა
-    :jmc: კიმაშამი
-    :jpr: იუდეო-სპარსული
-    :jrb: იუდეო-არაბული
-    :jv: იავური
-    :ka: ქართული
-    :kaa: ყარაყალფახური
-    :kab: კაბილური
-    :kac: კაჩინი
-    :kaj: კაჯი
-    :kam: კამბა
-    :kbd: ყაბარდოული
-    :kcg: ტიაპი
-    :kde: მაკონდე
-    :kea: კაბუვერდიანუ
-    :kfo: კორო
-    :kg: კონგო
-    :kgp: კაინგანგი
-    :kha: ხასი
-    :khq: კოირა-ჩიინი
-    :ki: კიკუიუ
-    :kj: კუნამა
-    :kk: ყაზახური
-    :kkj: კაკო
-    :kl: დასავლეთ გრენლანდიური
-    :kln: კალენჯინი
-    :km: ქმერული
-    :kmb: კიმბუნდუ
-    :kn: კანადა
-    :ko: კორეული
-    :koi: კომი-პერმიაკული
-    :kok: კონკანი
-    :kos: კუსაიე
-    :kpe: კპელე
-    :kr: კანური
-    :krc: ყარაჩაულ-ბალყარული
-    :krl: კარელიური
-    :kru: კურუქი
-    :ks: ქაშმირული
-    :ksb: შამბალა
-    :ksf: ბაფია
-    :ksh: კიოლში
-    :ku: კურმანჯი
-    :kum: ყუმუხური
-    :kut: კუტენაი
-    :kv: კომი
-    :kw: კორნული
-    :kwk: კვაკვალა
-    :kxv: კუვი
-    :ky: ყირგიზული
-    :la: ლათინური
-    :lad: ლადინო
-    :lag: ლანგი
-    :lah: ლანდა
-    :lam: ლამბა
-    :lb: ლუქსემბურგული
-    :lez: ლეზგიური
-    :lg: განდა
-    :li: ლიმბურგული
-    :lij: ლიგურიული
-    :lil: ლილიეტი
-    :lkt: ლაკოტა
-    :lmo: ლომბარდიული
-    :ln: ლინგალა
-    :lo: ლაოსური
-    :lol: მონგო
-    :lou: ლუიზიანას კრეოლური
-    :loz: ლოზი
-    :lrc: ჩრდილოეთ ლური
-    :lsm: სამია
-    :lt: ლიეტუვური
-    :lu: ლუბა-კატანგა
-    :lua: ლუბა-ლულუა
-    :lui: ლუისენიო
-    :lun: ლუნდა
-    :luo: ლუო
-    :lus: მიზო
-    :luy: ლუჰია
-    :lv: ლატვიური
-    :mad: მადურული
-    :maf: მაფა
-    :mag: მაგაჰი
-    :mai: მაითილი
-    :mak: მაკასარი
-    :mas: მასაი
-    :mde: მაბა
-    :mdf: მოქშა
-    :men: მენდე
-    :mer: მერუ
-    :mfe: მორისიენი
-    :mg: მალაგასიური
-    :mga: საშუალო ირლანდიური
-    :mgh: მაქუვა-მეეტო
-    :mgo: მეტა-ენა
-    :mh: მარშალური
-    :mi: მაორი
-    :mic: მიკმაკი
-    :min: მინანგკაბაუ
-    :mk: მაკედონური
-    :ml: მალაიალამური
-    :mn: მონღოლური
-    :mnc: მანჯურიული
-    :mni: მანიპური
-    :moe: ინუ-აიმუნი
-    :moh: მოჰაუკური
-    :mos: მოსი
-    :mr: მარათჰი
-    :ms: მალაიური
-    :mt: მალტური
-    :mua: მუნდანგი
-    :mul: სხვადასხვა ენა
-    :mus: კრიკი
-    :mwl: მირანდული
-    :mwr: მარვარი
-    :my: ბირმული
-    :mye: მიენე
-    :myv: ერზია
-    :mzn: მაზანდერანული
-    :na: ნაურუ
-    :nap: ნეაპოლიტანური
-    :naq: ნამა
-    :nb: ნორვეგიული ბუკმოლი
-    :nd: ჩრდილოეთ ნდებელე
-    :nds: ქვემოგერმანული
-    :nds-NL: ქვემოსაქსონური
-    :ne: ნეპალური
-    :new: ნევარი
-    :ng: ნდონგა
-    :nia: ნიასი
-    :niu: ნიუე
-    :nl: ნიდერლანდური
-    :nl-BE: ფლამანდიური
-    :nmg: კვასიო
-    :nn: ნორვეგიული ნიუნორსკი
-    :nnh: ნგიმბუნი
-    :no: ნორვეგიული
-    :nog: ნოღაური
-    :non: ძველსკანდინავიური
-    :nqo: ნკო
-    :nr: სამხრეთ ნდებელური
-    :nso: ჩრდილოეთ სოთო
-    :nus: ნუერი
-    :nv: ნავახო
-    :nwc: კლასიკური ნევარული
-    :ny: ნიანჯა
-    :nym: ნიამვეზი
-    :nyn: ნიანკოლე
-    :nyo: ნიორო
-    :nzi: ნზიმა
-    :oc: ოქსიტანური
-    :oj: ოჯიბვე
-    :ojb: ჩრდილო-დასავლეთის ოჯიბვა
-    :ojc: ცენტრალური ოჯიბვე
-    :ojs: ოჯი-კრი
-    :ojw: დასავლეთის ოჯიბვა
-    :oka: ოკანაგანი
-    :om: ორომო
-    :or: ორია
-    :os: ოსური
-    :pa: პენჯაბური
-    :pag: პანგასინანი
-    :pal: ფალაური
-    :pam: პამპანგა
-    :pap: პაპიამენტო
-    :pau: ფალაუანი
-    :pcm: ნიგერიული კრეოლური
-    :peo: ძველი სპარსული
-    :phn: ფინიკიური
-    :pi: პალი
-    :pis: პიჯინი
-    :pl: პოლონური
-    :pms: პიემონტური
-    :pqm: მალისეტ-პასამაკვოდი
-    :prg: პრუსიული
-    :pro: ძველი პროვანსული
-    :ps: პუშტუ
-    :pt: პორტუგალიური
-    :pt-BR: ბრაზილიური პორტუგალიური
-    :pt-PT: ევროპული პორტუგალიური
-    :qu: კეჩუა
-    :quc: კიჩე
-    :raj: რაჯასთანი
-    :rap: რაპანუი
-    :rar: რაროტონგული
-    :rhg: როჰინგა
-    :rm: რეტორომანული
-    :rn: რუნდი
-    :ro: რუმინული
-    :ro-MD: მოლდავური
-    :rof: რომბო
-    :rom: ბოშური
-    :ru: რუსული
-    :rup: არომანული
-    :rw: კინიარუანდა
-    :rwk: რუა
-    :sa: სანსკრიტი
-    :sad: სანდავე
-    :sah: იაკუტური
-    :sam: სამარიულ-არამეული
-    :saq: სამბურუ
-    :sat: სანტალი
-    :sba: ნგამბაი
-    :sbp: სანგუ
-    :sc: სარდინიული
-    :scn: სიცილიური
-    :sco: შოტლანდიური
-    :sd: სინდჰური
-    :sdh: სამხრეთქურთული
-    :se: ჩრდილოეთ საამური
-    :see: სენეკა
-    :seh: სენა
-    :sel: სელკუპური
-    :ses: კოირაბორო-სენი
-    :sg: სანგო
-    :sga: ძველი ირლანდიური
-    :sh: სერბულ-ხორვატული
-    :shi: შილჰა
-    :shn: შანი
-    :shu: ჩადური არაბული
-    :si: სინჰალური
-    :sk: სლოვაკური
-    :sl: სლოვენური
-    :slh: სამხრეთული ლუშუციდი
-    :sm: სამოა
-    :sma: სამხრეთსამური
-    :smj: ლულე-საამური
-    :smn: ინარი-საამური
-    :sms: სკოლტ-საამური
-    :sn: შონა
-    :snk: სონინკე
-    :so: სომალიური
-    :sq: ალბანური
-    :sr: სერბული
-    :srn: სრანან ტონგო
-    :ss: სუატი
-    :ssy: საჰო
-    :st: სამხრეთ სოთოს ენა
-    :str: სტრეიტს სალიში
-    :su: სუნდური
-    :suk: სუკუმა
-    :sux: შუმერული
-    :sv: შვედური
-    :sw: სუაჰილი
-    :sw-CD: კონგოს სუაჰილი
-    :swb: კომორული
-    :syc: კლასიკური სირიული
-    :syr: სირიული
-    :szl: სილესიური
-    :ta: ტამილური
-    :tce: სამხრეთ ტუჩონი
-    :te: ტელუგუ
-    :tem: ტინმე
-    :teo: ტესო
-    :tet: ტეტუმი
-    :tg: ტაჯიკური
-    :tgx: ტაგიში
-    :th: ტაილანდური
-    :tht: ტალტანი
-    :ti: ტიგრინია
-    :tig: თიგრე
-    :tk: თურქმენული
-    :tlh: კლინგონი
-    :tli: ტლინგიტი
-    :tn: ტსვანა
-    :to: ტონგანური
-    :tok: ტოკი-პონა
-    :tpi: ტოკ-პისინი
-    :tr: თურქული
-    :trv: ტაროკო
-    :ts: ტსონგა
-    :tt: თათრული
-    :ttm: ჩრდილოეთ ტუჩონი
-    :tum: ტუმბუკა
-    :tvl: ტუვალუ
-    :tw: თუი
-    :twq: ტასავაქი
-    :ty: ტაიტური
-    :tyv: ტუვა
-    :tzm: ცენტრალური მოროკოს ტამაზიგხტი
-    :udm: უდმურტული
-    :ug: უიღურული
-    :uga: უგარითული
-    :uk: უკრაინული
-    :umb: უმბუნდუ
-    :und: უცნობი ენა
-    :ur: ურდუ
-    :uz: უზბეკური
-    :vai: ვაი
-    :ve: ვენდა
-    :vec: ვენეციური
-    :vi: ვიეტნამური
-    :vmw: მაკჰუვა
-    :vo: ვოლაპუკი
-    :vun: ვუნჯო
-    :wa: ვალონური
-    :wae: ვალსერი
-    :wal: ველაითა
-    :war: ვარაი
-    :wbp: ვალპირი
-    :wo: ვოლოფური
-    :wuu: ვუ
-    :xal: ყალმუხური
-    :xh: ქჰოსა
-    :xnr: კანგრი
-    :xog: სოგა
-    :yav: იანგბენი
-    :ybb: იემბა
-    :yi: იდიში
-    :yo: იორუბა
-    :yrl: ნენგატუ
-    :yue: კანტონური
-    :za: ზჰუანგი
-    :zbl: ბლისსიმბოლოები
-    :zen: ზენაგა
-    :zgh: სტანდარტული მაროკოული ტამაზიგხტი
-    :zh: ჩინური
-    :zh-Hans: გამარტივებული ჩინური
-    :zh-Hant: ტრადიციული ჩინური
-    :zu: ზულუ
-    :zun: ზუნი
-    :zxx: ლინგვისტური შიგთავსი არ არის
-    :zza: ზაზაკი
+    :aa:
+      :default: აფარი
+    :ab:
+      :default: აფხაზური
+    :ace:
+      :default: აჩეხური
+    :ach:
+      :default: აჩოლი
+    :ada:
+      :default: ადანგმე
+    :ady:
+      :default: ადიღეური
+    :ae:
+      :default: ავესტური
+    :af:
+      :default: აფრიკაანსი
+    :agq:
+      :default: აღემი
+    :ain:
+      :default: აინუური
+    :ak:
+      :default: აკანი
+    :akk:
+      :default: აქადური
+    :ale:
+      :default: ალეუტური
+    :alt:
+      :default: სამხრეთ ალთაური
+    :am:
+      :default: ამჰარული
+    :an:
+      :default: არაგონული
+    :ang:
+      :default: ძველი ინგლისური
+    :ann:
+      :default: ობოლო
+    :anp:
+      :default: ანგიკა
+    :ar:
+      :default: არაბული
+    :ar-001:
+      :default: თანამედროვე სტანდარტული არაბული
+    :arc:
+      :default: არამეული
+    :arn:
+      :default: მაპუდუნგუნი
+    :arp:
+      :default: არაპაჰო
+    :ars:
+      :default: ნაჯის არაბული
+    :arw:
+      :default: არავაკი
+    :as:
+      :default: ასამური
+    :asa:
+      :default: ასუ
+    :ast:
+      :default: ასტურიული
+    :atj:
+      :default: ატიკამეკი
+    :av:
+      :default: ხუნძური
+    :awa:
+      :default: ავადი
+    :ay:
+      :default: აიმარა
+    :az:
+      :default: აზერბაიჯანული
+    :ba:
+      :default: ბაშკირული
+    :bal:
+      :default: ბელუჯი
+    :ban:
+      :default: ბალინური
+    :bas:
+      :default: ბასა
+    :bax:
+      :default: ბამუნი
+    :be:
+      :default: ბელარუსული
+    :bej:
+      :default: ბეჯა
+    :bem:
+      :default: ბემბა
+    :bez:
+      :default: ბენა
+    :bg:
+      :default: ბულგარული
+    :bgc:
+      :default: ჰარიანვი
+    :bgn:
+      :default: დასავლეთ ბელუჯი
+    :bho:
+      :default: ბოჯპური
+    :bi:
+      :default: ბისლამა
+    :bin:
+      :default: ბინი
+    :bla:
+      :default: სიკსიკა
+    :blo:
+      :default: ანიი
+    :bm:
+      :default: ბამბარა
+    :bn:
+      :default: ბენგალური
+    :bo:
+      :default: ტიბეტური
+    :br:
+      :default: ბრეტონული
+    :bra:
+      :default: ბრაჯი
+    :brx:
+      :default: ბოდო
+    :bs:
+      :default: ბოსნიური
+    :bua:
+      :default: ბურიატული
+    :bug:
+      :default: ბუგინური
+    :byn:
+      :default: ბილინი
+    :ca:
+      :default: კატალანური
+    :cay:
+      :default: კაიუგა
+    :ccp:
+      :default: ჩაკმა
+    :ce:
+      :default: ჩეჩნური
+    :ceb:
+      :default: სებუანო
+    :cgg:
+      :default: ჩიგა
+    :ch:
+      :default: ჩამორო
+    :chb:
+      :default: ჩიბჩა
+    :chk:
+      :default: ჩუკოტკური
+    :chm:
+      :default: მარიული
+    :chn:
+      :default: ჩინუკის ჟარგონი
+    :cho:
+      :default: ჩოკტო
+    :chp:
+      :default: ჩიპევიანი
+    :chr:
+      :default: ჩეროკი
+    :chy:
+      :default: ჩეიენი
+    :ckb:
+      :default: ცენტრალური ქურთული
+    :clc:
+      :default: ჩილკოტინი
+    :co:
+      :default: კორსიკული
+    :cop:
+      :default: კოპტური
+    :cr:
+      :default: კრი
+    :crg:
+      :default: მიჩიფი
+    :crh:
+      :default: ყირიმულ-თურქული
+    :crj:
+      :default: სამხრეთ-აღმოსავლეთის კრი
+    :crk:
+      :default: დაბლობის კრი
+    :crl:
+      :default: ჩრდილო-აღმოსავლეთის კრი
+    :crm:
+      :default: მუსური კრი
+    :crr:
+      :default: კაროლინური ალგონკინი
+    :crs:
+      :default: სესელვა-კრეოლური ფრანგული
+    :cs:
+      :default: ჩეხური
+    :csb:
+      :default: კაშუბური
+    :csw:
+      :default: ჭაობის კრი
+    :cu:
+      :default: საეკლესიო სლავური
+    :cv:
+      :default: ჩუვაშური
+    :cy:
+      :default: უელსური
+    :da:
+      :default: დანიური
+    :dak:
+      :default: დაკოტური
+    :dar:
+      :default: დარგუული
+    :dav:
+      :default: ტაიტა
+    :de:
+      :default: გერმანული
+    :de-AT:
+      :default: ავსტრიული გერმანული
+    :de-CH:
+      :default: შვეიცარიული ზემოგერმანული
+    :del:
+      :default: დელავერული
+    :den:
+      :default: სლეივი
+    :dgr:
+      :default: დოგრიბი
+    :din:
+      :default: დინკა
+    :dje:
+      :default: ზარმა
+    :doi:
+      :default: დოგრი
+    :dsb:
+      :default: ქვემოსორბული
+    :dua:
+      :default: დუალა
+    :dum:
+      :default: საშუალო ჰოლანდიური
+    :dv:
+      :default: დივეჰი
+    :dyo:
+      :default: დიოლა
+    :dyu:
+      :default: დიულა
+    :dz:
+      :default: ძონგკხა
+    :dzg:
+      :default: დაზაგა
+    :ebu:
+      :default: ემბუ
+    :ee:
+      :default: ევე
+    :efi:
+      :default: ეფიკი
+    :egy:
+      :default: ძველეგვიპტური
+    :eka:
+      :default: ეკაჯუკი
+    :el:
+      :default: ბერძნული
+    :en:
+      :default: ინგლისური
+    :en-AU:
+      :default: ავსტრალიური ინგლისური
+    :en-CA:
+      :default: კანადური ინგლისური
+    :en-GB:
+      :default: ბრიტანული ინგლისური
+      :short: ინგლისური (გაერთიანებული სამეფო)
+    :en-US:
+      :default: ამერიკული ინგლისური
+      :short: აშშ ინგლისური
+    :enm:
+      :default: საშუალო ინგლისური
+    :eo:
+      :default: ესპერანტო
+    :es:
+      :default: ესპანური
+    :es-419:
+      :default: ლათინურ ამერიკული ესპანური
+    :es-ES:
+      :default: ევროპული ესპანური
+    :es-MX:
+      :default: მექსიკური ესპანური
+    :et:
+      :default: ესტონური
+    :eu:
+      :default: ბასკური
+    :ewo:
+      :default: ევონდო
+    :fa:
+      :default: სპარსული
+    :fa-AF:
+      :default: დარი
+    :ff:
+      :default: ფულა
+    :fi:
+      :default: ფინური
+    :fil:
+      :default: ფილიპინური
+    :fj:
+      :default: ფიჯი
+    :fo:
+      :default: ფარერული
+    :fon:
+      :default: ფონი
+    :fr:
+      :default: ფრანგული
+    :fr-CA:
+      :default: კანადური ფრანგული
+    :fr-CH:
+      :default: შვეიცარიული ფრანგული
+    :frc:
+      :default: კაჟუნური ფრანგული
+    :frm:
+      :default: საშუალო ფრანგული
+    :fro:
+      :default: ძველი ფრანგული
+    :frr:
+      :default: ჩრდილოფრიზიული
+    :frs:
+      :default: აღმოსავლეთფრიზიული
+    :fur:
+      :default: ფრიულური
+    :fy:
+      :default: დასავლეთფრიზიული
+    :ga:
+      :default: ირლანდიური
+    :gaa:
+      :default: გა
+    :gag:
+      :default: გაგაუზური
+    :gba:
+      :default: გბაია
+    :gd:
+      :default: შოტლანდიური გელური
+    :gez:
+      :default: გეეზი
+    :gil:
+      :default: გილბერტული
+    :gl:
+      :default: გალისიური
+    :gmh:
+      :default: საშუალო ზემოგერმანული
+    :gn:
+      :default: გუარანი
+    :goh:
+      :default: ძველი ზემოგერმანული
+    :gon:
+      :default: გონდი
+    :gor:
+      :default: გორონტალო
+    :got:
+      :default: გოთური
+    :grc:
+      :default: ძველი ბერძნული
+    :gsw:
+      :default: შვეიცარიული გერმანული
+    :gu:
+      :default: გუჯარათი
+    :guz:
+      :default: გუსიი
+    :gv:
+      :default: მენური
+    :gwi:
+      :default: გვიჩინი
+    :ha:
+      :default: ჰაუსა
+    :hai:
+      :default: ჰაიდა
+    :haw:
+      :default: ჰავაიური
+    :hax:
+      :default: სამხრეთული ჰაიდა
+    :he:
+      :default: ებრაული
+    :hi:
+      :default: ჰინდი
+    :hi-Latn:
+      :variant: ჰინგლისური
+    :hil:
+      :default: ჰილიგაინონი
+    :hit:
+      :default: ხეთური
+    :hmn:
+      :default: ჰმონგი
+    :hr:
+      :default: ხორვატული
+    :hsb:
+      :default: ზემოსორბული
+    :ht:
+      :default: ჰაიტიური კრეოლი
+    :hu:
+      :default: უნგრული
+    :hup:
+      :default: ჰუპა
+    :hur:
+      :default: ჰალკომელემი
+    :hy:
+      :default: სომხური
+    :hz:
+      :default: ჰერერო
+    :ia:
+      :default: ინტერლინგუალური
+    :iba:
+      :default: იბანი
+    :ibb:
+      :default: იბიბიო
+    :id:
+      :default: ინდონეზიური
+    :ie:
+      :default: ინტერლინგი
+    :ig:
+      :default: იგბო
+    :ii:
+      :default: სიჩუანის ი
+    :ikt:
+      :default: დასავლეთ-კანადური ინუკტიტუტი
+    :ilo:
+      :default: ილოკო
+    :inh:
+      :default: ინგუშური
+    :io:
+      :default: იდო
+    :is:
+      :default: ისლანდიური
+    :it:
+      :default: იტალიური
+    :iu:
+      :default: ინუკტიტუტი
+    :ja:
+      :default: იაპონური
+    :jbo:
+      :default: ლოჟბანი
+    :jgo:
+      :default: ნგომბა
+    :jmc:
+      :default: კიმაშამი
+    :jpr:
+      :default: იუდეო-სპარსული
+    :jrb:
+      :default: იუდეო-არაბული
+    :jv:
+      :default: იავური
+    :ka:
+      :default: ქართული
+    :kaa:
+      :default: ყარაყალფახური
+    :kab:
+      :default: კაბილური
+    :kac:
+      :default: კაჩინი
+    :kaj:
+      :default: კაჯი
+    :kam:
+      :default: კამბა
+    :kbd:
+      :default: ყაბარდოული
+    :kcg:
+      :default: ტიაპი
+    :kde:
+      :default: მაკონდე
+    :kea:
+      :default: კაბუვერდიანუ
+    :kfo:
+      :default: კორო
+    :kg:
+      :default: კონგო
+    :kgp:
+      :default: კაინგანგი
+    :kha:
+      :default: ხასი
+    :khq:
+      :default: კოირა-ჩიინი
+    :ki:
+      :default: კიკუიუ
+    :kj:
+      :default: კუნამა
+    :kk:
+      :default: ყაზახური
+    :kkj:
+      :default: კაკო
+    :kl:
+      :default: დასავლეთ გრენლანდიური
+    :kln:
+      :default: კალენჯინი
+    :km:
+      :default: ქმერული
+    :kmb:
+      :default: კიმბუნდუ
+    :kn:
+      :default: კანადა
+    :ko:
+      :default: კორეული
+    :koi:
+      :default: კომი-პერმიაკული
+    :kok:
+      :default: კონკანი
+    :kos:
+      :default: კუსაიე
+    :kpe:
+      :default: კპელე
+    :kr:
+      :default: კანური
+    :krc:
+      :default: ყარაჩაულ-ბალყარული
+    :krl:
+      :default: კარელიური
+    :kru:
+      :default: კურუქი
+    :ks:
+      :default: ქაშმირული
+    :ksb:
+      :default: შამბალა
+    :ksf:
+      :default: ბაფია
+    :ksh:
+      :default: კიოლში
+    :ku:
+      :default: კურმანჯი
+    :kum:
+      :default: ყუმუხური
+    :kut:
+      :default: კუტენაი
+    :kv:
+      :default: კომი
+    :kw:
+      :default: კორნული
+    :kwk:
+      :default: კვაკვალა
+    :kxv:
+      :default: კუვი
+    :ky:
+      :default: ყირგიზული
+    :la:
+      :default: ლათინური
+    :lad:
+      :default: ლადინო
+    :lag:
+      :default: ლანგი
+    :lah:
+      :default: ლანდა
+    :lam:
+      :default: ლამბა
+    :lb:
+      :default: ლუქსემბურგული
+    :lez:
+      :default: ლეზგიური
+    :lg:
+      :default: განდა
+    :li:
+      :default: ლიმბურგული
+    :lij:
+      :default: ლიგურიული
+    :lil:
+      :default: ლილიეტი
+    :lkt:
+      :default: ლაკოტა
+    :lmo:
+      :default: ლომბარდიული
+    :ln:
+      :default: ლინგალა
+    :lo:
+      :default: ლაოსური
+    :lol:
+      :default: მონგო
+    :lou:
+      :default: ლუიზიანას კრეოლური
+    :loz:
+      :default: ლოზი
+    :lrc:
+      :default: ჩრდილოეთ ლური
+    :lsm:
+      :default: სამია
+    :lt:
+      :default: ლიეტუვური
+    :lu:
+      :default: ლუბა-კატანგა
+    :lua:
+      :default: ლუბა-ლულუა
+    :lui:
+      :default: ლუისენიო
+    :lun:
+      :default: ლუნდა
+    :luo:
+      :default: ლუო
+    :lus:
+      :default: მიზო
+    :luy:
+      :default: ლუჰია
+    :lv:
+      :default: ლატვიური
+    :mad:
+      :default: მადურული
+    :maf:
+      :default: მაფა
+    :mag:
+      :default: მაგაჰი
+    :mai:
+      :default: მაითილი
+    :mak:
+      :default: მაკასარი
+    :mas:
+      :default: მასაი
+    :mde:
+      :default: მაბა
+    :mdf:
+      :default: მოქშა
+    :men:
+      :default: მენდე
+    :mer:
+      :default: მერუ
+    :mfe:
+      :default: მორისიენი
+    :mg:
+      :default: მალაგასიური
+    :mga:
+      :default: საშუალო ირლანდიური
+    :mgh:
+      :default: მაქუვა-მეეტო
+    :mgo:
+      :default: მეტა-ენა
+    :mh:
+      :default: მარშალური
+    :mi:
+      :default: მაორი
+    :mic:
+      :default: მიკმაკი
+    :min:
+      :default: მინანგკაბაუ
+    :mk:
+      :default: მაკედონური
+    :ml:
+      :default: მალაიალამური
+    :mn:
+      :default: მონღოლური
+    :mnc:
+      :default: მანჯურიული
+    :mni:
+      :default: მანიპური
+    :moe:
+      :default: ინუ-აიმუნი
+    :moh:
+      :default: მოჰაუკური
+    :mos:
+      :default: მოსი
+    :mr:
+      :default: მარათჰი
+    :ms:
+      :default: მალაიური
+    :mt:
+      :default: მალტური
+    :mua:
+      :default: მუნდანგი
+    :mul:
+      :default: სხვადასხვა ენა
+    :mus:
+      :default: კრიკი
+    :mwl:
+      :default: მირანდული
+    :mwr:
+      :default: მარვარი
+    :my:
+      :default: ბირმული
+    :mye:
+      :default: მიენე
+    :myv:
+      :default: ერზია
+    :mzn:
+      :default: მაზანდერანული
+    :na:
+      :default: ნაურუ
+    :nap:
+      :default: ნეაპოლიტანური
+    :naq:
+      :default: ნამა
+    :nb:
+      :default: ნორვეგიული ბუკმოლი
+    :nd:
+      :default: ჩრდილოეთ ნდებელე
+    :nds:
+      :default: ქვემოგერმანული
+    :nds-NL:
+      :default: ქვემოსაქსონური
+    :ne:
+      :default: ნეპალური
+    :new:
+      :default: ნევარი
+    :ng:
+      :default: ნდონგა
+    :nia:
+      :default: ნიასი
+    :niu:
+      :default: ნიუე
+    :nl:
+      :default: ნიდერლანდური
+    :nl-BE:
+      :default: ფლამანდიური
+    :nmg:
+      :default: კვასიო
+    :nn:
+      :default: ნორვეგიული ნიუნორსკი
+    :nnh:
+      :default: ნგიმბუნი
+    :no:
+      :default: ნორვეგიული
+    :nog:
+      :default: ნოღაური
+    :non:
+      :default: ძველსკანდინავიური
+    :nqo:
+      :default: ნკო
+    :nr:
+      :default: სამხრეთ ნდებელური
+    :nso:
+      :default: ჩრდილოეთ სოთო
+    :nus:
+      :default: ნუერი
+    :nv:
+      :default: ნავახო
+    :nwc:
+      :default: კლასიკური ნევარული
+    :ny:
+      :default: ნიანჯა
+    :nym:
+      :default: ნიამვეზი
+    :nyn:
+      :default: ნიანკოლე
+    :nyo:
+      :default: ნიორო
+    :nzi:
+      :default: ნზიმა
+    :oc:
+      :default: ოქსიტანური
+    :oj:
+      :default: ოჯიბვე
+    :ojb:
+      :default: ჩრდილო-დასავლეთის ოჯიბვა
+    :ojc:
+      :default: ცენტრალური ოჯიბვე
+    :ojs:
+      :default: ოჯი-კრი
+    :ojw:
+      :default: დასავლეთის ოჯიბვა
+    :oka:
+      :default: ოკანაგანი
+    :om:
+      :default: ორომო
+    :or:
+      :default: ორია
+    :os:
+      :default: ოსური
+    :pa:
+      :default: პენჯაბური
+    :pag:
+      :default: პანგასინანი
+    :pal:
+      :default: ფალაური
+    :pam:
+      :default: პამპანგა
+    :pap:
+      :default: პაპიამენტო
+    :pau:
+      :default: ფალაუანი
+    :pcm:
+      :default: ნიგერიული კრეოლური
+    :peo:
+      :default: ძველი სპარსული
+    :phn:
+      :default: ფინიკიური
+    :pi:
+      :default: პალი
+    :pis:
+      :default: პიჯინი
+    :pl:
+      :default: პოლონური
+    :pms:
+      :default: პიემონტური
+    :pqm:
+      :default: მალისეტ-პასამაკვოდი
+    :prg:
+      :default: პრუსიული
+    :pro:
+      :default: ძველი პროვანსული
+    :ps:
+      :default: პუშტუ
+    :pt:
+      :default: პორტუგალიური
+    :pt-BR:
+      :default: ბრაზილიური პორტუგალიური
+    :pt-PT:
+      :default: ევროპული პორტუგალიური
+    :qu:
+      :default: კეჩუა
+    :quc:
+      :default: კიჩე
+    :raj:
+      :default: რაჯასთანი
+    :rap:
+      :default: რაპანუი
+    :rar:
+      :default: რაროტონგული
+    :rhg:
+      :default: როჰინგა
+    :rm:
+      :default: რეტორომანული
+    :rn:
+      :default: რუნდი
+    :ro:
+      :default: რუმინული
+    :ro-MD:
+      :default: მოლდავური
+    :rof:
+      :default: რომბო
+    :rom:
+      :default: ბოშური
+    :ru:
+      :default: რუსული
+    :rup:
+      :default: არომანული
+    :rw:
+      :default: კინიარუანდა
+    :rwk:
+      :default: რუა
+    :sa:
+      :default: სანსკრიტი
+    :sad:
+      :default: სანდავე
+    :sah:
+      :default: იაკუტური
+    :sam:
+      :default: სამარიულ-არამეული
+    :saq:
+      :default: სამბურუ
+    :sat:
+      :default: სანტალი
+    :sba:
+      :default: ნგამბაი
+    :sbp:
+      :default: სანგუ
+    :sc:
+      :default: სარდინიული
+    :scn:
+      :default: სიცილიური
+    :sco:
+      :default: შოტლანდიური
+    :sd:
+      :default: სინდჰური
+    :sdh:
+      :default: სამხრეთქურთული
+    :se:
+      :default: ჩრდილოეთ საამური
+    :see:
+      :default: სენეკა
+    :seh:
+      :default: სენა
+    :sel:
+      :default: სელკუპური
+    :ses:
+      :default: კოირაბორო-სენი
+    :sg:
+      :default: სანგო
+    :sga:
+      :default: ძველი ირლანდიური
+    :sh:
+      :default: სერბულ-ხორვატული
+    :shi:
+      :default: შილჰა
+    :shn:
+      :default: შანი
+    :shu:
+      :default: ჩადური არაბული
+    :si:
+      :default: სინჰალური
+    :sk:
+      :default: სლოვაკური
+    :sl:
+      :default: სლოვენური
+    :slh:
+      :default: სამხრეთული ლუშუციდი
+    :sm:
+      :default: სამოა
+    :sma:
+      :default: სამხრეთსამური
+    :smj:
+      :default: ლულე-საამური
+    :smn:
+      :default: ინარი-საამური
+    :sms:
+      :default: სკოლტ-საამური
+    :sn:
+      :default: შონა
+    :snk:
+      :default: სონინკე
+    :so:
+      :default: სომალიური
+    :sq:
+      :default: ალბანური
+    :sr:
+      :default: სერბული
+    :srn:
+      :default: სრანან ტონგო
+    :ss:
+      :default: სუატი
+    :ssy:
+      :default: საჰო
+    :st:
+      :default: სამხრეთ სოთოს ენა
+    :str:
+      :default: სტრეიტს სალიში
+    :su:
+      :default: სუნდური
+    :suk:
+      :default: სუკუმა
+    :sux:
+      :default: შუმერული
+    :sv:
+      :default: შვედური
+    :sw:
+      :default: სუაჰილი
+    :sw-CD:
+      :default: კონგოს სუაჰილი
+    :swb:
+      :default: კომორული
+    :syc:
+      :default: კლასიკური სირიული
+    :syr:
+      :default: სირიული
+    :szl:
+      :default: სილესიური
+    :ta:
+      :default: ტამილური
+    :tce:
+      :default: სამხრეთ ტუჩონი
+    :te:
+      :default: ტელუგუ
+    :tem:
+      :default: ტინმე
+    :teo:
+      :default: ტესო
+    :tet:
+      :default: ტეტუმი
+    :tg:
+      :default: ტაჯიკური
+    :tgx:
+      :default: ტაგიში
+    :th:
+      :default: ტაილანდური
+    :tht:
+      :default: ტალტანი
+    :ti:
+      :default: ტიგრინია
+    :tig:
+      :default: თიგრე
+    :tk:
+      :default: თურქმენული
+    :tlh:
+      :default: კლინგონი
+    :tli:
+      :default: ტლინგიტი
+    :tn:
+      :default: ტსვანა
+    :to:
+      :default: ტონგანური
+    :tok:
+      :default: ტოკი-პონა
+    :tpi:
+      :default: ტოკ-პისინი
+    :tr:
+      :default: თურქული
+    :trv:
+      :default: ტაროკო
+    :ts:
+      :default: ტსონგა
+    :tt:
+      :default: თათრული
+    :ttm:
+      :default: ჩრდილოეთ ტუჩონი
+    :tum:
+      :default: ტუმბუკა
+    :tvl:
+      :default: ტუვალუ
+    :tw:
+      :default: თუი
+    :twq:
+      :default: ტასავაქი
+    :ty:
+      :default: ტაიტური
+    :tyv:
+      :default: ტუვა
+    :tzm:
+      :default: ცენტრალური მოროკოს ტამაზიგხტი
+    :udm:
+      :default: უდმურტული
+    :ug:
+      :default: უიღურული
+    :uga:
+      :default: უგარითული
+    :uk:
+      :default: უკრაინული
+    :umb:
+      :default: უმბუნდუ
+    :und:
+      :default: უცნობი ენა
+    :ur:
+      :default: ურდუ
+    :uz:
+      :default: უზბეკური
+    :vai:
+      :default: ვაი
+    :ve:
+      :default: ვენდა
+    :vec:
+      :default: ვენეციური
+    :vi:
+      :default: ვიეტნამური
+    :vmw:
+      :default: მაკჰუვა
+    :vo:
+      :default: ვოლაპუკი
+    :vun:
+      :default: ვუნჯო
+    :wa:
+      :default: ვალონური
+    :wae:
+      :default: ვალსერი
+    :wal:
+      :default: ველაითა
+    :war:
+      :default: ვარაი
+    :wbp:
+      :default: ვალპირი
+    :wo:
+      :default: ვოლოფური
+    :wuu:
+      :default: ვუ
+    :xal:
+      :default: ყალმუხური
+    :xh:
+      :default: ქჰოსა
+    :xnr:
+      :default: კანგრი
+    :xog:
+      :default: სოგა
+    :yav:
+      :default: იანგბენი
+    :ybb:
+      :default: იემბა
+    :yi:
+      :default: იდიში
+    :yo:
+      :default: იორუბა
+    :yrl:
+      :default: ნენგატუ
+    :yue:
+      :default: კანტონური
+      :menu: ჩინური, კანტონური
+    :za:
+      :default: ზჰუანგი
+    :zbl:
+      :default: ბლისსიმბოლოები
+    :zen:
+      :default: ზენაგა
+    :zgh:
+      :default: სტანდარტული მაროკოული ტამაზიგხტი
+    :zh:
+      :default: ჩინური
+      :menu: ჩინური, მანდარინი
+    :zh-Hans:
+      :default: გამარტივებული ჩინური
+      :long: გამარტივებული ჩინური მანდარინი
+    :zh-Hant:
+      :default: ტრადიციული ჩინური
+      :long: ტრადიციული ჩინური მანდარინი
+    :zu:
+      :default: ზულუ
+    :zun:
+      :default: ზუნი
+    :zxx:
+      :default: ლინგვისტური შიგთავსი არ არის
+    :zza:
+      :default: ზაზაკი

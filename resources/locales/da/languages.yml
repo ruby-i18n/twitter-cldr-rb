@@ -1,577 +1,1161 @@
 ---
 :da:
   :languages:
-    :aa: afar
-    :ab: abkhasisk
-    :ace: achinesisk
-    :ach: acoli
-    :ada: adangme
-    :ady: adyghe
-    :ae: avestan
-    :af: afrikaans
-    :afh: afrihili
-    :agq: aghem
-    :ain: ainu
-    :ak: akan
-    :akk: akkadisk
-    :ale: aleutisk
-    :alt: sydaltaisk
-    :am: amharisk
-    :an: aragonsk
-    :ang: oldengelsk
-    :ann: obolo
-    :anp: angika
-    :ar: arabisk
-    :ar-001: moderne standardarabisk
-    :arc: aramæisk
-    :arn: mapudungun
-    :arp: arapaho
-    :ars: Najd-arabisk
-    :arw: arawak
-    :as: assamesisk
-    :asa: asu
-    :ast: asturisk
-    :atj: atikamekw
-    :av: avarisk
-    :awa: awadhi
-    :ay: aymara
-    :az: aserbajdsjansk
-    :ba: bashkir
-    :bal: baluchi
-    :ban: balinesisk
-    :bas: basaa
-    :bax: bamun
-    :bbj: ghomala
-    :be: belarusisk
-    :bej: beja
-    :bem: bemba
-    :bez: bena
-    :bfd: bafut
-    :bg: bulgarsk
-    :bgc: harianvi
-    :bgn: vestbaluchi
-    :bho: bhojpuri
-    :bi: bislama
-    :bik: bikol
-    :bin: bini
-    :bkm: kom
-    :bla: siksika
-    :blo: anii
-    :bm: bambara
-    :bn: bengali
-    :bo: tibetansk
-    :br: bretonsk
-    :bra: braj
-    :brx: bodo
-    :bs: bosnisk
-    :bss: bakossi
-    :bua: buriatisk
-    :bug: buginesisk
-    :bum: bulu
-    :byn: blin
-    :byv: medumba
-    :ca: catalansk
-    :cad: caddo
-    :car: caribisk
-    :cay: cayuga
-    :cch: atsam
-    :ccp: chakma
-    :ce: tjetjensk
-    :ceb: cebuano
-    :cgg: chiga
-    :ch: chamorro
-    :chb: chibcha
-    :chg: chagatai
-    :chk: chuukese
-    :chm: mari
-    :chn: chinook
-    :cho: choctaw
-    :chp: chipewyan
-    :chr: cherokee
-    :chy: cheyenne
-    :ckb: sorani
-    :clc: chilcotin
-    :co: korsikansk
-    :cop: koptisk
-    :cr: cree
-    :crg: michif
-    :crh: krimtatarisk
-    :crj: sydøstcree
-    :crk: plains cree
-    :crl: nordøstcree
-    :crm: Moose-cree
-    :crr: carolina algonquisk
-    :crs: seselwa (kreol-fransk)
-    :cs: tjekkisk
-    :csb: kasjubisk
-    :csw: swampy cree
-    :cu: kirkeslavisk
-    :cv: tjuvasjisk
-    :cy: walisisk
-    :da: dansk
-    :dak: dakota
-    :dar: dargwa
-    :dav: taita
-    :de: tysk
-    :de-AT: østrigsk tysk
-    :de-CH: schweizerhøjtysk
-    :del: delaware
-    :den: athapaskisk
-    :dgr: dogrib
-    :din: dinka
-    :dje: zarma
-    :doi: dogri
-    :dsb: nedersorbisk
-    :dua: duala
-    :dum: middelhollandsk
-    :dv: divehi
-    :dyo: jola-fonyi
-    :dyu: dyula
-    :dz: dzongkha
-    :dzg: dazaga
-    :ebu: kiembu
-    :ee: ewe
-    :efi: efik
-    :egy: oldegyptisk
-    :eka: ekajuk
-    :el: græsk
-    :elx: elamitisk
-    :en: engelsk
-    :en-AU: australsk engelsk
-    :en-CA: canadisk engelsk
-    :en-GB: britisk engelsk
-    :en-US: amerikansk engelsk
-    :enm: middelengelsk
-    :eo: esperanto
-    :es: spansk
-    :es-419: latinamerikansk spansk
-    :es-ES: europæisk spansk
-    :es-MX: mexicansk spansk
-    :et: estisk
-    :eu: baskisk
-    :ewo: ewondo
-    :fa: persisk
-    :fa-AF: dari
-    :fan: fang
-    :fat: fanti
-    :ff: fulah
-    :fi: finsk
-    :fil: filippinsk
-    :fj: fijiansk
-    :fo: færøsk
-    :fon: fon
-    :fr: fransk
-    :fr-CA: canadisk fransk
-    :fr-CH: schweizisk fransk
-    :frc: cajunfransk
-    :frm: middelfransk
-    :fro: oldfransk
-    :frr: nordfrisisk
-    :frs: østfrisisk
-    :fur: friulisk
-    :fy: vestfrisisk
-    :ga: irsk
-    :gaa: ga
-    :gag: gagauzisk
-    :gan: gan-kinesisk
-    :gay: gayo
-    :gba: gbaya
-    :gd: skotsk gælisk
-    :gez: geez
-    :gil: gilbertesisk
-    :gl: galicisk
-    :gmh: middelhøjtysk
-    :gn: guarani
-    :goh: oldhøjtysk
-    :gon: gondi
-    :gor: gorontalo
-    :got: gotisk
-    :grb: grebo
-    :grc: oldgræsk
-    :gsw: schweizertysk
-    :gu: gujarati
-    :guz: gusii
-    :gv: manx
-    :gwi: gwichin
-    :ha: hausa
-    :hai: haida
-    :hak: hakka-kinesisk
-    :haw: hawaiiansk
-    :hax: sydhaida
-    :he: hebraisk
-    :hi: hindi
-    :hil: hiligaynon
-    :hit: hittitisk
-    :hmn: hmong
-    :ho: hirimotu
-    :hr: kroatisk
-    :hsb: øvresorbisk
-    :hsn: xiang-kinesisk
-    :ht: haitisk
-    :hu: ungarsk
-    :hup: hupa
-    :hur: halkomelem
-    :hy: armensk
-    :hz: herero
-    :ia: interlingua
-    :iba: iban
-    :ibb: ibibio
-    :id: indonesisk
-    :ie: interlingue
-    :ig: igbo
-    :ii: sichuan yi
-    :ik: inupiaq
-    :ikt: vestcanadisk inuktitut
-    :ilo: iloko
-    :inh: ingush
-    :io: ido
-    :is: islandsk
-    :it: italiensk
-    :iu: inuktitut
-    :ja: japansk
-    :jbo: lojban
-    :jgo: ngomba
-    :jmc: machame
-    :jpr: jødisk-persisk
-    :jrb: jødisk-arabisk
-    :jv: javanesisk
-    :ka: georgisk
-    :kaa: karakalpakisk
-    :kab: kabylsk
-    :kac: kachin
-    :kaj: jju
-    :kam: kamba
-    :kaw: kawi
-    :kbd: kabardian
-    :kbl: kanembu
-    :kcg: tyap
-    :kde: makonde
-    :kea: kapverdisk
-    :kfo: koro
-    :kg: kongo
-    :kgp: kaingang
-    :kha: khasi
-    :kho: khotanesisk
-    :khq: koyra-chiini
-    :ki: kikuyu
-    :kj: kuanyama
-    :kk: kasakhisk
-    :kkj: kako
-    :kl: grønlandsk
-    :kln: kalenjin
-    :km: khmer
-    :kmb: kimbundu
-    :kn: kannada
-    :ko: koreansk
-    :koi: komi-permjakisk
-    :kok: konkani
-    :kos: kosraean
-    :kpe: kpelle
-    :kr: kanuri
-    :krc: karatjai-balkar
-    :krl: karelsk
-    :kru: kurukh
-    :ks: kashmiri
-    :ksb: shambala
-    :ksf: bafia
-    :ksh: kölsch
-    :ku: kurmanji
-    :kum: kymyk
-    :kut: kutenaj
-    :kv: komi
-    :kw: cornisk
-    :kwk: kwakʼwala
-    :kxv: kuvi
-    :ky: kirgisisk
-    :la: latin
-    :lad: ladino
-    :lag: langi
-    :lah: lahnda
-    :lam: lamba
-    :lb: luxembourgsk
-    :lez: lezghian
-    :lg: ganda
-    :li: limburgsk
-    :lij: ligurisk
-    :lil: lillooet
-    :lkt: lakota
-    :lmo: lombardisk
-    :ln: lingala
-    :lo: lao
-    :lol: mongo
-    :lou: Louisiana-kreolsk
-    :loz: lozi
-    :lrc: nordluri
-    :lsm: saamia
-    :lt: litauisk
-    :lu: luba-Katanga
-    :lua: luba-Lulua
-    :lui: luiseno
-    :lun: lunda
-    :lus: lushai
-    :luy: luyana
-    :lv: lettisk
-    :mad: madurese
-    :maf: mafa
-    :mag: magahi
-    :mai: maithili
-    :mak: makasar
-    :man: mandingo
-    :mas: masai
-    :mde: maba
-    :mdf: moksha
-    :mdr: mandar
-    :men: mende
-    :mer: meru
-    :mfe: morisyen
-    :mg: malagassisk
-    :mga: middelirsk
-    :mgh: makhuwa-meetto
-    :mgo: meta
-    :mh: marshallese
-    :mi: maori
-    :mic: micmac
-    :min: minangkabau
-    :mk: makedonsk
-    :ml: malayalam
-    :mn: mongolsk
-    :mnc: manchu
-    :mni: manipuri
-    :moe: innu-aimun
-    :moh: mohawk
-    :mos: mossi
-    :mr: marathi
-    :ms: malajisk
-    :mt: maltesisk
-    :mua: mundang
-    :mul: flere sprog
-    :mus: creek
-    :mwl: mirandesisk
-    :mwr: marwari
-    :my: burmesisk
-    :mye: myene
-    :myv: erzya
-    :mzn: mazenisk
-    :na: nauru
-    :nan: min-kinesisk
-    :nap: napolitansk
-    :naq: nama
-    :nb: bokmål
-    :nd: nordndebele
-    :nds: nedertysk
-    :ne: nepalesisk
-    :new: newari
-    :ng: ndonga
-    :nia: nias
-    :niu: niueansk
-    :nl: nederlandsk
-    :nl-BE: flamsk
-    :nmg: kwasio
-    :nn: nynorsk
-    :nnh: ngiemboon
-    :no: norsk
-    :nog: nogai
-    :non: oldislandsk
-    :nqo: n’ko
-    :nr: sydndebele
-    :nso: nordsotho
-    :nus: nuer
-    :nv: navajo
-    :nwc: klassisk newarisk
-    :ny: nyanja
-    :nym: nyamwezi
-    :nyn: nyankole
-    :nyo: nyoro-sprog
-    :nzi: nzima
-    :oc: occitansk
-    :oj: ojibwa
-    :ojb: nordvestojibwa
-    :ojc: centralojibwa
-    :ojs: oji-cree
-    :ojw: vestojibwa
-    :oka: okanagan
-    :om: oromo
-    :or: oriya
-    :os: ossetisk
-    :osa: osage
-    :ota: osmannisk tyrkisk
-    :pa: punjabi
-    :pag: pangasinan
-    :pal: pahlavi
-    :pam: pampanga
-    :pap: papiamento
-    :pau: palauansk
-    :pcm: nigeriansk pidgin
-    :peo: oldpersisk
-    :phn: fønikisk
-    :pi: pali
-    :pis: pijin
-    :pl: polsk
-    :pms: piemontesisk
-    :pon: ponape
-    :pqm: maliseet-passamaquoddy
-    :prg: preussisk
-    :pro: oldprovencalsk
-    :ps: pashto
-    :pt: portugisisk
-    :pt-BR: brasiliansk portugisisk
-    :pt-PT: europæisk portugisisk
-    :qu: quechua
-    :quc: quiché
-    :raj: rajasthani
-    :rap: rapanui
-    :rar: rarotonga
-    :rhg: rohingya
-    :rm: rætoromansk
-    :rn: rundi
-    :ro: rumænsk
-    :ro-MD: moldovisk
-    :rof: rombo
-    :rom: romani
-    :ru: russisk
-    :rup: arumænsk
-    :rw: kinyarwanda
-    :rwk: rwa
-    :sa: sanskrit
-    :sad: sandawe
-    :sah: jakutisk
-    :sam: samaritansk aramæisk
-    :saq: samburu
-    :sas: sasak
-    :sat: santali
-    :sba: ngambay
-    :sbp: sangu
-    :sc: sardinsk
-    :scn: siciliansk
-    :sco: skotsk
-    :sd: sindhi
-    :sdh: sydkurdisk
-    :se: nordsamisk
-    :see: seneca
-    :seh: sena
-    :sel: selkupisk
-    :ses: koyraboro senni
-    :sg: sango
-    :sga: oldirsk
-    :sh: serbokroatisk
-    :shi: tachelhit
-    :shn: shan
-    :shu: tchadisk arabisk
-    :si: singalesisk
-    :sid: sidamo
-    :sk: slovakisk
-    :sl: slovensk
-    :slh: sydlushootseed
-    :sm: samoansk
-    :sma: sydsamisk
-    :smj: lulesamisk
-    :smn: enaresamisk
-    :sms: skoltesamisk
-    :sn: shona
-    :snk: soninke
-    :so: somali
-    :sog: sogdiansk
-    :sq: albansk
-    :sr: serbisk
-    :srn: sranan tongo
-    :srr: serer
-    :ss: swati
-    :ssy: saho
-    :st: sydsotho
-    :str: straits salish
-    :su: sundanesisk
-    :suk: sukuma
-    :sus: susu
-    :sux: sumerisk
-    :sv: svensk
-    :sw: swahili
-    :sw-CD: congolesisk swahili
-    :swb: comorisk
-    :syc: klassisk syrisk
-    :syr: syrisk
-    :szl: schlesisk
-    :ta: tamil
-    :tce: sydtutchone
-    :te: telugu
-    :tem: temne
-    :teo: teso
-    :ter: tereno
-    :tet: tetum
-    :tg: tadsjikisk
-    :tgx: tagish
-    :th: thai
-    :tht: tahltan
-    :ti: tigrinya
-    :tig: tigre
-    :tiv: tivi
-    :tk: turkmensk
-    :tkl: tokelau
-    :tl: tagalog
-    :tlh: klingon
-    :tli: tlingit
-    :tmh: tamashek
-    :tn: tswana
-    :to: tongansk
-    :tog: nyasa tongansk
-    :tok: toki pona
-    :tpi: tok pisin
-    :tr: tyrkisk
-    :trv: taroko
-    :ts: tsonga
-    :tsi: tsimshisk
-    :tt: tatarisk
-    :ttm: nordtutchone
-    :tum: tumbuka
-    :tvl: tuvaluansk
-    :tw: twi
-    :twq: tasawaq
-    :ty: tahitiansk
-    :tyv: tuvinian
-    :tzm: centralmarokkansk tamazight
-    :udm: udmurt
-    :ug: uygurisk
-    :uga: ugaristisk
-    :uk: ukrainsk
-    :umb: umbundu
-    :und: ukendt sprog
-    :ur: urdu
-    :uz: usbekisk
-    :ve: venda
-    :vec: venetiansk
-    :vi: vietnamesisk
-    :vmw: makhuwa
-    :vo: volapyk
-    :vot: votisk
-    :vun: vunjo
-    :wa: vallonsk
-    :wae: walsertysk
-    :wal: walamo
-    :war: waray
-    :was: washo
-    :wbp: walbiri
-    :wo: wolof
-    :wuu: wu-kinesisk
-    :xal: kalmyk
-    :xh: xhosa
-    :xnr: kangri
-    :xog: soga
-    :yao: yao
-    :yap: yapese
-    :yav: yangben
-    :ybb: yemba
-    :yi: jiddisch
-    :yo: yoruba
-    :yrl: nheengatu
-    :yue: kantonesisk
-    :za: zhuang
-    :zap: zapotec
-    :zbl: blissymboler
-    :zen: zenaga
-    :zgh: tamazight
-    :zh: kinesisk
-    :zh-Hans: forenklet kinesisk
-    :zh-Hant: traditionelt kinesisk
-    :zu: zulu
-    :zun: zuni
-    :zxx: intet sprogligt indhold
-    :zza: zaza
+    :aa:
+      :default: afar
+    :ab:
+      :default: abkhasisk
+    :ace:
+      :default: achinesisk
+    :ach:
+      :default: acoli
+    :ada:
+      :default: adangme
+    :ady:
+      :default: adyghe
+    :ae:
+      :default: avestan
+    :af:
+      :default: afrikaans
+    :afh:
+      :default: afrihili
+    :agq:
+      :default: aghem
+    :ain:
+      :default: ainu
+    :ak:
+      :default: akan
+    :akk:
+      :default: akkadisk
+    :ale:
+      :default: aleutisk
+    :alt:
+      :default: sydaltaisk
+    :am:
+      :default: amharisk
+    :an:
+      :default: aragonsk
+    :ang:
+      :default: oldengelsk
+    :ann:
+      :default: obolo
+    :anp:
+      :default: angika
+    :ar:
+      :default: arabisk
+    :ar-001:
+      :default: moderne standardarabisk
+    :arc:
+      :default: aramæisk
+    :arn:
+      :default: mapudungun
+    :arp:
+      :default: arapaho
+    :ars:
+      :default: Najd-arabisk
+      :menu: arabisk, najdi
+    :arw:
+      :default: arawak
+    :as:
+      :default: assamesisk
+    :asa:
+      :default: asu
+    :ast:
+      :default: asturisk
+    :atj:
+      :default: atikamekw
+    :av:
+      :default: avarisk
+    :awa:
+      :default: awadhi
+    :ay:
+      :default: aymara
+    :az:
+      :default: aserbajdsjansk
+      :short: azeri
+    :ba:
+      :default: bashkir
+    :bal:
+      :default: baluchi
+    :ban:
+      :default: balinesisk
+    :bas:
+      :default: basaa
+    :bax:
+      :default: bamun
+    :bbj:
+      :default: ghomala
+    :be:
+      :default: belarusisk
+    :bej:
+      :default: beja
+    :bem:
+      :default: bemba
+    :bez:
+      :default: bena
+    :bfd:
+      :default: bafut
+    :bg:
+      :default: bulgarsk
+    :bgc:
+      :default: harianvi
+    :bgn:
+      :default: vestbaluchi
+    :bho:
+      :default: bhojpuri
+    :bi:
+      :default: bislama
+    :bik:
+      :default: bikol
+    :bin:
+      :default: bini
+    :bkm:
+      :default: kom
+    :bla:
+      :default: siksika
+    :blo:
+      :default: anii
+    :bm:
+      :default: bambara
+    :bn:
+      :default: bengali
+    :bo:
+      :default: tibetansk
+    :br:
+      :default: bretonsk
+    :bra:
+      :default: braj
+    :brx:
+      :default: bodo
+    :bs:
+      :default: bosnisk
+    :bss:
+      :default: bakossi
+    :bua:
+      :default: buriatisk
+    :bug:
+      :default: buginesisk
+    :bum:
+      :default: bulu
+    :byn:
+      :default: blin
+    :byv:
+      :default: medumba
+    :ca:
+      :default: catalansk
+    :cad:
+      :default: caddo
+    :car:
+      :default: caribisk
+    :cay:
+      :default: cayuga
+    :cch:
+      :default: atsam
+    :ccp:
+      :default: chakma
+    :ce:
+      :default: tjetjensk
+    :ceb:
+      :default: cebuano
+    :cgg:
+      :default: chiga
+    :ch:
+      :default: chamorro
+    :chb:
+      :default: chibcha
+    :chg:
+      :default: chagatai
+    :chk:
+      :default: chuukese
+    :chm:
+      :default: mari
+    :chn:
+      :default: chinook
+    :cho:
+      :default: choctaw
+    :chp:
+      :default: chipewyan
+    :chr:
+      :default: cherokee
+    :chy:
+      :default: cheyenne
+    :ckb:
+      :default: sorani
+      :menu: kurdisk, sorani
+      :variant: centralkurdisk
+    :clc:
+      :default: chilcotin
+    :co:
+      :default: korsikansk
+    :cop:
+      :default: koptisk
+    :cr:
+      :default: cree
+    :crg:
+      :default: michif
+    :crh:
+      :default: krimtatarisk
+    :crj:
+      :default: sydøstcree
+    :crk:
+      :default: plains cree
+    :crl:
+      :default: nordøstcree
+    :crm:
+      :default: Moose-cree
+    :crr:
+      :default: carolina algonquisk
+    :crs:
+      :default: seselwa (kreol-fransk)
+    :cs:
+      :default: tjekkisk
+    :csb:
+      :default: kasjubisk
+    :csw:
+      :default: swampy cree
+    :cu:
+      :default: kirkeslavisk
+    :cv:
+      :default: tjuvasjisk
+    :cy:
+      :default: walisisk
+    :da:
+      :default: dansk
+    :dak:
+      :default: dakota
+    :dar:
+      :default: dargwa
+    :dav:
+      :default: taita
+    :de:
+      :default: tysk
+    :de-AT:
+      :default: østrigsk tysk
+    :de-CH:
+      :default: schweizerhøjtysk
+    :del:
+      :default: delaware
+    :den:
+      :default: athapaskisk
+    :dgr:
+      :default: dogrib
+    :din:
+      :default: dinka
+    :dje:
+      :default: zarma
+    :doi:
+      :default: dogri
+    :dsb:
+      :default: nedersorbisk
+    :dua:
+      :default: duala
+    :dum:
+      :default: middelhollandsk
+    :dv:
+      :default: divehi
+    :dyo:
+      :default: jola-fonyi
+    :dyu:
+      :default: dyula
+    :dz:
+      :default: dzongkha
+    :dzg:
+      :default: dazaga
+    :ebu:
+      :default: kiembu
+    :ee:
+      :default: ewe
+    :efi:
+      :default: efik
+    :egy:
+      :default: oldegyptisk
+    :eka:
+      :default: ekajuk
+    :el:
+      :default: græsk
+    :elx:
+      :default: elamitisk
+    :en:
+      :default: engelsk
+    :en-AU:
+      :default: australsk engelsk
+    :en-CA:
+      :default: canadisk engelsk
+    :en-GB:
+      :default: britisk engelsk
+    :en-US:
+      :default: amerikansk engelsk
+    :enm:
+      :default: middelengelsk
+    :eo:
+      :default: esperanto
+    :es:
+      :default: spansk
+    :es-419:
+      :default: latinamerikansk spansk
+    :es-ES:
+      :default: europæisk spansk
+    :es-MX:
+      :default: mexicansk spansk
+    :et:
+      :default: estisk
+    :eu:
+      :default: baskisk
+    :ewo:
+      :default: ewondo
+    :fa:
+      :default: persisk
+    :fa-AF:
+      :default: dari
+    :fan:
+      :default: fang
+    :fat:
+      :default: fanti
+    :ff:
+      :default: fulah
+    :fi:
+      :default: finsk
+    :fil:
+      :default: filippinsk
+    :fj:
+      :default: fijiansk
+    :fo:
+      :default: færøsk
+    :fon:
+      :default: fon
+    :fr:
+      :default: fransk
+    :fr-CA:
+      :default: canadisk fransk
+    :fr-CH:
+      :default: schweizisk fransk
+    :frc:
+      :default: cajunfransk
+    :frm:
+      :default: middelfransk
+    :fro:
+      :default: oldfransk
+    :frr:
+      :default: nordfrisisk
+    :frs:
+      :default: østfrisisk
+    :fur:
+      :default: friulisk
+    :fy:
+      :default: vestfrisisk
+    :ga:
+      :default: irsk
+    :gaa:
+      :default: ga
+    :gag:
+      :default: gagauzisk
+    :gan:
+      :default: gan-kinesisk
+    :gay:
+      :default: gayo
+    :gba:
+      :default: gbaya
+    :gd:
+      :default: skotsk gælisk
+    :gez:
+      :default: geez
+    :gil:
+      :default: gilbertesisk
+    :gl:
+      :default: galicisk
+    :gmh:
+      :default: middelhøjtysk
+    :gn:
+      :default: guarani
+    :goh:
+      :default: oldhøjtysk
+    :gon:
+      :default: gondi
+    :gor:
+      :default: gorontalo
+    :got:
+      :default: gotisk
+    :grb:
+      :default: grebo
+    :grc:
+      :default: oldgræsk
+    :gsw:
+      :default: schweizertysk
+    :gu:
+      :default: gujarati
+    :guz:
+      :default: gusii
+    :gv:
+      :default: manx
+    :gwi:
+      :default: gwichin
+    :ha:
+      :default: hausa
+    :hai:
+      :default: haida
+    :hak:
+      :default: hakka-kinesisk
+    :haw:
+      :default: hawaiiansk
+    :hax:
+      :default: sydhaida
+    :he:
+      :default: hebraisk
+    :hi:
+      :default: hindi
+    :hi-Latn:
+      :variant: hinglish
+    :hil:
+      :default: hiligaynon
+    :hit:
+      :default: hittitisk
+    :hmn:
+      :default: hmong
+    :ho:
+      :default: hirimotu
+    :hr:
+      :default: kroatisk
+    :hsb:
+      :default: øvresorbisk
+    :hsn:
+      :default: xiang-kinesisk
+    :ht:
+      :default: haitisk
+    :hu:
+      :default: ungarsk
+    :hup:
+      :default: hupa
+    :hur:
+      :default: halkomelem
+    :hy:
+      :default: armensk
+    :hz:
+      :default: herero
+    :ia:
+      :default: interlingua
+    :iba:
+      :default: iban
+    :ibb:
+      :default: ibibio
+    :id:
+      :default: indonesisk
+    :ie:
+      :default: interlingue
+    :ig:
+      :default: igbo
+    :ii:
+      :default: sichuan yi
+    :ik:
+      :default: inupiaq
+    :ikt:
+      :default: vestcanadisk inuktitut
+    :ilo:
+      :default: iloko
+    :inh:
+      :default: ingush
+    :io:
+      :default: ido
+    :is:
+      :default: islandsk
+    :it:
+      :default: italiensk
+    :iu:
+      :default: inuktitut
+    :ja:
+      :default: japansk
+    :jbo:
+      :default: lojban
+    :jgo:
+      :default: ngomba
+    :jmc:
+      :default: machame
+    :jpr:
+      :default: jødisk-persisk
+    :jrb:
+      :default: jødisk-arabisk
+    :jv:
+      :default: javanesisk
+    :ka:
+      :default: georgisk
+    :kaa:
+      :default: karakalpakisk
+    :kab:
+      :default: kabylsk
+    :kac:
+      :default: kachin
+    :kaj:
+      :default: jju
+    :kam:
+      :default: kamba
+    :kaw:
+      :default: kawi
+    :kbd:
+      :default: kabardian
+    :kbl:
+      :default: kanembu
+    :kcg:
+      :default: tyap
+    :kde:
+      :default: makonde
+    :kea:
+      :default: kapverdisk
+    :kfo:
+      :default: koro
+    :kg:
+      :default: kongo
+    :kgp:
+      :default: kaingang
+    :kha:
+      :default: khasi
+    :kho:
+      :default: khotanesisk
+    :khq:
+      :default: koyra-chiini
+    :ki:
+      :default: kikuyu
+    :kj:
+      :default: kuanyama
+    :kk:
+      :default: kasakhisk
+    :kkj:
+      :default: kako
+    :kl:
+      :default: grønlandsk
+    :kln:
+      :default: kalenjin
+    :km:
+      :default: khmer
+    :kmb:
+      :default: kimbundu
+    :kn:
+      :default: kannada
+    :ko:
+      :default: koreansk
+    :koi:
+      :default: komi-permjakisk
+    :kok:
+      :default: konkani
+    :kos:
+      :default: kosraean
+    :kpe:
+      :default: kpelle
+    :kr:
+      :default: kanuri
+    :krc:
+      :default: karatjai-balkar
+    :krl:
+      :default: karelsk
+    :kru:
+      :default: kurukh
+    :ks:
+      :default: kashmiri
+    :ksb:
+      :default: shambala
+    :ksf:
+      :default: bafia
+    :ksh:
+      :default: kölsch
+    :ku:
+      :default: kurmanji
+    :kum:
+      :default: kymyk
+    :kut:
+      :default: kutenaj
+    :kv:
+      :default: komi
+    :kw:
+      :default: cornisk
+    :kwk:
+      :default: kwakʼwala
+    :kxv:
+      :default: kuvi
+    :ky:
+      :default: kirgisisk
+    :la:
+      :default: latin
+    :lad:
+      :default: ladino
+    :lag:
+      :default: langi
+    :lah:
+      :default: lahnda
+    :lam:
+      :default: lamba
+    :lb:
+      :default: luxembourgsk
+    :lez:
+      :default: lezghian
+    :lg:
+      :default: ganda
+    :li:
+      :default: limburgsk
+    :lij:
+      :default: ligurisk
+    :lil:
+      :default: lillooet
+    :lkt:
+      :default: lakota
+    :lmo:
+      :default: lombardisk
+    :ln:
+      :default: lingala
+    :lo:
+      :default: lao
+    :lol:
+      :default: mongo
+    :lou:
+      :default: Louisiana-kreolsk
+    :loz:
+      :default: lozi
+    :lrc:
+      :default: nordluri
+    :lsm:
+      :default: saamia
+    :lt:
+      :default: litauisk
+    :lu:
+      :default: luba-Katanga
+    :lua:
+      :default: luba-Lulua
+    :lui:
+      :default: luiseno
+    :lun:
+      :default: lunda
+    :lus:
+      :default: lushai
+    :luy:
+      :default: luyana
+    :lv:
+      :default: lettisk
+    :mad:
+      :default: madurese
+    :maf:
+      :default: mafa
+    :mag:
+      :default: magahi
+    :mai:
+      :default: maithili
+    :mak:
+      :default: makasar
+    :man:
+      :default: mandingo
+    :mas:
+      :default: masai
+    :mde:
+      :default: maba
+    :mdf:
+      :default: moksha
+    :mdr:
+      :default: mandar
+    :men:
+      :default: mende
+    :mer:
+      :default: meru
+    :mfe:
+      :default: morisyen
+    :mg:
+      :default: malagassisk
+    :mga:
+      :default: middelirsk
+    :mgh:
+      :default: makhuwa-meetto
+    :mgo:
+      :default: meta
+    :mh:
+      :default: marshallese
+    :mi:
+      :default: maori
+    :mic:
+      :default: micmac
+    :min:
+      :default: minangkabau
+    :mk:
+      :default: makedonsk
+    :ml:
+      :default: malayalam
+    :mn:
+      :default: mongolsk
+    :mnc:
+      :default: manchu
+    :mni:
+      :default: manipuri
+    :moe:
+      :default: innu-aimun
+    :moh:
+      :default: mohawk
+    :mos:
+      :default: mossi
+    :mr:
+      :default: marathi
+    :ms:
+      :default: malajisk
+    :mt:
+      :default: maltesisk
+    :mua:
+      :default: mundang
+    :mul:
+      :default: flere sprog
+    :mus:
+      :default: creek
+    :mwl:
+      :default: mirandesisk
+    :mwr:
+      :default: marwari
+    :my:
+      :default: burmesisk
+    :mye:
+      :default: myene
+    :myv:
+      :default: erzya
+    :mzn:
+      :default: mazenisk
+    :na:
+      :default: nauru
+    :nan:
+      :default: min-kinesisk
+    :nap:
+      :default: napolitansk
+    :naq:
+      :default: nama
+    :nb:
+      :default: bokmål
+    :nd:
+      :default: nordndebele
+    :nds:
+      :default: nedertysk
+    :ne:
+      :default: nepalesisk
+    :new:
+      :default: newari
+    :ng:
+      :default: ndonga
+    :nia:
+      :default: nias
+    :niu:
+      :default: niueansk
+    :nl:
+      :default: nederlandsk
+    :nl-BE:
+      :default: flamsk
+    :nmg:
+      :default: kwasio
+    :nn:
+      :default: nynorsk
+    :nnh:
+      :default: ngiemboon
+    :no:
+      :default: norsk
+    :nog:
+      :default: nogai
+    :non:
+      :default: oldislandsk
+    :nqo:
+      :default: n’ko
+    :nr:
+      :default: sydndebele
+    :nso:
+      :default: nordsotho
+    :nus:
+      :default: nuer
+    :nv:
+      :default: navajo
+    :nwc:
+      :default: klassisk newarisk
+    :ny:
+      :default: nyanja
+    :nym:
+      :default: nyamwezi
+    :nyn:
+      :default: nyankole
+    :nyo:
+      :default: nyoro-sprog
+    :nzi:
+      :default: nzima
+    :oc:
+      :default: occitansk
+    :oj:
+      :default: ojibwa
+    :ojb:
+      :default: nordvestojibwa
+    :ojc:
+      :default: centralojibwa
+    :ojs:
+      :default: oji-cree
+    :ojw:
+      :default: vestojibwa
+    :oka:
+      :default: okanagan
+    :om:
+      :default: oromo
+    :or:
+      :default: oriya
+    :os:
+      :default: ossetisk
+    :osa:
+      :default: osage
+    :ota:
+      :default: osmannisk tyrkisk
+    :pa:
+      :default: punjabi
+    :pag:
+      :default: pangasinan
+    :pal:
+      :default: pahlavi
+    :pam:
+      :default: pampanga
+    :pap:
+      :default: papiamento
+    :pau:
+      :default: palauansk
+    :pcm:
+      :default: nigeriansk pidgin
+    :peo:
+      :default: oldpersisk
+    :phn:
+      :default: fønikisk
+    :pi:
+      :default: pali
+    :pis:
+      :default: pijin
+    :pl:
+      :default: polsk
+    :pms:
+      :default: piemontesisk
+    :pon:
+      :default: ponape
+    :pqm:
+      :default: maliseet-passamaquoddy
+    :prg:
+      :default: preussisk
+    :pro:
+      :default: oldprovencalsk
+    :ps:
+      :default: pashto
+      :variant: pushto
+    :pt:
+      :default: portugisisk
+    :pt-BR:
+      :default: brasiliansk portugisisk
+    :pt-PT:
+      :default: europæisk portugisisk
+    :qu:
+      :default: quechua
+    :quc:
+      :default: quiché
+    :raj:
+      :default: rajasthani
+    :rap:
+      :default: rapanui
+    :rar:
+      :default: rarotonga
+    :rhg:
+      :default: rohingya
+    :rm:
+      :default: rætoromansk
+    :rn:
+      :default: rundi
+    :ro:
+      :default: rumænsk
+    :ro-MD:
+      :default: moldovisk
+    :rof:
+      :default: rombo
+    :rom:
+      :default: romani
+    :ru:
+      :default: russisk
+    :rup:
+      :default: arumænsk
+    :rw:
+      :default: kinyarwanda
+    :rwk:
+      :default: rwa
+    :sa:
+      :default: sanskrit
+    :sad:
+      :default: sandawe
+    :sah:
+      :default: jakutisk
+    :sam:
+      :default: samaritansk aramæisk
+    :saq:
+      :default: samburu
+    :sas:
+      :default: sasak
+    :sat:
+      :default: santali
+    :sba:
+      :default: ngambay
+    :sbp:
+      :default: sangu
+    :sc:
+      :default: sardinsk
+    :scn:
+      :default: siciliansk
+    :sco:
+      :default: skotsk
+    :sd:
+      :default: sindhi
+    :sdh:
+      :default: sydkurdisk
+    :se:
+      :default: nordsamisk
+    :see:
+      :default: seneca
+    :seh:
+      :default: sena
+    :sel:
+      :default: selkupisk
+    :ses:
+      :default: koyraboro senni
+    :sg:
+      :default: sango
+    :sga:
+      :default: oldirsk
+    :sh:
+      :default: serbokroatisk
+    :shi:
+      :default: tachelhit
+    :shn:
+      :default: shan
+    :shu:
+      :default: tchadisk arabisk
+    :si:
+      :default: singalesisk
+    :sid:
+      :default: sidamo
+    :sk:
+      :default: slovakisk
+    :sl:
+      :default: slovensk
+    :slh:
+      :default: sydlushootseed
+    :sm:
+      :default: samoansk
+    :sma:
+      :default: sydsamisk
+    :smj:
+      :default: lulesamisk
+    :smn:
+      :default: enaresamisk
+    :sms:
+      :default: skoltesamisk
+    :sn:
+      :default: shona
+    :snk:
+      :default: soninke
+    :so:
+      :default: somali
+    :sog:
+      :default: sogdiansk
+    :sq:
+      :default: albansk
+    :sr:
+      :default: serbisk
+    :srn:
+      :default: sranan tongo
+    :srr:
+      :default: serer
+    :ss:
+      :default: swati
+    :ssy:
+      :default: saho
+    :st:
+      :default: sydsotho
+    :str:
+      :default: straits salish
+    :su:
+      :default: sundanesisk
+    :suk:
+      :default: sukuma
+    :sus:
+      :default: susu
+    :sux:
+      :default: sumerisk
+    :sv:
+      :default: svensk
+    :sw:
+      :default: swahili
+    :sw-CD:
+      :default: congolesisk swahili
+    :swb:
+      :default: comorisk
+    :syc:
+      :default: klassisk syrisk
+    :syr:
+      :default: syrisk
+    :szl:
+      :default: schlesisk
+    :ta:
+      :default: tamil
+    :tce:
+      :default: sydtutchone
+    :te:
+      :default: telugu
+    :tem:
+      :default: temne
+    :teo:
+      :default: teso
+    :ter:
+      :default: tereno
+    :tet:
+      :default: tetum
+    :tg:
+      :default: tadsjikisk
+    :tgx:
+      :default: tagish
+    :th:
+      :default: thai
+    :tht:
+      :default: tahltan
+    :ti:
+      :default: tigrinya
+    :tig:
+      :default: tigre
+    :tiv:
+      :default: tivi
+    :tk:
+      :default: turkmensk
+    :tkl:
+      :default: tokelau
+    :tl:
+      :default: tagalog
+    :tlh:
+      :default: klingon
+    :tli:
+      :default: tlingit
+    :tmh:
+      :default: tamashek
+    :tn:
+      :default: tswana
+    :to:
+      :default: tongansk
+    :tog:
+      :default: nyasa tongansk
+    :tok:
+      :default: toki pona
+    :tpi:
+      :default: tok pisin
+    :tr:
+      :default: tyrkisk
+    :trv:
+      :default: taroko
+    :ts:
+      :default: tsonga
+    :tsi:
+      :default: tsimshisk
+    :tt:
+      :default: tatarisk
+    :ttm:
+      :default: nordtutchone
+    :tum:
+      :default: tumbuka
+    :tvl:
+      :default: tuvaluansk
+    :tw:
+      :default: twi
+    :twq:
+      :default: tasawaq
+    :ty:
+      :default: tahitiansk
+    :tyv:
+      :default: tuvinian
+    :tzm:
+      :default: centralmarokkansk tamazight
+    :udm:
+      :default: udmurt
+    :ug:
+      :default: uygurisk
+      :variant: uighurisk
+    :uga:
+      :default: ugaristisk
+    :uk:
+      :default: ukrainsk
+    :umb:
+      :default: umbundu
+    :und:
+      :default: ukendt sprog
+    :ur:
+      :default: urdu
+    :uz:
+      :default: usbekisk
+    :ve:
+      :default: venda
+    :vec:
+      :default: venetiansk
+    :vi:
+      :default: vietnamesisk
+    :vmw:
+      :default: makhuwa
+    :vo:
+      :default: volapyk
+    :vot:
+      :default: votisk
+    :vun:
+      :default: vunjo
+    :wa:
+      :default: vallonsk
+    :wae:
+      :default: walsertysk
+    :wal:
+      :default: walamo
+    :war:
+      :default: waray
+    :was:
+      :default: washo
+    :wbp:
+      :default: walbiri
+    :wo:
+      :default: wolof
+    :wuu:
+      :default: wu-kinesisk
+    :xal:
+      :default: kalmyk
+    :xh:
+      :default: xhosa
+    :xnr:
+      :default: kangri
+    :xog:
+      :default: soga
+    :yao:
+      :default: yao
+    :yap:
+      :default: yapese
+    :yav:
+      :default: yangben
+    :ybb:
+      :default: yemba
+    :yi:
+      :default: jiddisch
+    :yo:
+      :default: yoruba
+    :yrl:
+      :default: nheengatu
+    :yue:
+      :default: kantonesisk
+      :menu: kantonesisk (Kina)
+    :za:
+      :default: zhuang
+    :zap:
+      :default: zapotec
+    :zbl:
+      :default: blissymboler
+    :zen:
+      :default: zenaga
+    :zgh:
+      :default: tamazight
+    :zh:
+      :default: kinesisk
+      :menu: mandarin (Kina)
+    :zh-Hans:
+      :default: forenklet kinesisk
+    :zh-Hant:
+      :default: traditionelt kinesisk
+    :zu:
+      :default: zulu
+    :zun:
+      :default: zuni
+    :zxx:
+      :default: intet sprogligt indhold
+    :zza:
+      :default: zaza

@@ -1,267 +1,608 @@
 ---
 :tr:
   :territories:
-    :ac: Ascension Adası
-    :ad: Andorra
-    :ae: Birleşik Arap Emirlikleri
-    :af: Afganistan
-    :ag: Antigua ve Barbuda
-    :ai: Anguilla
-    :al: Arnavutluk
-    :am: Ermenistan
-    :ao: Angola
-    :aq: Antarktika
-    :ar: Arjantin
-    :as: Amerikan Samoası
-    :at: Avusturya
-    :au: Avustralya
-    :aw: Aruba
-    :ax: Åland Adaları
-    :az: Azerbaycan
-    :ba: Bosna-Hersek
-    :bb: Barbados
-    :bd: Bangladeş
-    :be: Belçika
-    :bf: Burkina Faso
-    :bg: Bulgaristan
-    :bh: Bahreyn
-    :bi: Burundi
-    :bj: Benin
-    :bl: Saint Barthelemy
-    :bm: Bermuda
-    :bn: Brunei
-    :bo: Bolivya
-    :bq: Karayip Hollandası
-    :br: Brezilya
-    :bs: Bahamalar
-    :bt: Butan
-    :bv: Bouvet Adası
-    :bw: Botsvana
-    :by: Belarus
-    :bz: Belize
-    :ca: Kanada
-    :cc: Cocos (Keeling) Adaları
-    :cd: Kongo - Kinşasa
-    :cf: Orta Afrika Cumhuriyeti
-    :cg: Kongo - Brazavil
-    :ch: İsviçre
-    :ci: Côte d’Ivoire
-    :ck: Cook Adaları
-    :cl: Şili
-    :cm: Kamerun
-    :cn: Çin
-    :co: Kolombiya
-    :cp: Clipperton Adası
-    :cq: Sark
-    :cr: Kosta Rika
-    :cu: Küba
-    :cv: Cabo Verde
-    :cw: Curaçao
-    :cx: Christmas Adası
-    :cy: Kıbrıs
-    :cz: Çekya
-    :de: Almanya
-    :dg: Diego Garcia
-    :dj: Cibuti
-    :dk: Danimarka
-    :dm: Dominika
-    :do: Dominik Cumhuriyeti
-    :dz: Cezayir
-    :ea: Ceuta ve Melilla
-    :ec: Ekvador
-    :ee: Estonya
-    :eg: Mısır
-    :eh: Batı Sahra
-    :er: Eritre
-    :es: İspanya
-    :et: Etiyopya
-    :eu: Avrupa Birliği
-    :ez: Euro Bölgesi
-    :fi: Finlandiya
-    :fj: Fiji
-    :fk: Falkland Adaları
-    :fm: Mikronezya
-    :fo: Faroe Adaları
-    :fr: Fransa
-    :ga: Gabon
-    :gb: Birleşik Krallık
-    :gd: Grenada
-    :ge: Gürcistan
-    :gf: Fransız Guyanası
-    :gg: Guernsey
-    :gh: Gana
-    :gi: Cebelitarık
-    :gl: Grönland
-    :gm: Gambiya
-    :gn: Gine
-    :gp: Guadeloupe
-    :gq: Ekvator Ginesi
-    :gr: Yunanistan
-    :gs: Güney Georgia ve Güney Sandwich Adaları
-    :gt: Guatemala
-    :gu: Guam
-    :gw: Gine-Bissau
-    :gy: Guyana
-    :hk: Çin Hong Kong ÖİB
-    :hm: Heard Adası ve McDonald Adaları
-    :hn: Honduras
-    :hr: Hırvatistan
-    :ht: Haiti
-    :hu: Macaristan
-    :ic: Kanarya Adaları
-    :id: Endonezya
-    :ie: İrlanda
-    :il: İsrail
-    :im: Man Adası
-    :in: Hindistan
-    :io: Britanya Hint Okyanusu Toprakları
-    :iq: Irak
-    :ir: İran
-    :is: İzlanda
-    :it: İtalya
-    :je: Jersey
-    :jm: Jamaika
-    :jo: Ürdün
-    :jp: Japonya
-    :ke: Kenya
-    :kg: Kırgızistan
-    :kh: Kamboçya
-    :ki: Kiribati
-    :km: Komorlar
-    :kn: Saint Kitts ve Nevis
-    :kp: Kuzey Kore
-    :kr: Güney Kore
-    :kw: Kuveyt
-    :ky: Cayman Adaları
-    :kz: Kazakistan
-    :la: Laos
-    :lb: Lübnan
-    :lc: Saint Lucia
-    :li: Liechtenstein
-    :lk: Sri Lanka
-    :lr: Liberya
-    :ls: Lesotho
-    :lt: Litvanya
-    :lu: Lüksemburg
-    :lv: Letonya
-    :ly: Libya
-    :ma: Fas
-    :mc: Monako
-    :md: Moldova
-    :me: Karadağ
-    :mf: Saint Martin
-    :mg: Madagaskar
-    :mh: Marshall Adaları
-    :mk: Kuzey Makedonya
-    :ml: Mali
-    :mm: Myanmar (Burma)
-    :mn: Moğolistan
-    :mo: Çin Makao ÖİB
-    :mp: Kuzey Mariana Adaları
-    :mq: Martinik
-    :mr: Moritanya
-    :ms: Montserrat
-    :mt: Malta
-    :mu: Mauritius
-    :mv: Maldivler
-    :mw: Malavi
-    :mx: Meksika
-    :my: Malezya
-    :mz: Mozambik
-    :na: Namibya
-    :nc: Yeni Kaledonya
-    :ne: Nijer
-    :nf: Norfolk Adası
-    :ng: Nijerya
-    :ni: Nikaragua
-    :nl: Hollanda
-    :no: Norveç
-    :np: Nepal
-    :nr: Nauru
-    :nu: Niue
-    :nz: Yeni Zelanda
-    :om: Umman
-    :pa: Panama
-    :pe: Peru
-    :pf: Fransız Polinezyası
-    :pg: Papua Yeni Gine
-    :ph: Filipinler
-    :pk: Pakistan
-    :pl: Polonya
-    :pm: Saint Pierre ve Miquelon
-    :pn: Pitcairn Adaları
-    :pr: Porto Riko
-    :ps: Filistin Bölgeleri
-    :pt: Portekiz
-    :pw: Palau
-    :py: Paraguay
-    :qa: Katar
-    :qo: Uzak Okyanusya
-    :re: Reunion
-    :ro: Romanya
-    :rs: Sırbistan
-    :ru: Rusya
-    :rw: Ruanda
-    :sa: Suudi Arabistan
-    :sb: Solomon Adaları
-    :sc: Seyşeller
-    :sd: Sudan
-    :se: İsveç
-    :sg: Singapur
-    :sh: Saint Helena
-    :si: Slovenya
-    :sj: Svalbard ve Jan Mayen
-    :sk: Slovakya
-    :sl: Sierra Leone
-    :sm: San Marino
-    :sn: Senegal
-    :so: Somali
-    :sr: Surinam
-    :ss: Güney Sudan
-    :st: Sao Tome ve Principe
-    :sv: El Salvador
-    :sx: Sint Maarten
-    :sy: Suriye
-    :sz: Esvatini
-    :ta: Tristan da Cunha
-    :tc: Turks ve Caicos Adaları
-    :td: Çad
-    :tf: Fransız Güney Toprakları
-    :tg: Togo
-    :th: Tayland
-    :tj: Tacikistan
-    :tk: Tokelau
-    :tl: Timor-Leste
-    :tm: Türkmenistan
-    :tn: Tunus
-    :to: Tonga
-    :tr: Türkiye
-    :tt: Trinidad ve Tobago
-    :tv: Tuvalu
-    :tw: Tayvan
-    :tz: Tanzanya
-    :ua: Ukrayna
-    :ug: Uganda
-    :um: ABD Küçük Harici Adaları
-    :un: Birleşmiş Milletler
-    :us: Amerika Birleşik Devletleri
-    :uy: Uruguay
-    :uz: Özbekistan
-    :va: Vatikan
-    :vc: Saint Vincent ve Grenadinler
-    :ve: Venezuela
-    :vg: Britanya Virjin Adaları
-    :vi: ABD Virjin Adaları
-    :vn: Vietnam
-    :vu: Vanuatu
-    :wf: Wallis ve Futuna
-    :ws: Samoa
-    :xa: Psödo Aksanlar
-    :xb: Psödo Bidi
-    :xk: Kosova
-    :ye: Yemen
-    :yt: Mayotte
-    :za: Güney Afrika
-    :zm: Zambiya
-    :zw: Zimbabve
-    :zz: Bilinmeyen Bölge
+    :001:
+      :default: Dünya
+    :002:
+      :default: Afrika
+    :003:
+      :default: Kuzey Amerika
+    :005:
+      :default: Güney Amerika
+    :009:
+      :default: Okyanusya
+    :011:
+      :default: Batı Afrika
+    :013:
+      :default: Orta Amerika
+    :014:
+      :default: Doğu Afrika
+    :015:
+      :default: Kuzey Afrika
+    :017:
+      :default: Orta Afrika
+    :018:
+      :default: Afrika’nın Güneyi
+    :019:
+      :default: Amerika
+    :021:
+      :default: Amerika’nın Kuzeyi
+    :029:
+      :default: Karayipler
+    :030:
+      :default: Doğu Asya
+    :034:
+      :default: Güney Asya
+    :035:
+      :default: Güneydoğu Asya
+    :039:
+      :default: Güney Avrupa
+    :053:
+      :default: Avustralasya
+    :054:
+      :default: Melanezya
+    :057:
+      :default: Mikronezya Bölgesi
+    :061:
+      :default: Polinezya
+    :142:
+      :default: Asya
+    :143:
+      :default: Orta Asya
+    :145:
+      :default: Batı Asya
+    :150:
+      :default: Avrupa
+    :151:
+      :default: Doğu Avrupa
+    :154:
+      :default: Kuzey Avrupa
+    :155:
+      :default: Batı Avrupa
+    :202:
+      :default: Sahra Altı Afrika
+    :419:
+      :default: Latin Amerika
+    :ac:
+      :default: Ascension Adası
+    :ad:
+      :default: Andorra
+    :ae:
+      :default: Birleşik Arap Emirlikleri
+    :af:
+      :default: Afganistan
+    :ag:
+      :default: Antigua ve Barbuda
+    :ai:
+      :default: Anguilla
+    :al:
+      :default: Arnavutluk
+    :am:
+      :default: Ermenistan
+    :ao:
+      :default: Angola
+    :aq:
+      :default: Antarktika
+    :ar:
+      :default: Arjantin
+    :as:
+      :default: Amerikan Samoası
+    :at:
+      :default: Avusturya
+    :au:
+      :default: Avustralya
+    :aw:
+      :default: Aruba
+    :ax:
+      :default: Åland Adaları
+    :az:
+      :default: Azerbaycan
+    :ba:
+      :default: Bosna-Hersek
+    :bb:
+      :default: Barbados
+    :bd:
+      :default: Bangladeş
+    :be:
+      :default: Belçika
+    :bf:
+      :default: Burkina Faso
+    :bg:
+      :default: Bulgaristan
+    :bh:
+      :default: Bahreyn
+    :bi:
+      :default: Burundi
+    :bj:
+      :default: Benin
+    :bl:
+      :default: Saint Barthelemy
+    :bm:
+      :default: Bermuda
+    :bn:
+      :default: Brunei
+    :bo:
+      :default: Bolivya
+    :bq:
+      :default: Karayip Hollandası
+    :br:
+      :default: Brezilya
+    :bs:
+      :default: Bahamalar
+    :bt:
+      :default: Butan
+    :bv:
+      :default: Bouvet Adası
+    :bw:
+      :default: Botsvana
+    :by:
+      :default: Belarus
+    :bz:
+      :default: Belize
+    :ca:
+      :default: Kanada
+    :cc:
+      :default: Cocos (Keeling) Adaları
+    :cd:
+      :default: Kongo - Kinşasa
+      :variant: Kongo Demokratik Cumhuriyeti
+    :cf:
+      :default: Orta Afrika Cumhuriyeti
+    :cg:
+      :default: Kongo - Brazavil
+      :variant: Kongo Cumhuriyeti
+    :ch:
+      :default: İsviçre
+    :ci:
+      :default: Côte d’Ivoire
+      :variant: Fildişi Sahili
+    :ck:
+      :default: Cook Adaları
+    :cl:
+      :default: Şili
+    :cm:
+      :default: Kamerun
+    :cn:
+      :default: Çin
+    :co:
+      :default: Kolombiya
+    :cp:
+      :default: Clipperton Adası
+    :cq:
+      :default: Sark
+    :cr:
+      :default: Kosta Rika
+    :cu:
+      :default: Küba
+    :cv:
+      :default: Cabo Verde
+    :cw:
+      :default: Curaçao
+    :cx:
+      :default: Christmas Adası
+    :cy:
+      :default: Kıbrıs
+    :cz:
+      :default: Çekya
+      :variant: Çek Cumhuriyeti
+    :de:
+      :default: Almanya
+    :dg:
+      :default: Diego Garcia
+    :dj:
+      :default: Cibuti
+    :dk:
+      :default: Danimarka
+    :dm:
+      :default: Dominika
+    :do:
+      :default: Dominik Cumhuriyeti
+    :dz:
+      :default: Cezayir
+    :ea:
+      :default: Ceuta ve Melilla
+    :ec:
+      :default: Ekvador
+    :ee:
+      :default: Estonya
+    :eg:
+      :default: Mısır
+    :eh:
+      :default: Batı Sahra
+    :er:
+      :default: Eritre
+    :es:
+      :default: İspanya
+    :et:
+      :default: Etiyopya
+    :eu:
+      :default: Avrupa Birliği
+    :ez:
+      :default: Euro Bölgesi
+    :fi:
+      :default: Finlandiya
+    :fj:
+      :default: Fiji
+    :fk:
+      :default: Falkland Adaları
+      :variant: Falkland Adaları (Malvinas Adaları)
+    :fm:
+      :default: Mikronezya
+    :fo:
+      :default: Faroe Adaları
+    :fr:
+      :default: Fransa
+    :ga:
+      :default: Gabon
+    :gb:
+      :default: Birleşik Krallık
+      :short: BK
+    :gd:
+      :default: Grenada
+    :ge:
+      :default: Gürcistan
+    :gf:
+      :default: Fransız Guyanası
+    :gg:
+      :default: Guernsey
+    :gh:
+      :default: Gana
+    :gi:
+      :default: Cebelitarık
+    :gl:
+      :default: Grönland
+    :gm:
+      :default: Gambiya
+    :gn:
+      :default: Gine
+    :gp:
+      :default: Guadeloupe
+    :gq:
+      :default: Ekvator Ginesi
+    :gr:
+      :default: Yunanistan
+    :gs:
+      :default: Güney Georgia ve Güney Sandwich Adaları
+    :gt:
+      :default: Guatemala
+    :gu:
+      :default: Guam
+    :gw:
+      :default: Gine-Bissau
+    :gy:
+      :default: Guyana
+    :hk:
+      :default: Çin Hong Kong ÖİB
+      :short: Hong Kong
+    :hm:
+      :default: Heard Adası ve McDonald Adaları
+    :hn:
+      :default: Honduras
+    :hr:
+      :default: Hırvatistan
+    :ht:
+      :default: Haiti
+    :hu:
+      :default: Macaristan
+    :ic:
+      :default: Kanarya Adaları
+    :id:
+      :default: Endonezya
+    :ie:
+      :default: İrlanda
+    :il:
+      :default: İsrail
+    :im:
+      :default: Man Adası
+    :in:
+      :default: Hindistan
+    :io:
+      :default: Britanya Hint Okyanusu Toprakları
+      :chagos: Chagos Takımadaları
+    :iq:
+      :default: Irak
+    :ir:
+      :default: İran
+    :is:
+      :default: İzlanda
+    :it:
+      :default: İtalya
+    :je:
+      :default: Jersey
+    :jm:
+      :default: Jamaika
+    :jo:
+      :default: Ürdün
+    :jp:
+      :default: Japonya
+    :ke:
+      :default: Kenya
+    :kg:
+      :default: Kırgızistan
+    :kh:
+      :default: Kamboçya
+    :ki:
+      :default: Kiribati
+    :km:
+      :default: Komorlar
+    :kn:
+      :default: Saint Kitts ve Nevis
+    :kp:
+      :default: Kuzey Kore
+    :kr:
+      :default: Güney Kore
+    :kw:
+      :default: Kuveyt
+    :ky:
+      :default: Cayman Adaları
+    :kz:
+      :default: Kazakistan
+    :la:
+      :default: Laos
+    :lb:
+      :default: Lübnan
+    :lc:
+      :default: Saint Lucia
+    :li:
+      :default: Liechtenstein
+    :lk:
+      :default: Sri Lanka
+    :lr:
+      :default: Liberya
+    :ls:
+      :default: Lesotho
+    :lt:
+      :default: Litvanya
+    :lu:
+      :default: Lüksemburg
+    :lv:
+      :default: Letonya
+    :ly:
+      :default: Libya
+    :ma:
+      :default: Fas
+    :mc:
+      :default: Monako
+    :md:
+      :default: Moldova
+    :me:
+      :default: Karadağ
+    :mf:
+      :default: Saint Martin
+    :mg:
+      :default: Madagaskar
+    :mh:
+      :default: Marshall Adaları
+    :mk:
+      :default: Kuzey Makedonya
+    :ml:
+      :default: Mali
+    :mm:
+      :default: Myanmar (Burma)
+    :mn:
+      :default: Moğolistan
+    :mo:
+      :default: Çin Makao ÖİB
+      :short: Makao
+    :mp:
+      :default: Kuzey Mariana Adaları
+    :mq:
+      :default: Martinik
+    :mr:
+      :default: Moritanya
+    :ms:
+      :default: Montserrat
+    :mt:
+      :default: Malta
+    :mu:
+      :default: Mauritius
+    :mv:
+      :default: Maldivler
+    :mw:
+      :default: Malavi
+    :mx:
+      :default: Meksika
+    :my:
+      :default: Malezya
+    :mz:
+      :default: Mozambik
+    :na:
+      :default: Namibya
+    :nc:
+      :default: Yeni Kaledonya
+    :ne:
+      :default: Nijer
+    :nf:
+      :default: Norfolk Adası
+    :ng:
+      :default: Nijerya
+    :ni:
+      :default: Nikaragua
+    :nl:
+      :default: Hollanda
+    :no:
+      :default: Norveç
+    :np:
+      :default: Nepal
+    :nr:
+      :default: Nauru
+    :nu:
+      :default: Niue
+    :nz:
+      :default: Yeni Zelanda
+      :variant: Aotearoa Yeni Zelanda
+    :om:
+      :default: Umman
+    :pa:
+      :default: Panama
+    :pe:
+      :default: Peru
+    :pf:
+      :default: Fransız Polinezyası
+    :pg:
+      :default: Papua Yeni Gine
+    :ph:
+      :default: Filipinler
+    :pk:
+      :default: Pakistan
+    :pl:
+      :default: Polonya
+    :pm:
+      :default: Saint Pierre ve Miquelon
+    :pn:
+      :default: Pitcairn Adaları
+    :pr:
+      :default: Porto Riko
+    :ps:
+      :default: Filistin Bölgeleri
+      :short: Filistin
+    :pt:
+      :default: Portekiz
+    :pw:
+      :default: Palau
+    :py:
+      :default: Paraguay
+    :qa:
+      :default: Katar
+    :qo:
+      :default: Uzak Okyanusya
+    :re:
+      :default: Reunion
+    :ro:
+      :default: Romanya
+    :rs:
+      :default: Sırbistan
+    :ru:
+      :default: Rusya
+    :rw:
+      :default: Ruanda
+    :sa:
+      :default: Suudi Arabistan
+    :sb:
+      :default: Solomon Adaları
+    :sc:
+      :default: Seyşeller
+    :sd:
+      :default: Sudan
+    :se:
+      :default: İsveç
+    :sg:
+      :default: Singapur
+    :sh:
+      :default: Saint Helena
+    :si:
+      :default: Slovenya
+    :sj:
+      :default: Svalbard ve Jan Mayen
+    :sk:
+      :default: Slovakya
+    :sl:
+      :default: Sierra Leone
+    :sm:
+      :default: San Marino
+    :sn:
+      :default: Senegal
+    :so:
+      :default: Somali
+    :sr:
+      :default: Surinam
+    :ss:
+      :default: Güney Sudan
+    :st:
+      :default: Sao Tome ve Principe
+    :sv:
+      :default: El Salvador
+    :sx:
+      :default: Sint Maarten
+    :sy:
+      :default: Suriye
+    :sz:
+      :default: Esvatini
+      :variant: Svaziland
+    :ta:
+      :default: Tristan da Cunha
+    :tc:
+      :default: Turks ve Caicos Adaları
+    :td:
+      :default: Çad
+    :tf:
+      :default: Fransız Güney Toprakları
+    :tg:
+      :default: Togo
+    :th:
+      :default: Tayland
+    :tj:
+      :default: Tacikistan
+    :tk:
+      :default: Tokelau
+    :tl:
+      :default: Timor-Leste
+      :variant: Doğu Timor
+    :tm:
+      :default: Türkmenistan
+    :tn:
+      :default: Tunus
+    :to:
+      :default: Tonga
+    :tr:
+      :default: Türkiye
+    :tt:
+      :default: Trinidad ve Tobago
+    :tv:
+      :default: Tuvalu
+    :tw:
+      :default: Tayvan
+    :tz:
+      :default: Tanzanya
+    :ua:
+      :default: Ukrayna
+    :ug:
+      :default: Uganda
+    :um:
+      :default: ABD Küçük Harici Adaları
+    :un:
+      :default: Birleşmiş Milletler
+      :short: BM
+    :us:
+      :default: Amerika Birleşik Devletleri
+      :short: ABD
+    :uy:
+      :default: Uruguay
+    :uz:
+      :default: Özbekistan
+    :va:
+      :default: Vatikan
+    :vc:
+      :default: Saint Vincent ve Grenadinler
+    :ve:
+      :default: Venezuela
+    :vg:
+      :default: Britanya Virjin Adaları
+    :vi:
+      :default: ABD Virjin Adaları
+    :vn:
+      :default: Vietnam
+    :vu:
+      :default: Vanuatu
+    :wf:
+      :default: Wallis ve Futuna
+    :ws:
+      :default: Samoa
+    :xa:
+      :default: Psödo Aksanlar
+    :xb:
+      :default: Psödo Bidi
+    :xk:
+      :default: Kosova
+    :ye:
+      :default: Yemen
+    :yt:
+      :default: Mayotte
+    :za:
+      :default: Güney Afrika
+    :zm:
+      :default: Zambiya
+    :zw:
+      :default: Zimbabve
+    :zz:
+      :default: Bilinmeyen Bölge

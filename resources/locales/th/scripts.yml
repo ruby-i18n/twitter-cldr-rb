@@ -1,0 +1,346 @@
+---
+:th:
+  :scripts:
+    :Adlm:
+      :default: อัดลัม
+    :Afak:
+      :default: อะฟาคา
+    :Aghb:
+      :default: แอลเบเนีย คอเคเซีย
+    :Arab:
+      :default: อาหรับ
+      :variant: เปอร์เซีย-อาหรับ
+    :Aran:
+      :default: นาสตาลิก
+    :Armi:
+      :default: อิมพีเรียล อราเมอิก
+    :Armn:
+      :default: อาร์เมเนีย
+    :Avst:
+      :default: อเวสตะ
+    :Bali:
+      :default: บาหลี
+    :Bamu:
+      :default: บามุม
+    :Bass:
+      :default: บัสซา
+    :Batk:
+      :default: บาตัก
+    :Beng:
+      :default: เบงกาลี
+    :Blis:
+      :default: บลิสซิมโบลส์
+    :Bopo:
+      :default: ปอพอมอฟอ
+    :Brah:
+      :default: พราหมี
+    :Brai:
+      :default: เบรลล์
+    :Bugi:
+      :default: บูกิส
+    :Buhd:
+      :default: บูฮิด
+    :Cakm:
+      :default: จักม่า
+    :Cans:
+      :default: อักษรพยางค์ของชาวอะบอริจินในแคนาดา
+    :Cari:
+      :default: คาเรีย
+    :Cham:
+      :default: จาม
+    :Cher:
+      :default: เชอโรกี
+    :Cirt:
+      :default: เซิร์ท
+    :Copt:
+      :default: คอปติก
+    :Cprt:
+      :default: ไซเปรียท
+    :Cyrl:
+      :default: ซีริลลิก
+    :Cyrs:
+      :default: เชอร์ชสลาโวนิกซีริลลิกโบราณ
+    :Deva:
+      :default: เทวนาครี
+    :Dsrt:
+      :default: เดเซเรท
+    :Dupl:
+      :default: ชวเลขดัปโลยัน
+    :Egyd:
+      :default: ดีโมติกอียิปต์
+    :Egyh:
+      :default: เฮียราติกอียิปต์
+    :Egyp:
+      :default: เฮียโรกลิฟส์อียิปต์
+    :Elba:
+      :default: เอลบ์ซาน
+    :Ethi:
+      :default: เอธิโอปิก
+    :Geok:
+      :default: คัตซูรีจอร์เจีย
+    :Geor:
+      :default: จอร์เจีย
+    :Glag:
+      :default: กลาโกลิติก
+    :Goth:
+      :default: โกธิก
+    :Gran:
+      :default: คฤณห์
+    :Grek:
+      :default: กรีก
+    :Gujr:
+      :default: คุชราต
+    :Guru:
+      :default: กูร์มูคี
+    :Hanb:
+      :default: จีนกลาง
+    :Hang:
+      :default: ฮันกึล
+    :Hani:
+      :default: ฮั่น
+    :Hano:
+      :default: ฮานูโนโอ
+    :Hans:
+      :default: ตัวย่อ
+      :stand-alone: ฮั่นตัวย่อ
+    :Hant:
+      :default: ตัวเต็ม
+      :stand-alone: ฮั่นตัวเต็ม
+    :Hebr:
+      :default: ฮีบรู
+    :Hira:
+      :default: ฮิระงะนะ
+    :Hluw:
+      :default: อักขระอานาโตเลีย
+    :Hmng:
+      :default: ปาเฮาห์ม้ง
+    :Hrkt:
+      :default: คะตะกะนะหรือฮิระงะนะ
+    :Hung:
+      :default: ฮังการีโบราณ
+    :Inds:
+      :default: อินดัส
+    :Ital:
+      :default: อิตาลีโบราณ
+    :Jamo:
+      :default: จาโม
+    :Java:
+      :default: ชวา
+    :Jpan:
+      :default: ญี่ปุ่น
+    :Jurc:
+      :default: จูร์เชน
+    :Kali:
+      :default: คยาห์
+    :Kana:
+      :default: คะตะกะนะ
+    :Khar:
+      :default: ขโรษฐี
+    :Khmr:
+      :default: เขมร
+    :Khoj:
+      :default: คอจคี
+    :Knda:
+      :default: กันนาดา
+    :Kore:
+      :default: เกาหลี
+    :Kpel:
+      :default: เปลเล
+    :Kthi:
+      :default: กายติ
+    :Lana:
+      :default: ล้านนา
+    :Laoo:
+      :default: ลาว
+    :Latf:
+      :default: ลาติน - ฟรังเตอร์
+    :Latg:
+      :default: ลาติน - แกลิก
+    :Latn:
+      :default: ละติน
+    :Lepc:
+      :default: เลปชา
+    :Limb:
+      :default: ลิมบู
+    :Lina:
+      :default: ลีเนียร์เอ
+    :Linb:
+      :default: ลีเนียร์บี
+    :Lisu:
+      :default: เฟรเซอร์
+    :Loma:
+      :default: โลมา
+    :Lyci:
+      :default: ไลเซีย
+    :Lydi:
+      :default: ลีเดีย
+    :Mahj:
+      :default: มหาชนี
+    :Mand:
+      :default: แมนเดียน
+    :Mani:
+      :default: มานิแชน
+    :Maya:
+      :default: มายาไฮโรกลิฟส์
+    :Mend:
+      :default: เมนเด
+    :Merc:
+      :default: เคอร์ซีฟ-เมโรอิติก
+    :Mero:
+      :default: เมโรติก
+    :Mlym:
+      :default: มาลายาลัม
+    :Modi:
+      :default: โมฑี
+    :Mong:
+      :default: มองโกเลีย
+    :Moon:
+      :default: มูน
+    :Mroo:
+      :default: มโร
+    :Mtei:
+      :default: เมเทมาเยก
+    :Mymr:
+      :default: พม่า
+    :Narb:
+      :default: อาระเบียเหนือโบราณ
+    :Nbat:
+      :default: นาบาทาเอียน
+    :Nkgb:
+      :default: กีบา-นาซี
+    :Nkoo:
+      :default: เอ็นโก
+    :Nshu:
+      :default: นุซุ
+    :Ogam:
+      :default: โอคัม
+    :Olck:
+      :default: โอลชิกิ
+    :Orkh:
+      :default: ออร์คอน
+    :Orya:
+      :default: โอริยา
+    :Osma:
+      :default: ออสมันยา
+    :Palm:
+      :default: พาลไมรีน
+    :Pauc:
+      :default: ป่อจิ้งฮอ
+    :Perm:
+      :default: เปอร์มิกโบราณ
+    :Phag:
+      :default: ฟากส์-ปา
+    :Phli:
+      :default: ปะห์ลาวีอินสคริปชันแนล
+    :Phlp:
+      :default: ปะห์ลาวีซอลเตอร์
+    :Phlv:
+      :default: ปะห์ลาวีบุ๊ก
+    :Phnx:
+      :default: ฟินิเชีย
+    :Plrd:
+      :default: สัทศาสตร์พอลลาร์ด
+    :Prti:
+      :default: พาร์เทียอินสคริปชันแนล
+    :Rjng:
+      :default: เรจัง
+    :Rohg:
+      :default: ฮะนีฟี
+    :Roro:
+      :default: รองโกรองโก
+    :Runr:
+      :default: รูนิก
+    :Samr:
+      :default: ซามาเรีย
+    :Sara:
+      :default: ซาราติ
+    :Sarb:
+      :default: อาระเบียใต้โบราณ
+    :Saur:
+      :default: โสวรัสตระ
+    :Sgnw:
+      :default: ไซน์ไรติ้ง
+    :Shaw:
+      :default: ซอเวียน
+    :Shrd:
+      :default: ชาราดา
+    :Sidd:
+      :default: สิทธัม
+    :Sind:
+      :default: คุดาวาดี
+    :Sinh:
+      :default: สิงหล
+    :Sora:
+      :default: โสราสมเป็ง
+    :Sund:
+      :default: ซุนดา
+    :Sylo:
+      :default: ซิโลตินากรี
+    :Syrc:
+      :default: ซีเรีย
+    :Syre:
+      :default: ซีเรียเอสทรานจีโล
+    :Syrj:
+      :default: ซีเรียตะวันตก
+    :Syrn:
+      :default: ซีเรียตะวันออก
+    :Tagb:
+      :default: ตักบันวา
+    :Takr:
+      :default: ทาครี
+    :Tale:
+      :default: ไทเล
+    :Talu:
+      :default: ไทลื้อใหม่
+    :Taml:
+      :default: ทมิฬ
+    :Tang:
+      :default: ตันกัท
+    :Tavt:
+      :default: ไทเวียต
+    :Telu:
+      :default: เตลูกู
+    :Teng:
+      :default: เทงกวาร์
+    :Tfng:
+      :default: ทิฟินาก
+    :Tglg:
+      :default: ตากาล็อก
+    :Thaa:
+      :default: ทานา
+    :Thai:
+      :default: ไทย
+    :Tibt:
+      :default: ทิเบต
+    :Tirh:
+      :default: เทอฮุทา
+    :Ugar:
+      :default: ยูการิต
+    :Vaii:
+      :default: ไว
+    :Visp:
+      :default: คำพูดที่มองเห็นได้
+    :Wara:
+      :default: วารังกสิติ
+    :Wole:
+      :default: โอลีเอ
+    :Xpeo:
+      :default: เปอร์เซียโบราณ
+    :Xsux:
+      :default: อักษรรูปลิ่มสุเมเรีย-อัคคาเดีย
+    :Yiii:
+      :default: ยิ
+    :Zinh:
+      :default: อินเฮอริต
+    :Zmth:
+      :default: เครื่องหมายทางคณิตศาสตร์
+    :Zsye:
+      :default: อีโมจิ
+    :Zsym:
+      :default: สัญลักษณ์
+    :Zxxx:
+      :default: ไม่มีภาษาเขียน
+    :Zyyy:
+      :default: สามัญ
+    :Zzzz:
+      :default: ตัวอักษรที่ไม่รู้จัก

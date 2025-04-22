@@ -1,655 +1,1318 @@
 ---
 :mk:
   :languages:
-    :aa: афарски
-    :ab: апхаски
-    :ace: ачешки
-    :ach: аколи
-    :ada: адангме
-    :ady: адигејски
-    :ae: авестански
-    :aeb: туниски арапски
-    :af: африканс
-    :afh: африхили
-    :agq: агемски
-    :ain: ајну
-    :ak: акански
-    :akk: акадски
-    :akz: алабамски
-    :ale: алеутски
-    :aln: гешки албански
-    :alt: јужноалтајски
-    :am: амхарски
-    :an: арагонски
-    :ang: староанглиски
-    :ann: оболо
-    :anp: ангика
-    :ar: арапски
-    :ar-001: современ стандардизиран арапски
-    :arc: арамејски
-    :arn: мапучки
-    :aro: араона
-    :arp: арапахо
-    :arq: алжирски арапски
-    :ars: неџдиски арапски
-    :arw: аравачки
-    :ary: марокански арапски
-    :arz: египетски арапски
-    :as: асамски
-    :asa: асу
-    :ase: американски знаковен јазик
-    :ast: астуриски
-    :atj: атикамек
-    :av: аварски
-    :avk: котава
-    :awa: авади
-    :ay: ајмарски
-    :az: азербејџански
-    :ba: башкирски
-    :bal: белуџиски
-    :ban: балиски
-    :bar: баварски
-    :bas: баса
-    :bax: бамунски
-    :bbc: тоба
-    :bbj: гомала
-    :be: белоруски
-    :bej: беџа
-    :bem: бемба
-    :bew: бетавски
-    :bez: бена
-    :bfd: бафут
-    :bfq: бадага
-    :bg: бугарски
-    :bgc: харијанви
-    :bgn: западен балочи
-    :bho: боџпури
-    :bi: бислама
-    :bik: биколски
-    :bin: бини
-    :bjn: банџарски
-    :bkm: ком
-    :bla: сиксика
-    :blo: ании
-    :bm: бамбара
-    :bn: бенгалски
-    :bo: тибетски
-    :bpy: бишнуприја
-    :bqi: бахтијарски
-    :br: бретонски
-    :bra: брај
-    :brh: брахујски
-    :brx: бодо
-    :bs: босански
-    :bss: акосе
-    :bua: бурјатски
-    :bug: бугиски
-    :bum: булу
-    :byn: биленски
-    :byv: медумба
-    :ca: каталонски
-    :cad: кадо
-    :car: карипски
-    :cay: кајуга
-    :cch: ацам
-    :ccp: чакмански
-    :ce: чеченски
-    :ceb: себуански
-    :cgg: чига
-    :ch: чаморски
-    :chb: чибча
-    :chg: чагатајски
-    :chk: чучки
-    :chm: мариски
-    :chn: чинучки жаргон
-    :cho: чоктавски
-    :chp: чипевјански
-    :chr: чероки
-    :chy: чејенски
-    :ckb: централнокурдски
-    :clc: чилкотински
-    :co: корзикански
-    :cop: коптски
-    :cps: капизнон
-    :cr: кри
-    :crg: мичиф
-    :crh: кримскотурски
-    :crj: југоисточен кријски
-    :crk: прериски кријски
-    :crl: североисточен кријски
-    :crm: лосовски кријски
-    :crr: каролински алгонкински
-    :crs: француски (Сеселва креоли)
-    :cs: чешки
-    :csb: кашупски
-    :csw: мочуришен кријски
-    :cu: црковнословенски
-    :cv: чувашки
-    :cy: велшки
-    :da: дански
-    :dak: дакота
-    :dar: даргва
-    :dav: таита
-    :de: германски
-    :de-AT: австриски германски
-    :de-CH: швајцарски горногермански
-    :del: делавер
-    :den: слејви
-    :dgr: догрипски
-    :din: динка
-    :dje: зарма
-    :doi: догри
-    :dsb: долнолужички
-    :dtp: дусунски
-    :dua: дуала
-    :dum: среднохоландски
-    :dv: дивехи
-    :dyo: јола-фоњи
-    :dyu: џула
-    :dz: ѕонгка
-    :dzg: дазага
-    :ebu: ембу
-    :ee: еве
-    :efi: ефик
-    :egl: емилијански
-    :egy: староегипетски
-    :eka: екаџук
-    :el: грчки
-    :elx: еламски
-    :en: англиски
-    :en-AU: австралиски англиски
-    :en-CA: канадски англиски
-    :en-GB: британски англиски
-    :en-US: американски англиски
-    :enm: средноанглиски
-    :eo: есперанто
-    :es: шпански
-    :es-419: латиноамерикански шпански
-    :es-ES: шпански (Европа)
-    :es-MX: мексикански шпански
-    :esu: централнојупички
-    :et: естонски
-    :eu: баскиски
-    :ewo: евондо
-    :ext: екстремадурски
-    :fa: персиски
-    :fa-AF: дари
-    :fan: фанг
-    :fat: фанти
-    :ff: фула
-    :fi: фински
-    :fil: филипински
-    :fit: турнедаленски фински
-    :fj: фиџиски
-    :fo: фарски
-    :fon: фон
-    :fr: француски
-    :fr-CA: канадски француски
-    :fr-CH: швајцарски француски
-    :frc: каџунски француски
-    :frm: среднофранцуски
-    :fro: старофранцуски
-    :frp: франкопровансалски
-    :frr: севернофризиски
-    :frs: источнофризиски
-    :fur: фурлански
-    :fy: западнофризиски
-    :ga: ирски
-    :gaa: га
-    :gag: гагауски
-    :gan: ган
-    :gay: гајо
-    :gba: гбаја
-    :gbz: зороастриски дари
-    :gd: шкотски гелски
-    :gez: гиз
-    :gil: гилбертански
-    :gl: галисиски
-    :glk: гилански
-    :gmh: средногорногермански
-    :gn: гварански
-    :goh: старогорногермански
-    :gon: гонди
-    :gor: горонтало
-    :got: готски
-    :grb: гребо
-    :grc: старогрчки
-    :gsw: швајцарски германски
-    :gu: гуџарати
-    :guc: гвахиро
-    :gur: фарефаре
-    :guz: гуси
-    :gv: манкс
-    :gwi: гвичински
-    :ha: хауса
-    :hai: хајда
-    :hak: хака
-    :haw: хавајски
-    :hax: јужен хајда
-    :he: хебрејски
-    :hi: хинди
-    :hif: фиџиски хинди
-    :hil: хилигајнонски
-    :hit: хетитски
-    :hmn: хмонг
-    :ho: хири моту
-    :hr: хрватски
-    :hsb: горнолужички
-    :hsn: сјанг
-    :ht: хаитски
-    :hu: унгарски
-    :hup: хупа
-    :hur: халкомелем
-    :hy: ерменски
-    :hz: хереро
-    :ia: интерлингва
-    :iba: ибан
-    :ibb: ибибио
-    :id: индонезиски
-    :ie: интерлингве
-    :ig: игбо
-    :ii: сичуан ји
-    :ik: инупијачки
-    :ikt: западноканадски инуктитут
-    :ilo: илокански
-    :inh: ингушки
-    :io: идо
-    :is: исландски
-    :it: италијански
-    :iu: инуктитут
-    :izh: ижорски
-    :ja: јапонски
-    :jam: јамајски креолски
-    :jbo: ложбан
-    :jgo: нгомба
-    :jmc: мачаме
-    :jpr: еврејскоперсиски
-    :jrb: еврејскоарапски
-    :jut: јитски
-    :jv: јавански
-    :ka: грузиски
-    :kaa: каракалпачки
-    :kab: кабилски
-    :kac: качински
-    :kaj: каџе
-    :kam: камба
-    :kaw: кави
-    :kbd: кабардински
-    :kbl: канембу
-    :kcg: тјап
-    :kde: маконде
-    :kea: кабувердиану
-    :ken: кењанг
-    :kfo: коро
-    :kg: конго
-    :kgp: каинганшки
-    :kha: каси
-    :kho: хотански
-    :khq: којра чиини
-    :khw: коварски
-    :ki: кикују
-    :kiu: зазаки
-    :kj: квањама
-    :kk: казашки
-    :kkj: како
-    :kl: калалисут
-    :kln: каленџин
-    :km: кмерски
-    :kmb: кимбунду
-    :kn: каннада
-    :ko: корејски
-    :koi: коми-пермјачки
-    :kok: конкани
-    :kos: козрејски
-    :kpe: кпеле
-    :kr: канури
-    :krc: карачаевско-балкарски
-    :kri: крио
-    :krj: кинарајски
-    :krl: карелски
-    :kru: курух
-    :ks: кашмирски
-    :ksb: шамбала
-    :ksf: бафија
-    :ksh: колоњски
-    :ku: курманџи
-    :kum: кумички
-    :kut: кутенајски
-    :kv: коми
-    :kw: корнски
-    :kwk: кваквала
-    :kxv: куви
-    :ky: киргиски
-    :la: латински
-    :lad: ладино
-    :lag: ланги
-    :lah: ланда
-    :lam: ламба
-    :lb: луксембуршки
-    :lez: лезгински
-    :lfn: лингва франка нова
-    :lg: ганда
-    :li: лимбуршки
-    :lij: лигурски
-    :lil: лилуетски
-    :liv: ливонски
-    :lkt: лакотски
-    :lmo: ломбардиски
-    :ln: лингала
-    :lo: лаошки
-    :lol: монго
-    :lou: луизијански креолски
-    :loz: лози
-    :lrc: севернолуриски
-    :lsm: самиски
-    :lt: литвански
-    :ltg: латгалски
-    :lu: луба-катанга
-    :lua: луба-лулуа
-    :lui: лујсењски
-    :lun: лунда
-    :luo: луо
-    :lus: мизо
-    :luy: луја
-    :lv: латвиски
-    :lzh: книжевен кинески
-    :lzz: ласки
-    :mad: мадурски
-    :maf: мафа
-    :mag: магахи
-    :mai: маитили
-    :mak: макасарски
-    :man: мандинго
-    :mas: масајски
-    :mde: маба
-    :mdf: мокшански
-    :mdr: мандарски
-    :men: менде
-    :mer: меру
-    :mfe: морисјен
-    :mg: малгашки
-    :mga: средноирски
-    :mgh: макува-мито
-    :mgo: мета
-    :mh: маршалски
-    :mi: маорски
-    :mic: микмак
-    :min: минангкабау
-    :mk: македонски
-    :ml: малајалски
-    :mn: монголски
-    :mnc: манџурски
-    :mni: манипурски
-    :moe: ину-аимунски
-    :moh: мохавски
-    :mos: моси
-    :mr: марати
-    :mrj: западномариски
-    :ms: малајски
-    :mt: малтешки
-    :mua: мунданг
-    :mul: повеќе јазици
-    :mus: крик
-    :mwl: мирандски
-    :mwr: марвари
-    :my: бурмански
-    :mye: мјене
-    :myv: ерзјански
-    :mzn: мазендерански
-    :na: науруански
-    :nan: јужномински
-    :nap: неаполски
-    :naq: нама
-    :nb: норвешки букмол
-    :nd: северен ндебеле
-    :nds: долногермански
-    :nds-NL: долносаксонски
-    :ne: непалски
-    :new: неварски
-    :ng: ндонга
-    :nia: нијас
-    :niu: ниујески
-    :njo: ао нага
-    :nl: холандски
-    :nl-BE: фламански
-    :nmg: квазио
-    :nn: норвешки нинорск
-    :nnh: нгиембун
-    :no: норвешки
-    :nog: ногајски
-    :non: старонордиски
-    :nov: новијал
-    :nqo: нко
-    :nr: јужен ндебеле
-    :nso: северносотски
-    :nus: нуер
-    :nv: навахо
-    :nwc: класичен неварски
-    :ny: њанџа
-    :nym: њамвези
-    :nyn: њанколе
-    :nyo: њоро
-    :nzi: нзима
-    :oc: окситански
-    :oj: оџибва
-    :ojb: северозападен оџибва
-    :ojc: централен оџибва
-    :ojs: очиски кријски
-    :ojw: западен оџибва
-    :oka: оканагански
-    :om: оромо
-    :or: одија
-    :os: осетски
-    :osa: осашки
-    :ota: отомански турски
-    :pa: пенџапски
-    :pag: пангасинански
-    :pal: средноперсиски
-    :pam: пампанга
-    :pap: папијаменто
-    :pau: палауански
-    :pcd: пикардски
-    :pcm: нигериски пиџин
-    :pdc: пенсилваниски германски
-    :pdt: менонитски долногермански
-    :peo: староперсиски
-    :pfl: фалечкогермански
-    :phn: феникиски
-    :pi: пали
-    :pis: пиџин
-    :pl: полски
-    :pms: пиемонтски
-    :pnt: понтски
-    :pon: понпејски
-    :pqm: малиситски пасамакводски
-    :prg: пруски
-    :pro: старопровансалски
-    :ps: паштунски
-    :pt: португалски
-    :pt-BR: бразилски португалски
-    :pt-PT: португалски (Европа)
-    :qu: кечуански
-    :quc: киче
-    :qug: кичвански
-    :raj: раџастански
-    :rap: рапанујски
-    :rar: раротонгански
-    :rgn: ромањолски
-    :rhg: рохиншки
-    :rif: рифски
-    :rm: реторомански
-    :rn: рунди
-    :ro: романски
-    :ro-MD: молдавски
-    :rof: ромбо
-    :rom: ромски
-    :rtm: ротумански
-    :ru: руски
-    :rue: русински
-    :rug: ровијански
-    :rup: влашки
-    :rw: руандски
-    :rwk: руа
-    :sa: санскрит
-    :sad: сандаве
-    :sah: јакутски
-    :sam: самарјански арамејски
-    :saq: самбуру
-    :sas: сасачки
-    :sat: сантали
-    :saz: саураштра
-    :sba: нгембеј
-    :sbp: сангу
-    :sc: сардински
-    :scn: сицилијански
-    :sco: шкотски германски
-    :sd: синди
-    :sdc: сасарски сардински
-    :sdh: јужнокурдски
-    :se: северен сами
-    :see: сенека
-    :seh: сена
-    :sei: сери
-    :sel: селкупски
-    :ses: којраборо сени
-    :sg: санго
-    :sga: староирски
-    :sgs: самогитски
-    :sh: српскохрватски
-    :shi: тачелхит
-    :shn: шан
-    :shu: чадски арапски
-    :si: синхалски
-    :sid: сидамо
-    :sk: словачки
-    :sl: словенечки
-    :slh: јужен лушуцид
-    :sli: долношлезиски
-    :sly: селајарски
-    :sm: самоански
-    :sma: јужен сами
-    :smj: луле сами
-    :smn: инариски сами
-    :sms: сколт сами
-    :sn: шона
-    :snk: сонинке
-    :so: сомалиски
-    :sog: зогдијански
-    :sq: албански
-    :sr: српски
-    :srn: срански тонго
-    :srr: серер
-    :ss: свати
-    :ssy: сахо
-    :st: сесото
-    :stq: затерландски фризиски
-    :str: салишки (Северен Теснец)
-    :su: сундски
-    :suk: сукума
-    :sus: сусу
-    :sux: сумерски
-    :sv: шведски
-    :sw: свахили
-    :sw-CD: конгоански свахили
-    :swb: коморијански
-    :syc: класичен сириски
-    :syr: сириски
-    :szl: шлезиски
-    :ta: тамилски
-    :tce: јужнотучонски
-    :tcy: тулу
-    :te: телугу
-    :tem: тимне
-    :teo: тесо
-    :ter: терено
-    :tet: тетум
-    :tg: таџикистански
-    :tgx: тагишки
-    :th: тајландски
-    :tht: талтански
-    :ti: тигриња
-    :tig: тигре
-    :tiv: тив
-    :tk: туркменски
-    :tkl: токелауански
-    :tkr: цахурски
-    :tl: тагалог
-    :tlh: клингонски
-    :tli: тлингит
-    :tly: талишки
-    :tmh: тамашек
-    :tn: цвана
-    :to: тонгајски
-    :tog: њаса тонга
-    :tok: токи пона
-    :tpi: ток писин
-    :tr: турски
-    :tru: туројо
-    :trv: тароко
-    :ts: цонга
-    :tsd: цаконски
-    :tsi: цимшијански
-    :tt: татарски
-    :ttm: севернотучонски
-    :ttt: татски
-    :tum: тумбука
-    :tvl: тувалуански
-    :tw: тви
-    :twq: тазавак
-    :ty: тахитски
-    :tyv: тувански
-    :tzm: централноатлански тамазитски
-    :udm: удмуртски
-    :ug: ујгурски
-    :uga: угаритски
-    :uk: украински
-    :umb: умбунду
-    :und: непознат јазик
-    :ur: урду
-    :uz: узбечки
-    :vai: вај
-    :ve: венда
-    :vec: венецијански
-    :vep: вепшки
-    :vi: виетнамски
-    :vls: западнофламански
-    :vmf: мајнскофранконски
-    :vmw: макуа
-    :vo: волапик
-    :vot: вотски
-    :vro: виру
-    :vun: вунџо
-    :wa: валонски
-    :wae: валсер
-    :wal: воламо
-    :war: варајски
-    :was: вашо
-    :wbp: варлпири
-    :wo: волофски
-    :wuu: ву
-    :xal: калмички
-    :xh: коса
-    :xmf: мегрелски
-    :xnr: кангри
-    :xog: сога
-    :yao: јао
-    :yap: јапски
-    :yav: јенгбен
-    :ybb: јемба
-    :yi: јидиш
-    :yo: јорупски
-    :yrl: њенгату
-    :yue: кантонски
-    :za: џуаншки
-    :zap: запотечки
-    :zbl: блиссимболи
-    :zea: зеландски
-    :zen: зенага
-    :zgh: стандарден марокански тамазитски
-    :zh: кинески
-    :zh-Hans: поедноставен кинески
-    :zh-Hant: традиционален кинески
-    :zu: зулу
-    :zun: зуни
-    :zxx: без лингвистичка содржина
-    :zza: заза
+    :aa:
+      :default: афарски
+    :ab:
+      :default: апхаски
+    :ace:
+      :default: ачешки
+    :ach:
+      :default: аколи
+    :ada:
+      :default: адангме
+    :ady:
+      :default: адигејски
+    :ae:
+      :default: авестански
+    :aeb:
+      :default: туниски арапски
+    :af:
+      :default: африканс
+    :afh:
+      :default: африхили
+    :agq:
+      :default: агемски
+    :ain:
+      :default: ајну
+    :ak:
+      :default: акански
+    :akk:
+      :default: акадски
+    :akz:
+      :default: алабамски
+    :ale:
+      :default: алеутски
+    :aln:
+      :default: гешки албански
+    :alt:
+      :default: јужноалтајски
+    :am:
+      :default: амхарски
+    :an:
+      :default: арагонски
+    :ang:
+      :default: староанглиски
+    :ann:
+      :default: оболо
+    :anp:
+      :default: ангика
+    :ar:
+      :default: арапски
+    :ar-001:
+      :default: современ стандардизиран арапски
+    :arc:
+      :default: арамејски
+    :arn:
+      :default: мапучки
+    :aro:
+      :default: араона
+    :arp:
+      :default: арапахо
+    :arq:
+      :default: алжирски арапски
+    :ars:
+      :default: неџдиски арапски
+    :arw:
+      :default: аравачки
+    :ary:
+      :default: марокански арапски
+    :arz:
+      :default: египетски арапски
+    :as:
+      :default: асамски
+    :asa:
+      :default: асу
+    :ase:
+      :default: американски знаковен јазик
+    :ast:
+      :default: астуриски
+    :atj:
+      :default: атикамек
+    :av:
+      :default: аварски
+    :avk:
+      :default: котава
+    :awa:
+      :default: авади
+    :ay:
+      :default: ајмарски
+    :az:
+      :default: азербејџански
+      :short: азерски
+    :ba:
+      :default: башкирски
+    :bal:
+      :default: белуџиски
+    :ban:
+      :default: балиски
+    :bar:
+      :default: баварски
+    :bas:
+      :default: баса
+    :bax:
+      :default: бамунски
+    :bbc:
+      :default: тоба
+    :bbj:
+      :default: гомала
+    :be:
+      :default: белоруски
+    :bej:
+      :default: беџа
+    :bem:
+      :default: бемба
+    :bew:
+      :default: бетавски
+    :bez:
+      :default: бена
+    :bfd:
+      :default: бафут
+    :bfq:
+      :default: бадага
+    :bg:
+      :default: бугарски
+    :bgc:
+      :default: харијанви
+    :bgn:
+      :default: западен балочи
+    :bho:
+      :default: боџпури
+    :bi:
+      :default: бислама
+    :bik:
+      :default: биколски
+    :bin:
+      :default: бини
+    :bjn:
+      :default: банџарски
+    :bkm:
+      :default: ком
+    :bla:
+      :default: сиксика
+    :blo:
+      :default: ании
+    :bm:
+      :default: бамбара
+    :bn:
+      :default: бенгалски
+    :bo:
+      :default: тибетски
+    :bpy:
+      :default: бишнуприја
+    :bqi:
+      :default: бахтијарски
+    :br:
+      :default: бретонски
+    :bra:
+      :default: брај
+    :brh:
+      :default: брахујски
+    :brx:
+      :default: бодо
+    :bs:
+      :default: босански
+    :bss:
+      :default: акосе
+    :bua:
+      :default: бурјатски
+    :bug:
+      :default: бугиски
+    :bum:
+      :default: булу
+    :byn:
+      :default: биленски
+    :byv:
+      :default: медумба
+    :ca:
+      :default: каталонски
+    :cad:
+      :default: кадо
+    :car:
+      :default: карипски
+    :cay:
+      :default: кајуга
+    :cch:
+      :default: ацам
+    :ccp:
+      :default: чакмански
+    :ce:
+      :default: чеченски
+    :ceb:
+      :default: себуански
+    :cgg:
+      :default: чига
+    :ch:
+      :default: чаморски
+    :chb:
+      :default: чибча
+    :chg:
+      :default: чагатајски
+    :chk:
+      :default: чучки
+    :chm:
+      :default: мариски
+    :chn:
+      :default: чинучки жаргон
+    :cho:
+      :default: чоктавски
+    :chp:
+      :default: чипевјански
+    :chr:
+      :default: чероки
+    :chy:
+      :default: чејенски
+    :ckb:
+      :default: централнокурдски
+      :menu: курдски, централен
+      :variant: курдски, сорани
+    :clc:
+      :default: чилкотински
+    :co:
+      :default: корзикански
+    :cop:
+      :default: коптски
+    :cps:
+      :default: капизнон
+    :cr:
+      :default: кри
+    :crg:
+      :default: мичиф
+    :crh:
+      :default: кримскотурски
+    :crj:
+      :default: југоисточен кријски
+    :crk:
+      :default: прериски кријски
+    :crl:
+      :default: североисточен кријски
+    :crm:
+      :default: лосовски кријски
+    :crr:
+      :default: каролински алгонкински
+    :crs:
+      :default: француски (Сеселва креоли)
+    :cs:
+      :default: чешки
+    :csb:
+      :default: кашупски
+    :csw:
+      :default: мочуришен кријски
+    :cu:
+      :default: црковнословенски
+    :cv:
+      :default: чувашки
+    :cy:
+      :default: велшки
+    :da:
+      :default: дански
+    :dak:
+      :default: дакота
+    :dar:
+      :default: даргва
+    :dav:
+      :default: таита
+    :de:
+      :default: германски
+    :de-AT:
+      :default: австриски германски
+    :de-CH:
+      :default: швајцарски горногермански
+    :del:
+      :default: делавер
+    :den:
+      :default: слејви
+    :dgr:
+      :default: догрипски
+    :din:
+      :default: динка
+    :dje:
+      :default: зарма
+    :doi:
+      :default: догри
+    :dsb:
+      :default: долнолужички
+    :dtp:
+      :default: дусунски
+    :dua:
+      :default: дуала
+    :dum:
+      :default: среднохоландски
+    :dv:
+      :default: дивехи
+    :dyo:
+      :default: јола-фоњи
+    :dyu:
+      :default: џула
+    :dz:
+      :default: ѕонгка
+    :dzg:
+      :default: дазага
+    :ebu:
+      :default: ембу
+    :ee:
+      :default: еве
+    :efi:
+      :default: ефик
+    :egl:
+      :default: емилијански
+    :egy:
+      :default: староегипетски
+    :eka:
+      :default: екаџук
+    :el:
+      :default: грчки
+    :elx:
+      :default: еламски
+    :en:
+      :default: англиски
+    :en-AU:
+      :default: австралиски англиски
+    :en-CA:
+      :default: канадски англиски
+    :en-GB:
+      :default: британски англиски
+      :short: англиски (ОК)
+    :en-US:
+      :default: американски англиски
+      :short: англиски (САД)
+    :enm:
+      :default: средноанглиски
+    :eo:
+      :default: есперанто
+    :es:
+      :default: шпански
+    :es-419:
+      :default: латиноамерикански шпански
+    :es-ES:
+      :default: шпански (Европа)
+    :es-MX:
+      :default: мексикански шпански
+    :esu:
+      :default: централнојупички
+    :et:
+      :default: естонски
+    :eu:
+      :default: баскиски
+    :ewo:
+      :default: евондо
+    :ext:
+      :default: екстремадурски
+    :fa:
+      :default: персиски
+    :fa-AF:
+      :default: дари
+    :fan:
+      :default: фанг
+    :fat:
+      :default: фанти
+    :ff:
+      :default: фула
+    :fi:
+      :default: фински
+    :fil:
+      :default: филипински
+    :fit:
+      :default: турнедаленски фински
+    :fj:
+      :default: фиџиски
+    :fo:
+      :default: фарски
+    :fon:
+      :default: фон
+    :fr:
+      :default: француски
+    :fr-CA:
+      :default: канадски француски
+    :fr-CH:
+      :default: швајцарски француски
+    :frc:
+      :default: каџунски француски
+    :frm:
+      :default: среднофранцуски
+    :fro:
+      :default: старофранцуски
+    :frp:
+      :default: франкопровансалски
+    :frr:
+      :default: севернофризиски
+    :frs:
+      :default: источнофризиски
+    :fur:
+      :default: фурлански
+    :fy:
+      :default: западнофризиски
+    :ga:
+      :default: ирски
+    :gaa:
+      :default: га
+    :gag:
+      :default: гагауски
+    :gan:
+      :default: ган
+    :gay:
+      :default: гајо
+    :gba:
+      :default: гбаја
+    :gbz:
+      :default: зороастриски дари
+    :gd:
+      :default: шкотски гелски
+    :gez:
+      :default: гиз
+    :gil:
+      :default: гилбертански
+    :gl:
+      :default: галисиски
+    :glk:
+      :default: гилански
+    :gmh:
+      :default: средногорногермански
+    :gn:
+      :default: гварански
+    :goh:
+      :default: старогорногермански
+    :gon:
+      :default: гонди
+    :gor:
+      :default: горонтало
+    :got:
+      :default: готски
+    :grb:
+      :default: гребо
+    :grc:
+      :default: старогрчки
+    :gsw:
+      :default: швајцарски германски
+    :gu:
+      :default: гуџарати
+    :guc:
+      :default: гвахиро
+    :gur:
+      :default: фарефаре
+    :guz:
+      :default: гуси
+    :gv:
+      :default: манкс
+    :gwi:
+      :default: гвичински
+    :ha:
+      :default: хауса
+    :hai:
+      :default: хајда
+    :hak:
+      :default: хака
+    :haw:
+      :default: хавајски
+    :hax:
+      :default: јужен хајда
+    :he:
+      :default: хебрејски
+    :hi:
+      :default: хинди
+    :hi-Latn:
+      :variant: хинди англиски
+    :hif:
+      :default: фиџиски хинди
+    :hil:
+      :default: хилигајнонски
+    :hit:
+      :default: хетитски
+    :hmn:
+      :default: хмонг
+    :ho:
+      :default: хири моту
+    :hr:
+      :default: хрватски
+    :hsb:
+      :default: горнолужички
+    :hsn:
+      :default: сјанг
+    :ht:
+      :default: хаитски
+    :hu:
+      :default: унгарски
+    :hup:
+      :default: хупа
+    :hur:
+      :default: халкомелем
+    :hy:
+      :default: ерменски
+    :hz:
+      :default: хереро
+    :ia:
+      :default: интерлингва
+    :iba:
+      :default: ибан
+    :ibb:
+      :default: ибибио
+    :id:
+      :default: индонезиски
+    :ie:
+      :default: интерлингве
+    :ig:
+      :default: игбо
+    :ii:
+      :default: сичуан ји
+    :ik:
+      :default: инупијачки
+    :ikt:
+      :default: западноканадски инуктитут
+    :ilo:
+      :default: илокански
+    :inh:
+      :default: ингушки
+    :io:
+      :default: идо
+    :is:
+      :default: исландски
+    :it:
+      :default: италијански
+    :iu:
+      :default: инуктитут
+    :izh:
+      :default: ижорски
+    :ja:
+      :default: јапонски
+    :jam:
+      :default: јамајски креолски
+    :jbo:
+      :default: ложбан
+    :jgo:
+      :default: нгомба
+    :jmc:
+      :default: мачаме
+    :jpr:
+      :default: еврејскоперсиски
+    :jrb:
+      :default: еврејскоарапски
+    :jut:
+      :default: јитски
+    :jv:
+      :default: јавански
+    :ka:
+      :default: грузиски
+    :kaa:
+      :default: каракалпачки
+    :kab:
+      :default: кабилски
+    :kac:
+      :default: качински
+    :kaj:
+      :default: каџе
+    :kam:
+      :default: камба
+    :kaw:
+      :default: кави
+    :kbd:
+      :default: кабардински
+    :kbl:
+      :default: канембу
+    :kcg:
+      :default: тјап
+    :kde:
+      :default: маконде
+    :kea:
+      :default: кабувердиану
+    :ken:
+      :default: кењанг
+    :kfo:
+      :default: коро
+    :kg:
+      :default: конго
+    :kgp:
+      :default: каинганшки
+    :kha:
+      :default: каси
+    :kho:
+      :default: хотански
+    :khq:
+      :default: којра чиини
+    :khw:
+      :default: коварски
+    :ki:
+      :default: кикују
+    :kiu:
+      :default: зазаки
+    :kj:
+      :default: квањама
+    :kk:
+      :default: казашки
+    :kkj:
+      :default: како
+    :kl:
+      :default: калалисут
+    :kln:
+      :default: каленџин
+    :km:
+      :default: кмерски
+    :kmb:
+      :default: кимбунду
+    :kn:
+      :default: каннада
+    :ko:
+      :default: корејски
+    :koi:
+      :default: коми-пермјачки
+    :kok:
+      :default: конкани
+    :kos:
+      :default: козрејски
+    :kpe:
+      :default: кпеле
+    :kr:
+      :default: канури
+    :krc:
+      :default: карачаевско-балкарски
+    :kri:
+      :default: крио
+    :krj:
+      :default: кинарајски
+    :krl:
+      :default: карелски
+    :kru:
+      :default: курух
+    :ks:
+      :default: кашмирски
+    :ksb:
+      :default: шамбала
+    :ksf:
+      :default: бафија
+    :ksh:
+      :default: колоњски
+    :ku:
+      :default: курманџи
+    :kum:
+      :default: кумички
+    :kut:
+      :default: кутенајски
+    :kv:
+      :default: коми
+    :kw:
+      :default: корнски
+    :kwk:
+      :default: кваквала
+    :kxv:
+      :default: куви
+    :ky:
+      :default: киргиски
+    :la:
+      :default: латински
+    :lad:
+      :default: ладино
+    :lag:
+      :default: ланги
+    :lah:
+      :default: ланда
+    :lam:
+      :default: ламба
+    :lb:
+      :default: луксембуршки
+    :lez:
+      :default: лезгински
+    :lfn:
+      :default: лингва франка нова
+    :lg:
+      :default: ганда
+    :li:
+      :default: лимбуршки
+    :lij:
+      :default: лигурски
+    :lil:
+      :default: лилуетски
+    :liv:
+      :default: ливонски
+    :lkt:
+      :default: лакотски
+    :lmo:
+      :default: ломбардиски
+    :ln:
+      :default: лингала
+    :lo:
+      :default: лаошки
+    :lol:
+      :default: монго
+    :lou:
+      :default: луизијански креолски
+    :loz:
+      :default: лози
+    :lrc:
+      :default: севернолуриски
+    :lsm:
+      :default: самиски
+    :lt:
+      :default: литвански
+    :ltg:
+      :default: латгалски
+    :lu:
+      :default: луба-катанга
+    :lua:
+      :default: луба-лулуа
+    :lui:
+      :default: лујсењски
+    :lun:
+      :default: лунда
+    :luo:
+      :default: луо
+    :lus:
+      :default: мизо
+    :luy:
+      :default: луја
+    :lv:
+      :default: латвиски
+    :lzh:
+      :default: книжевен кинески
+    :lzz:
+      :default: ласки
+    :mad:
+      :default: мадурски
+    :maf:
+      :default: мафа
+    :mag:
+      :default: магахи
+    :mai:
+      :default: маитили
+    :mak:
+      :default: макасарски
+    :man:
+      :default: мандинго
+    :mas:
+      :default: масајски
+    :mde:
+      :default: маба
+    :mdf:
+      :default: мокшански
+    :mdr:
+      :default: мандарски
+    :men:
+      :default: менде
+    :mer:
+      :default: меру
+    :mfe:
+      :default: морисјен
+    :mg:
+      :default: малгашки
+    :mga:
+      :default: средноирски
+    :mgh:
+      :default: макува-мито
+    :mgo:
+      :default: мета
+    :mh:
+      :default: маршалски
+    :mi:
+      :default: маорски
+    :mic:
+      :default: микмак
+    :min:
+      :default: минангкабау
+    :mk:
+      :default: македонски
+    :ml:
+      :default: малајалски
+    :mn:
+      :default: монголски
+    :mnc:
+      :default: манџурски
+    :mni:
+      :default: манипурски
+    :moe:
+      :default: ину-аимунски
+    :moh:
+      :default: мохавски
+    :mos:
+      :default: моси
+    :mr:
+      :default: марати
+    :mrj:
+      :default: западномариски
+    :ms:
+      :default: малајски
+    :mt:
+      :default: малтешки
+    :mua:
+      :default: мунданг
+    :mul:
+      :default: повеќе јазици
+    :mus:
+      :default: крик
+    :mwl:
+      :default: мирандски
+    :mwr:
+      :default: марвари
+    :my:
+      :default: бурмански
+    :mye:
+      :default: мјене
+    :myv:
+      :default: ерзјански
+    :mzn:
+      :default: мазендерански
+    :na:
+      :default: науруански
+    :nan:
+      :default: јужномински
+    :nap:
+      :default: неаполски
+    :naq:
+      :default: нама
+    :nb:
+      :default: норвешки букмол
+    :nd:
+      :default: северен ндебеле
+    :nds:
+      :default: долногермански
+    :nds-NL:
+      :default: долносаксонски
+    :ne:
+      :default: непалски
+    :new:
+      :default: неварски
+    :ng:
+      :default: ндонга
+    :nia:
+      :default: нијас
+    :niu:
+      :default: ниујески
+    :njo:
+      :default: ао нага
+    :nl:
+      :default: холандски
+    :nl-BE:
+      :default: фламански
+    :nmg:
+      :default: квазио
+    :nn:
+      :default: норвешки нинорск
+    :nnh:
+      :default: нгиембун
+    :no:
+      :default: норвешки
+    :nog:
+      :default: ногајски
+    :non:
+      :default: старонордиски
+    :nov:
+      :default: новијал
+    :nqo:
+      :default: нко
+    :nr:
+      :default: јужен ндебеле
+    :nso:
+      :default: северносотски
+    :nus:
+      :default: нуер
+    :nv:
+      :default: навахо
+    :nwc:
+      :default: класичен неварски
+    :ny:
+      :default: њанџа
+    :nym:
+      :default: њамвези
+    :nyn:
+      :default: њанколе
+    :nyo:
+      :default: њоро
+    :nzi:
+      :default: нзима
+    :oc:
+      :default: окситански
+    :oj:
+      :default: оџибва
+    :ojb:
+      :default: северозападен оџибва
+    :ojc:
+      :default: централен оџибва
+    :ojs:
+      :default: очиски кријски
+    :ojw:
+      :default: западен оџибва
+    :oka:
+      :default: оканагански
+    :om:
+      :default: оромо
+    :or:
+      :default: одија
+    :os:
+      :default: осетски
+    :osa:
+      :default: осашки
+    :ota:
+      :default: отомански турски
+    :pa:
+      :default: пенџапски
+    :pag:
+      :default: пангасинански
+    :pal:
+      :default: средноперсиски
+    :pam:
+      :default: пампанга
+    :pap:
+      :default: папијаменто
+    :pau:
+      :default: палауански
+    :pcd:
+      :default: пикардски
+    :pcm:
+      :default: нигериски пиџин
+    :pdc:
+      :default: пенсилваниски германски
+    :pdt:
+      :default: менонитски долногермански
+    :peo:
+      :default: староперсиски
+    :pfl:
+      :default: фалечкогермански
+    :phn:
+      :default: феникиски
+    :pi:
+      :default: пали
+    :pis:
+      :default: пиџин
+    :pl:
+      :default: полски
+    :pms:
+      :default: пиемонтски
+    :pnt:
+      :default: понтски
+    :pon:
+      :default: понпејски
+    :pqm:
+      :default: малиситски пасамакводски
+    :prg:
+      :default: пруски
+    :pro:
+      :default: старопровансалски
+    :ps:
+      :default: паштунски
+    :pt:
+      :default: португалски
+    :pt-BR:
+      :default: бразилски португалски
+    :pt-PT:
+      :default: португалски (Европа)
+    :qu:
+      :default: кечуански
+    :quc:
+      :default: киче
+    :qug:
+      :default: кичвански
+    :raj:
+      :default: раџастански
+    :rap:
+      :default: рапанујски
+    :rar:
+      :default: раротонгански
+    :rgn:
+      :default: ромањолски
+    :rhg:
+      :default: рохиншки
+    :rif:
+      :default: рифски
+    :rm:
+      :default: реторомански
+    :rn:
+      :default: рунди
+    :ro:
+      :default: романски
+    :ro-MD:
+      :default: молдавски
+    :rof:
+      :default: ромбо
+    :rom:
+      :default: ромски
+    :rtm:
+      :default: ротумански
+    :ru:
+      :default: руски
+    :rue:
+      :default: русински
+    :rug:
+      :default: ровијански
+    :rup:
+      :default: влашки
+    :rw:
+      :default: руандски
+    :rwk:
+      :default: руа
+    :sa:
+      :default: санскрит
+    :sad:
+      :default: сандаве
+    :sah:
+      :default: јакутски
+    :sam:
+      :default: самарјански арамејски
+    :saq:
+      :default: самбуру
+    :sas:
+      :default: сасачки
+    :sat:
+      :default: сантали
+    :saz:
+      :default: саураштра
+    :sba:
+      :default: нгембеј
+    :sbp:
+      :default: сангу
+    :sc:
+      :default: сардински
+    :scn:
+      :default: сицилијански
+    :sco:
+      :default: шкотски германски
+    :sd:
+      :default: синди
+    :sdc:
+      :default: сасарски сардински
+    :sdh:
+      :default: јужнокурдски
+    :se:
+      :default: северен сами
+    :see:
+      :default: сенека
+    :seh:
+      :default: сена
+    :sei:
+      :default: сери
+    :sel:
+      :default: селкупски
+    :ses:
+      :default: којраборо сени
+    :sg:
+      :default: санго
+    :sga:
+      :default: староирски
+    :sgs:
+      :default: самогитски
+    :sh:
+      :default: српскохрватски
+    :shi:
+      :default: тачелхит
+    :shn:
+      :default: шан
+    :shu:
+      :default: чадски арапски
+    :si:
+      :default: синхалски
+    :sid:
+      :default: сидамо
+    :sk:
+      :default: словачки
+    :sl:
+      :default: словенечки
+    :slh:
+      :default: јужен лушуцид
+    :sli:
+      :default: долношлезиски
+    :sly:
+      :default: селајарски
+    :sm:
+      :default: самоански
+    :sma:
+      :default: јужен сами
+    :smj:
+      :default: луле сами
+    :smn:
+      :default: инариски сами
+    :sms:
+      :default: сколт сами
+    :sn:
+      :default: шона
+    :snk:
+      :default: сонинке
+    :so:
+      :default: сомалиски
+    :sog:
+      :default: зогдијански
+    :sq:
+      :default: албански
+    :sr:
+      :default: српски
+    :srn:
+      :default: срански тонго
+    :srr:
+      :default: серер
+    :ss:
+      :default: свати
+    :ssy:
+      :default: сахо
+    :st:
+      :default: сесото
+    :stq:
+      :default: затерландски фризиски
+    :str:
+      :default: салишки (Северен Теснец)
+    :su:
+      :default: сундски
+    :suk:
+      :default: сукума
+    :sus:
+      :default: сусу
+    :sux:
+      :default: сумерски
+    :sv:
+      :default: шведски
+    :sw:
+      :default: свахили
+    :sw-CD:
+      :default: конгоански свахили
+    :swb:
+      :default: коморијански
+    :syc:
+      :default: класичен сириски
+    :syr:
+      :default: сириски
+    :szl:
+      :default: шлезиски
+    :ta:
+      :default: тамилски
+    :tce:
+      :default: јужнотучонски
+    :tcy:
+      :default: тулу
+    :te:
+      :default: телугу
+    :tem:
+      :default: тимне
+    :teo:
+      :default: тесо
+    :ter:
+      :default: терено
+    :tet:
+      :default: тетум
+    :tg:
+      :default: таџикистански
+    :tgx:
+      :default: тагишки
+    :th:
+      :default: тајландски
+    :tht:
+      :default: талтански
+    :ti:
+      :default: тигриња
+    :tig:
+      :default: тигре
+    :tiv:
+      :default: тив
+    :tk:
+      :default: туркменски
+    :tkl:
+      :default: токелауански
+    :tkr:
+      :default: цахурски
+    :tl:
+      :default: тагалог
+    :tlh:
+      :default: клингонски
+    :tli:
+      :default: тлингит
+    :tly:
+      :default: талишки
+    :tmh:
+      :default: тамашек
+    :tn:
+      :default: цвана
+    :to:
+      :default: тонгајски
+    :tog:
+      :default: њаса тонга
+    :tok:
+      :default: токи пона
+    :tpi:
+      :default: ток писин
+    :tr:
+      :default: турски
+    :tru:
+      :default: туројо
+    :trv:
+      :default: тароко
+    :ts:
+      :default: цонга
+    :tsd:
+      :default: цаконски
+    :tsi:
+      :default: цимшијански
+    :tt:
+      :default: татарски
+    :ttm:
+      :default: севернотучонски
+    :ttt:
+      :default: татски
+    :tum:
+      :default: тумбука
+    :tvl:
+      :default: тувалуански
+    :tw:
+      :default: тви
+    :twq:
+      :default: тазавак
+    :ty:
+      :default: тахитски
+    :tyv:
+      :default: тувански
+    :tzm:
+      :default: централноатлански тамазитски
+    :udm:
+      :default: удмуртски
+    :ug:
+      :default: ујгурски
+    :uga:
+      :default: угаритски
+    :uk:
+      :default: украински
+    :umb:
+      :default: умбунду
+    :und:
+      :default: непознат јазик
+    :ur:
+      :default: урду
+    :uz:
+      :default: узбечки
+    :vai:
+      :default: вај
+    :ve:
+      :default: венда
+    :vec:
+      :default: венецијански
+    :vep:
+      :default: вепшки
+    :vi:
+      :default: виетнамски
+    :vls:
+      :default: западнофламански
+    :vmf:
+      :default: мајнскофранконски
+    :vmw:
+      :default: макуа
+    :vo:
+      :default: волапик
+    :vot:
+      :default: вотски
+    :vro:
+      :default: виру
+    :vun:
+      :default: вунџо
+    :wa:
+      :default: валонски
+    :wae:
+      :default: валсер
+    :wal:
+      :default: воламо
+    :war:
+      :default: варајски
+    :was:
+      :default: вашо
+    :wbp:
+      :default: варлпири
+    :wo:
+      :default: волофски
+    :wuu:
+      :default: ву
+    :xal:
+      :default: калмички
+    :xh:
+      :default: коса
+    :xmf:
+      :default: мегрелски
+    :xnr:
+      :default: кангри
+    :xog:
+      :default: сога
+    :yao:
+      :default: јао
+    :yap:
+      :default: јапски
+    :yav:
+      :default: јенгбен
+    :ybb:
+      :default: јемба
+    :yi:
+      :default: јидиш
+    :yo:
+      :default: јорупски
+    :yrl:
+      :default: њенгату
+    :yue:
+      :default: кантонски
+      :menu: кантонски кинески
+    :za:
+      :default: џуаншки
+    :zap:
+      :default: запотечки
+    :zbl:
+      :default: блиссимболи
+    :zea:
+      :default: зеландски
+    :zen:
+      :default: зенага
+    :zgh:
+      :default: стандарден марокански тамазитски
+    :zh:
+      :default: кинески
+      :menu: мандарински кинески
+    :zh-Hans:
+      :default: поедноставен кинески
+      :long: поедноставен мандарински
+    :zh-Hant:
+      :default: традиционален кинески
+      :long: традиционален мандарински
+    :zu:
+      :default: зулу
+    :zun:
+      :default: зуни
+    :zxx:
+      :default: без лингвистичка содржина
+    :zza:
+      :default: заза

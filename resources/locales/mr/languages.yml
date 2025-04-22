@@ -1,567 +1,1143 @@
 ---
 :mr:
   :languages:
-    :aa: अफार
-    :ab: अबखेजियन
-    :ace: अचीनी
-    :ach: अकोली
-    :ada: अडांग्मे
-    :ady: अडिघे
-    :ae: अवेस्तन
-    :af: अफ्रिकान्स
-    :afh: अफ्रिहिली
-    :agq: अघेम
-    :ain: ऐनू
-    :ak: अकान
-    :akk: अक्केडियन
-    :ale: अलेउत
-    :alt: दक्षिणात्य अल्ताई
-    :am: अम्हारिक
-    :an: अर्गोनीज
-    :ang: पुरातन इंग्रजी
-    :ann: ओबोलो
-    :anp: अंगिका
-    :ar: अरबी
-    :ar-001: आधुनिक प्रमाणित अरबी
-    :arc: अ‍ॅरेमाइक
-    :arn: मापुची
-    :arp: आरापाहो
-    :ars: नजदी अरबी
-    :arw: आरावाक
-    :as: आसामी
-    :asa: असु
-    :ast: अस्तुरियन
-    :atj: अटिकमेक
-    :av: अ‍ॅव्हेरिक
-    :awa: अवधी
-    :ay: ऐमरा
-    :az: अझरबैजानी
-    :ba: बष्किर
-    :bal: बलुची
-    :ban: बालिनीज
-    :bas: बसा
-    :be: बेलारुशियन
-    :bej: बेजा
-    :bem: बेम्बा
-    :bez: बेना
-    :bg: बल्गेरियन
-    :bgc: हरियाणवी
-    :bgn: पश्चिमी बालोची
-    :bho: भोजपुरी
-    :bi: बिस्लामा
-    :bik: बिकोल
-    :bin: बिनी
-    :bla: सिक्सिका
-    :blo: ॲनीआय
-    :bm: बाम्बारा
-    :bn: बंगाली
-    :bo: तिबेटी
-    :br: ब्रेतॉन
-    :bra: ब्रज
-    :brx: बोडो
-    :bs: बोस्नियन
-    :bua: बुरियात
-    :bug: बगिनीस
-    :byn: ब्लिन
-    :ca: कातालान
-    :cad: कॅड्डो
-    :car: कॅरिब
-    :cay: केयुगा
-    :cch: अत्सम
-    :ccp: चाकमा
-    :ce: चेचेन
-    :ceb: सिबुआनो
-    :cgg: किगा
-    :ch: कॅमोरो
-    :chb: चिब्चा
-    :chg: छागाताइ
-    :chk: चूकीसे
-    :chm: मारी
-    :chn: चिनूक जारगॉन
-    :cho: चोक्तौ
-    :chp: शिपेव्यान
-    :chr: चेरोकी
-    :chy: शेयेन्न
-    :ckb: मध्य कुर्दिश
-    :clc: चिलकोटिन
-    :co: कॉर्सिकन
-    :cop: कॉप्टिक
-    :cr: क्री
-    :crg: मिचिफो
-    :crh: क्राइमीन तुर्की
-    :crj: दक्षिणात्य इस्ट क्री
-    :crk: प्लेन्स क्री
-    :crl: नॉर्दर्न ईस्ट क्री
-    :crm: मूस क्री
-    :crr: कॅरोलिना अल्गोंक्वियन
-    :crs: सेसेल्वा क्रिओल फ्रेंच
-    :cs: झेक
-    :csb: काशुबियन
-    :csw: स्वॅम्पी क्री
-    :cu: चर्च स्लाव्हिक
-    :cv: चूवाश
-    :cy: वेल्श
-    :da: डॅनिश
-    :dak: डाकोटा
-    :dar: दार्गवा
-    :dav: तायता
-    :de: जर्मन
-    :de-AT: ऑस्ट्रियन जर्मन
-    :de-CH: स्विस हाय जर्मन
-    :del: डेलावेयर
-    :den: स्लाव्ह
-    :dgr: डोग्रिब
-    :din: डिन्का
-    :dje: झार्मा
-    :doi: डोगरी
-    :dsb: लोअर सोर्बियन
-    :dua: दुआला
-    :dum: मिडल डच
-    :dv: दिवेही
-    :dyo: जोला-फॉन्यी
-    :dyu: ड्युला
-    :dz: झोंगखा
-    :dzg: दाझागा
-    :ebu: एम्बू
-    :ee: एवे
-    :efi: एफिक
-    :egy: प्राचीन इजिप्शियन
-    :eka: एकाजुक
-    :el: ग्रीक
-    :elx: एलामाइट
-    :en: इंग्रजी
-    :en-AU: ऑस्ट्रेलियन इंग्रजी
-    :en-CA: कॅनडियन इंग्रजी
-    :en-GB: ब्रिटिश इंग्रजी
-    :en-US: अमेरिकन इंग्रजी
-    :enm: मिडल इंग्रजी
-    :eo: एस्परान्टो
-    :es: स्पॅनिश
-    :es-419: लॅटिन अमेरिकन स्पॅनिश
-    :es-ES: युरोपियन स्पॅनिश
-    :es-MX: मेक्सिकन स्पॅनिश
-    :et: इस्टोनियन
-    :eu: बास्क
-    :ewo: इवोन्डो
-    :fa: फारसी
-    :fa-AF: दारी
-    :fan: फँग
-    :fat: फन्टी
-    :ff: फुलाह
-    :fi: फिनिश
-    :fil: फिलिपिनो
-    :fj: फिजियन
-    :fo: फरोइज
-    :fon: फॉन
-    :fr: फ्रेंच
-    :fr-CA: कॅनडियन फ्रेंच
-    :fr-CH: स्विस फ्रेंच
-    :frc: केजॉन फ्रेंच
-    :frm: मिडल फ्रेंच
-    :fro: पुरातन फ्रेंच
-    :frr: उत्तरी फ्रिशियन
-    :frs: पौर्वात्य फ्रिशियन
-    :fur: फ्रियुलियान
-    :fy: पश्चिमी फ्रिशियन
-    :ga: आयरिश
-    :gaa: गा
-    :gag: गागाउझ
-    :gan: गॅन चिनी
-    :gay: गायो
-    :gba: बाया
-    :gd: स्कॉटिश गेलिक
-    :gez: गीझ
-    :gil: जिल्बरटीज
-    :gl: गॅलिशियन
-    :gmh: मिडल हाय जर्मन
-    :gn: गुआरनी
-    :goh: पुरातन हाइ जर्मन
-    :gon: गाँडी
-    :gor: गोरोन्तालो
-    :got: गॉथिक
-    :grb: ग्रेबो
-    :grc: प्राचीन ग्रीक
-    :gsw: स्विस जर्मन
-    :gu: गुजराती
-    :guz: गसी
-    :gv: मांक्स
-    :gwi: ग्विच’इन
-    :ha: हौसा
-    :hai: हैडा
-    :hak: हाक्का चिनी
-    :haw: हवाईयन
-    :hax: दक्षिणात्य हैडा
-    :he: हिब्रू
-    :hi: हिंदी
-    :hil: हिलीगेनॉन
-    :hit: हिट्टिते
-    :hmn: माँग
-    :ho: हिरी मॉटू
-    :hr: क्रोएशियन
-    :hsb: अप्पर सॉर्बियन
-    :hsn: शियांग चिनी
-    :ht: हैतीयन क्रेओल
-    :hu: हंगेरियन
-    :hup: हूपा
-    :hur: हॉल्कमेलम
-    :hy: अर्मेनियन
-    :hz: हरेरो
-    :ia: इंटरलिंग्वा
-    :iba: इबान
-    :ibb: इबिबिओ
-    :id: इंडोनेशियन
-    :ie: इंटरलिंग
-    :ig: ईग्बो
-    :ii: सिचुआन यी
-    :ik: इनूपियाक
-    :ikt: वेस्टर्न कॅनेडियन इनुकिटुट
-    :ilo: इलोको
-    :inh: इंगुश
-    :io: इडौ
-    :is: आईसलँडिक
-    :it: इटालियन
-    :iu: इनुक्तीटुट
-    :ja: जपानी
-    :jbo: लोज्बान
-    :jgo: गोम्बा
-    :jmc: मशामे
-    :jpr: जुदेओ-फारसी
-    :jrb: जुदेओ-अरबी
-    :jv: जावानीज
-    :ka: जॉर्जियन
-    :kaa: कारा-कल्पक
-    :kab: कबाइल
-    :kac: काचिन
-    :kaj: ज्जु
-    :kam: काम्बा
-    :kaw: कावी
-    :kbd: कबार्डियन
-    :kcg: त्याप
-    :kde: माकोन्दे
-    :kea: काबवर्दियानु
-    :kfo: कोरो
-    :kg: काँगो
-    :kgp: काइंगांग
-    :kha: खासी
-    :kho: खोतानीस
-    :khq: कोयरा चीनी
-    :ki: किकुयू
-    :kj: क्वान्यामा
-    :kk: कझाक
-    :kkj: काको
-    :kl: कलाल्लिसत
-    :kln: कालेंजीन
-    :km: ख्मेर
-    :kmb: किम्बन्दु
-    :kn: कन्नड
-    :ko: कोरियन
-    :koi: कोमी-परम्याक
-    :kok: कोंकणी
-    :kos: कोसरियन
-    :kpe: क्पेल्ले
-    :kr: कनुरी
-    :krc: कराचय-बाल्कर
-    :krl: करेलियन
-    :kru: कुरूख
-    :ks: काश्मिरी
-    :ksb: शांबाला
-    :ksf: बाफिया
-    :ksh: कोलोग्नियन
-    :ku: कुरमंजी
-    :kum: कुमीक
-    :kut: कुतेनाई
-    :kv: कोमी
-    :kw: कोर्निश
-    :kwk: क्वक्क्वाला
-    :kxv: कुवी
-    :ky: किरगीझ
-    :la: लॅटिन
-    :lad: लादीनो
-    :lag: लांगी
-    :lah: लाह्न्डा
-    :lam: लाम्बा
-    :lb: लक्झेंबर्गिश
-    :lez: लेझ्घीयन
-    :lg: गांडा
-    :li: लिंबूर्गिश
-    :lij: लिगुरिअन
-    :lil: लिलूएट
-    :lkt: लाकोटा
-    :lmo: लोंबार्ड
-    :ln: लिंगाला
-    :lo: लाओ
-    :lol: मोंगो
-    :lou: ल्युसियाना क्रिओल
-    :loz: लोझि
-    :lrc: उत्तरी ल्युरी
-    :lsm: सामिया
-    :lt: लिथुआनियन
-    :lu: ल्यूबा-कटांगा
-    :lua: लुबा-लुलुआ
-    :lui: लुइसेनो
-    :lun: लुन्डा
-    :luo: ल्युओ
-    :lus: मिझो
-    :luy: ल्युइया
-    :lv: लात्व्हियन
-    :mad: मादुरीस
-    :mag: मगही
-    :mai: मैथिली
-    :mak: मकस्सर
-    :man: मन्डिन्गो
-    :mas: मसाई
-    :mdf: मोक्ष
-    :mdr: मंडार
-    :men: मेन्डे
-    :mer: मेरू
-    :mfe: मोरिस्येन
-    :mg: मलागसी
-    :mga: मिडल आयरिश
-    :mgh: माखुव्हा-मीट्टो
-    :mgo: मीटा
-    :mh: मार्शलीज
-    :mi: माओरी
-    :mic: मिकमॅक
-    :min: मिनांग्काबाउ
-    :mk: मॅसेडोनियन
-    :ml: मल्याळम
-    :mn: मंगोलियन
-    :mnc: मान्चु
-    :mni: मणिपुरी
-    :moe: इन्नू-ॲमन
-    :moh: मोहॉक
-    :mos: मोस्सी
-    :mr: मराठी
-    :ms: मलय
-    :mt: माल्टिज्
-    :mua: मुंडांग
-    :mul: एकाधिक भाषा
-    :mus: क्रीक
-    :mwl: मिरांडिज्
-    :mwr: मारवाडी
-    :my: बर्मी
-    :myv: एर्झ्या
-    :mzn: माझानदेरानी
-    :na: नउरू
-    :nan: मिन नान चिनी
-    :nap: नेपोलिटान
-    :naq: नामा
-    :nb: नॉर्वेजियन बोकमाल
-    :nd: उत्तर देबेली
-    :nds: लो जर्मन
-    :nds-NL: लो सॅक्सन
-    :ne: नेपाळी
-    :new: नेवारी
-    :ng: डोंगा
-    :nia: नियास
-    :niu: नियुआन
-    :nl: डच
-    :nl-BE: फ्लेमिश
-    :nmg: क्वासिओ
-    :nn: नॉर्वेजियन न्योर्स्क
-    :nnh: जिएम्बून
-    :no: नॉर्वेजियन
-    :nog: नोगाई
-    :non: पुरातन नॉर्स
-    :nqo: एन्को
-    :nr: दक्षिणात्य देबेली
-    :nso: उत्तरी सोथो
-    :nus: नुएर
-    :nv: नावाजो
-    :nwc: अभिजात नेवारी
-    :ny: न्यान्जा
-    :nym: न्यामवेझी
-    :nyn: न्यानकोल
-    :nyo: न्योरो
-    :nzi: न्झिमा
-    :oc: ऑक्सितान
-    :oj: ओजिब्वा
-    :ojb: नॉर्थवेस्टर्न ओजिब्वा
-    :ojc: सेंट्रल ओजिब्वा
-    :ojs: ओजी-क्री
-    :ojw: वेस्टर्न ओजिबवा
-    :oka: ओकनागन
-    :om: ओरोमो
-    :or: उडिया
-    :os: ओस्सेटिक
-    :osa: ओसेज
-    :ota: ओटोमान तुर्किश
-    :pa: पंजाबी
-    :pag: पंगासीनान
-    :pal: पहलवी
-    :pam: पाम्पान्गा
-    :pap: पापियामेन्टो
-    :pau: पालाउआन
-    :pcm: नायजिरिअन पिजिन
-    :peo: पुरातन फारसी
-    :phn: फोनिशियन
-    :pi: पाली
-    :pis: पिजिन
-    :pl: पोलिश
-    :pms: पिडमाँटीज
-    :pon: पोह्नपियन
-    :pqm: मालीसेट-पासामाक्वाड्डी
-    :prg: प्रुशियन
-    :pro: पुरातन प्रोव्हेन्सल
-    :ps: पश्तो
-    :pt: पोर्तुगीज
-    :pt-BR: ब्राझिलियन पोर्तुगीज
-    :pt-PT: युरोपियन पोर्तुगीज
-    :qu: क्वेचुआ
-    :quc: कीशेइ
-    :raj: राजस्थानी
-    :rap: रापानुई
-    :rar: रारोटोंगन
-    :rhg: रोहिंग्या
-    :rm: रोमान्श
-    :rn: रुन्दी
-    :ro: रोमानियन
-    :ro-MD: मोल्डाव्हियन
-    :rof: रोम्बो
-    :rom: रोमानी
-    :ru: रशियन
-    :rup: अरोमानियन
-    :rw: किन्यार्वान्डा
-    :rwk: रव्हा
-    :sa: संस्कृत
-    :sad: सँडवे
-    :sah: साखा
-    :sam: सामरिटान अरॅमिक
-    :saq: सांबुरू
-    :sas: सासाक
-    :sat: संताली
-    :sba: गाम्बे
-    :sbp: सांगु
-    :sc: सर्दिनियन
-    :scn: सिसिलियन
-    :sco: स्कॉट्स
-    :sd: सिंधी
-    :sdh: दक्षिणी कुर्दिश
-    :se: उत्तरी सामी
-    :seh: सेना
-    :sel: सेल्कप
-    :ses: कोयराबोरो सेन्नी
-    :sg: सांगो
-    :sga: पुरातन आयरिश
-    :sh: सर्बो-क्रोएशियन
-    :shi: ताशेल्हिट
-    :shn: शॅन
-    :si: सिंहला
-    :sid: सिदामो
-    :sk: स्लोव्हाक
-    :sl: स्लोव्हेनियन
-    :slh: दक्षिणात्य लुशूटसीड
-    :sm: सामोअन
-    :sma: दक्षिणात्य सामी
-    :smj: ल्युल सामी
-    :smn: इनारी सामी
-    :sms: स्कोल्ट सामी
-    :sn: शोना
-    :snk: सोनिन्के
-    :so: सोमाली
-    :sog: सोग्डिएन
-    :sq: अल्बानियन
-    :sr: सर्बियन
-    :srn: स्रानान टॉन्गो
-    :srr: सेरेर
-    :ss: स्वाती
-    :ssy: साहो
-    :st: दक्षिणी सोथो
-    :str: स्ट्राइट्स सालीश
-    :su: सुंदानीज
-    :suk: सुकुमा
-    :sus: सुसु
-    :sux: सुमेरियन
-    :sv: स्वीडिश
-    :sw: स्वाहिली
-    :sw-CD: काँगो स्वाहिली
-    :swb: कोमोरियन
-    :syc: अभिजात सिरियाक
-    :syr: सिरियाक
-    :szl: सिलेशियन
-    :ta: तामिळ
-    :tce: दक्षिणात्य टचोन
-    :te: तेलगू
-    :tem: टिम्ने
-    :teo: तेसो
-    :ter: तेरेनो
-    :tet: तेतुम
-    :tg: ताजिक
-    :tgx: टॅगिश
-    :th: थाई
-    :tht: तहल्टन
-    :ti: तिग्रिन्या
-    :tig: टाइग्रे
-    :tiv: तिव
-    :tk: तुर्कमेन
-    :tkl: टोकेलाऊ
-    :tl: टागालोग
-    :tlh: क्लिंगॉन
-    :tli: लिंगित
-    :tmh: तामाशेक
-    :tn: त्स्वाना
-    :to: टोंगन
-    :tog: न्यासा टोन्गा
-    :tok: टोकि पोना
-    :tpi: टोक पिसिन
-    :tr: तुर्की
-    :trv: तारोको
-    :ts: सोंगा
-    :tsi: सिम्शियन
-    :tt: तातर
-    :ttm: नॉर्दर्न टचोन
-    :tum: तुम्बुका
-    :tvl: टुवालु
-    :tw: ट्वी
-    :twq: तासाव्हाक
-    :ty: ताहितीयन
-    :tyv: टुवीनियन
-    :tzm: मध्य अ‍ॅटलास तॅमाझाइट
-    :udm: उदमुर्त
-    :ug: उइगुर
-    :uga: युगॅरिटिक
-    :uk: युक्रेनियन
-    :umb: उम्बुन्डु
-    :und: अज्ञात भाषा
-    :ur: उर्दू
-    :uz: उझ्बेक
-    :vai: वाई
-    :ve: व्हेंदा
-    :vec: व्हेनेशियन
-    :vi: व्हिएतनामी
-    :vmw: मखुवा
-    :vo: ओलापुक
-    :vot: वॉटिक
-    :vun: वुंजो
-    :wa: वालून
-    :wae: वालसेर
-    :wal: वोलायता
-    :war: वारे
-    :was: वाशो
-    :wbp: वार्लपिरी
-    :wo: वोलोफ
-    :wuu: व्हू चिनी
-    :xal: काल्मिक
-    :xh: खोसा
-    :xnr: कांगरी
-    :xog: सोगा
-    :yao: याओ
-    :yap: यापीस
-    :yav: यांगबेन
-    :ybb: येमबा
-    :yi: यिद्दिश
-    :yo: योरुबा
-    :yrl: न्हेंगाटू
-    :yue: कँटोनीज
-    :za: झुआंग
-    :zap: झेपोटेक
-    :zbl: ब्लिसिम्बॉल्स
-    :zen: झेनान्गा
-    :zgh: प्रमाण मोरोक्कन तॅमॅझायट
-    :zh: चीनी
-    :zh-Hans: सरलीकृत चीनी
-    :zh-Hant: पारंपारिक चीनी
-    :zu: झुलू
-    :zun: झुनी
-    :zxx: भाषावैज्ञानिक सामग्री नाही
-    :zza: झाझा
+    :aa:
+      :default: अफार
+    :ab:
+      :default: अबखेजियन
+    :ace:
+      :default: अचीनी
+    :ach:
+      :default: अकोली
+    :ada:
+      :default: अडांग्मे
+    :ady:
+      :default: अडिघे
+    :ae:
+      :default: अवेस्तन
+    :af:
+      :default: अफ्रिकान्स
+    :afh:
+      :default: अफ्रिहिली
+    :agq:
+      :default: अघेम
+    :ain:
+      :default: ऐनू
+    :ak:
+      :default: अकान
+    :akk:
+      :default: अक्केडियन
+    :ale:
+      :default: अलेउत
+    :alt:
+      :default: दक्षिणात्य अल्ताई
+    :am:
+      :default: अम्हारिक
+    :an:
+      :default: अर्गोनीज
+    :ang:
+      :default: पुरातन इंग्रजी
+    :ann:
+      :default: ओबोलो
+    :anp:
+      :default: अंगिका
+    :ar:
+      :default: अरबी
+    :ar-001:
+      :default: आधुनिक प्रमाणित अरबी
+    :arc:
+      :default: अ‍ॅरेमाइक
+    :arn:
+      :default: मापुची
+    :arp:
+      :default: आरापाहो
+    :ars:
+      :default: नजदी अरबी
+    :arw:
+      :default: आरावाक
+    :as:
+      :default: आसामी
+    :asa:
+      :default: असु
+    :ast:
+      :default: अस्तुरियन
+    :atj:
+      :default: अटिकमेक
+    :av:
+      :default: अ‍ॅव्हेरिक
+    :awa:
+      :default: अवधी
+    :ay:
+      :default: ऐमरा
+    :az:
+      :default: अझरबैजानी
+      :short: अझेरी
+    :ba:
+      :default: बष्किर
+    :bal:
+      :default: बलुची
+    :ban:
+      :default: बालिनीज
+    :bas:
+      :default: बसा
+    :be:
+      :default: बेलारुशियन
+    :bej:
+      :default: बेजा
+    :bem:
+      :default: बेम्बा
+    :bez:
+      :default: बेना
+    :bg:
+      :default: बल्गेरियन
+    :bgc:
+      :default: हरियाणवी
+    :bgn:
+      :default: पश्चिमी बालोची
+    :bho:
+      :default: भोजपुरी
+    :bi:
+      :default: बिस्लामा
+    :bik:
+      :default: बिकोल
+    :bin:
+      :default: बिनी
+    :bla:
+      :default: सिक्सिका
+    :blo:
+      :default: ॲनीआय
+    :bm:
+      :default: बाम्बारा
+    :bn:
+      :default: बंगाली
+    :bo:
+      :default: तिबेटी
+    :br:
+      :default: ब्रेतॉन
+    :bra:
+      :default: ब्रज
+    :brx:
+      :default: बोडो
+    :bs:
+      :default: बोस्नियन
+    :bua:
+      :default: बुरियात
+    :bug:
+      :default: बगिनीस
+    :byn:
+      :default: ब्लिन
+    :ca:
+      :default: कातालान
+    :cad:
+      :default: कॅड्डो
+    :car:
+      :default: कॅरिब
+    :cay:
+      :default: केयुगा
+    :cch:
+      :default: अत्सम
+    :ccp:
+      :default: चाकमा
+    :ce:
+      :default: चेचेन
+    :ceb:
+      :default: सिबुआनो
+    :cgg:
+      :default: किगा
+    :ch:
+      :default: कॅमोरो
+    :chb:
+      :default: चिब्चा
+    :chg:
+      :default: छागाताइ
+    :chk:
+      :default: चूकीसे
+    :chm:
+      :default: मारी
+    :chn:
+      :default: चिनूक जारगॉन
+    :cho:
+      :default: चोक्तौ
+    :chp:
+      :default: शिपेव्यान
+    :chr:
+      :default: चेरोकी
+    :chy:
+      :default: शेयेन्न
+    :ckb:
+      :default: मध्य कुर्दिश
+      :menu: कुर्दिश, मध्य
+      :variant: कुर्दिश, सोरानी
+    :clc:
+      :default: चिलकोटिन
+    :co:
+      :default: कॉर्सिकन
+    :cop:
+      :default: कॉप्टिक
+    :cr:
+      :default: क्री
+    :crg:
+      :default: मिचिफो
+    :crh:
+      :default: क्राइमीन तुर्की
+    :crj:
+      :default: दक्षिणात्य इस्ट क्री
+    :crk:
+      :default: प्लेन्स क्री
+    :crl:
+      :default: नॉर्दर्न ईस्ट क्री
+    :crm:
+      :default: मूस क्री
+    :crr:
+      :default: कॅरोलिना अल्गोंक्वियन
+    :crs:
+      :default: सेसेल्वा क्रिओल फ्रेंच
+    :cs:
+      :default: झेक
+    :csb:
+      :default: काशुबियन
+    :csw:
+      :default: स्वॅम्पी क्री
+    :cu:
+      :default: चर्च स्लाव्हिक
+    :cv:
+      :default: चूवाश
+    :cy:
+      :default: वेल्श
+    :da:
+      :default: डॅनिश
+    :dak:
+      :default: डाकोटा
+    :dar:
+      :default: दार्गवा
+    :dav:
+      :default: तायता
+    :de:
+      :default: जर्मन
+    :de-AT:
+      :default: ऑस्ट्रियन जर्मन
+    :de-CH:
+      :default: स्विस हाय जर्मन
+    :del:
+      :default: डेलावेयर
+    :den:
+      :default: स्लाव्ह
+    :dgr:
+      :default: डोग्रिब
+    :din:
+      :default: डिन्का
+    :dje:
+      :default: झार्मा
+    :doi:
+      :default: डोगरी
+    :dsb:
+      :default: लोअर सोर्बियन
+    :dua:
+      :default: दुआला
+    :dum:
+      :default: मिडल डच
+    :dv:
+      :default: दिवेही
+    :dyo:
+      :default: जोला-फॉन्यी
+    :dyu:
+      :default: ड्युला
+    :dz:
+      :default: झोंगखा
+    :dzg:
+      :default: दाझागा
+    :ebu:
+      :default: एम्बू
+    :ee:
+      :default: एवे
+    :efi:
+      :default: एफिक
+    :egy:
+      :default: प्राचीन इजिप्शियन
+    :eka:
+      :default: एकाजुक
+    :el:
+      :default: ग्रीक
+    :elx:
+      :default: एलामाइट
+    :en:
+      :default: इंग्रजी
+    :en-AU:
+      :default: ऑस्ट्रेलियन इंग्रजी
+    :en-CA:
+      :default: कॅनडियन इंग्रजी
+    :en-GB:
+      :default: ब्रिटिश इंग्रजी
+      :short: यू.के. इंग्रजी
+    :en-US:
+      :default: अमेरिकन इंग्रजी
+      :short: यू.एस. इंग्रजी
+    :enm:
+      :default: मिडल इंग्रजी
+    :eo:
+      :default: एस्परान्टो
+    :es:
+      :default: स्पॅनिश
+    :es-419:
+      :default: लॅटिन अमेरिकन स्पॅनिश
+    :es-ES:
+      :default: युरोपियन स्पॅनिश
+    :es-MX:
+      :default: मेक्सिकन स्पॅनिश
+    :et:
+      :default: इस्टोनियन
+    :eu:
+      :default: बास्क
+    :ewo:
+      :default: इवोन्डो
+    :fa:
+      :default: फारसी
+    :fa-AF:
+      :default: दारी
+    :fan:
+      :default: फँग
+    :fat:
+      :default: फन्टी
+    :ff:
+      :default: फुलाह
+    :fi:
+      :default: फिनिश
+    :fil:
+      :default: फिलिपिनो
+    :fj:
+      :default: फिजियन
+    :fo:
+      :default: फरोइज
+    :fon:
+      :default: फॉन
+    :fr:
+      :default: फ्रेंच
+    :fr-CA:
+      :default: कॅनडियन फ्रेंच
+    :fr-CH:
+      :default: स्विस फ्रेंच
+    :frc:
+      :default: केजॉन फ्रेंच
+    :frm:
+      :default: मिडल फ्रेंच
+    :fro:
+      :default: पुरातन फ्रेंच
+    :frr:
+      :default: उत्तरी फ्रिशियन
+    :frs:
+      :default: पौर्वात्य फ्रिशियन
+    :fur:
+      :default: फ्रियुलियान
+    :fy:
+      :default: पश्चिमी फ्रिशियन
+    :ga:
+      :default: आयरिश
+    :gaa:
+      :default: गा
+    :gag:
+      :default: गागाउझ
+    :gan:
+      :default: गॅन चिनी
+    :gay:
+      :default: गायो
+    :gba:
+      :default: बाया
+    :gd:
+      :default: स्कॉटिश गेलिक
+    :gez:
+      :default: गीझ
+    :gil:
+      :default: जिल्बरटीज
+    :gl:
+      :default: गॅलिशियन
+    :gmh:
+      :default: मिडल हाय जर्मन
+    :gn:
+      :default: गुआरनी
+    :goh:
+      :default: पुरातन हाइ जर्मन
+    :gon:
+      :default: गाँडी
+    :gor:
+      :default: गोरोन्तालो
+    :got:
+      :default: गॉथिक
+    :grb:
+      :default: ग्रेबो
+    :grc:
+      :default: प्राचीन ग्रीक
+    :gsw:
+      :default: स्विस जर्मन
+    :gu:
+      :default: गुजराती
+    :guz:
+      :default: गसी
+    :gv:
+      :default: मांक्स
+    :gwi:
+      :default: ग्विच’इन
+    :ha:
+      :default: हौसा
+    :hai:
+      :default: हैडा
+    :hak:
+      :default: हाक्का चिनी
+    :haw:
+      :default: हवाईयन
+    :hax:
+      :default: दक्षिणात्य हैडा
+    :he:
+      :default: हिब्रू
+    :hi:
+      :default: हिंदी
+    :hi-Latn:
+      :variant: हिंग्लिश
+    :hil:
+      :default: हिलीगेनॉन
+    :hit:
+      :default: हिट्टिते
+    :hmn:
+      :default: माँग
+    :ho:
+      :default: हिरी मॉटू
+    :hr:
+      :default: क्रोएशियन
+    :hsb:
+      :default: अप्पर सॉर्बियन
+    :hsn:
+      :default: शियांग चिनी
+    :ht:
+      :default: हैतीयन क्रेओल
+    :hu:
+      :default: हंगेरियन
+    :hup:
+      :default: हूपा
+    :hur:
+      :default: हॉल्कमेलम
+    :hy:
+      :default: अर्मेनियन
+    :hz:
+      :default: हरेरो
+    :ia:
+      :default: इंटरलिंग्वा
+    :iba:
+      :default: इबान
+    :ibb:
+      :default: इबिबिओ
+    :id:
+      :default: इंडोनेशियन
+    :ie:
+      :default: इंटरलिंग
+    :ig:
+      :default: ईग्बो
+    :ii:
+      :default: सिचुआन यी
+    :ik:
+      :default: इनूपियाक
+    :ikt:
+      :default: वेस्टर्न कॅनेडियन इनुकिटुट
+    :ilo:
+      :default: इलोको
+    :inh:
+      :default: इंगुश
+    :io:
+      :default: इडौ
+    :is:
+      :default: आईसलँडिक
+    :it:
+      :default: इटालियन
+    :iu:
+      :default: इनुक्तीटुट
+    :ja:
+      :default: जपानी
+    :jbo:
+      :default: लोज्बान
+    :jgo:
+      :default: गोम्बा
+    :jmc:
+      :default: मशामे
+    :jpr:
+      :default: जुदेओ-फारसी
+    :jrb:
+      :default: जुदेओ-अरबी
+    :jv:
+      :default: जावानीज
+    :ka:
+      :default: जॉर्जियन
+    :kaa:
+      :default: कारा-कल्पक
+    :kab:
+      :default: कबाइल
+    :kac:
+      :default: काचिन
+    :kaj:
+      :default: ज्जु
+    :kam:
+      :default: काम्बा
+    :kaw:
+      :default: कावी
+    :kbd:
+      :default: कबार्डियन
+    :kcg:
+      :default: त्याप
+    :kde:
+      :default: माकोन्दे
+    :kea:
+      :default: काबवर्दियानु
+    :kfo:
+      :default: कोरो
+    :kg:
+      :default: काँगो
+    :kgp:
+      :default: काइंगांग
+    :kha:
+      :default: खासी
+    :kho:
+      :default: खोतानीस
+    :khq:
+      :default: कोयरा चीनी
+    :ki:
+      :default: किकुयू
+    :kj:
+      :default: क्वान्यामा
+    :kk:
+      :default: कझाक
+    :kkj:
+      :default: काको
+    :kl:
+      :default: कलाल्लिसत
+    :kln:
+      :default: कालेंजीन
+    :km:
+      :default: ख्मेर
+    :kmb:
+      :default: किम्बन्दु
+    :kn:
+      :default: कन्नड
+    :ko:
+      :default: कोरियन
+    :koi:
+      :default: कोमी-परम्याक
+    :kok:
+      :default: कोंकणी
+    :kos:
+      :default: कोसरियन
+    :kpe:
+      :default: क्पेल्ले
+    :kr:
+      :default: कनुरी
+    :krc:
+      :default: कराचय-बाल्कर
+    :krl:
+      :default: करेलियन
+    :kru:
+      :default: कुरूख
+    :ks:
+      :default: काश्मिरी
+    :ksb:
+      :default: शांबाला
+    :ksf:
+      :default: बाफिया
+    :ksh:
+      :default: कोलोग्नियन
+    :ku:
+      :default: कुरमंजी
+    :kum:
+      :default: कुमीक
+    :kut:
+      :default: कुतेनाई
+    :kv:
+      :default: कोमी
+    :kw:
+      :default: कोर्निश
+    :kwk:
+      :default: क्वक्क्वाला
+    :kxv:
+      :default: कुवी
+    :ky:
+      :default: किरगीझ
+    :la:
+      :default: लॅटिन
+    :lad:
+      :default: लादीनो
+    :lag:
+      :default: लांगी
+    :lah:
+      :default: लाह्न्डा
+    :lam:
+      :default: लाम्बा
+    :lb:
+      :default: लक्झेंबर्गिश
+    :lez:
+      :default: लेझ्घीयन
+    :lg:
+      :default: गांडा
+    :li:
+      :default: लिंबूर्गिश
+    :lij:
+      :default: लिगुरिअन
+    :lil:
+      :default: लिलूएट
+    :lkt:
+      :default: लाकोटा
+    :lmo:
+      :default: लोंबार्ड
+    :ln:
+      :default: लिंगाला
+    :lo:
+      :default: लाओ
+    :lol:
+      :default: मोंगो
+    :lou:
+      :default: ल्युसियाना क्रिओल
+    :loz:
+      :default: लोझि
+    :lrc:
+      :default: उत्तरी ल्युरी
+    :lsm:
+      :default: सामिया
+    :lt:
+      :default: लिथुआनियन
+    :lu:
+      :default: ल्यूबा-कटांगा
+    :lua:
+      :default: लुबा-लुलुआ
+    :lui:
+      :default: लुइसेनो
+    :lun:
+      :default: लुन्डा
+    :luo:
+      :default: ल्युओ
+    :lus:
+      :default: मिझो
+    :luy:
+      :default: ल्युइया
+    :lv:
+      :default: लात्व्हियन
+    :mad:
+      :default: मादुरीस
+    :mag:
+      :default: मगही
+    :mai:
+      :default: मैथिली
+    :mak:
+      :default: मकस्सर
+    :man:
+      :default: मन्डिन्गो
+    :mas:
+      :default: मसाई
+    :mdf:
+      :default: मोक्ष
+    :mdr:
+      :default: मंडार
+    :men:
+      :default: मेन्डे
+    :mer:
+      :default: मेरू
+    :mfe:
+      :default: मोरिस्येन
+    :mg:
+      :default: मलागसी
+    :mga:
+      :default: मिडल आयरिश
+    :mgh:
+      :default: माखुव्हा-मीट्टो
+    :mgo:
+      :default: मीटा
+    :mh:
+      :default: मार्शलीज
+    :mi:
+      :default: माओरी
+    :mic:
+      :default: मिकमॅक
+    :min:
+      :default: मिनांग्काबाउ
+    :mk:
+      :default: मॅसेडोनियन
+    :ml:
+      :default: मल्याळम
+    :mn:
+      :default: मंगोलियन
+    :mnc:
+      :default: मान्चु
+    :mni:
+      :default: मणिपुरी
+    :moe:
+      :default: इन्नू-ॲमन
+    :moh:
+      :default: मोहॉक
+    :mos:
+      :default: मोस्सी
+    :mr:
+      :default: मराठी
+    :ms:
+      :default: मलय
+    :mt:
+      :default: माल्टिज्
+    :mua:
+      :default: मुंडांग
+    :mul:
+      :default: एकाधिक भाषा
+    :mus:
+      :default: क्रीक
+    :mwl:
+      :default: मिरांडिज्
+    :mwr:
+      :default: मारवाडी
+    :my:
+      :default: बर्मी
+    :myv:
+      :default: एर्झ्या
+    :mzn:
+      :default: माझानदेरानी
+    :na:
+      :default: नउरू
+    :nan:
+      :default: मिन नान चिनी
+    :nap:
+      :default: नेपोलिटान
+    :naq:
+      :default: नामा
+    :nb:
+      :default: नॉर्वेजियन बोकमाल
+    :nd:
+      :default: उत्तर देबेली
+    :nds:
+      :default: लो जर्मन
+    :nds-NL:
+      :default: लो सॅक्सन
+    :ne:
+      :default: नेपाळी
+    :new:
+      :default: नेवारी
+    :ng:
+      :default: डोंगा
+    :nia:
+      :default: नियास
+    :niu:
+      :default: नियुआन
+    :nl:
+      :default: डच
+    :nl-BE:
+      :default: फ्लेमिश
+    :nmg:
+      :default: क्वासिओ
+    :nn:
+      :default: नॉर्वेजियन न्योर्स्क
+    :nnh:
+      :default: जिएम्बून
+    :no:
+      :default: नॉर्वेजियन
+    :nog:
+      :default: नोगाई
+    :non:
+      :default: पुरातन नॉर्स
+    :nqo:
+      :default: एन्को
+    :nr:
+      :default: दक्षिणात्य देबेली
+    :nso:
+      :default: उत्तरी सोथो
+    :nus:
+      :default: नुएर
+    :nv:
+      :default: नावाजो
+    :nwc:
+      :default: अभिजात नेवारी
+    :ny:
+      :default: न्यान्जा
+    :nym:
+      :default: न्यामवेझी
+    :nyn:
+      :default: न्यानकोल
+    :nyo:
+      :default: न्योरो
+    :nzi:
+      :default: न्झिमा
+    :oc:
+      :default: ऑक्सितान
+    :oj:
+      :default: ओजिब्वा
+    :ojb:
+      :default: नॉर्थवेस्टर्न ओजिब्वा
+    :ojc:
+      :default: सेंट्रल ओजिब्वा
+    :ojs:
+      :default: ओजी-क्री
+    :ojw:
+      :default: वेस्टर्न ओजिबवा
+    :oka:
+      :default: ओकनागन
+    :om:
+      :default: ओरोमो
+    :or:
+      :default: उडिया
+    :os:
+      :default: ओस्सेटिक
+    :osa:
+      :default: ओसेज
+    :ota:
+      :default: ओटोमान तुर्किश
+    :pa:
+      :default: पंजाबी
+    :pag:
+      :default: पंगासीनान
+    :pal:
+      :default: पहलवी
+    :pam:
+      :default: पाम्पान्गा
+    :pap:
+      :default: पापियामेन्टो
+    :pau:
+      :default: पालाउआन
+    :pcm:
+      :default: नायजिरिअन पिजिन
+    :peo:
+      :default: पुरातन फारसी
+    :phn:
+      :default: फोनिशियन
+    :pi:
+      :default: पाली
+    :pis:
+      :default: पिजिन
+    :pl:
+      :default: पोलिश
+    :pms:
+      :default: पिडमाँटीज
+    :pon:
+      :default: पोह्नपियन
+    :pqm:
+      :default: मालीसेट-पासामाक्वाड्डी
+    :prg:
+      :default: प्रुशियन
+    :pro:
+      :default: पुरातन प्रोव्हेन्सल
+    :ps:
+      :default: पश्तो
+      :variant: पुश्तो
+    :pt:
+      :default: पोर्तुगीज
+    :pt-BR:
+      :default: ब्राझिलियन पोर्तुगीज
+    :pt-PT:
+      :default: युरोपियन पोर्तुगीज
+    :qu:
+      :default: क्वेचुआ
+    :quc:
+      :default: कीशेइ
+    :raj:
+      :default: राजस्थानी
+    :rap:
+      :default: रापानुई
+    :rar:
+      :default: रारोटोंगन
+    :rhg:
+      :default: रोहिंग्या
+    :rm:
+      :default: रोमान्श
+    :rn:
+      :default: रुन्दी
+    :ro:
+      :default: रोमानियन
+    :ro-MD:
+      :default: मोल्डाव्हियन
+    :rof:
+      :default: रोम्बो
+    :rom:
+      :default: रोमानी
+    :ru:
+      :default: रशियन
+    :rup:
+      :default: अरोमानियन
+    :rw:
+      :default: किन्यार्वान्डा
+    :rwk:
+      :default: रव्हा
+    :sa:
+      :default: संस्कृत
+    :sad:
+      :default: सँडवे
+    :sah:
+      :default: साखा
+    :sam:
+      :default: सामरिटान अरॅमिक
+    :saq:
+      :default: सांबुरू
+    :sas:
+      :default: सासाक
+    :sat:
+      :default: संताली
+    :sba:
+      :default: गाम्बे
+    :sbp:
+      :default: सांगु
+    :sc:
+      :default: सर्दिनियन
+    :scn:
+      :default: सिसिलियन
+    :sco:
+      :default: स्कॉट्स
+    :sd:
+      :default: सिंधी
+    :sdh:
+      :default: दक्षिणी कुर्दिश
+    :se:
+      :default: उत्तरी सामी
+    :seh:
+      :default: सेना
+    :sel:
+      :default: सेल्कप
+    :ses:
+      :default: कोयराबोरो सेन्नी
+    :sg:
+      :default: सांगो
+    :sga:
+      :default: पुरातन आयरिश
+    :sh:
+      :default: सर्बो-क्रोएशियन
+    :shi:
+      :default: ताशेल्हिट
+    :shn:
+      :default: शॅन
+    :si:
+      :default: सिंहला
+    :sid:
+      :default: सिदामो
+    :sk:
+      :default: स्लोव्हाक
+    :sl:
+      :default: स्लोव्हेनियन
+    :slh:
+      :default: दक्षिणात्य लुशूटसीड
+    :sm:
+      :default: सामोअन
+    :sma:
+      :default: दक्षिणात्य सामी
+    :smj:
+      :default: ल्युल सामी
+    :smn:
+      :default: इनारी सामी
+    :sms:
+      :default: स्कोल्ट सामी
+    :sn:
+      :default: शोना
+    :snk:
+      :default: सोनिन्के
+    :so:
+      :default: सोमाली
+    :sog:
+      :default: सोग्डिएन
+    :sq:
+      :default: अल्बानियन
+    :sr:
+      :default: सर्बियन
+    :srn:
+      :default: स्रानान टॉन्गो
+    :srr:
+      :default: सेरेर
+    :ss:
+      :default: स्वाती
+    :ssy:
+      :default: साहो
+    :st:
+      :default: दक्षिणी सोथो
+    :str:
+      :default: स्ट्राइट्स सालीश
+    :su:
+      :default: सुंदानीज
+    :suk:
+      :default: सुकुमा
+    :sus:
+      :default: सुसु
+    :sux:
+      :default: सुमेरियन
+    :sv:
+      :default: स्वीडिश
+    :sw:
+      :default: स्वाहिली
+    :sw-CD:
+      :default: काँगो स्वाहिली
+    :swb:
+      :default: कोमोरियन
+    :syc:
+      :default: अभिजात सिरियाक
+    :syr:
+      :default: सिरियाक
+    :szl:
+      :default: सिलेशियन
+    :ta:
+      :default: तामिळ
+    :tce:
+      :default: दक्षिणात्य टचोन
+    :te:
+      :default: तेलगू
+    :tem:
+      :default: टिम्ने
+    :teo:
+      :default: तेसो
+    :ter:
+      :default: तेरेनो
+    :tet:
+      :default: तेतुम
+    :tg:
+      :default: ताजिक
+    :tgx:
+      :default: टॅगिश
+    :th:
+      :default: थाई
+    :tht:
+      :default: तहल्टन
+    :ti:
+      :default: तिग्रिन्या
+    :tig:
+      :default: टाइग्रे
+    :tiv:
+      :default: तिव
+    :tk:
+      :default: तुर्कमेन
+    :tkl:
+      :default: टोकेलाऊ
+    :tl:
+      :default: टागालोग
+    :tlh:
+      :default: क्लिंगॉन
+    :tli:
+      :default: लिंगित
+    :tmh:
+      :default: तामाशेक
+    :tn:
+      :default: त्स्वाना
+    :to:
+      :default: टोंगन
+    :tog:
+      :default: न्यासा टोन्गा
+    :tok:
+      :default: टोकि पोना
+    :tpi:
+      :default: टोक पिसिन
+    :tr:
+      :default: तुर्की
+    :trv:
+      :default: तारोको
+    :ts:
+      :default: सोंगा
+    :tsi:
+      :default: सिम्शियन
+    :tt:
+      :default: तातर
+    :ttm:
+      :default: नॉर्दर्न टचोन
+    :tum:
+      :default: तुम्बुका
+    :tvl:
+      :default: टुवालु
+    :tw:
+      :default: ट्वी
+    :twq:
+      :default: तासाव्हाक
+    :ty:
+      :default: ताहितीयन
+    :tyv:
+      :default: टुवीनियन
+    :tzm:
+      :default: मध्य अ‍ॅटलास तॅमाझाइट
+    :udm:
+      :default: उदमुर्त
+    :ug:
+      :default: उइगुर
+    :uga:
+      :default: युगॅरिटिक
+    :uk:
+      :default: युक्रेनियन
+    :umb:
+      :default: उम्बुन्डु
+    :und:
+      :default: अज्ञात भाषा
+    :ur:
+      :default: उर्दू
+    :uz:
+      :default: उझ्बेक
+    :vai:
+      :default: वाई
+    :ve:
+      :default: व्हेंदा
+    :vec:
+      :default: व्हेनेशियन
+    :vi:
+      :default: व्हिएतनामी
+    :vmw:
+      :default: मखुवा
+    :vo:
+      :default: ओलापुक
+    :vot:
+      :default: वॉटिक
+    :vun:
+      :default: वुंजो
+    :wa:
+      :default: वालून
+    :wae:
+      :default: वालसेर
+    :wal:
+      :default: वोलायता
+    :war:
+      :default: वारे
+    :was:
+      :default: वाशो
+    :wbp:
+      :default: वार्लपिरी
+    :wo:
+      :default: वोलोफ
+    :wuu:
+      :default: व्हू चिनी
+    :xal:
+      :default: काल्मिक
+    :xh:
+      :default: खोसा
+    :xnr:
+      :default: कांगरी
+    :xog:
+      :default: सोगा
+    :yao:
+      :default: याओ
+    :yap:
+      :default: यापीस
+    :yav:
+      :default: यांगबेन
+    :ybb:
+      :default: येमबा
+    :yi:
+      :default: यिद्दिश
+    :yo:
+      :default: योरुबा
+    :yrl:
+      :default: न्हेंगाटू
+    :yue:
+      :default: कँटोनीज
+      :menu: चीनी, कँटोनीज
+    :za:
+      :default: झुआंग
+    :zap:
+      :default: झेपोटेक
+    :zbl:
+      :default: ब्लिसिम्बॉल्स
+    :zen:
+      :default: झेनान्गा
+    :zgh:
+      :default: प्रमाण मोरोक्कन तॅमॅझायट
+    :zh:
+      :default: चीनी
+      :menu: चीनी, मँडेरिन
+    :zh-Hans:
+      :default: सरलीकृत चीनी
+      :long: सरलीकृत मँडेरिन चीनी
+    :zh-Hant:
+      :default: पारंपारिक चीनी
+      :long: पारंपारिक मँडेरिन चीनी
+    :zu:
+      :default: झुलू
+    :zun:
+      :default: झुनी
+    :zxx:
+      :default: भाषावैज्ञानिक सामग्री नाही
+    :zza:
+      :default: झाझा

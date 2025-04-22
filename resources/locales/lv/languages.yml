@@ -1,565 +1,1134 @@
 ---
 :lv:
   :languages:
-    :aa: afāru
-    :ab: abhāzu
-    :ace: ačinu
-    :ach: ačolu
-    :ada: adangmu
-    :ady: adigu
-    :ae: avesta
-    :af: afrikandu
-    :afh: afrihili
-    :agq: aghemu
-    :ain: ainu
-    :ak: akanu
-    :akk: akadiešu
-    :ale: aleutu
-    :alt: dienvidaltajiešu
-    :am: amharu
-    :an: aragoniešu
-    :ang: senangļu
-    :ann: obolo
-    :anp: angika
-    :ar: arābu
-    :ar-001: mūsdienu standarta arābu
-    :arc: aramiešu
-    :arn: araukāņu
-    :arp: arapahu
-    :ars: ņedžu arābu
-    :arw: aravaku
-    :as: asamiešu
-    :asa: asu
-    :ast: astūriešu
-    :atj: atikameku
-    :av: avāru
-    :awa: avadhu
-    :ay: aimaru
-    :az: azerbaidžāņu
-    :az-Arab: dienvidazerbaidžāņu
-    :ba: baškīru
-    :bal: beludžu
-    :ban: baliešu
-    :bas: basu
-    :bax: bamumu
-    :bbj: gomalu
-    :be: baltkrievu
-    :bej: bedžu
-    :bem: bembu
-    :bez: bena
-    :bfd: bafutu
-    :bg: bulgāru
-    :bgc: harjanvi
-    :bgn: rietumbeludžu
-    :bho: bhodžpūru
-    :bi: bišlamā
-    :bik: bikolu
-    :bin: binu
-    :bkm: komu
-    :bla: siksiku
-    :blo: anī
-    :bm: bambaru
-    :bn: bengāļu
-    :bo: tibetiešu
-    :br: bretoņu
-    :bra: bradžiešu
-    :brx: bodo
-    :bs: bosniešu
-    :bss: nkosi
-    :bua: burjatu
-    :bug: bugu
-    :bum: bulu
-    :byn: bilinu
-    :byv: medumbu
-    :ca: katalāņu
-    :cad: kadu
-    :car: karību
-    :cay: kajuga
-    :cch: atsamu
-    :ccp: čakmu
-    :ce: čečenu
-    :ceb: sebuāņu
-    :cgg: kiga
-    :ch: čamorru
-    :chb: čibču
-    :chg: džagatajs
-    :chk: čūku
-    :chm: mariešu
-    :chn: činuku žargons
-    :cho: čoktavu
-    :chp: čipevaianu
-    :chr: čiroku
-    :chy: šejenu
-    :ckb: centrālkurdu
-    :clc: čilkotīnu
-    :co: korsikāņu
-    :cop: koptu
-    :cr: krī
-    :crg: mičifu
-    :crh: Krimas tatāru
-    :crj: dienvidaustrumu krī
-    :crk: līdzenumu krī
-    :crl: ziemeļaustrumu krī
-    :crm: mūsu krī
-    :crr: Karolīnas algonkinu
-    :crs: franciskā kreoliskā valoda (Seišelu salas)
-    :cs: čehu
-    :csb: kašubu
-    :csw: purvu krī
-    :cu: baznīcslāvu
-    :cv: čuvašu
-    :cy: velsiešu
-    :da: dāņu
-    :dak: dakotu
-    :dar: dargu
-    :dav: taitu
-    :de: vācu
-    :de-CH: augšvācu (Šveice)
-    :del: delavēru
-    :den: sleivu
-    :dgr: dogribu
-    :din: dinku
-    :dje: zarmu
-    :doi: dogru
-    :dsb: lejassorbu
-    :dua: dualu
-    :dum: vidusholandiešu
-    :dv: maldīviešu
-    :dyo: diola-fonjī
-    :dyu: diūlu
-    :dz: dzongke
-    :dzg: dazu
-    :ebu: kjembu
-    :ee: evu
-    :efi: efiku
-    :egy: ēģiptiešu
-    :eka: ekadžuku
-    :el: grieķu
-    :elx: elamiešu
-    :en: angļu
-    :en-GB: angļu (Lielbritānija)
-    :enm: vidusangļu
-    :eo: esperanto
-    :es: spāņu
-    :et: igauņu
-    :eu: basku
-    :ewo: evondu
-    :fa: persiešu
-    :fa-AF: darī
-    :fan: fangu
-    :fat: fantu
-    :ff: fulu
-    :fi: somu
-    :fil: filipīniešu
-    :fj: fidžiešu
-    :fo: fēru
-    :fon: fonu
-    :fr: franču
-    :frc: kadžūnu franču
-    :frm: vidusfranču
-    :fro: senfranču
-    :frr: ziemeļfrīzu
-    :frs: austrumfrīzu
-    :fur: friūlu
-    :fy: rietumfrīzu
-    :ga: īru
-    :gaa: ga
-    :gag: gagauzu
-    :gay: gajo
-    :gba: gbaju
-    :gd: skotu gēlu
-    :gez: gēzu
-    :gil: kiribatiešu
-    :gl: galisiešu
-    :gmh: vidusaugšvācu
-    :gn: gvaranu
-    :goh: senaugšvācu
-    :gon: gondu valodas
-    :gor: gorontalu
-    :got: gotu
-    :grb: grebo
-    :grc: sengrieķu
-    :gsw: Šveices vācu
-    :gu: gudžaratu
-    :guz: gusii
-    :gv: meniešu
-    :gwi: kučinu
-    :ha: hausu
-    :hai: haidu
-    :haw: havajiešu
-    :hax: dienvidhaidu
-    :he: ivrits
-    :hi: hindi
-    :hil: hiligainonu
-    :hit: hetu
-    :hmn: hmongu
-    :ho: hirimotu
-    :hr: horvātu
-    :hsb: augšsorbu
-    :ht: haitiešu
-    :hu: ungāru
-    :hup: hupu
-    :hur: halkomelenu
-    :hy: armēņu
-    :hz: hereru
-    :ia: interlingva
-    :iba: ibanu
-    :ibb: ibibio
-    :id: indonēziešu
-    :ie: interlingve
-    :ig: igbo
-    :ii: Sičuaņas ji
-    :ik: inupiaku
-    :ikt: Rietumkanādas inuītu
-    :ilo: iloku
-    :inh: ingušu
-    :io: ido
-    :is: islandiešu
-    :it: itāļu
-    :iu: inuītu
-    :ja: japāņu
-    :jbo: ložbans
-    :jgo: ngomba
-    :jmc: mačamu
-    :jpr: jūdpersiešu
-    :jrb: jūdarābu
-    :jv: javiešu
-    :ka: gruzīnu
-    :kaa: karakalpaku
-    :kab: kabilu
-    :kac: kačinu
-    :kaj: kadži
-    :kam: kambu
-    :kaw: kāvi
-    :kbd: kabardiešu
-    :kbl: kaņembu
-    :kcg: katabu
-    :kde: makonde
-    :kea: kaboverdiešu
-    :kfo: koru
-    :kg: kongu
-    :kgp: kaingangs
-    :kha: khasu
-    :kho: hotaniešu
-    :khq: koiračiinī
-    :ki: kikuju
-    :kj: kvaņamu
-    :kk: kazahu
-    :kkj: kako
-    :kl: grenlandiešu
-    :kln: kalendžīnu
-    :km: khmeru
-    :kmb: kimbundu
-    :kn: kannadu
-    :ko: korejiešu
-    :koi: komiešu-permiešu
-    :kok: konkanu
-    :kos: kosrājiešu
-    :kpe: kpellu
-    :kr: kanuru
-    :krc: karačaju un balkāru
-    :krl: karēļu
-    :kru: kuruhu
-    :ks: kašmiriešu
-    :ksb: šambalu
-    :ksf: bafiju
-    :ksh: Ķelnes vācu
-    :ku: kurmandži
-    :kum: kumiku
-    :kut: kutenaju
-    :kv: komiešu
-    :kw: korniešu
-    :kwk: kvakvala
-    :kxv: kuvi
-    :ky: kirgīzu
-    :la: latīņu
-    :lad: ladino
-    :lag: langi
-    :lah: landu
-    :lam: lambu
-    :lb: luksemburgiešu
-    :lez: lezgīnu
-    :lg: gandu
-    :li: limburgiešu
-    :lij: ligūriešu
-    :lil: lilluetu
-    :lkt: lakotu
-    :lmo: lombardiešu
-    :ln: lingala
-    :lo: laosiešu
-    :lol: mongu
-    :lou: Luiziānas kreolu
-    :loz: lozu
-    :lrc: ziemeļluru
-    :lsm: sāmia
-    :lt: lietuviešu
-    :lu: lubakatanga
-    :lua: lubalulva
-    :lui: luisenu
-    :lun: lundu
-    :lus: lušeju
-    :luy: luhju
-    :lv: latviešu
-    :mad: maduriešu
-    :maf: mafu
-    :mag: magahiešu
-    :mai: maithili
-    :mak: makasaru
-    :man: mandingu
-    :mas: masaju
-    :mde: mabu
-    :mdf: mokšu
-    :mdr: mandaru
-    :men: mendu
-    :mer: meru
-    :mfe: Maurīcijas kreolu
-    :mg: malagasu
-    :mga: vidusīru
-    :mgh: makua-mīto
-    :mgo: metu
-    :mh: māršaliešu
-    :mi: maoru
-    :mic: mikmaku
-    :min: minangkabavu
-    :mk: maķedoniešu
-    :ml: malajalu
-    :mn: mongoļu
-    :mnc: mandžūru
-    :mni: manipūru
-    :moe: motanju
-    :moh: mohauku
-    :mos: mosu
-    :mr: marathu
-    :ms: malajiešu
-    :mt: maltiešu
-    :mua: mundangu
-    :mul: vairākas valodas
-    :mus: krīku
-    :mwl: mirandiešu
-    :mwr: marvaru
-    :my: birmiešu
-    :mye: mjenu
-    :myv: erzju
-    :mzn: mazanderāņu
-    :na: nauruiešu
-    :nap: neapoliešu
-    :naq: nama
-    :nb: norvēģu bukmols
-    :nd: ziemeļndebelu
-    :nds: lejasvācu
-    :nds-NL: lejassakšu
-    :ne: nepāliešu
-    :new: nevaru
-    :ng: ndongu
-    :nia: njasu
-    :niu: niuāņu
-    :nl: holandiešu
-    :nl-BE: flāmu
-    :nmg: kvasio
-    :nn: jaunnorvēģu
-    :nnh: ngjembūnu
-    :no: norvēģu
-    :nog: nogaju
-    :non: sennorvēģu
-    :nqo: nko
-    :nr: dienvidndebelu
-    :nso: ziemeļsotu
-    :nus: nueru
-    :nv: navahu
-    :nwc: klasiskā nevaru
-    :ny: čičeva
-    :nym: ņamvezu
-    :nyn: ņankolu
-    :nyo: ņoru
-    :nzi: nzemu
-    :oc: oksitāņu
-    :oj: odžibvu
-    :ojb: ziemeļrietumu odžibvu
-    :ojc: centrālā odžibvu
-    :ojs: odži-krī
-    :ojw: rietumodžibvu
-    :oka: okanaganu
-    :om: oromu
-    :or: oriju
-    :os: osetīnu
-    :osa: važāžu
-    :ota: turku osmaņu
-    :pa: pandžabu
-    :pag: pangasinanu
-    :pal: pehlevi
-    :pam: pampanganu
-    :pap: papjamento
-    :pau: palaviešu
-    :pcm: Nigērijas pidžinvaloda
-    :peo: senpersu
-    :phn: feniķiešu
-    :pi: pāli
-    :pis: pidžinvaloda
-    :pl: poļu
-    :pms: pjemontiešu
-    :pon: ponapiešu
-    :pqm: malisetu-pasamakvodi
-    :prg: prūšu
-    :pro: senprovansiešu
-    :ps: puštu
-    :pt: portugāļu
-    :qu: kečvu
-    :quc: kiče
-    :raj: radžastāņu
-    :rap: rapanuju
-    :rar: rarotongiešu
-    :rhg: rohindžu
-    :rm: retoromāņu
-    :rn: rundu
-    :ro: rumāņu
-    :ro-MD: moldāvu
-    :rof: rombo
-    :rom: čigānu
-    :ru: krievu
-    :rup: aromūnu
-    :rw: kiņaruanda
-    :rwk: ruanda
-    :sa: sanskrits
-    :sad: sandavu
-    :sah: jakutu
-    :sam: Samārijas aramiešu
-    :saq: samburu
-    :sas: sasaku
-    :sat: santalu
-    :sba: ngambeju
-    :sbp: sangu
-    :sc: sardīniešu
-    :scn: sicīliešu
-    :sco: skotu
-    :sd: sindhu
-    :sdh: dienvidkurdu
-    :se: ziemeļsāmu
-    :see: seneku
-    :seh: senu
-    :sel: selkupu
-    :ses: koiraboro senni
-    :sg: sango
-    :sga: senīru
-    :sh: serbu–horvātu
-    :shi: šilhu
-    :shn: šanu
-    :shu: Čadas arābu
-    :si: singāļu
-    :sid: sidamu
-    :sk: slovāku
-    :sl: slovēņu
-    :slh: dienvidlušucīdu
-    :sm: samoāņu
-    :sma: dienvidsāmu
-    :smj: Luleo sāmu
-    :smn: Inari sāmu
-    :sms: skoltsāmu
-    :sn: šonu
-    :snk: soninku
-    :so: somāļu
-    :sog: sogdiešu
-    :sq: albāņu
-    :sr: serbu
-    :srn: sranantogo
-    :srr: serēru
-    :ss: svatu
-    :ssy: saho
-    :st: dienvidsotu
-    :str: šauruma sališu
-    :su: zundu
-    :suk: sukumu
-    :sus: susu
-    :sux: šumeru
-    :sv: zviedru
-    :sw: svahili
-    :sw-CD: svahili (Kongo)
-    :swb: komoru
-    :syc: klasiskā sīriešu
-    :syr: sīriešu
-    :szl: silēziešu
-    :ta: tamilu
-    :tce: dienvidtutčonu
-    :te: telugu
-    :tem: temnu
-    :teo: teso
-    :ter: tereno
-    :tet: tetumu
-    :tg: tadžiku
-    :tgx: tagišu
-    :th: taju
-    :tht: tahltanu
-    :ti: tigrinja
-    :tig: tigru
-    :tiv: tivu
-    :tk: turkmēņu
-    :tkl: tokelaviešu
-    :tl: tagalu
-    :tlh: klingoņu
-    :tli: tlinkitu
-    :tmh: tuaregu
-    :tn: cvanu
-    :to: tongiešu
-    :tog: Njasas tongu
-    :tok: tokiponu
-    :tpi: tokpisins
-    :tr: turku
-    :trv: taroko
-    :ts: congu
-    :tsi: cimšiāņu
-    :tt: tatāru
-    :ttm: ziemeļu tučonu
-    :tum: tumbuku
-    :tvl: tuvaliešu
-    :tw: tvī
-    :twq: tasavaku
-    :ty: taitiešu
-    :tyv: tuviešu
-    :tzm: Centrālmarokas tamazīts
-    :udm: udmurtu
-    :ug: uiguru
-    :uga: ugaritiešu
-    :uk: ukraiņu
-    :umb: umbundu
-    :und: nezināma valoda
-    :ur: urdu
-    :uz: uzbeku
-    :vai: vaju
-    :ve: vendu
-    :vec: venēciešu
-    :vi: vjetnamiešu
-    :vmw: makua
-    :vo: volapiks
-    :vot: votu
-    :vun: vundžo
-    :wa: valoņu
-    :wae: Vallisas vācu
-    :wal: valamu
-    :war: varaju
-    :was: vašo
-    :wbp: varlpirī
-    :wo: volofu
-    :wuu: vu ķīniešu
-    :xal: kalmiku
-    :xh: khosu
-    :xnr: kangri
-    :xog: sogu
-    :yao: jao
-    :yap: japiešu
-    :yav: janbaņu
-    :ybb: jembu
-    :yi: jidišs
-    :yo: jorubu
-    :yrl: njengatu
-    :yue: kantoniešu
-    :za: džuanu
-    :zap: sapoteku
-    :zbl: blissimbolika
-    :zen: zenagu
-    :zgh: standarta tamazigtu (Maroka)
-    :zh: ķīniešu
-    :zh-Hans: ķīniešu vienkāršotā
-    :zh-Hant: ķīniešu tradicionālā
-    :zu: zulu
-    :zun: zunju
-    :zxx: bez lingvistiska satura
-    :zza: zazaki
+    :aa:
+      :default: afāru
+    :ab:
+      :default: abhāzu
+    :ace:
+      :default: ačinu
+    :ach:
+      :default: ačolu
+    :ada:
+      :default: adangmu
+    :ady:
+      :default: adigu
+    :ae:
+      :default: avesta
+    :af:
+      :default: afrikandu
+    :afh:
+      :default: afrihili
+    :agq:
+      :default: aghemu
+    :ain:
+      :default: ainu
+    :ak:
+      :default: akanu
+    :akk:
+      :default: akadiešu
+    :ale:
+      :default: aleutu
+    :alt:
+      :default: dienvidaltajiešu
+    :am:
+      :default: amharu
+    :an:
+      :default: aragoniešu
+    :ang:
+      :default: senangļu
+    :ann:
+      :default: obolo
+    :anp:
+      :default: angika
+    :ar:
+      :default: arābu
+    :ar-001:
+      :default: mūsdienu standarta arābu
+    :arc:
+      :default: aramiešu
+    :arn:
+      :default: araukāņu
+    :arp:
+      :default: arapahu
+    :ars:
+      :default: ņedžu arābu
+    :arw:
+      :default: aravaku
+    :as:
+      :default: asamiešu
+    :asa:
+      :default: asu
+    :ast:
+      :default: astūriešu
+    :atj:
+      :default: atikameku
+    :av:
+      :default: avāru
+    :awa:
+      :default: avadhu
+    :ay:
+      :default: aimaru
+    :az:
+      :default: azerbaidžāņu
+    :az-Arab:
+      :default: dienvidazerbaidžāņu
+    :ba:
+      :default: baškīru
+    :bal:
+      :default: beludžu
+    :ban:
+      :default: baliešu
+    :bas:
+      :default: basu
+    :bax:
+      :default: bamumu
+    :bbj:
+      :default: gomalu
+    :be:
+      :default: baltkrievu
+    :bej:
+      :default: bedžu
+    :bem:
+      :default: bembu
+    :bez:
+      :default: bena
+    :bfd:
+      :default: bafutu
+    :bg:
+      :default: bulgāru
+    :bgc:
+      :default: harjanvi
+    :bgn:
+      :default: rietumbeludžu
+    :bho:
+      :default: bhodžpūru
+    :bi:
+      :default: bišlamā
+    :bik:
+      :default: bikolu
+    :bin:
+      :default: binu
+    :bkm:
+      :default: komu
+    :bla:
+      :default: siksiku
+    :blo:
+      :default: anī
+    :bm:
+      :default: bambaru
+    :bn:
+      :default: bengāļu
+    :bo:
+      :default: tibetiešu
+    :br:
+      :default: bretoņu
+    :bra:
+      :default: bradžiešu
+    :brx:
+      :default: bodo
+    :bs:
+      :default: bosniešu
+    :bss:
+      :default: nkosi
+    :bua:
+      :default: burjatu
+    :bug:
+      :default: bugu
+    :bum:
+      :default: bulu
+    :byn:
+      :default: bilinu
+    :byv:
+      :default: medumbu
+    :ca:
+      :default: katalāņu
+    :cad:
+      :default: kadu
+    :car:
+      :default: karību
+    :cay:
+      :default: kajuga
+    :cch:
+      :default: atsamu
+    :ccp:
+      :default: čakmu
+    :ce:
+      :default: čečenu
+    :ceb:
+      :default: sebuāņu
+    :cgg:
+      :default: kiga
+    :ch:
+      :default: čamorru
+    :chb:
+      :default: čibču
+    :chg:
+      :default: džagatajs
+    :chk:
+      :default: čūku
+    :chm:
+      :default: mariešu
+    :chn:
+      :default: činuku žargons
+    :cho:
+      :default: čoktavu
+    :chp:
+      :default: čipevaianu
+    :chr:
+      :default: čiroku
+    :chy:
+      :default: šejenu
+    :ckb:
+      :default: centrālkurdu
+      :variant: sorani kurdu
+    :clc:
+      :default: čilkotīnu
+    :co:
+      :default: korsikāņu
+    :cop:
+      :default: koptu
+    :cr:
+      :default: krī
+    :crg:
+      :default: mičifu
+    :crh:
+      :default: Krimas tatāru
+    :crj:
+      :default: dienvidaustrumu krī
+    :crk:
+      :default: līdzenumu krī
+    :crl:
+      :default: ziemeļaustrumu krī
+    :crm:
+      :default: mūsu krī
+    :crr:
+      :default: Karolīnas algonkinu
+    :crs:
+      :default: franciskā kreoliskā valoda (Seišelu salas)
+    :cs:
+      :default: čehu
+    :csb:
+      :default: kašubu
+    :csw:
+      :default: purvu krī
+    :cu:
+      :default: baznīcslāvu
+    :cv:
+      :default: čuvašu
+    :cy:
+      :default: velsiešu
+    :da:
+      :default: dāņu
+    :dak:
+      :default: dakotu
+    :dar:
+      :default: dargu
+    :dav:
+      :default: taitu
+    :de:
+      :default: vācu
+    :de-CH:
+      :default: augšvācu (Šveice)
+    :del:
+      :default: delavēru
+    :den:
+      :default: sleivu
+    :dgr:
+      :default: dogribu
+    :din:
+      :default: dinku
+    :dje:
+      :default: zarmu
+    :doi:
+      :default: dogru
+    :dsb:
+      :default: lejassorbu
+    :dua:
+      :default: dualu
+    :dum:
+      :default: vidusholandiešu
+    :dv:
+      :default: maldīviešu
+    :dyo:
+      :default: diola-fonjī
+    :dyu:
+      :default: diūlu
+    :dz:
+      :default: dzongke
+    :dzg:
+      :default: dazu
+    :ebu:
+      :default: kjembu
+    :ee:
+      :default: evu
+    :efi:
+      :default: efiku
+    :egy:
+      :default: ēģiptiešu
+    :eka:
+      :default: ekadžuku
+    :el:
+      :default: grieķu
+    :elx:
+      :default: elamiešu
+    :en:
+      :default: angļu
+    :en-GB:
+      :default: angļu (Lielbritānija)
+    :enm:
+      :default: vidusangļu
+    :eo:
+      :default: esperanto
+    :es:
+      :default: spāņu
+    :et:
+      :default: igauņu
+    :eu:
+      :default: basku
+    :ewo:
+      :default: evondu
+    :fa:
+      :default: persiešu
+    :fa-AF:
+      :default: darī
+    :fan:
+      :default: fangu
+    :fat:
+      :default: fantu
+    :ff:
+      :default: fulu
+    :fi:
+      :default: somu
+    :fil:
+      :default: filipīniešu
+    :fj:
+      :default: fidžiešu
+    :fo:
+      :default: fēru
+    :fon:
+      :default: fonu
+    :fr:
+      :default: franču
+    :frc:
+      :default: kadžūnu franču
+    :frm:
+      :default: vidusfranču
+    :fro:
+      :default: senfranču
+    :frr:
+      :default: ziemeļfrīzu
+    :frs:
+      :default: austrumfrīzu
+    :fur:
+      :default: friūlu
+    :fy:
+      :default: rietumfrīzu
+    :ga:
+      :default: īru
+    :gaa:
+      :default: ga
+    :gag:
+      :default: gagauzu
+    :gay:
+      :default: gajo
+    :gba:
+      :default: gbaju
+    :gd:
+      :default: skotu gēlu
+    :gez:
+      :default: gēzu
+    :gil:
+      :default: kiribatiešu
+    :gl:
+      :default: galisiešu
+    :gmh:
+      :default: vidusaugšvācu
+    :gn:
+      :default: gvaranu
+    :goh:
+      :default: senaugšvācu
+    :gon:
+      :default: gondu valodas
+    :gor:
+      :default: gorontalu
+    :got:
+      :default: gotu
+    :grb:
+      :default: grebo
+    :grc:
+      :default: sengrieķu
+    :gsw:
+      :default: Šveices vācu
+    :gu:
+      :default: gudžaratu
+    :guz:
+      :default: gusii
+    :gv:
+      :default: meniešu
+    :gwi:
+      :default: kučinu
+    :ha:
+      :default: hausu
+    :hai:
+      :default: haidu
+    :haw:
+      :default: havajiešu
+    :hax:
+      :default: dienvidhaidu
+    :he:
+      :default: ivrits
+    :hi:
+      :default: hindi
+    :hi-Latn:
+      :variant: hinglišs
+    :hil:
+      :default: hiligainonu
+    :hit:
+      :default: hetu
+    :hmn:
+      :default: hmongu
+    :ho:
+      :default: hirimotu
+    :hr:
+      :default: horvātu
+    :hsb:
+      :default: augšsorbu
+    :ht:
+      :default: haitiešu
+    :hu:
+      :default: ungāru
+    :hup:
+      :default: hupu
+    :hur:
+      :default: halkomelenu
+    :hy:
+      :default: armēņu
+    :hz:
+      :default: hereru
+    :ia:
+      :default: interlingva
+    :iba:
+      :default: ibanu
+    :ibb:
+      :default: ibibio
+    :id:
+      :default: indonēziešu
+    :ie:
+      :default: interlingve
+    :ig:
+      :default: igbo
+    :ii:
+      :default: Sičuaņas ji
+    :ik:
+      :default: inupiaku
+    :ikt:
+      :default: Rietumkanādas inuītu
+    :ilo:
+      :default: iloku
+    :inh:
+      :default: ingušu
+    :io:
+      :default: ido
+    :is:
+      :default: islandiešu
+    :it:
+      :default: itāļu
+    :iu:
+      :default: inuītu
+    :ja:
+      :default: japāņu
+    :jbo:
+      :default: ložbans
+    :jgo:
+      :default: ngomba
+    :jmc:
+      :default: mačamu
+    :jpr:
+      :default: jūdpersiešu
+    :jrb:
+      :default: jūdarābu
+    :jv:
+      :default: javiešu
+    :ka:
+      :default: gruzīnu
+    :kaa:
+      :default: karakalpaku
+    :kab:
+      :default: kabilu
+    :kac:
+      :default: kačinu
+    :kaj:
+      :default: kadži
+    :kam:
+      :default: kambu
+    :kaw:
+      :default: kāvi
+    :kbd:
+      :default: kabardiešu
+    :kbl:
+      :default: kaņembu
+    :kcg:
+      :default: katabu
+    :kde:
+      :default: makonde
+    :kea:
+      :default: kaboverdiešu
+    :kfo:
+      :default: koru
+    :kg:
+      :default: kongu
+    :kgp:
+      :default: kaingangs
+    :kha:
+      :default: khasu
+    :kho:
+      :default: hotaniešu
+    :khq:
+      :default: koiračiinī
+    :ki:
+      :default: kikuju
+    :kj:
+      :default: kvaņamu
+    :kk:
+      :default: kazahu
+    :kkj:
+      :default: kako
+    :kl:
+      :default: grenlandiešu
+    :kln:
+      :default: kalendžīnu
+    :km:
+      :default: khmeru
+    :kmb:
+      :default: kimbundu
+    :kn:
+      :default: kannadu
+    :ko:
+      :default: korejiešu
+    :koi:
+      :default: komiešu-permiešu
+    :kok:
+      :default: konkanu
+    :kos:
+      :default: kosrājiešu
+    :kpe:
+      :default: kpellu
+    :kr:
+      :default: kanuru
+    :krc:
+      :default: karačaju un balkāru
+    :krl:
+      :default: karēļu
+    :kru:
+      :default: kuruhu
+    :ks:
+      :default: kašmiriešu
+    :ksb:
+      :default: šambalu
+    :ksf:
+      :default: bafiju
+    :ksh:
+      :default: Ķelnes vācu
+    :ku:
+      :default: kurmandži
+    :kum:
+      :default: kumiku
+    :kut:
+      :default: kutenaju
+    :kv:
+      :default: komiešu
+    :kw:
+      :default: korniešu
+    :kwk:
+      :default: kvakvala
+    :kxv:
+      :default: kuvi
+    :ky:
+      :default: kirgīzu
+    :la:
+      :default: latīņu
+    :lad:
+      :default: ladino
+    :lag:
+      :default: langi
+    :lah:
+      :default: landu
+    :lam:
+      :default: lambu
+    :lb:
+      :default: luksemburgiešu
+    :lez:
+      :default: lezgīnu
+    :lg:
+      :default: gandu
+    :li:
+      :default: limburgiešu
+    :lij:
+      :default: ligūriešu
+    :lil:
+      :default: lilluetu
+    :lkt:
+      :default: lakotu
+    :lmo:
+      :default: lombardiešu
+    :ln:
+      :default: lingala
+    :lo:
+      :default: laosiešu
+    :lol:
+      :default: mongu
+    :lou:
+      :default: Luiziānas kreolu
+    :loz:
+      :default: lozu
+    :lrc:
+      :default: ziemeļluru
+    :lsm:
+      :default: sāmia
+    :lt:
+      :default: lietuviešu
+    :lu:
+      :default: lubakatanga
+    :lua:
+      :default: lubalulva
+    :lui:
+      :default: luisenu
+    :lun:
+      :default: lundu
+    :lus:
+      :default: lušeju
+    :luy:
+      :default: luhju
+    :lv:
+      :default: latviešu
+    :mad:
+      :default: maduriešu
+    :maf:
+      :default: mafu
+    :mag:
+      :default: magahiešu
+    :mai:
+      :default: maithili
+    :mak:
+      :default: makasaru
+    :man:
+      :default: mandingu
+    :mas:
+      :default: masaju
+    :mde:
+      :default: mabu
+    :mdf:
+      :default: mokšu
+    :mdr:
+      :default: mandaru
+    :men:
+      :default: mendu
+    :mer:
+      :default: meru
+    :mfe:
+      :default: Maurīcijas kreolu
+    :mg:
+      :default: malagasu
+    :mga:
+      :default: vidusīru
+    :mgh:
+      :default: makua-mīto
+    :mgo:
+      :default: metu
+    :mh:
+      :default: māršaliešu
+    :mi:
+      :default: maoru
+    :mic:
+      :default: mikmaku
+    :min:
+      :default: minangkabavu
+    :mk:
+      :default: maķedoniešu
+    :ml:
+      :default: malajalu
+    :mn:
+      :default: mongoļu
+    :mnc:
+      :default: mandžūru
+    :mni:
+      :default: manipūru
+    :moe:
+      :default: motanju
+    :moh:
+      :default: mohauku
+    :mos:
+      :default: mosu
+    :mr:
+      :default: marathu
+    :ms:
+      :default: malajiešu
+    :mt:
+      :default: maltiešu
+    :mua:
+      :default: mundangu
+    :mul:
+      :default: vairākas valodas
+    :mus:
+      :default: krīku
+    :mwl:
+      :default: mirandiešu
+    :mwr:
+      :default: marvaru
+    :my:
+      :default: birmiešu
+    :mye:
+      :default: mjenu
+    :myv:
+      :default: erzju
+    :mzn:
+      :default: mazanderāņu
+    :na:
+      :default: nauruiešu
+    :nap:
+      :default: neapoliešu
+    :naq:
+      :default: nama
+    :nb:
+      :default: norvēģu bukmols
+    :nd:
+      :default: ziemeļndebelu
+    :nds:
+      :default: lejasvācu
+    :nds-NL:
+      :default: lejassakšu
+    :ne:
+      :default: nepāliešu
+    :new:
+      :default: nevaru
+    :ng:
+      :default: ndongu
+    :nia:
+      :default: njasu
+    :niu:
+      :default: niuāņu
+    :nl:
+      :default: holandiešu
+    :nl-BE:
+      :default: flāmu
+    :nmg:
+      :default: kvasio
+    :nn:
+      :default: jaunnorvēģu
+    :nnh:
+      :default: ngjembūnu
+    :no:
+      :default: norvēģu
+    :nog:
+      :default: nogaju
+    :non:
+      :default: sennorvēģu
+    :nqo:
+      :default: nko
+    :nr:
+      :default: dienvidndebelu
+    :nso:
+      :default: ziemeļsotu
+    :nus:
+      :default: nueru
+    :nv:
+      :default: navahu
+    :nwc:
+      :default: klasiskā nevaru
+    :ny:
+      :default: čičeva
+    :nym:
+      :default: ņamvezu
+    :nyn:
+      :default: ņankolu
+    :nyo:
+      :default: ņoru
+    :nzi:
+      :default: nzemu
+    :oc:
+      :default: oksitāņu
+    :oj:
+      :default: odžibvu
+    :ojb:
+      :default: ziemeļrietumu odžibvu
+    :ojc:
+      :default: centrālā odžibvu
+    :ojs:
+      :default: odži-krī
+    :ojw:
+      :default: rietumodžibvu
+    :oka:
+      :default: okanaganu
+    :om:
+      :default: oromu
+    :or:
+      :default: oriju
+    :os:
+      :default: osetīnu
+    :osa:
+      :default: važāžu
+    :ota:
+      :default: turku osmaņu
+    :pa:
+      :default: pandžabu
+    :pag:
+      :default: pangasinanu
+    :pal:
+      :default: pehlevi
+    :pam:
+      :default: pampanganu
+    :pap:
+      :default: papjamento
+    :pau:
+      :default: palaviešu
+    :pcm:
+      :default: Nigērijas pidžinvaloda
+    :peo:
+      :default: senpersu
+    :phn:
+      :default: feniķiešu
+    :pi:
+      :default: pāli
+    :pis:
+      :default: pidžinvaloda
+    :pl:
+      :default: poļu
+    :pms:
+      :default: pjemontiešu
+    :pon:
+      :default: ponapiešu
+    :pqm:
+      :default: malisetu-pasamakvodi
+    :prg:
+      :default: prūšu
+    :pro:
+      :default: senprovansiešu
+    :ps:
+      :default: puštu
+    :pt:
+      :default: portugāļu
+    :qu:
+      :default: kečvu
+    :quc:
+      :default: kiče
+    :raj:
+      :default: radžastāņu
+    :rap:
+      :default: rapanuju
+    :rar:
+      :default: rarotongiešu
+    :rhg:
+      :default: rohindžu
+    :rm:
+      :default: retoromāņu
+    :rn:
+      :default: rundu
+    :ro:
+      :default: rumāņu
+    :ro-MD:
+      :default: moldāvu
+    :rof:
+      :default: rombo
+    :rom:
+      :default: čigānu
+    :ru:
+      :default: krievu
+    :rup:
+      :default: aromūnu
+    :rw:
+      :default: kiņaruanda
+    :rwk:
+      :default: ruanda
+    :sa:
+      :default: sanskrits
+    :sad:
+      :default: sandavu
+    :sah:
+      :default: jakutu
+    :sam:
+      :default: Samārijas aramiešu
+    :saq:
+      :default: samburu
+    :sas:
+      :default: sasaku
+    :sat:
+      :default: santalu
+    :sba:
+      :default: ngambeju
+    :sbp:
+      :default: sangu
+    :sc:
+      :default: sardīniešu
+    :scn:
+      :default: sicīliešu
+    :sco:
+      :default: skotu
+    :sd:
+      :default: sindhu
+    :sdh:
+      :default: dienvidkurdu
+    :se:
+      :default: ziemeļsāmu
+    :see:
+      :default: seneku
+    :seh:
+      :default: senu
+    :sel:
+      :default: selkupu
+    :ses:
+      :default: koiraboro senni
+    :sg:
+      :default: sango
+    :sga:
+      :default: senīru
+    :sh:
+      :default: serbu–horvātu
+    :shi:
+      :default: šilhu
+    :shn:
+      :default: šanu
+    :shu:
+      :default: Čadas arābu
+    :si:
+      :default: singāļu
+    :sid:
+      :default: sidamu
+    :sk:
+      :default: slovāku
+    :sl:
+      :default: slovēņu
+    :slh:
+      :default: dienvidlušucīdu
+    :sm:
+      :default: samoāņu
+    :sma:
+      :default: dienvidsāmu
+    :smj:
+      :default: Luleo sāmu
+    :smn:
+      :default: Inari sāmu
+    :sms:
+      :default: skoltsāmu
+    :sn:
+      :default: šonu
+    :snk:
+      :default: soninku
+    :so:
+      :default: somāļu
+    :sog:
+      :default: sogdiešu
+    :sq:
+      :default: albāņu
+    :sr:
+      :default: serbu
+    :srn:
+      :default: sranantogo
+    :srr:
+      :default: serēru
+    :ss:
+      :default: svatu
+    :ssy:
+      :default: saho
+    :st:
+      :default: dienvidsotu
+    :str:
+      :default: šauruma sališu
+    :su:
+      :default: zundu
+    :suk:
+      :default: sukumu
+    :sus:
+      :default: susu
+    :sux:
+      :default: šumeru
+    :sv:
+      :default: zviedru
+    :sw:
+      :default: svahili
+    :sw-CD:
+      :default: svahili (Kongo)
+    :swb:
+      :default: komoru
+    :syc:
+      :default: klasiskā sīriešu
+    :syr:
+      :default: sīriešu
+    :szl:
+      :default: silēziešu
+    :ta:
+      :default: tamilu
+    :tce:
+      :default: dienvidtutčonu
+    :te:
+      :default: telugu
+    :tem:
+      :default: temnu
+    :teo:
+      :default: teso
+    :ter:
+      :default: tereno
+    :tet:
+      :default: tetumu
+    :tg:
+      :default: tadžiku
+    :tgx:
+      :default: tagišu
+    :th:
+      :default: taju
+    :tht:
+      :default: tahltanu
+    :ti:
+      :default: tigrinja
+    :tig:
+      :default: tigru
+    :tiv:
+      :default: tivu
+    :tk:
+      :default: turkmēņu
+    :tkl:
+      :default: tokelaviešu
+    :tl:
+      :default: tagalu
+    :tlh:
+      :default: klingoņu
+    :tli:
+      :default: tlinkitu
+    :tmh:
+      :default: tuaregu
+    :tn:
+      :default: cvanu
+    :to:
+      :default: tongiešu
+    :tog:
+      :default: Njasas tongu
+    :tok:
+      :default: tokiponu
+    :tpi:
+      :default: tokpisins
+    :tr:
+      :default: turku
+    :trv:
+      :default: taroko
+    :ts:
+      :default: congu
+    :tsi:
+      :default: cimšiāņu
+    :tt:
+      :default: tatāru
+    :ttm:
+      :default: ziemeļu tučonu
+    :tum:
+      :default: tumbuku
+    :tvl:
+      :default: tuvaliešu
+    :tw:
+      :default: tvī
+    :twq:
+      :default: tasavaku
+    :ty:
+      :default: taitiešu
+    :tyv:
+      :default: tuviešu
+    :tzm:
+      :default: Centrālmarokas tamazīts
+    :udm:
+      :default: udmurtu
+    :ug:
+      :default: uiguru
+    :uga:
+      :default: ugaritiešu
+    :uk:
+      :default: ukraiņu
+    :umb:
+      :default: umbundu
+    :und:
+      :default: nezināma valoda
+    :ur:
+      :default: urdu
+    :uz:
+      :default: uzbeku
+    :vai:
+      :default: vaju
+    :ve:
+      :default: vendu
+    :vec:
+      :default: venēciešu
+    :vi:
+      :default: vjetnamiešu
+    :vmw:
+      :default: makua
+    :vo:
+      :default: volapiks
+    :vot:
+      :default: votu
+    :vun:
+      :default: vundžo
+    :wa:
+      :default: valoņu
+    :wae:
+      :default: Vallisas vācu
+    :wal:
+      :default: valamu
+    :war:
+      :default: varaju
+    :was:
+      :default: vašo
+    :wbp:
+      :default: varlpirī
+    :wo:
+      :default: volofu
+    :wuu:
+      :default: vu ķīniešu
+    :xal:
+      :default: kalmiku
+    :xh:
+      :default: khosu
+    :xnr:
+      :default: kangri
+    :xog:
+      :default: sogu
+    :yao:
+      :default: jao
+    :yap:
+      :default: japiešu
+    :yav:
+      :default: janbaņu
+    :ybb:
+      :default: jembu
+    :yi:
+      :default: jidišs
+    :yo:
+      :default: jorubu
+    :yrl:
+      :default: njengatu
+    :yue:
+      :default: kantoniešu
+      :menu: ķīniešu (kantoniešu)
+    :za:
+      :default: džuanu
+    :zap:
+      :default: sapoteku
+    :zbl:
+      :default: blissimbolika
+    :zen:
+      :default: zenagu
+    :zgh:
+      :default: standarta tamazigtu (Maroka)
+    :zh:
+      :default: ķīniešu
+      :menu: ķīniešu (mandarīnu)
+    :zh-Hans:
+      :default: ķīniešu vienkāršotā
+      :long: ķīniešu vienkāršotā (mandarīnu)
+    :zh-Hant:
+      :default: ķīniešu tradicionālā
+      :long: ķīniešu tradicionālā (mandarīnu)
+    :zu:
+      :default: zulu
+    :zun:
+      :default: zunju
+    :zxx:
+      :default: bez lingvistiska satura
+    :zza:
+      :default: zazaki

@@ -1,0 +1,427 @@
+---
+:fi:
+  :scripts:
+    :Adlm:
+      :default: fulanin adlam-aakkosto
+    :Afak:
+      :default: afaka
+    :Aghb:
+      :default: kaukasianalbanialainen
+    :Ahom:
+      :default: ahom
+    :Arab:
+      :default: arabialainen
+      :variant: persialaisarabialainen
+    :Aran:
+      :default: nastaliq
+    :Armi:
+      :default: valtakunnanaramealainen
+    :Armn:
+      :default: armenialainen
+    :Avst:
+      :default: avestalainen
+    :Bali:
+      :default: balilainen
+    :Bamu:
+      :default: bamum
+    :Bass:
+      :default: bassa
+    :Batk:
+      :default: batakilainen
+    :Beng:
+      :default: bengalilainen
+    :Berf:
+      :default: beria-aakkosto
+    :Bhks:
+      :default: sanskritin bhaiksuki-aakkosto
+    :Blis:
+      :default: bliss-symbolit
+    :Bopo:
+      :default: bopomofo
+    :Brah:
+      :default: brahmi
+    :Brai:
+      :default: braille-pistekirjoitus
+    :Bugi:
+      :default: bugilainen
+    :Buhd:
+      :default: buhidilainen
+    :Cakm:
+      :default: chakmalainen
+    :Cans:
+      :default: kanadalaisten alkuperäiskansojen yhtenäistetty tavukirjoitus
+    :Cari:
+      :default: kaarialainen
+    :Cham:
+      :default: tšamilainen
+    :Cher:
+      :default: cherokeelainen
+    :Chrs:
+      :default: horemzi
+    :Cirt:
+      :default: cirth
+    :Copt:
+      :default: koptilainen
+    :Cpmn:
+      :default: kypro-minolainen
+    :Cprt:
+      :default: muinaiskyproslainen
+    :Cyrl:
+      :default: kyrillinen
+    :Cyrs:
+      :default: kyrillinen muinaiskirkkoslaavimuunnelma
+    :Deva:
+      :default: devanagari
+    :Diak:
+      :default: dives akuru
+    :Dogr:
+      :default: dogri
+    :Dsrt:
+      :default: deseret
+    :Dupl:
+      :default: Duployén pikakirjoitus
+    :Egyd:
+      :default: egyptiläinen demoottinen
+    :Egyh:
+      :default: egyptiläinen hieraattinen
+    :Egyp:
+      :default: egyptiläiset hieroglyfit
+    :Elba:
+      :default: elbasanilainen
+    :Elym:
+      :default: elymealainen
+    :Ethi:
+      :default: etiopialainen
+      :secondary: ge’ez
+    :Gara:
+      :default: garay
+    :Geok:
+      :default: muinaisgeorgialainen
+      :secondary: khutsuri
+    :Geor:
+      :default: georgialainen
+      :secondary: mkhedruli
+    :Glag:
+      :default: glagoliittinen
+    :Gong:
+      :default: gondin gunjala
+    :Gonm:
+      :default: masaram-gondi
+    :Goth:
+      :default: goottilainen
+    :Gran:
+      :default: grantha
+    :Grek:
+      :default: kreikkalainen
+    :Gujr:
+      :default: gudžaratilainen
+    :Gukh:
+      :default: gurung khema -aakkosto
+    :Guru:
+      :default: gurmukhi
+    :Hanb:
+      :default: kiinan han ja bopomofo
+    :Hang:
+      :default: hangul
+    :Hani:
+      :default: kiinalainen han
+    :Hano:
+      :default: hanunoolainen
+    :Hans:
+      :default: yksinkertaistettu
+      :stand-alone: yksinkertaistettu han
+    :Hant:
+      :default: perinteinen
+      :stand-alone: perinteinen han
+    :Hatr:
+      :default: hatralainen
+    :Hebr:
+      :default: heprealainen
+    :Hira:
+      :default: hiragana
+    :Hluw:
+      :default: anatolialaiset hieroglyfit
+    :Hmng:
+      :default: pahawh hmong
+    :Hmnp:
+      :default: hmongin nyiakeng puachue
+    :Hrkt:
+      :default: japanin tavumerkistöt
+    :Hung:
+      :default: muinaisunkarilainen
+    :Inds:
+      :default: induslainen
+    :Ital:
+      :default: muinaisitalialainen
+    :Jamo:
+      :default: korean hangulin jamo-elementit
+    :Java:
+      :default: jaavalainen
+    :Jpan:
+      :default: japanilainen
+    :Jurc:
+      :default: džurtšen
+    :Kali:
+      :default: kayah li
+    :Kana:
+      :default: katakana
+    :Kawi:
+      :default: kawi
+    :Khar:
+      :default: kharosthi
+    :Khmr:
+      :default: khmeriläinen
+    :Khoj:
+      :default: khojki
+    :Kits:
+      :default: kitaanin pieni merkistö
+    :Knda:
+      :default: kannadalainen
+    :Kore:
+      :default: korealainen
+    :Kpel:
+      :default: kpelle
+    :Krai:
+      :default: kirat rai
+    :Kthi:
+      :default: kaithi
+    :Lana:
+      :default: lanna
+    :Laoo:
+      :default: laolainen
+    :Latf:
+      :default: latinalainen fraktuuramuunnelma
+    :Latg:
+      :default: latinalainen gaelimuunnelma
+    :Latn:
+      :default: latinalainen
+    :Lepc:
+      :default: lepchalainen
+    :Limb:
+      :default: limbulainen
+    :Lina:
+      :default: lineaari-A
+    :Linb:
+      :default: lineaari-B
+    :Lisu:
+      :default: Fraserin aakkoset
+    :Loma:
+      :default: loma
+    :Lyci:
+      :default: lyykialainen
+    :Lydi:
+      :default: lyydialainen
+    :Mahj:
+      :default: mahajanilainen
+    :Maka:
+      :default: makassar
+    :Mand:
+      :default: mandealainen
+    :Mani:
+      :default: manikealainen
+    :Marc:
+      :default: tiibetiläinen marchan-kirjoitus
+    :Maya:
+      :default: maya-hieroglyfit
+    :Medf:
+      :default: medefaidrin
+    :Mend:
+      :default: mende
+    :Merc:
+      :default: meroiittinen kursiivikirjoitus
+    :Mero:
+      :default: meroiittinen
+    :Mlym:
+      :default: malajalamilainen
+    :Modi:
+      :default: modi-aakkoset
+    :Mong:
+      :default: mongolilainen
+    :Moon:
+      :default: moon-kohokirjoitus
+    :Mroo:
+      :default: mro
+    :Mtei:
+      :default: meitei
+      :secondary: meitei mayek
+    :Mult:
+      :default: multanilainen
+    :Mymr:
+      :default: burmalainen
+    :Nagm:
+      :default: Nagin mundariaakkoset
+    :Nand:
+      :default: nandinagari
+    :Narb:
+      :default: muinaispohjoisarabialainen
+    :Nbat:
+      :default: nabatealainen
+    :Newa:
+      :default: newarin newa-tavukirjoitus
+    :Nkgb:
+      :default: naxi geba
+    :Nkoo:
+      :default: n’ko
+    :Nshu:
+      :default: nüshu
+    :Ogam:
+      :default: ogam
+    :Olck:
+      :default: ol chiki
+    :Onao:
+      :default: ol onal
+    :Orkh:
+      :default: orkhon
+    :Orya:
+      :default: orijalainen
+    :Osge:
+      :default: osagen aakkosto
+    :Osma:
+      :default: osmanjalainen
+    :Ougr:
+      :default: vanha uiguurilainen
+    :Palm:
+      :default: palmyralainen
+    :Pauc:
+      :default: zotuallai
+    :Pcun:
+      :default: protonuolenpääkirjoitus
+    :Perm:
+      :default: muinaispermiläinen
+    :Phag:
+      :default: phags-pa
+    :Phli:
+      :default: piirtokirjoituspahlavilainen
+    :Phlp:
+      :default: psalttaripahlavilainen
+    :Phlv:
+      :default: kirjapahlavilainen
+    :Phnx:
+      :default: foinikialainen
+    :Plrd:
+      :default: Pollardin foneettinen
+    :Prti:
+      :default: piirtokirjoitusparthialainen
+    :Qaag:
+      :default: burmalainen zawgyi-toteutus
+    :Rjng:
+      :default: rejang
+    :Rohg:
+      :default: rohingalainen hanifi
+    :Roro:
+      :default: rongorongo
+    :Runr:
+      :default: riimukirjoitus
+    :Samr:
+      :default: samarianaramealainen
+    :Sara:
+      :default: sarati
+    :Sarb:
+      :default: muinaiseteläarabialainen
+    :Saur:
+      :default: saurashtra
+    :Sgnw:
+      :default: SignWriting
+    :Shaw:
+      :default: shaw’lainen
+    :Shrd:
+      :default: šarada
+    :Sidd:
+      :default: siddham-tavukirjoitus
+    :Sind:
+      :default: khudabadi
+    :Sinh:
+      :default: sinhalilainen
+    :Sogd:
+      :default: sogdialainen
+    :Sogo:
+      :default: muinaissogdialainen
+    :Sora:
+      :default: sorang sompeng
+    :Soyo:
+      :default: soyombo-kirjaimisto
+    :Sund:
+      :default: sundalainen
+    :Sylo:
+      :default: syloti nagri
+    :Syrc:
+      :default: syyrialainen
+    :Syre:
+      :default: syyrialainen estrangelo-muunnelma
+    :Syrj:
+      :default: syyrialainen läntinen muunnelma
+    :Syrn:
+      :default: syyrialainen itäinen muunnelma
+    :Tagb:
+      :default: tagbanwalainen
+    :Takr:
+      :default: takri
+    :Tale:
+      :default: tailelainen
+    :Talu:
+      :default: uusi tailuelainen
+    :Taml:
+      :default: tamililainen
+    :Tang:
+      :default: tangut
+    :Tavt:
+      :default: tai viet
+    :Telu:
+      :default: telugulainen
+    :Teng:
+      :default: tengwar
+    :Tfng:
+      :default: tifinagh
+    :Tglg:
+      :default: tagalogilainen
+    :Thaa:
+      :default: thaana
+    :Thai:
+      :default: thailainen
+    :Tibt:
+      :default: tiibetiläinen
+    :Tirh:
+      :default: tirhuta
+    :Tnsa:
+      :default: tangsa
+    :Toto:
+      :default: toto
+    :Ugar:
+      :default: ugaritilainen
+    :Vaii:
+      :default: vailainen
+    :Visp:
+      :default: näkyvä puhe
+      :secondary: Visible Speech
+    :Vith:
+      :default: vithkuqi
+    :Wara:
+      :default: varang kshiti
+    :Wcho:
+      :default: wancholainen
+    :Wole:
+      :default: woleai
+    :Xpeo:
+      :default: muinaispersialainen
+    :Xsux:
+      :default: sumerilais-akkadilainen nuolenpääkirjoitus
+    :Yezi:
+      :default: jesidi
+    :Yiii:
+      :default: yiläinen
+    :Zanb:
+      :default: zanabazar-neliökirjaimisto
+    :Zinh:
+      :default: peritty
+    :Zmth:
+      :default: matemaattinen
+    :Zsye:
+      :default: emoji-symbolit
+    :Zsym:
+      :default: symbolit
+    :Zxxx:
+      :default: kirjoittamaton
+    :Zyyy:
+      :default: määrittämätön
+    :Zzzz:
+      :default: tuntematon kirjoitusjärjestelmä

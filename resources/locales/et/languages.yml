@@ -1,665 +1,1337 @@
 ---
 :et:
   :languages:
-    :aa: afari
-    :ab: abhaasi
-    :ace: atšehi
-    :ach: atšoli
-    :ada: adangme
-    :ady: adõgee
-    :ae: avesta
-    :aeb: Tuneesia araabia
-    :af: afrikaani
-    :afh: afrihili
-    :agq: aghemi
-    :ain: ainu
-    :ak: akani
-    :akk: akadi
-    :akz: alabama
-    :ale: aleuudi
-    :aln: geegi
-    :alt: altai
-    :am: amhara
-    :an: aragoni
-    :ang: vanainglise
-    :ann: obolo
-    :anp: angika
-    :apc: Levandi araabia
-    :apw: lääneapatši
-    :ar: araabia
-    :ar-001: araabia kirjakeel
-    :arc: aramea
-    :arn: mapudunguni
-    :aro: araona
-    :arp: arapaho
-    :arq: Alžeeria araabia
-    :ars: Najdi araabia
-    :arw: aravaki
-    :ary: Maroko araabia
-    :arz: Egiptuse araabia
-    :as: assami
-    :asa: asu
-    :ase: Ameerika viipekeel
-    :ast: astuuria
-    :atj: atikameki
-    :av: avaari
-    :awa: avadhi
-    :ay: aimara
-    :az: aserbaidžaani
-    :ba: baškiiri
-    :bal: belutši
-    :ban: bali
-    :bar: baieri
-    :bas: basaa
-    :bax: bamuni
-    :bbc: bataki
-    :bbj: ghomala
-    :be: valgevene
-    :bej: bedža
-    :bem: bemba
-    :bew: betavi
-    :bez: bena
-    :bfd: bafuti
-    :bfq: badaga
-    :bg: bulgaaria
-    :bgc: harjaanvi
-    :bgn: läänebelutši
-    :bho: bhodžpuri
-    :bi: bislama
-    :bik: bikoli
-    :bin: edo
-    :bjn: bandžari
-    :bkm: komi (Aafrika)
-    :bla: mustjalaindiaani
-    :blo: anii
-    :blt: tai-dami
-    :bm: bambara
-    :bn: bengali
-    :bo: tiibeti
-    :bpy: bišnuprija
-    :bqi: bahtiari
-    :br: bretooni
-    :bra: bradži
-    :brh: brahui
-    :brx: bodo
-    :bs: bosnia
-    :bss: akoose
-    :bua: burjaadi
-    :bug: bugi
-    :bum: bulu
-    :byn: bilini
-    :byv: medumba
-    :ca: katalaani
-    :cad: kado
-    :car: kariibi
-    :cay: kajuka
-    :cch: aitšami
-    :ccp: tšaakma
-    :ce: tšetšeeni
-    :ceb: sebu
-    :cgg: tšiga
-    :ch: tšamorro
-    :chb: tšibtša
-    :chg: tšagatai
-    :chk: tšuugi
-    :chm: mari
-    :chn: tšinuki žargoon
-    :cho: tšokto
-    :chp: tšipevai
-    :chr: tšerokii
-    :chy: šaieeni
-    :cic: tšikasoo
-    :ckb: sorani
-    :clc: tšilkotini
-    :co: korsika
-    :cop: kopti
-    :cps: kapisnoni
-    :cr: krii
-    :crg: michifi
-    :crh: krimmitatari
-    :crj: lõuna-idakrii
-    :crk: tasandikukrii
-    :crl: põhja-idakrii
-    :crm: põdrakrii
-    :crr: Carolina algonkini
-    :crs: seišelli
-    :cs: tšehhi
-    :csb: kašuubi
-    :csw: sookrii
-    :cu: kirikuslaavi
-    :cv: tšuvaši
-    :cy: kõmri
-    :da: taani
-    :dak: siuu
-    :dar: dargi
-    :dav: davida
-    :de: saksa
-    :de-AT: Austria saksa
-    :de-CH: Šveitsi ülemsaksa
-    :del: delavari
-    :den: sleivi
-    :dgr: dogribi
-    :din: dinka
-    :dje: zarma
-    :doi: dogri
-    :dsb: alamsorbi
-    :dtp: keskdusuni
-    :dua: duala
-    :dum: keskhollandi
-    :dv: maldiivi
-    :dyo: fonji
-    :dyu: djula
-    :dz: dzongkha
-    :dzg: daza
-    :ebu: embu
-    :ee: eve
-    :efi: efiki
-    :egl: emiilia
-    :egy: egiptuse
-    :eka: ekadžuki
-    :el: kreeka
-    :elx: eelami
-    :en: inglise
-    :en-AU: Austraalia inglise
-    :en-CA: Kanada inglise
-    :en-GB: Briti inglise
-    :en-US: Ameerika inglise
-    :enm: keskinglise
-    :eo: esperanto
-    :es: hispaania
-    :es-419: Ladina-Ameerika hispaania
-    :es-ES: Euroopa hispaania
-    :es-MX: Mehhiko hispaania
-    :esu: keskjupiki
-    :et: eesti
-    :eu: baski
-    :ewo: evondo
-    :ext: estremenju
-    :fa: pärsia
-    :fa-AF: dari
-    :fan: fangi
-    :fat: fanti
-    :ff: fula
-    :fi: soome
-    :fil: filipiini
-    :fit: meä
-    :fj: fidži
-    :fo: fääri
-    :fon: foni
-    :fr: prantsuse
-    :fr-CA: Kanada prantsuse
-    :fr-CH: Šveitsi prantsuse
-    :frc: cajun’i
-    :frm: keskprantsuse
-    :fro: vanaprantsuse
-    :frp: frankoprovansi
-    :frr: põhjafriisi
-    :frs: idafriisi
-    :fur: friuuli
-    :fy: läänefriisi
-    :ga: iiri
-    :gag: gagauusi
-    :gan: kani
-    :gay: gajo
-    :gba: gbaja
-    :gd: gaeli
-    :gez: etioopia
-    :gil: kiribati
-    :gl: galeegi
-    :glk: gilaki
-    :gmh: keskülemsaksa
-    :gn: guaranii
-    :goh: vanaülemsaksa
-    :gon: gondi
-    :gor: gorontalo
-    :got: gooti
-    :grb: grebo
-    :grc: vanakreeka
-    :gsw: šveitsisaksa
-    :gu: gudžarati
-    :guc: vajuu
-    :gur: farefare
-    :guz: gusii
-    :gv: mänksi
-    :gwi: gvitšini
-    :ha: hausa
-    :hai: haida
-    :hak: hakka
-    :haw: havai
-    :hax: lõunahaida
-    :he: heebrea
-    :hi: hindi
-    :hif: Fidži hindi
-    :hil: hiligainoni
-    :hit: heti
-    :hmn: hmongi
-    :ho: hirimotu
-    :hr: horvaadi
-    :hsb: ülemsorbi
-    :hsn: sjangi
-    :ht: haiti
-    :hu: ungari
-    :hup: hupa
-    :hur: halkomelemi
-    :hy: armeenia
-    :hz: herero
-    :ia: interlingua
-    :iba: ibani
-    :ibb: ibibio
-    :id: indoneesia
-    :ie: interlingue
-    :ig: ibo
-    :ii: nuosu
-    :ik: injupiaki
-    :ikt: Lääne-Kanada inuktituti
-    :ilo: iloko
-    :inh: inguši
-    :io: ido
-    :is: islandi
-    :it: itaalia
-    :iu: inuktituti
-    :izh: isuri
-    :ja: jaapani
-    :jam: Jamaica kreoolkeel
-    :jbo: ložban
-    :jgo: ngomba
-    :jmc: matšame
-    :jpr: juudipärsia
-    :jrb: juudiaraabia
-    :jut: jüüti
-    :jv: jaava
-    :ka: gruusia
-    :kaa: karakalpaki
-    :kab: kabiili
-    :kac: katšini
-    :kaj: džuu
-    :kam: kamba
-    :kaw: kaavi
-    :kbd: kabardi-tšerkessi
-    :kbl: kanembu
-    :kcg: tjapi
-    :kde: makonde
-    :kea: kabuverdianu
-    :kek: kektši
-    :ken: kenjangi
-    :kfo: koro
-    :kg: kongo
-    :kgp: kaingangi
-    :kha: khasi
-    :kho: saka
-    :khq: koiratšiini
-    :khw: khovari
-    :ki: kikuju
-    :kiu: kõrmandžki
-    :kj: kvanjama
-    :kk: kasahhi
-    :kkj: kako
-    :kl: grööni
-    :kln: kalendžini
-    :km: khmeeri
-    :kmb: mbundu
-    :kn: kannada
-    :ko: korea
-    :koi: permikomi
-    :kok: konkani
-    :kos: kosrae
-    :kpe: kpelle
-    :kr: kanuri
-    :krc: karatšai-balkaari
-    :kri: krio
-    :krj: kinaraia
-    :krl: karjala
-    :kru: kuruhhi
-    :ks: kašmiiri
-    :ksb: šambala
-    :ksf: bafia
-    :ksh: kölni
-    :ku: kurmandži
-    :kum: kumõki
-    :kut: kutenai
-    :kv: komi
-    :kw: korni
-    :kwk: kvakvala
-    :kxv: kuvi
-    :ky: kirgiisi
-    :la: ladina
-    :lad: ladiino
-    :lag: langi
-    :lah: lahnda
-    :lam: lamba
-    :lb: letseburgi
-    :lez: lesgi
-    :lg: ganda
-    :li: limburgi
-    :lij: liguuri
-    :lil: lillueti
-    :liv: liivi
-    :lkt: lakota
-    :lld: ladiini
-    :lmo: lombardi
-    :ln: lingala
-    :lo: lao
-    :lol: mongo
-    :lou: Louisiana kreoolkeel
-    :loz: lozi
-    :lrc: põhjaluri
-    :lsm: saamia
-    :lt: leedu
-    :ltg: latgali
-    :lu: Katanga luba
-    :lua: lulua
-    :lui: luisenjo
-    :lun: lunda
-    :lus: lušei
-    :luy: luhja
-    :lv: läti
-    :lzh: klassikaline hiina
-    :lzz: lazi
-    :mad: madura
-    :maf: mafa
-    :mag: magahi
-    :mai: maithili
-    :mak: makassari
-    :man: malinke
-    :mas: masai
-    :mde: maba
-    :mdf: mokša
-    :mdr: mandari
-    :men: mende
-    :mer: meru
-    :mfe: Mauritiuse kreoolkeel
-    :mg: malagassi
-    :mga: keskiiri
-    :mgh: meeto
-    :mgo: meta
-    :mh: maršalli
-    :mhn: mohheni
-    :mi: maoori
-    :mic: mikmaki
-    :mid: manda
-    :min: minangkabau
-    :mk: makedoonia
-    :ml: malajalami
-    :mn: mongoli
-    :mnc: mandžu
-    :mni: manipuri
-    :moe: innu
-    :moh: mohoogi
-    :mos: more
-    :mr: marathi
-    :mrh: mara
-    :mrj: mäemari
-    :ms: malai
-    :mt: malta
-    :mua: mundangi
-    :mul: mitu keelt
-    :mus: maskogi
-    :mwl: miranda
-    :mwr: marvari
-    :mwv: mentavei
-    :my: birma
-    :mye: mjene
-    :myv: ersa
-    :mzn: mazandaraani
-    :na: nauru
-    :nan: lõunamini
-    :nap: napoli
-    :naq: nama
-    :nb: norra bokmål
-    :nd: põhjandebele
-    :nds: alamsaksa
-    :nds-NL: Hollandi alamsaksa
-    :ne: nepali
-    :new: nevari
-    :ng: ndonga
-    :nia: niasi
-    :niu: niue
-    :njo: ao
-    :nl: hollandi
-    :nl-BE: flaami
-    :nmg: kwasio
-    :nn: uusnorra
-    :nnh: ngiembooni
-    :nnp: vantšo
-    :no: norra
-    :nog: nogai
-    :non: vanapõhja
-    :nov: noviaal
-    :nqo: nkoo
-    :nr: lõunandebele
-    :nso: põhjasotho
-    :nus: nueri
-    :nv: navaho
-    :nwc: vananevari
-    :ny: njandža
-    :nym: njamvesi
-    :nyn: njankole
-    :nyo: njoro
-    :nzi: nzima
-    :oc: oksitaani
-    :oj: odžibvei
-    :ojb: loodeodžibvei
-    :ojc: keskodžibvei
-    :ojs: Severni odžibvei
-    :ojw: lääneodžibvei
-    :oka: okanagani
-    :om: oromo
-    :or: oria
-    :os: osseedi
-    :osa: oseidži
-    :ota: osmanitürgi
-    :pa: pandžabi
-    :pag: pangasinani
-    :pal: pahlavi
-    :pam: pampanga
-    :pap: papiamento
-    :pau: belau
-    :pcd: pikardi
-    :pcm: Nigeeria pidžinkeel
-    :pdc: Pennsylvania saksa
-    :pdt: mennoniidisaksa
-    :peo: vanapärsia
-    :pfl: pfaltsi
-    :phn: foiniikia
-    :pi: paali
-    :pis: pijini
-    :pl: poola
-    :pms: piemonte
-    :pnt: pontose
-    :pon: poonpei
-    :pqm: passamakodi
-    :prg: preisi
-    :pro: vanaprovansi
-    :ps: puštu
-    :pt: portugali
-    :pt-BR: Brasiilia portugali
-    :pt-PT: Euroopa portugali
-    :qu: ketšua
-    :quc: kitše
-    :raj: radžastani
-    :rap: rapanui
-    :rar: rarotonga
-    :rej: redžangi
-    :rgn: romanja
-    :rhg: rohingja
-    :rif: riifi
-    :rm: romanši
-    :rn: rundi
-    :ro: rumeenia
-    :ro-MD: moldova
-    :rof: rombo
-    :rom: mustlaskeel
-    :rtm: rotuma
-    :ru: vene
-    :rue: russiini
-    :rug: roviana
-    :rup: aromuuni
-    :rw: ruanda
-    :rwk: rvaa
-    :sa: sanskriti
-    :sad: sandave
-    :sah: jakuudi
-    :sam: Samaaria aramea
-    :saq: samburu
-    :sas: sasaki
-    :sat: santali
-    :saz: sauraštra
-    :sba: ngambai
-    :sbp: sangu
-    :sc: sardi
-    :scn: sitsiilia
-    :sco: šoti
-    :sd: sindhi
-    :sdh: lõunakurdi
-    :se: põhjasaami
-    :see: seneka
-    :seh: sena
-    :sei: seri
-    :sel: sölkupi
-    :ses: koiraborosenni
-    :sg: sango
-    :sga: vanaiiri
-    :sgs: žemaidi
-    :sh: serbia-horvaadi
-    :shi: šilha
-    :shn: šani
-    :shu: Tšaadi araabia
-    :si: singali
-    :sid: sidamo
-    :sjd: Kildini saami
-    :sje: Pite saami
-    :sju: Ume saami
-    :sk: slovaki
-    :skr: seraiki
-    :sl: sloveeni
-    :slh: Lõuna-Puget-Soundi sališi
-    :sli: alamsileesia
-    :sly: selajari
-    :sm: samoa
-    :sma: lõunasaami
-    :smj: Lule saami
-    :smn: Inari saami
-    :sms: koltasaami
-    :sn: šona
-    :snk: soninke
-    :so: somaali
-    :sog: sogdi
-    :sq: albaania
-    :sr: serbia
-    :srn: sranani
-    :srr: sereri
-    :ss: svaasi
-    :ssy: saho
-    :st: lõunasotho
-    :stq: saterfriisi
-    :str: väinasališi
-    :su: sunda
-    :suk: sukuma
-    :sus: susu
-    :sux: sumeri
-    :suz: sunvari
-    :sv: rootsi
-    :sw: suahiili
-    :sw-CD: Kongo suahiili
-    :swb: komoori
-    :syc: vanasüüria
-    :syr: süüria
-    :szl: sileesia
-    :ta: tamili
-    :tce: lõunatutšoni
-    :tcy: tulu
-    :te: telugu
-    :tem: temne
-    :teo: teso
-    :ter: tereno
-    :tet: tetumi
-    :tg: tadžiki
-    :tgx: tagishi
-    :th: tai
-    :tht: tahltani
-    :ti: tigrinja
-    :tig: tigree
-    :tiv: tivi
-    :tk: türkmeeni
-    :tkl: tokelau
-    :tkr: tsahhi
-    :tl: tagalogi
-    :tlh: klingoni
-    :tli: tlingiti
-    :tly: talõši
-    :tmh: tamašeki
-    :tn: tsvana
-    :to: tonga
-    :tog: tšitonga
-    :tok: toki pona
-    :tpi: uusmelaneesia
-    :tr: türgi
-    :tru: turojo
-    :trv: taroko
-    :trw: torvali
-    :ts: tsonga
-    :tsd: tsakoonia
-    :tsi: tsimši
-    :tt: tatari
-    :ttm: põhjatutšoni
-    :ttt: lõunataadi
-    :tum: tumbuka
-    :tvl: tuvalu
-    :tw: tvii
-    :twq: tasavaki
-    :ty: tahiti
-    :tyv: tõva
-    :tzm: tamasikti
-    :udm: udmurdi
-    :ug: uiguuri
-    :uga: ugariti
-    :uk: ukraina
-    :umb: umbundu
-    :und: määramata keel
-    :ur: urdu
-    :uz: usbeki
-    :ve: venda
-    :vec: veneti
-    :vep: vepsa
-    :vi: vietnami
-    :vls: lääneflaami
-    :vmf: Maini frangi
-    :vmw: makua
-    :vo: volapüki
-    :vot: vadja
-    :vro: võru
-    :vun: vundžo
-    :wa: vallooni
-    :wae: valsi
-    :wal: volaita
-    :war: varai
-    :was: vašo
-    :wbp: varlpiri
-    :wo: volofi
-    :wuu: uu
-    :xal: kalmõki
-    :xh: koosa
-    :xmf: megreli
-    :xnr: kangri
-    :xog: soga
-    :yao: jao
-    :yap: japi
-    :yav: yangbeni
-    :ybb: jemba
-    :yi: jidiši
-    :yo: joruba
-    :yrl: njengatu
-    :yue: kantoni
-    :za: tšuangi
-    :zap: sapoteegi
-    :zbl: Blissi sümbolid
-    :zea: zeelandi
-    :zen: zenaga
-    :zgh: tamasikti (Maroko)
-    :zh: hiina
-    :zh-Hans: lihtsustatud hiina
-    :zh-Hant: traditsiooniline hiina
-    :zu: suulu
-    :zun: sunji
-    :zxx: mittekeeleline
-    :zza: zaza
+    :aa:
+      :default: afari
+    :ab:
+      :default: abhaasi
+    :ace:
+      :default: atšehi
+    :ach:
+      :default: atšoli
+    :ada:
+      :default: adangme
+    :ady:
+      :default: adõgee
+    :ae:
+      :default: avesta
+    :aeb:
+      :default: Tuneesia araabia
+    :af:
+      :default: afrikaani
+    :afh:
+      :default: afrihili
+    :agq:
+      :default: aghemi
+    :ain:
+      :default: ainu
+    :ak:
+      :default: akani
+    :akk:
+      :default: akadi
+    :akz:
+      :default: alabama
+    :ale:
+      :default: aleuudi
+    :aln:
+      :default: geegi
+    :alt:
+      :default: altai
+    :am:
+      :default: amhara
+    :an:
+      :default: aragoni
+    :ang:
+      :default: vanainglise
+    :ann:
+      :default: obolo
+    :anp:
+      :default: angika
+    :apc:
+      :default: Levandi araabia
+    :apw:
+      :default: lääneapatši
+    :ar:
+      :default: araabia
+    :ar-001:
+      :default: araabia kirjakeel
+    :arc:
+      :default: aramea
+    :arn:
+      :default: mapudunguni
+    :aro:
+      :default: araona
+    :arp:
+      :default: arapaho
+    :arq:
+      :default: Alžeeria araabia
+    :ars:
+      :default: Najdi araabia
+    :arw:
+      :default: aravaki
+    :ary:
+      :default: Maroko araabia
+    :arz:
+      :default: Egiptuse araabia
+    :as:
+      :default: assami
+    :asa:
+      :default: asu
+    :ase:
+      :default: Ameerika viipekeel
+    :ast:
+      :default: astuuria
+    :atj:
+      :default: atikameki
+    :av:
+      :default: avaari
+    :awa:
+      :default: avadhi
+    :ay:
+      :default: aimara
+    :az:
+      :default: aserbaidžaani
+      :short: aseri
+    :ba:
+      :default: baškiiri
+    :bal:
+      :default: belutši
+    :ban:
+      :default: bali
+    :bar:
+      :default: baieri
+    :bas:
+      :default: basaa
+    :bax:
+      :default: bamuni
+    :bbc:
+      :default: bataki
+    :bbj:
+      :default: ghomala
+    :be:
+      :default: valgevene
+    :bej:
+      :default: bedža
+    :bem:
+      :default: bemba
+    :bew:
+      :default: betavi
+    :bez:
+      :default: bena
+    :bfd:
+      :default: bafuti
+    :bfq:
+      :default: badaga
+    :bg:
+      :default: bulgaaria
+    :bgc:
+      :default: harjaanvi
+    :bgn:
+      :default: läänebelutši
+    :bho:
+      :default: bhodžpuri
+    :bi:
+      :default: bislama
+    :bik:
+      :default: bikoli
+    :bin:
+      :default: edo
+    :bjn:
+      :default: bandžari
+    :bkm:
+      :default: komi (Aafrika)
+    :bla:
+      :default: mustjalaindiaani
+    :blo:
+      :default: anii
+    :blt:
+      :default: tai-dami
+    :bm:
+      :default: bambara
+    :bn:
+      :default: bengali
+    :bo:
+      :default: tiibeti
+    :bpy:
+      :default: bišnuprija
+    :bqi:
+      :default: bahtiari
+    :br:
+      :default: bretooni
+    :bra:
+      :default: bradži
+    :brh:
+      :default: brahui
+    :brx:
+      :default: bodo
+    :bs:
+      :default: bosnia
+    :bss:
+      :default: akoose
+    :bua:
+      :default: burjaadi
+    :bug:
+      :default: bugi
+    :bum:
+      :default: bulu
+    :byn:
+      :default: bilini
+    :byv:
+      :default: medumba
+    :ca:
+      :default: katalaani
+    :cad:
+      :default: kado
+    :car:
+      :default: kariibi
+    :cay:
+      :default: kajuka
+    :cch:
+      :default: aitšami
+    :ccp:
+      :default: tšaakma
+    :ce:
+      :default: tšetšeeni
+    :ceb:
+      :default: sebu
+    :cgg:
+      :default: tšiga
+    :ch:
+      :default: tšamorro
+    :chb:
+      :default: tšibtša
+    :chg:
+      :default: tšagatai
+    :chk:
+      :default: tšuugi
+    :chm:
+      :default: mari
+    :chn:
+      :default: tšinuki žargoon
+    :cho:
+      :default: tšokto
+    :chp:
+      :default: tšipevai
+    :chr:
+      :default: tšerokii
+    :chy:
+      :default: šaieeni
+    :cic:
+      :default: tšikasoo
+    :ckb:
+      :default: sorani
+      :menu: kurdi (keskkurdi)
+      :variant: keskkurdi
+    :clc:
+      :default: tšilkotini
+    :co:
+      :default: korsika
+    :cop:
+      :default: kopti
+    :cps:
+      :default: kapisnoni
+    :cr:
+      :default: krii
+    :crg:
+      :default: michifi
+    :crh:
+      :default: krimmitatari
+    :crj:
+      :default: lõuna-idakrii
+    :crk:
+      :default: tasandikukrii
+    :crl:
+      :default: põhja-idakrii
+    :crm:
+      :default: põdrakrii
+    :crr:
+      :default: Carolina algonkini
+    :crs:
+      :default: seišelli
+    :cs:
+      :default: tšehhi
+    :csb:
+      :default: kašuubi
+    :csw:
+      :default: sookrii
+    :cu:
+      :default: kirikuslaavi
+    :cv:
+      :default: tšuvaši
+    :cy:
+      :default: kõmri
+    :da:
+      :default: taani
+    :dak:
+      :default: siuu
+    :dar:
+      :default: dargi
+    :dav:
+      :default: davida
+    :de:
+      :default: saksa
+    :de-AT:
+      :default: Austria saksa
+    :de-CH:
+      :default: Šveitsi ülemsaksa
+    :del:
+      :default: delavari
+    :den:
+      :default: sleivi
+    :dgr:
+      :default: dogribi
+    :din:
+      :default: dinka
+    :dje:
+      :default: zarma
+    :doi:
+      :default: dogri
+    :dsb:
+      :default: alamsorbi
+    :dtp:
+      :default: keskdusuni
+    :dua:
+      :default: duala
+    :dum:
+      :default: keskhollandi
+    :dv:
+      :default: maldiivi
+    :dyo:
+      :default: fonji
+    :dyu:
+      :default: djula
+    :dz:
+      :default: dzongkha
+    :dzg:
+      :default: daza
+    :ebu:
+      :default: embu
+    :ee:
+      :default: eve
+    :efi:
+      :default: efiki
+    :egl:
+      :default: emiilia
+    :egy:
+      :default: egiptuse
+    :eka:
+      :default: ekadžuki
+    :el:
+      :default: kreeka
+    :elx:
+      :default: eelami
+    :en:
+      :default: inglise
+    :en-AU:
+      :default: Austraalia inglise
+    :en-CA:
+      :default: Kanada inglise
+    :en-GB:
+      :default: Briti inglise
+    :en-US:
+      :default: Ameerika inglise
+      :short: USA inglise
+    :enm:
+      :default: keskinglise
+    :eo:
+      :default: esperanto
+    :es:
+      :default: hispaania
+    :es-419:
+      :default: Ladina-Ameerika hispaania
+    :es-ES:
+      :default: Euroopa hispaania
+    :es-MX:
+      :default: Mehhiko hispaania
+    :esu:
+      :default: keskjupiki
+    :et:
+      :default: eesti
+    :eu:
+      :default: baski
+    :ewo:
+      :default: evondo
+    :ext:
+      :default: estremenju
+    :fa:
+      :default: pärsia
+    :fa-AF:
+      :default: dari
+    :fan:
+      :default: fangi
+    :fat:
+      :default: fanti
+    :ff:
+      :default: fula
+    :fi:
+      :default: soome
+    :fil:
+      :default: filipiini
+    :fit:
+      :default: meä
+    :fj:
+      :default: fidži
+    :fo:
+      :default: fääri
+    :fon:
+      :default: foni
+    :fr:
+      :default: prantsuse
+    :fr-CA:
+      :default: Kanada prantsuse
+    :fr-CH:
+      :default: Šveitsi prantsuse
+    :frc:
+      :default: cajun’i
+    :frm:
+      :default: keskprantsuse
+    :fro:
+      :default: vanaprantsuse
+    :frp:
+      :default: frankoprovansi
+    :frr:
+      :default: põhjafriisi
+    :frs:
+      :default: idafriisi
+    :fur:
+      :default: friuuli
+    :fy:
+      :default: läänefriisi
+    :ga:
+      :default: iiri
+    :gag:
+      :default: gagauusi
+    :gan:
+      :default: kani
+    :gay:
+      :default: gajo
+    :gba:
+      :default: gbaja
+    :gd:
+      :default: gaeli
+    :gez:
+      :default: etioopia
+    :gil:
+      :default: kiribati
+    :gl:
+      :default: galeegi
+    :glk:
+      :default: gilaki
+    :gmh:
+      :default: keskülemsaksa
+    :gn:
+      :default: guaranii
+    :goh:
+      :default: vanaülemsaksa
+    :gon:
+      :default: gondi
+    :gor:
+      :default: gorontalo
+    :got:
+      :default: gooti
+    :grb:
+      :default: grebo
+    :grc:
+      :default: vanakreeka
+    :gsw:
+      :default: šveitsisaksa
+    :gu:
+      :default: gudžarati
+    :guc:
+      :default: vajuu
+    :gur:
+      :default: farefare
+    :guz:
+      :default: gusii
+    :gv:
+      :default: mänksi
+    :gwi:
+      :default: gvitšini
+    :ha:
+      :default: hausa
+    :hai:
+      :default: haida
+    :hak:
+      :default: hakka
+    :haw:
+      :default: havai
+    :hax:
+      :default: lõunahaida
+    :he:
+      :default: heebrea
+    :hi:
+      :default: hindi
+    :hi-Latn:
+      :variant: hinglishi
+    :hif:
+      :default: Fidži hindi
+    :hil:
+      :default: hiligainoni
+    :hit:
+      :default: heti
+    :hmn:
+      :default: hmongi
+    :ho:
+      :default: hirimotu
+    :hr:
+      :default: horvaadi
+    :hsb:
+      :default: ülemsorbi
+    :hsn:
+      :default: sjangi
+    :ht:
+      :default: haiti
+    :hu:
+      :default: ungari
+    :hup:
+      :default: hupa
+    :hur:
+      :default: halkomelemi
+    :hy:
+      :default: armeenia
+    :hz:
+      :default: herero
+    :ia:
+      :default: interlingua
+    :iba:
+      :default: ibani
+    :ibb:
+      :default: ibibio
+    :id:
+      :default: indoneesia
+    :ie:
+      :default: interlingue
+    :ig:
+      :default: ibo
+    :ii:
+      :default: nuosu
+    :ik:
+      :default: injupiaki
+    :ikt:
+      :default: Lääne-Kanada inuktituti
+    :ilo:
+      :default: iloko
+    :inh:
+      :default: inguši
+    :io:
+      :default: ido
+    :is:
+      :default: islandi
+    :it:
+      :default: itaalia
+    :iu:
+      :default: inuktituti
+    :izh:
+      :default: isuri
+    :ja:
+      :default: jaapani
+    :jam:
+      :default: Jamaica kreoolkeel
+    :jbo:
+      :default: ložban
+    :jgo:
+      :default: ngomba
+    :jmc:
+      :default: matšame
+    :jpr:
+      :default: juudipärsia
+    :jrb:
+      :default: juudiaraabia
+    :jut:
+      :default: jüüti
+    :jv:
+      :default: jaava
+    :ka:
+      :default: gruusia
+    :kaa:
+      :default: karakalpaki
+    :kab:
+      :default: kabiili
+    :kac:
+      :default: katšini
+    :kaj:
+      :default: džuu
+    :kam:
+      :default: kamba
+    :kaw:
+      :default: kaavi
+    :kbd:
+      :default: kabardi-tšerkessi
+    :kbl:
+      :default: kanembu
+    :kcg:
+      :default: tjapi
+    :kde:
+      :default: makonde
+    :kea:
+      :default: kabuverdianu
+    :kek:
+      :default: kektši
+    :ken:
+      :default: kenjangi
+    :kfo:
+      :default: koro
+    :kg:
+      :default: kongo
+    :kgp:
+      :default: kaingangi
+    :kha:
+      :default: khasi
+    :kho:
+      :default: saka
+    :khq:
+      :default: koiratšiini
+    :khw:
+      :default: khovari
+    :ki:
+      :default: kikuju
+    :kiu:
+      :default: kõrmandžki
+    :kj:
+      :default: kvanjama
+    :kk:
+      :default: kasahhi
+    :kkj:
+      :default: kako
+    :kl:
+      :default: grööni
+    :kln:
+      :default: kalendžini
+    :km:
+      :default: khmeeri
+    :kmb:
+      :default: mbundu
+    :kn:
+      :default: kannada
+    :ko:
+      :default: korea
+    :koi:
+      :default: permikomi
+    :kok:
+      :default: konkani
+    :kos:
+      :default: kosrae
+    :kpe:
+      :default: kpelle
+    :kr:
+      :default: kanuri
+    :krc:
+      :default: karatšai-balkaari
+    :kri:
+      :default: krio
+    :krj:
+      :default: kinaraia
+    :krl:
+      :default: karjala
+    :kru:
+      :default: kuruhhi
+    :ks:
+      :default: kašmiiri
+    :ksb:
+      :default: šambala
+    :ksf:
+      :default: bafia
+    :ksh:
+      :default: kölni
+    :ku:
+      :default: kurmandži
+    :kum:
+      :default: kumõki
+    :kut:
+      :default: kutenai
+    :kv:
+      :default: komi
+    :kw:
+      :default: korni
+    :kwk:
+      :default: kvakvala
+    :kxv:
+      :default: kuvi
+    :ky:
+      :default: kirgiisi
+    :la:
+      :default: ladina
+    :lad:
+      :default: ladiino
+    :lag:
+      :default: langi
+    :lah:
+      :default: lahnda
+    :lam:
+      :default: lamba
+    :lb:
+      :default: letseburgi
+    :lez:
+      :default: lesgi
+    :lg:
+      :default: ganda
+    :li:
+      :default: limburgi
+    :lij:
+      :default: liguuri
+    :lil:
+      :default: lillueti
+    :liv:
+      :default: liivi
+    :lkt:
+      :default: lakota
+    :lld:
+      :default: ladiini
+    :lmo:
+      :default: lombardi
+    :ln:
+      :default: lingala
+    :lo:
+      :default: lao
+    :lol:
+      :default: mongo
+    :lou:
+      :default: Louisiana kreoolkeel
+    :loz:
+      :default: lozi
+    :lrc:
+      :default: põhjaluri
+    :lsm:
+      :default: saamia
+    :lt:
+      :default: leedu
+    :ltg:
+      :default: latgali
+    :lu:
+      :default: Katanga luba
+    :lua:
+      :default: lulua
+    :lui:
+      :default: luisenjo
+    :lun:
+      :default: lunda
+    :lus:
+      :default: lušei
+    :luy:
+      :default: luhja
+    :lv:
+      :default: läti
+    :lzh:
+      :default: klassikaline hiina
+    :lzz:
+      :default: lazi
+    :mad:
+      :default: madura
+    :maf:
+      :default: mafa
+    :mag:
+      :default: magahi
+    :mai:
+      :default: maithili
+    :mak:
+      :default: makassari
+    :man:
+      :default: malinke
+    :mas:
+      :default: masai
+    :mde:
+      :default: maba
+    :mdf:
+      :default: mokša
+    :mdr:
+      :default: mandari
+    :men:
+      :default: mende
+    :mer:
+      :default: meru
+    :mfe:
+      :default: Mauritiuse kreoolkeel
+    :mg:
+      :default: malagassi
+    :mga:
+      :default: keskiiri
+    :mgh:
+      :default: meeto
+    :mgo:
+      :default: meta
+    :mh:
+      :default: maršalli
+    :mhn:
+      :default: mohheni
+    :mi:
+      :default: maoori
+    :mic:
+      :default: mikmaki
+    :mid:
+      :default: manda
+    :min:
+      :default: minangkabau
+    :mk:
+      :default: makedoonia
+    :ml:
+      :default: malajalami
+    :mn:
+      :default: mongoli
+    :mnc:
+      :default: mandžu
+    :mni:
+      :default: manipuri
+    :moe:
+      :default: innu
+    :moh:
+      :default: mohoogi
+    :mos:
+      :default: more
+    :mr:
+      :default: marathi
+    :mrh:
+      :default: mara
+    :mrj:
+      :default: mäemari
+    :ms:
+      :default: malai
+    :mt:
+      :default: malta
+    :mua:
+      :default: mundangi
+    :mul:
+      :default: mitu keelt
+    :mus:
+      :default: maskogi
+    :mwl:
+      :default: miranda
+    :mwr:
+      :default: marvari
+    :mwv:
+      :default: mentavei
+    :my:
+      :default: birma
+    :mye:
+      :default: mjene
+    :myv:
+      :default: ersa
+    :mzn:
+      :default: mazandaraani
+    :na:
+      :default: nauru
+    :nan:
+      :default: lõunamini
+    :nap:
+      :default: napoli
+    :naq:
+      :default: nama
+    :nb:
+      :default: norra bokmål
+    :nd:
+      :default: põhjandebele
+    :nds:
+      :default: alamsaksa
+    :nds-NL:
+      :default: Hollandi alamsaksa
+    :ne:
+      :default: nepali
+    :new:
+      :default: nevari
+    :ng:
+      :default: ndonga
+    :nia:
+      :default: niasi
+    :niu:
+      :default: niue
+    :njo:
+      :default: ao
+    :nl:
+      :default: hollandi
+    :nl-BE:
+      :default: flaami
+    :nmg:
+      :default: kwasio
+    :nn:
+      :default: uusnorra
+    :nnh:
+      :default: ngiembooni
+    :nnp:
+      :default: vantšo
+    :no:
+      :default: norra
+    :nog:
+      :default: nogai
+    :non:
+      :default: vanapõhja
+    :nov:
+      :default: noviaal
+    :nqo:
+      :default: nkoo
+    :nr:
+      :default: lõunandebele
+    :nso:
+      :default: põhjasotho
+    :nus:
+      :default: nueri
+    :nv:
+      :default: navaho
+    :nwc:
+      :default: vananevari
+    :ny:
+      :default: njandža
+    :nym:
+      :default: njamvesi
+    :nyn:
+      :default: njankole
+    :nyo:
+      :default: njoro
+    :nzi:
+      :default: nzima
+    :oc:
+      :default: oksitaani
+    :oj:
+      :default: odžibvei
+    :ojb:
+      :default: loodeodžibvei
+    :ojc:
+      :default: keskodžibvei
+    :ojs:
+      :default: Severni odžibvei
+    :ojw:
+      :default: lääneodžibvei
+    :oka:
+      :default: okanagani
+    :om:
+      :default: oromo
+    :or:
+      :default: oria
+    :os:
+      :default: osseedi
+    :osa:
+      :default: oseidži
+    :ota:
+      :default: osmanitürgi
+    :pa:
+      :default: pandžabi
+    :pag:
+      :default: pangasinani
+    :pal:
+      :default: pahlavi
+    :pam:
+      :default: pampanga
+    :pap:
+      :default: papiamento
+    :pau:
+      :default: belau
+    :pcd:
+      :default: pikardi
+    :pcm:
+      :default: Nigeeria pidžinkeel
+    :pdc:
+      :default: Pennsylvania saksa
+    :pdt:
+      :default: mennoniidisaksa
+    :peo:
+      :default: vanapärsia
+    :pfl:
+      :default: pfaltsi
+    :phn:
+      :default: foiniikia
+    :pi:
+      :default: paali
+    :pis:
+      :default: pijini
+    :pl:
+      :default: poola
+    :pms:
+      :default: piemonte
+    :pnt:
+      :default: pontose
+    :pon:
+      :default: poonpei
+    :pqm:
+      :default: passamakodi
+    :prg:
+      :default: preisi
+    :pro:
+      :default: vanaprovansi
+    :ps:
+      :default: puštu
+    :pt:
+      :default: portugali
+    :pt-BR:
+      :default: Brasiilia portugali
+    :pt-PT:
+      :default: Euroopa portugali
+    :qu:
+      :default: ketšua
+    :quc:
+      :default: kitše
+    :raj:
+      :default: radžastani
+    :rap:
+      :default: rapanui
+    :rar:
+      :default: rarotonga
+    :rej:
+      :default: redžangi
+    :rgn:
+      :default: romanja
+    :rhg:
+      :default: rohingja
+    :rif:
+      :default: riifi
+    :rm:
+      :default: romanši
+    :rn:
+      :default: rundi
+    :ro:
+      :default: rumeenia
+    :ro-MD:
+      :default: moldova
+    :rof:
+      :default: rombo
+    :rom:
+      :default: mustlaskeel
+    :rtm:
+      :default: rotuma
+    :ru:
+      :default: vene
+    :rue:
+      :default: russiini
+    :rug:
+      :default: roviana
+    :rup:
+      :default: aromuuni
+    :rw:
+      :default: ruanda
+    :rwk:
+      :default: rvaa
+    :sa:
+      :default: sanskriti
+    :sad:
+      :default: sandave
+    :sah:
+      :default: jakuudi
+    :sam:
+      :default: Samaaria aramea
+    :saq:
+      :default: samburu
+    :sas:
+      :default: sasaki
+    :sat:
+      :default: santali
+    :saz:
+      :default: sauraštra
+    :sba:
+      :default: ngambai
+    :sbp:
+      :default: sangu
+    :sc:
+      :default: sardi
+    :scn:
+      :default: sitsiilia
+    :sco:
+      :default: šoti
+    :sd:
+      :default: sindhi
+    :sdh:
+      :default: lõunakurdi
+    :se:
+      :default: põhjasaami
+    :see:
+      :default: seneka
+    :seh:
+      :default: sena
+    :sei:
+      :default: seri
+    :sel:
+      :default: sölkupi
+    :ses:
+      :default: koiraborosenni
+    :sg:
+      :default: sango
+    :sga:
+      :default: vanaiiri
+    :sgs:
+      :default: žemaidi
+    :sh:
+      :default: serbia-horvaadi
+    :shi:
+      :default: šilha
+    :shn:
+      :default: šani
+    :shu:
+      :default: Tšaadi araabia
+    :si:
+      :default: singali
+    :sid:
+      :default: sidamo
+    :sjd:
+      :default: Kildini saami
+    :sje:
+      :default: Pite saami
+    :sju:
+      :default: Ume saami
+    :sk:
+      :default: slovaki
+    :skr:
+      :default: seraiki
+    :sl:
+      :default: sloveeni
+    :slh:
+      :default: Lõuna-Puget-Soundi sališi
+    :sli:
+      :default: alamsileesia
+    :sly:
+      :default: selajari
+    :sm:
+      :default: samoa
+    :sma:
+      :default: lõunasaami
+    :smj:
+      :default: Lule saami
+    :smn:
+      :default: Inari saami
+    :sms:
+      :default: koltasaami
+    :sn:
+      :default: šona
+    :snk:
+      :default: soninke
+    :so:
+      :default: somaali
+    :sog:
+      :default: sogdi
+    :sq:
+      :default: albaania
+    :sr:
+      :default: serbia
+    :srn:
+      :default: sranani
+    :srr:
+      :default: sereri
+    :ss:
+      :default: svaasi
+    :ssy:
+      :default: saho
+    :st:
+      :default: lõunasotho
+    :stq:
+      :default: saterfriisi
+    :str:
+      :default: väinasališi
+    :su:
+      :default: sunda
+    :suk:
+      :default: sukuma
+    :sus:
+      :default: susu
+    :sux:
+      :default: sumeri
+    :suz:
+      :default: sunvari
+    :sv:
+      :default: rootsi
+    :sw:
+      :default: suahiili
+    :sw-CD:
+      :default: Kongo suahiili
+    :swb:
+      :default: komoori
+    :syc:
+      :default: vanasüüria
+    :syr:
+      :default: süüria
+    :szl:
+      :default: sileesia
+    :ta:
+      :default: tamili
+    :tce:
+      :default: lõunatutšoni
+    :tcy:
+      :default: tulu
+    :te:
+      :default: telugu
+    :tem:
+      :default: temne
+    :teo:
+      :default: teso
+    :ter:
+      :default: tereno
+    :tet:
+      :default: tetumi
+    :tg:
+      :default: tadžiki
+    :tgx:
+      :default: tagishi
+    :th:
+      :default: tai
+    :tht:
+      :default: tahltani
+    :ti:
+      :default: tigrinja
+    :tig:
+      :default: tigree
+    :tiv:
+      :default: tivi
+    :tk:
+      :default: türkmeeni
+    :tkl:
+      :default: tokelau
+    :tkr:
+      :default: tsahhi
+    :tl:
+      :default: tagalogi
+    :tlh:
+      :default: klingoni
+    :tli:
+      :default: tlingiti
+    :tly:
+      :default: talõši
+    :tmh:
+      :default: tamašeki
+    :tn:
+      :default: tsvana
+    :to:
+      :default: tonga
+    :tog:
+      :default: tšitonga
+    :tok:
+      :default: toki pona
+    :tpi:
+      :default: uusmelaneesia
+    :tr:
+      :default: türgi
+    :tru:
+      :default: turojo
+    :trv:
+      :default: taroko
+    :trw:
+      :default: torvali
+    :ts:
+      :default: tsonga
+    :tsd:
+      :default: tsakoonia
+    :tsi:
+      :default: tsimši
+    :tt:
+      :default: tatari
+    :ttm:
+      :default: põhjatutšoni
+    :ttt:
+      :default: lõunataadi
+    :tum:
+      :default: tumbuka
+    :tvl:
+      :default: tuvalu
+    :tw:
+      :default: tvii
+    :twq:
+      :default: tasavaki
+    :ty:
+      :default: tahiti
+    :tyv:
+      :default: tõva
+    :tzm:
+      :default: tamasikti
+    :udm:
+      :default: udmurdi
+    :ug:
+      :default: uiguuri
+    :uga:
+      :default: ugariti
+    :uk:
+      :default: ukraina
+    :umb:
+      :default: umbundu
+    :und:
+      :default: määramata keel
+    :ur:
+      :default: urdu
+    :uz:
+      :default: usbeki
+    :ve:
+      :default: venda
+    :vec:
+      :default: veneti
+    :vep:
+      :default: vepsa
+    :vi:
+      :default: vietnami
+    :vls:
+      :default: lääneflaami
+    :vmf:
+      :default: Maini frangi
+    :vmw:
+      :default: makua
+    :vo:
+      :default: volapüki
+    :vot:
+      :default: vadja
+    :vro:
+      :default: võru
+    :vun:
+      :default: vundžo
+    :wa:
+      :default: vallooni
+    :wae:
+      :default: valsi
+    :wal:
+      :default: volaita
+    :war:
+      :default: varai
+    :was:
+      :default: vašo
+    :wbp:
+      :default: varlpiri
+    :wo:
+      :default: volofi
+    :wuu:
+      :default: uu
+    :xal:
+      :default: kalmõki
+    :xh:
+      :default: koosa
+    :xmf:
+      :default: megreli
+    :xnr:
+      :default: kangri
+    :xog:
+      :default: soga
+    :yao:
+      :default: jao
+    :yap:
+      :default: japi
+    :yav:
+      :default: yangbeni
+    :ybb:
+      :default: jemba
+    :yi:
+      :default: jidiši
+    :yo:
+      :default: joruba
+    :yrl:
+      :default: njengatu
+    :yue:
+      :default: kantoni
+      :menu: hiina (kantoni)
+    :za:
+      :default: tšuangi
+    :zap:
+      :default: sapoteegi
+    :zbl:
+      :default: Blissi sümbolid
+    :zea:
+      :default: zeelandi
+    :zen:
+      :default: zenaga
+    :zgh:
+      :default: tamasikti (Maroko)
+    :zh:
+      :default: hiina
+      :menu: hiina (mandariinihiina)
+    :zh-Hans:
+      :default: lihtsustatud hiina
+      :long: lihtsustatud mandariinihiina
+    :zh-Hant:
+      :default: traditsiooniline hiina
+      :long: traditsiooniline mandariinihiina
+    :zu:
+      :default: suulu
+    :zun:
+      :default: sunji
+    :zxx:
+      :default: mittekeeleline
+    :zza:
+      :default: zaza

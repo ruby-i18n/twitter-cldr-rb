@@ -1,656 +1,1320 @@
 ---
 :th:
   :languages:
-    :aa: อะฟาร์
-    :ab: อับฮาเซีย
-    :ace: อาเจะห์
-    :ach: อาโคลิ
-    :ada: อาแดงมี
-    :ady: อะดืยเก
-    :ae: อเวสตะ
-    :aeb: อาหรับตูนิเซีย
-    :af: แอฟริกานส์
-    :afh: แอฟริฮีลี
-    :agq: อักเฮม
-    :ain: ไอนุ
-    :ak: อาคาน
-    :akk: อักกาด
-    :akz: แอละแบมา
-    :ale: อาลิวต์
-    :aln: เกกแอลเบเนีย
-    :alt: อัลไตใต้
-    :am: อัมฮารา
-    :an: อารากอน
-    :ang: อังกฤษโบราณ
-    :ann: โอโบโล
-    :anp: อังคิกา
-    :ar: อาหรับ
-    :ar-001: อาหรับมาตรฐานสมัยใหม่
-    :arc: อราเมอิก
-    :arn: มาปูเช
-    :aro: อาเรานา
-    :arp: อาราปาโฮ
-    :arq: อาหรับแอลจีเรีย
-    :ars: อาหรับนัจญ์ดี
-    :arw: อาราวัก
-    :ary: อาหรับโมร็อกโก
-    :arz: อาหรับพื้นเมืองอียิปต์
-    :as: อัสสัม
-    :asa: อาซู
-    :ase: ภาษามืออเมริกัน
-    :ast: อัสตูเรียส
-    :atj: อะทิคาเมก
-    :av: อาวาร์
-    :avk: โคตาวา
-    :awa: อวธี
-    :ay: ไอย์มารา
-    :az: อาเซอร์ไบจาน
-    :ba: บัชคีร์
-    :bal: บาลูชิ
-    :ban: บาหลี
-    :bar: บาวาเรีย
-    :bas: บาสา
-    :bax: บามัน
-    :bbc: บาตักโทบา
-    :bbj: โคมาลา
-    :be: เบลารุส
-    :bej: เบจา
-    :bem: เบมบา
-    :bew: เบตาวี
-    :bez: เบนา
-    :bfd: บาฟัต
-    :bfq: พทคะ
-    :bg: บัลแกเรีย
-    :bgc: หริยนวี
-    :bgn: บาลูจิตะวันตก
-    :bho: โภชปุรี
-    :bi: บิสลามา
-    :bik: บิกอล
-    :bin: บินี
-    :bjn: บันจาร์
-    :bkm: กม
-    :bla: สิกสิกา
-    :blo: อานี
-    :bm: บัมบารา
-    :bn: บังกลา
-    :bo: ทิเบต
-    :bpy: พิศนุปริยะ
-    :bqi: บักติยารี
-    :br: เบรตัน
-    :bra: พัรช
-    :brh: บราฮุย
-    :brx: โพโฑ
-    :bs: บอสเนีย
-    :bss: อาโคซี
-    :bua: บูเรียต
-    :bug: บูกิส
-    :bum: บูลู
-    :byn: บลิน
-    :byv: เมดุมบา
-    :ca: คาตาลัน
-    :cad: คัดโด
-    :car: คาริบ
-    :cay: คายูกา
-    :cch: แอตแซม
-    :ccp: จักม่า
-    :ce: เชเชน
-    :ceb: เซบู
-    :cgg: คีกา
-    :ch: ชามอร์โร
-    :chb: ชิบชา
-    :chg: ชะกะไต
-    :chk: ชูก
-    :chm: มารี
-    :chn: ชินุกจาร์กอน
-    :cho: ช็อกทอว์
-    :chp: ชิพิวยัน
-    :chr: เชอโรกี
-    :chy: เชเยนเน
-    :ckb: เคิร์ดตอนกลาง
-    :clc: ชิลโคติน
-    :co: คอร์ซิกา
-    :cop: คอปติก
-    :cps: กาปิซนอน
-    :cr: ครี
-    :crg: มิชิฟ
-    :crh: ตุรกีไครเมีย
-    :crj: ครีตะวันออกเฉียงใต้
-    :crk: เพลนส์ครี
-    :crl: ครีตะวันออกเฉียงเหนือ
-    :crm: มูสครี
-    :crr: อัลกอนควินแคโรไลนา
-    :crs: ครีโอลเซเซลส์ฝรั่งเศส
-    :cs: เช็ก
-    :csb: คาซูเบียน
-    :csw: สวอมปีครี
-    :cu: เชอร์ชสลาวิก
-    :cv: ชูวัช
-    :cy: เวลส์
-    :da: เดนมาร์ก
-    :dak: ดาโกทา
-    :dar: ดาร์กิน
-    :dav: ไททา
-    :de: เยอรมัน
-    :de-AT: เยอรมัน - ออสเตรีย
-    :de-CH: เยอรมันสูง (สวิส)
-    :del: เดลาแวร์
-    :den: สเลวี
-    :dgr: โดกริบ
-    :din: ดิงกา
-    :dje: ซาร์มา
-    :doi: โฑครี
-    :dsb: ซอร์เบียตอนล่าง
-    :dtp: ดูซุนกลาง
-    :dua: ดัวลา
-    :dum: ดัตช์กลาง
-    :dv: ธิเวหิ
-    :dyo: โจลา-ฟอนยี
-    :dyu: ดิวลา
-    :dz: ซองคา
-    :dzg: ดาซากา
-    :ebu: เอ็มบู
-    :ee: เอเว
-    :efi: อีฟิก
-    :egl: เอมีเลีย
-    :egy: อียิปต์โบราณ
-    :eka: อีกาจุก
-    :el: กรีก
-    :elx: อีลาไมต์
-    :en: อังกฤษ
-    :en-AU: อังกฤษ - ออสเตรเลีย
-    :en-CA: อังกฤษ - แคนาดา
-    :en-GB: อังกฤษ - สหราชอาณาจักร
-    :en-US: อังกฤษ - สหรัฐอเมริกา
-    :enm: อังกฤษกลาง
-    :eo: เอสเปรันโต
-    :es: สเปน
-    :es-419: สเปน - ละตินอเมริกา
-    :es-ES: สเปน - ยุโรป
-    :es-MX: สเปน - เม็กซิโก
-    :esu: ยูพิกกลาง
-    :et: เอสโตเนีย
-    :eu: บาสก์
-    :ewo: อีวันโด
-    :ext: เอกซ์เตรมาดูรา
-    :fa: เปอร์เซีย
-    :fa-AF: ดารี
-    :fan: ฟอง
-    :fat: ฟันติ
-    :ff: ฟูลาห์
-    :fi: ฟินแลนด์
-    :fil: ฟิลิปปินส์
-    :fit: ฟินแลนด์ทอร์เนดาเล็น
-    :fj: ฟิจิ
-    :fo: แฟโร
-    :fon: ฟอน
-    :fr: ฝรั่งเศส
-    :fr-CA: ฝรั่งเศส - แคนาดา
-    :fr-CH: ฝรั่งเศส - สวิส
-    :frc: ฝรั่งเศสเคจัน
-    :frm: ฝรั่งเศสกลาง
-    :fro: ฝรั่งเศสโบราณ
-    :frp: อาร์พิตา
-    :frr: ฟริเซียนเหนือ
-    :frs: ฟริเซียนตะวันออก
-    :fur: ฟรูลี
-    :fy: ฟริเซียนตะวันตก
-    :ga: ไอริช
-    :gaa: กา
-    :gag: กากาอุซ
-    :gan: จีนกั้น
-    :gay: กาโย
-    :gba: กบายา
-    :gbz: ดารีโซโรอัสเตอร์
-    :gd: เกลิกสกอต
-    :gez: กีซ
-    :gil: กิลเบอร์ต
-    :gl: กาลิเซีย
-    :glk: กิลากี
-    :gmh: เยอรมันสูงกลาง
-    :gn: กัวรานี
-    :goh: เยอรมันสูงโบราณ
-    :gon: กอนดิ
-    :gor: กอรอนทาโล
-    :got: โกธิก
-    :grb: เกรโบ
-    :grc: กรีกโบราณ
-    :gsw: เยอรมันสวิส
-    :gu: คุชราต
-    :guc: วายู
-    :gur: ฟราฟรา
-    :guz: กุซซี
-    :gv: มานซ์
-    :gwi: กวิชอิน
-    :ha: เฮาซา
-    :hai: ไฮดา
-    :hak: จีนแคะ
-    :haw: ฮาวาย
-    :hax: เฮดาใต้
-    :he: ฮิบรู
-    :hi: ฮินดี
-    :hif: ฮินดีฟิจิ
-    :hil: ฮีลีกัยนน
-    :hit: ฮิตไตต์
-    :hmn: ม้ง
-    :ho: ฮีรีโมตู
-    :hr: โครเอเชีย
-    :hsb: ซอร์เบียตอนบน
-    :hsn: จีนเซียง
-    :ht: เฮติครีโอล
-    :hu: ฮังการี
-    :hup: ฮูปา
-    :hur: ฮัลโกเมเลม
-    :hy: อาร์เมเนีย
-    :hz: เฮเรโร
-    :ia: อินเตอร์ลิงกัว
-    :iba: อิบาน
-    :ibb: อิบิบิโอ
-    :id: อินโดนีเซีย
-    :ie: อินเตอร์ลิงกิว
-    :ig: อิกโบ
-    :ii: เสฉวนยี่
-    :ik: อีนูเปียก
-    :ikt: อินุกติตุตแคนาดาตะวันตก
-    :ilo: อีโลโก
-    :inh: อินกุช
-    :io: อีโด
-    :is: ไอซ์แลนด์
-    :it: อิตาลี
-    :iu: อินุกติตุต
-    :izh: อินเกรียน
-    :ja: ญี่ปุ่น
-    :jam: อังกฤษคลีโอลจาเมกา
-    :jbo: โลชบัน
-    :jgo: อึนกอมบา
-    :jmc: มาชาเม
-    :jpr: ยิว-เปอร์เซีย
-    :jrb: ยิว-อาหรับ
-    :jut: จัท
-    :jv: ชวา
-    :ka: จอร์เจีย
-    :kaa: การา-กาลพาก
-    :kab: กาไบล
-    :kac: กะฉิ่น
-    :kaj: คจู
-    :kam: คัมบา
-    :kaw: กวี
-    :kbd: คาบาร์เดีย
-    :kbl: คาเนมบู
-    :kcg: ทีแยป
-    :kde: มาคอนเด
-    :kea: คาบูเวอร์เดียนู
-    :ken: เกินยาง
-    :kfo: โคโร
-    :kg: คองโก
-    :kgp: เคนก่าง
-    :kha: กาสี
-    :kho: โคตัน
-    :khq: โคย์ราชีนี
-    :khw: โควาร์
-    :ki: กีกูยู
-    :kiu: เคอร์มานิกิ
-    :kj: กวนยามา
-    :kk: คาซัค
-    :kkj: คาโก
-    :kl: กรีนแลนด์
-    :kln: คาเลนจิน
-    :km: เขมร
-    :kmb: คิมบุนดู
-    :kn: กันนาดา
-    :ko: เกาหลี
-    :koi: โคมิ-เปียร์เมียค
-    :kok: กอนกานี
-    :kos: คูสไร
-    :kpe: กาแปล
-    :kr: คานูรี
-    :krc: คาราไช-บัลคาร์
-    :kri: คริโอ
-    :krj: กินารายอา
-    :krl: คารีเลียน
-    :kru: กุรุข
-    :ks: แคชเมียร์
-    :ksb: ชัมบาลา
-    :ksf: บาเฟีย
-    :ksh: โคโลญ
-    :ku: กุรมันชี
-    :kum: คูมืยค์
-    :kut: คูเทไน
-    :kv: โกมิ
-    :kw: คอร์นิช
-    :kwk: ควักวาลา
-    :kxv: กูวี
-    :ky: คีร์กีซ
-    :la: ละติน
-    :lad: ลาดิโน
-    :lag: แลนจี
-    :lah: ลาฮ์นดา
-    :lam: แลมบา
-    :lb: ลักเซมเบิร์ก
-    :lez: เลซเกีย
-    :lfn: ลิงกัวฟรังกาโนวา
-    :lg: ยูกันดา
-    :li: ลิมเบิร์ก
-    :lij: ลิกูเรีย
-    :lil: ลิลลูเอต
-    :liv: ลิโวเนีย
-    :lkt: ลาโกตา
-    :lmo: ลอมบาร์ด
-    :ln: ลิงกาลา
-    :lo: ลาว
-    :lol: มองโก
-    :lou: ครีโอลุยเซียนา
-    :loz: โลซิ
-    :lrc: ลูรีเหนือ
-    :lsm: ซาเมีย
-    :lt: ลิทัวเนีย
-    :ltg: ลัตเกล
-    :lu: ลูบา-กาตองกา
-    :lua: ลูบา-ลูลัว
-    :lui: ลุยเซโน
-    :lun: ลันดา
-    :luo: ลัว
-    :lus: มิโซ
-    :luy: ลูเยีย
-    :lv: ลัตเวีย
-    :lzh: จีนคลาสสิก
-    :lzz: แลซ
-    :mad: มาดูรา
-    :maf: มาฟา
-    :mag: มคหี
-    :mai: ไมถิลี
-    :mak: มากาซาร์
-    :man: มันดิงกา
-    :mas: มาไซ
-    :mde: มาบา
-    :mdf: มอคชา
-    :mdr: มานดาร์
-    :men: เมนเด
-    :mer: เมรู
-    :mfe: มอริสเยน
-    :mg: มาลากาซี
-    :mga: ไอริชกลาง
-    :mgh: มากัววา-มีทโท
-    :mgo: เมตา
-    :mh: มาร์แชลล์
-    :mi: เมารี
-    :mic: มิกแมก
-    :min: มีนังกาเบา
-    :mk: มาซิโดเนีย
-    :ml: มาลายาลัม
-    :mn: มองโกเลีย
-    :mnc: แมนจู
-    :mni: มณีปุระ
-    :moe: อินนุ-ไอมุน
-    :moh: โมฮอว์ก
-    :mos: โมซี
-    :mr: มราฐี
-    :mrj: มารีตะวันตก
-    :ms: มาเลย์
-    :mt: มอลตา
-    :mua: มันดัง
-    :mul: หลายภาษา
-    :mus: มัสคีกี
-    :mwl: มีรันดา
-    :mwr: มารวาฑี
-    :mwv: เม็นตาไว
-    :my: พม่า
-    :mye: มยีน
-    :myv: เอียร์ซยา
-    :mzn: มาซันดารานี
-    :na: นาอูรู
-    :nan: จีนมินหนาน
-    :nap: นาโปลี
-    :naq: นามา
-    :nb: นอร์เวย์บุคมอล
-    :nd: เอ็นเดเบเลเหนือ
-    :nds: เยอรมันต่ำ
-    :nds-NL: แซกซอนใต้
-    :ne: เนปาล
-    :new: เนวาร์
-    :ng: ดองกา
-    :nia: นีอัส
-    :niu: นีวเว
-    :njo: อ๋าวนากา
-    :nl: ดัตช์
-    :nl-BE: เฟลมิช
-    :nmg: กวาซิโอ
-    :nn: นอร์เวย์นีนอสก์
-    :nnh: จีมบูน
-    :no: นอร์เวย์
-    :nog: โนไก
-    :non: นอร์สโบราณ
-    :nov: โนเวียล
-    :nqo: เอ็นโก
-    :nr: เอ็นเดเบเลใต้
-    :nso: โซโทเหนือ
-    :nus: เนือร์
-    :nv: นาวาโฮ
-    :nwc: เนวาร์ดั้งเดิม
-    :ny: เนียนจา
-    :nym: เนียมเวซี
-    :nyn: เนียนโกเล
-    :nyo: นิโอโร
-    :nzi: นซิมา
-    :oc: อ็อกซิตัน
-    :oj: โอจิบวา
-    :ojb: โอจิบเวตะวันตกเฉียงเหนือ
-    :ojc: โอจิบเวตอนกลาง
-    :ojs: ออจิ-ครี
-    :ojw: โอจิบเวตะวันตก
-    :oka: โอคานากัน
-    :om: โอโรโม
-    :or: โอดิยา
-    :os: ออสเซเตีย
-    :osa: โอซากี
-    :ota: ตุรกีออตโตมัน
-    :pa: ปัญจาบ
-    :pag: ปังกาซีนัน
-    :pal: ปะห์ลาวี
-    :pam: ปัมปังกา
-    :pap: ปาเปียเมนโต
-    :pau: ปาเลา
-    :pcd: ปิการ์
-    :pcm: ไนจีเรียนพิดจิน
-    :pdc: เยอรมันเพนซิลเวเนีย
-    :pdt: เพลาท์ดิช
-    :peo: เปอร์เซียโบราณ
-    :pfl: เยอรมันพาลาทิเนต
-    :phn: ฟินิเชีย
-    :pi: บาลี
-    :pis: พิดจิน
-    :pl: โปแลนด์
-    :pms: พีดมอนต์
-    :pnt: พอนติก
-    :pon: พอห์นเพ
-    :pqm: มาเลไซท์-ปัสมาโควดี
-    :prg: ปรัสเซีย
-    :pro: โปรวองซาลโบราณ
-    :ps: พัชโต
-    :pt: โปรตุเกส
-    :pt-BR: โปรตุเกส - บราซิล
-    :pt-PT: โปรตุเกส - ยุโรป
-    :qu: เคชวา
-    :quc: กีเช
-    :qug: ควิชัวไฮแลนด์ชิมโบราโซ
-    :raj: ราชสถาน
-    :rap: ราปานูอี
-    :rar: ราโรทองกา
-    :rgn: โรมัณโญ
-    :rhg: โรฮิงญา
-    :rif: ริฟฟิอัน
-    :rm: โรแมนซ์
-    :rn: บุรุนดี
-    :ro: โรมาเนีย
-    :ro-MD: มอลโดวา
-    :rof: รอมโบ
-    :rom: โรมานี
-    :rtm: โรทูมัน
-    :ru: รัสเซีย
-    :rue: รูซิน
-    :rug: โรเวียนา
-    :rup: อาโรมาเนีย
-    :rw: รวันดา
-    :rwk: รวา
-    :sa: สันสกฤต
-    :sad: ซันดาเว
-    :sah: ซาคา
-    :sam: อราเมอิกซามาเรีย
-    :saq: แซมบูรู
-    :sas: ซาซัก
-    :sat: สันตาลี
-    :saz: เสาราษฏร์
-    :sba: กัมเบ
-    :sbp: แซงกู
-    :sc: ซาร์เดญา
-    :scn: ซิซิลี
-    :sco: สกอตส์
-    :sd: สินธิ
-    :sdc: ซาร์ดิเนียซาสซารี
-    :sdh: เคอร์ดิชใต้
-    :se: ซามิเหนือ
-    :see: เซนิกา
-    :seh: เซนา
-    :sei: เซรี
-    :sel: เซลคุป
-    :ses: โคย์ราโบโรเซนนี
-    :sg: ซันโก
-    :sga: ไอริชโบราณ
-    :sgs: ซาโมจิเตียน
-    :sh: เซอร์โบ-โครเอเชีย
-    :shi: ทาเชลีห์ท
-    :shn: ไทใหญ่
-    :shu: อาหรับ-ชาด
-    :si: สิงหล
-    :sid: ซิดาโม
-    :sk: สโลวัก
-    :sl: สโลวีเนีย
-    :slh: ลูชูตซีดใต้
-    :sli: ไซลีเซียตอนล่าง
-    :sly: เซลายาร์
-    :sm: ซามัว
-    :sma: ซามิใต้
-    :smj: ซามิลูเล
-    :smn: ซามิอีนารี
-    :sms: ซามิสคอลต์
-    :sn: โชนา
-    :snk: โซนีนเก
-    :so: โซมาลี
-    :sog: ซอกดีน
-    :sq: แอลเบเนีย
-    :sr: เซอร์เบีย
-    :srn: สรานานตองโก
-    :srr: เซแรร์
-    :ss: สวาติ
-    :ssy: ซาโฮ
-    :st: โซโทใต้
-    :stq: ฟรีเซียนซัทเธอร์แลนด์
-    :str: สเตรตส์ซาลิช
-    :su: ซุนดา
-    :suk: ซูคูมา
-    :sus: ซูซู
-    :sux: ซูเมอ
-    :sv: สวีเดน
-    :sw: สวาฮีลี
-    :sw-CD: สวาฮีลี - คองโก
-    :swb: โคเมอเรีย
-    :syc: ซีเรียแบบดั้งเดิม
-    :syr: ซีเรีย
-    :szl: ไซลีเซีย
-    :ta: ทมิฬ
-    :tce: ทัชโชนใต้
-    :tcy: ตูลู
-    :te: เตลูกู
-    :tem: ทิมเน
-    :teo: เตโซ
-    :ter: เทเรโน
-    :tet: เตตุม
-    :tg: ทาจิก
-    :tgx: ทากิช
-    :th: ไทย
-    :tht: ทาลทาน
-    :ti: ติกริญญา
-    :tig: ตีเกร
-    :tiv: ทิฟ
-    :tk: เติร์กเมน
-    :tkl: โตเกเลา
-    :tkr: แซคเซอร์
-    :tl: ตากาล็อก
-    :tlh: คลิงงอน
-    :tli: ทลิงกิต
-    :tly: ทาลิช
-    :tmh: ทามาเชก
-    :tn: สวานา
-    :to: ตองกา
-    :tog: ไนอะซาตองกา
-    :tok: โทคิโพนา
-    :tpi: ท็อกพิซิน
-    :tr: ตุรกี
-    :tru: ตูโรโย
-    :trv: ทาโรโก
-    :ts: ซองกา
-    :tsd: ซาโคเนีย
-    :tsi: ซิมชีแอน
-    :tt: ตาตาร์
-    :ttm: ทัชโชนเหนือ
-    :ttt: ตัตมุสลิม
-    :tum: ทุมบูกา
-    :tvl: ตูวาลู
-    :tw: ทวิ
-    :twq: ตัสซาวัค
-    :ty: ตาฮิตี
-    :tyv: ตูวา
-    :tzm: ทามาไซต์แอตลาสกลาง
-    :udm: อุดมูร์ต
-    :ug: อุยกูร์
-    :uga: ยูการิต
-    :uk: ยูเครน
-    :umb: อุมบุนดู
-    :und: ภาษาที่ไม่รู้จัก
-    :ur: อูรดู
-    :uz: อุซเบก
-    :vai: ไว
-    :ve: เวนดา
-    :vec: เวเนโต้
-    :vep: เวปส์
-    :vi: เวียดนาม
-    :vls: เฟลมิชตะวันตก
-    :vmf: เมน-ฟรานโกเนีย
-    :vmw: มากัววา
-    :vo: โวลาพึค
-    :vot: โวทิก
-    :vro: โวโร
-    :vun: วุนจู
-    :wa: วอลลูน
-    :wae: วัลเซอร์
-    :wal: โวแลตตา
-    :war: วาเรย์
-    :was: วาโช
-    :wbp: วอล์เพอร์รี
-    :wo: โวลอฟ
-    :wuu: จีนอู๋
-    :xal: คัลมืยค์
-    :xh: คะห์โอซา
-    :xmf: เมเกรเลีย
-    :xnr: กังกรี
-    :xog: โซกา
-    :yao: เย้า
-    :yap: ยัป
-    :yav: แยงเบน
-    :ybb: เยมบา
-    :yi: ยิดดิช
-    :yo: โยรูบา
-    :yrl: เหงงกาตุ
-    :yue: กวางตุ้ง
-    :za: จ้วง
-    :zap: ซาโปเตก
-    :zbl: บลิสซิมโบลส์
-    :zea: เซแลนด์
-    :zen: เซนากา
-    :zgh: ทามาไซต์โมร็อกโกมาตรฐาน
-    :zh: จีน
-    :zh-Hans: จีนตัวย่อ
-    :zh-Hant: จีนตัวเต็ม
-    :zu: ซูลู
-    :zun: ซูนิ
-    :zxx: ไม่มีข้อมูลภาษา
-    :zza: ซาซา
+    :aa:
+      :default: อะฟาร์
+    :ab:
+      :default: อับฮาเซีย
+    :ace:
+      :default: อาเจะห์
+    :ach:
+      :default: อาโคลิ
+    :ada:
+      :default: อาแดงมี
+    :ady:
+      :default: อะดืยเก
+    :ae:
+      :default: อเวสตะ
+    :aeb:
+      :default: อาหรับตูนิเซีย
+    :af:
+      :default: แอฟริกานส์
+    :afh:
+      :default: แอฟริฮีลี
+    :agq:
+      :default: อักเฮม
+    :ain:
+      :default: ไอนุ
+    :ak:
+      :default: อาคาน
+    :akk:
+      :default: อักกาด
+    :akz:
+      :default: แอละแบมา
+    :ale:
+      :default: อาลิวต์
+    :aln:
+      :default: เกกแอลเบเนีย
+    :alt:
+      :default: อัลไตใต้
+    :am:
+      :default: อัมฮารา
+    :an:
+      :default: อารากอน
+    :ang:
+      :default: อังกฤษโบราณ
+    :ann:
+      :default: โอโบโล
+    :anp:
+      :default: อังคิกา
+    :ar:
+      :default: อาหรับ
+    :ar-001:
+      :default: อาหรับมาตรฐานสมัยใหม่
+    :arc:
+      :default: อราเมอิก
+    :arn:
+      :default: มาปูเช
+    :aro:
+      :default: อาเรานา
+    :arp:
+      :default: อาราปาโฮ
+    :arq:
+      :default: อาหรับแอลจีเรีย
+    :ars:
+      :default: อาหรับนัจญ์ดี
+    :arw:
+      :default: อาราวัก
+    :ary:
+      :default: อาหรับโมร็อกโก
+    :arz:
+      :default: อาหรับพื้นเมืองอียิปต์
+    :as:
+      :default: อัสสัม
+    :asa:
+      :default: อาซู
+    :ase:
+      :default: ภาษามืออเมริกัน
+    :ast:
+      :default: อัสตูเรียส
+    :atj:
+      :default: อะทิคาเมก
+    :av:
+      :default: อาวาร์
+    :avk:
+      :default: โคตาวา
+    :awa:
+      :default: อวธี
+    :ay:
+      :default: ไอย์มารา
+    :az:
+      :default: อาเซอร์ไบจาน
+      :short: อะเซอรี
+    :ba:
+      :default: บัชคีร์
+    :bal:
+      :default: บาลูชิ
+    :ban:
+      :default: บาหลี
+    :bar:
+      :default: บาวาเรีย
+    :bas:
+      :default: บาสา
+    :bax:
+      :default: บามัน
+    :bbc:
+      :default: บาตักโทบา
+    :bbj:
+      :default: โคมาลา
+    :be:
+      :default: เบลารุส
+    :bej:
+      :default: เบจา
+    :bem:
+      :default: เบมบา
+    :bew:
+      :default: เบตาวี
+    :bez:
+      :default: เบนา
+    :bfd:
+      :default: บาฟัต
+    :bfq:
+      :default: พทคะ
+    :bg:
+      :default: บัลแกเรีย
+    :bgc:
+      :default: หริยนวี
+    :bgn:
+      :default: บาลูจิตะวันตก
+    :bho:
+      :default: โภชปุรี
+    :bi:
+      :default: บิสลามา
+    :bik:
+      :default: บิกอล
+    :bin:
+      :default: บินี
+    :bjn:
+      :default: บันจาร์
+    :bkm:
+      :default: กม
+    :bla:
+      :default: สิกสิกา
+    :blo:
+      :default: อานี
+    :bm:
+      :default: บัมบารา
+    :bn:
+      :default: บังกลา
+    :bo:
+      :default: ทิเบต
+    :bpy:
+      :default: พิศนุปริยะ
+    :bqi:
+      :default: บักติยารี
+    :br:
+      :default: เบรตัน
+    :bra:
+      :default: พัรช
+    :brh:
+      :default: บราฮุย
+    :brx:
+      :default: โพโฑ
+    :bs:
+      :default: บอสเนีย
+    :bss:
+      :default: อาโคซี
+    :bua:
+      :default: บูเรียต
+    :bug:
+      :default: บูกิส
+    :bum:
+      :default: บูลู
+    :byn:
+      :default: บลิน
+    :byv:
+      :default: เมดุมบา
+    :ca:
+      :default: คาตาลัน
+    :cad:
+      :default: คัดโด
+    :car:
+      :default: คาริบ
+    :cay:
+      :default: คายูกา
+    :cch:
+      :default: แอตแซม
+    :ccp:
+      :default: จักม่า
+    :ce:
+      :default: เชเชน
+    :ceb:
+      :default: เซบู
+    :cgg:
+      :default: คีกา
+    :ch:
+      :default: ชามอร์โร
+    :chb:
+      :default: ชิบชา
+    :chg:
+      :default: ชะกะไต
+    :chk:
+      :default: ชูก
+    :chm:
+      :default: มารี
+    :chn:
+      :default: ชินุกจาร์กอน
+    :cho:
+      :default: ช็อกทอว์
+    :chp:
+      :default: ชิพิวยัน
+    :chr:
+      :default: เชอโรกี
+    :chy:
+      :default: เชเยนเน
+    :ckb:
+      :default: เคิร์ดตอนกลาง
+      :variant: เคิร์ดโซรานี
+    :clc:
+      :default: ชิลโคติน
+    :co:
+      :default: คอร์ซิกา
+    :cop:
+      :default: คอปติก
+    :cps:
+      :default: กาปิซนอน
+    :cr:
+      :default: ครี
+    :crg:
+      :default: มิชิฟ
+    :crh:
+      :default: ตุรกีไครเมีย
+    :crj:
+      :default: ครีตะวันออกเฉียงใต้
+    :crk:
+      :default: เพลนส์ครี
+    :crl:
+      :default: ครีตะวันออกเฉียงเหนือ
+    :crm:
+      :default: มูสครี
+    :crr:
+      :default: อัลกอนควินแคโรไลนา
+    :crs:
+      :default: ครีโอลเซเซลส์ฝรั่งเศส
+    :cs:
+      :default: เช็ก
+    :csb:
+      :default: คาซูเบียน
+    :csw:
+      :default: สวอมปีครี
+    :cu:
+      :default: เชอร์ชสลาวิก
+    :cv:
+      :default: ชูวัช
+    :cy:
+      :default: เวลส์
+    :da:
+      :default: เดนมาร์ก
+    :dak:
+      :default: ดาโกทา
+    :dar:
+      :default: ดาร์กิน
+    :dav:
+      :default: ไททา
+    :de:
+      :default: เยอรมัน
+    :de-AT:
+      :default: เยอรมัน - ออสเตรีย
+    :de-CH:
+      :default: เยอรมันสูง (สวิส)
+    :del:
+      :default: เดลาแวร์
+    :den:
+      :default: สเลวี
+    :dgr:
+      :default: โดกริบ
+    :din:
+      :default: ดิงกา
+    :dje:
+      :default: ซาร์มา
+    :doi:
+      :default: โฑครี
+    :dsb:
+      :default: ซอร์เบียตอนล่าง
+    :dtp:
+      :default: ดูซุนกลาง
+    :dua:
+      :default: ดัวลา
+    :dum:
+      :default: ดัตช์กลาง
+    :dv:
+      :default: ธิเวหิ
+    :dyo:
+      :default: โจลา-ฟอนยี
+    :dyu:
+      :default: ดิวลา
+    :dz:
+      :default: ซองคา
+    :dzg:
+      :default: ดาซากา
+    :ebu:
+      :default: เอ็มบู
+    :ee:
+      :default: เอเว
+    :efi:
+      :default: อีฟิก
+    :egl:
+      :default: เอมีเลีย
+    :egy:
+      :default: อียิปต์โบราณ
+    :eka:
+      :default: อีกาจุก
+    :el:
+      :default: กรีก
+    :elx:
+      :default: อีลาไมต์
+    :en:
+      :default: อังกฤษ
+    :en-AU:
+      :default: อังกฤษ - ออสเตรเลีย
+    :en-CA:
+      :default: อังกฤษ - แคนาดา
+    :en-GB:
+      :default: อังกฤษ - สหราชอาณาจักร
+      :short: อังกฤษ - อังกฤษ
+    :en-US:
+      :default: อังกฤษ - สหรัฐอเมริกา
+      :short: อังกฤษ - สหรัฐฯ
+    :enm:
+      :default: อังกฤษกลาง
+    :eo:
+      :default: เอสเปรันโต
+    :es:
+      :default: สเปน
+    :es-419:
+      :default: สเปน - ละตินอเมริกา
+    :es-ES:
+      :default: สเปน - ยุโรป
+    :es-MX:
+      :default: สเปน - เม็กซิโก
+    :esu:
+      :default: ยูพิกกลาง
+    :et:
+      :default: เอสโตเนีย
+    :eu:
+      :default: บาสก์
+    :ewo:
+      :default: อีวันโด
+    :ext:
+      :default: เอกซ์เตรมาดูรา
+    :fa:
+      :default: เปอร์เซีย
+    :fa-AF:
+      :default: ดารี
+    :fan:
+      :default: ฟอง
+    :fat:
+      :default: ฟันติ
+    :ff:
+      :default: ฟูลาห์
+    :fi:
+      :default: ฟินแลนด์
+    :fil:
+      :default: ฟิลิปปินส์
+    :fit:
+      :default: ฟินแลนด์ทอร์เนดาเล็น
+    :fj:
+      :default: ฟิจิ
+    :fo:
+      :default: แฟโร
+    :fon:
+      :default: ฟอน
+    :fr:
+      :default: ฝรั่งเศส
+    :fr-CA:
+      :default: ฝรั่งเศส - แคนาดา
+    :fr-CH:
+      :default: ฝรั่งเศส - สวิส
+    :frc:
+      :default: ฝรั่งเศสเคจัน
+    :frm:
+      :default: ฝรั่งเศสกลาง
+    :fro:
+      :default: ฝรั่งเศสโบราณ
+    :frp:
+      :default: อาร์พิตา
+    :frr:
+      :default: ฟริเซียนเหนือ
+    :frs:
+      :default: ฟริเซียนตะวันออก
+    :fur:
+      :default: ฟรูลี
+    :fy:
+      :default: ฟริเซียนตะวันตก
+    :ga:
+      :default: ไอริช
+    :gaa:
+      :default: กา
+    :gag:
+      :default: กากาอุซ
+    :gan:
+      :default: จีนกั้น
+    :gay:
+      :default: กาโย
+    :gba:
+      :default: กบายา
+    :gbz:
+      :default: ดารีโซโรอัสเตอร์
+    :gd:
+      :default: เกลิกสกอต
+    :gez:
+      :default: กีซ
+    :gil:
+      :default: กิลเบอร์ต
+    :gl:
+      :default: กาลิเซีย
+    :glk:
+      :default: กิลากี
+    :gmh:
+      :default: เยอรมันสูงกลาง
+    :gn:
+      :default: กัวรานี
+    :goh:
+      :default: เยอรมันสูงโบราณ
+    :gon:
+      :default: กอนดิ
+    :gor:
+      :default: กอรอนทาโล
+    :got:
+      :default: โกธิก
+    :grb:
+      :default: เกรโบ
+    :grc:
+      :default: กรีกโบราณ
+    :gsw:
+      :default: เยอรมันสวิส
+    :gu:
+      :default: คุชราต
+    :guc:
+      :default: วายู
+    :gur:
+      :default: ฟราฟรา
+    :guz:
+      :default: กุซซี
+    :gv:
+      :default: มานซ์
+    :gwi:
+      :default: กวิชอิน
+    :ha:
+      :default: เฮาซา
+    :hai:
+      :default: ไฮดา
+    :hak:
+      :default: จีนแคะ
+    :haw:
+      :default: ฮาวาย
+    :hax:
+      :default: เฮดาใต้
+    :he:
+      :default: ฮิบรู
+    :hi:
+      :default: ฮินดี
+    :hi-Latn:
+      :variant: อังกฤษแบบอินเดีย
+    :hif:
+      :default: ฮินดีฟิจิ
+    :hil:
+      :default: ฮีลีกัยนน
+    :hit:
+      :default: ฮิตไตต์
+    :hmn:
+      :default: ม้ง
+    :ho:
+      :default: ฮีรีโมตู
+    :hr:
+      :default: โครเอเชีย
+    :hsb:
+      :default: ซอร์เบียตอนบน
+    :hsn:
+      :default: จีนเซียง
+    :ht:
+      :default: เฮติครีโอล
+    :hu:
+      :default: ฮังการี
+    :hup:
+      :default: ฮูปา
+    :hur:
+      :default: ฮัลโกเมเลม
+    :hy:
+      :default: อาร์เมเนีย
+    :hz:
+      :default: เฮเรโร
+    :ia:
+      :default: อินเตอร์ลิงกัว
+    :iba:
+      :default: อิบาน
+    :ibb:
+      :default: อิบิบิโอ
+    :id:
+      :default: อินโดนีเซีย
+    :ie:
+      :default: อินเตอร์ลิงกิว
+    :ig:
+      :default: อิกโบ
+    :ii:
+      :default: เสฉวนยี่
+    :ik:
+      :default: อีนูเปียก
+    :ikt:
+      :default: อินุกติตุตแคนาดาตะวันตก
+    :ilo:
+      :default: อีโลโก
+    :inh:
+      :default: อินกุช
+    :io:
+      :default: อีโด
+    :is:
+      :default: ไอซ์แลนด์
+    :it:
+      :default: อิตาลี
+    :iu:
+      :default: อินุกติตุต
+    :izh:
+      :default: อินเกรียน
+    :ja:
+      :default: ญี่ปุ่น
+    :jam:
+      :default: อังกฤษคลีโอลจาเมกา
+    :jbo:
+      :default: โลชบัน
+    :jgo:
+      :default: อึนกอมบา
+    :jmc:
+      :default: มาชาเม
+    :jpr:
+      :default: ยิว-เปอร์เซีย
+    :jrb:
+      :default: ยิว-อาหรับ
+    :jut:
+      :default: จัท
+    :jv:
+      :default: ชวา
+    :ka:
+      :default: จอร์เจีย
+    :kaa:
+      :default: การา-กาลพาก
+    :kab:
+      :default: กาไบล
+    :kac:
+      :default: กะฉิ่น
+    :kaj:
+      :default: คจู
+    :kam:
+      :default: คัมบา
+    :kaw:
+      :default: กวี
+    :kbd:
+      :default: คาบาร์เดีย
+    :kbl:
+      :default: คาเนมบู
+    :kcg:
+      :default: ทีแยป
+    :kde:
+      :default: มาคอนเด
+    :kea:
+      :default: คาบูเวอร์เดียนู
+    :ken:
+      :default: เกินยาง
+    :kfo:
+      :default: โคโร
+    :kg:
+      :default: คองโก
+    :kgp:
+      :default: เคนก่าง
+    :kha:
+      :default: กาสี
+    :kho:
+      :default: โคตัน
+    :khq:
+      :default: โคย์ราชีนี
+    :khw:
+      :default: โควาร์
+    :ki:
+      :default: กีกูยู
+    :kiu:
+      :default: เคอร์มานิกิ
+    :kj:
+      :default: กวนยามา
+    :kk:
+      :default: คาซัค
+    :kkj:
+      :default: คาโก
+    :kl:
+      :default: กรีนแลนด์
+    :kln:
+      :default: คาเลนจิน
+    :km:
+      :default: เขมร
+    :kmb:
+      :default: คิมบุนดู
+    :kn:
+      :default: กันนาดา
+    :ko:
+      :default: เกาหลี
+    :koi:
+      :default: โคมิ-เปียร์เมียค
+    :kok:
+      :default: กอนกานี
+    :kos:
+      :default: คูสไร
+    :kpe:
+      :default: กาแปล
+    :kr:
+      :default: คานูรี
+    :krc:
+      :default: คาราไช-บัลคาร์
+    :kri:
+      :default: คริโอ
+    :krj:
+      :default: กินารายอา
+    :krl:
+      :default: คารีเลียน
+    :kru:
+      :default: กุรุข
+    :ks:
+      :default: แคชเมียร์
+    :ksb:
+      :default: ชัมบาลา
+    :ksf:
+      :default: บาเฟีย
+    :ksh:
+      :default: โคโลญ
+    :ku:
+      :default: กุรมันชี
+    :kum:
+      :default: คูมืยค์
+    :kut:
+      :default: คูเทไน
+    :kv:
+      :default: โกมิ
+    :kw:
+      :default: คอร์นิช
+    :kwk:
+      :default: ควักวาลา
+    :kxv:
+      :default: กูวี
+    :ky:
+      :default: คีร์กีซ
+    :la:
+      :default: ละติน
+    :lad:
+      :default: ลาดิโน
+    :lag:
+      :default: แลนจี
+    :lah:
+      :default: ลาฮ์นดา
+    :lam:
+      :default: แลมบา
+    :lb:
+      :default: ลักเซมเบิร์ก
+    :lez:
+      :default: เลซเกีย
+    :lfn:
+      :default: ลิงกัวฟรังกาโนวา
+    :lg:
+      :default: ยูกันดา
+    :li:
+      :default: ลิมเบิร์ก
+    :lij:
+      :default: ลิกูเรีย
+    :lil:
+      :default: ลิลลูเอต
+    :liv:
+      :default: ลิโวเนีย
+    :lkt:
+      :default: ลาโกตา
+    :lmo:
+      :default: ลอมบาร์ด
+    :ln:
+      :default: ลิงกาลา
+    :lo:
+      :default: ลาว
+    :lol:
+      :default: มองโก
+    :lou:
+      :default: ครีโอลุยเซียนา
+    :loz:
+      :default: โลซิ
+    :lrc:
+      :default: ลูรีเหนือ
+    :lsm:
+      :default: ซาเมีย
+    :lt:
+      :default: ลิทัวเนีย
+    :ltg:
+      :default: ลัตเกล
+    :lu:
+      :default: ลูบา-กาตองกา
+    :lua:
+      :default: ลูบา-ลูลัว
+    :lui:
+      :default: ลุยเซโน
+    :lun:
+      :default: ลันดา
+    :luo:
+      :default: ลัว
+    :lus:
+      :default: มิโซ
+    :luy:
+      :default: ลูเยีย
+    :lv:
+      :default: ลัตเวีย
+    :lzh:
+      :default: จีนคลาสสิก
+    :lzz:
+      :default: แลซ
+    :mad:
+      :default: มาดูรา
+    :maf:
+      :default: มาฟา
+    :mag:
+      :default: มคหี
+    :mai:
+      :default: ไมถิลี
+    :mak:
+      :default: มากาซาร์
+    :man:
+      :default: มันดิงกา
+    :mas:
+      :default: มาไซ
+    :mde:
+      :default: มาบา
+    :mdf:
+      :default: มอคชา
+    :mdr:
+      :default: มานดาร์
+    :men:
+      :default: เมนเด
+    :mer:
+      :default: เมรู
+    :mfe:
+      :default: มอริสเยน
+    :mg:
+      :default: มาลากาซี
+    :mga:
+      :default: ไอริชกลาง
+    :mgh:
+      :default: มากัววา-มีทโท
+    :mgo:
+      :default: เมตา
+    :mh:
+      :default: มาร์แชลล์
+    :mi:
+      :default: เมารี
+    :mic:
+      :default: มิกแมก
+    :min:
+      :default: มีนังกาเบา
+    :mk:
+      :default: มาซิโดเนีย
+    :ml:
+      :default: มาลายาลัม
+    :mn:
+      :default: มองโกเลีย
+    :mnc:
+      :default: แมนจู
+    :mni:
+      :default: มณีปุระ
+    :moe:
+      :default: อินนุ-ไอมุน
+    :moh:
+      :default: โมฮอว์ก
+    :mos:
+      :default: โมซี
+    :mr:
+      :default: มราฐี
+    :mrj:
+      :default: มารีตะวันตก
+    :ms:
+      :default: มาเลย์
+    :mt:
+      :default: มอลตา
+    :mua:
+      :default: มันดัง
+    :mul:
+      :default: หลายภาษา
+    :mus:
+      :default: มัสคีกี
+    :mwl:
+      :default: มีรันดา
+    :mwr:
+      :default: มารวาฑี
+    :mwv:
+      :default: เม็นตาไว
+    :my:
+      :default: พม่า
+    :mye:
+      :default: มยีน
+    :myv:
+      :default: เอียร์ซยา
+    :mzn:
+      :default: มาซันดารานี
+    :na:
+      :default: นาอูรู
+    :nan:
+      :default: จีนมินหนาน
+    :nap:
+      :default: นาโปลี
+    :naq:
+      :default: นามา
+    :nb:
+      :default: นอร์เวย์บุคมอล
+    :nd:
+      :default: เอ็นเดเบเลเหนือ
+    :nds:
+      :default: เยอรมันต่ำ
+    :nds-NL:
+      :default: แซกซอนใต้
+    :ne:
+      :default: เนปาล
+    :new:
+      :default: เนวาร์
+    :ng:
+      :default: ดองกา
+    :nia:
+      :default: นีอัส
+    :niu:
+      :default: นีวเว
+    :njo:
+      :default: อ๋าวนากา
+    :nl:
+      :default: ดัตช์
+    :nl-BE:
+      :default: เฟลมิช
+    :nmg:
+      :default: กวาซิโอ
+    :nn:
+      :default: นอร์เวย์นีนอสก์
+    :nnh:
+      :default: จีมบูน
+    :no:
+      :default: นอร์เวย์
+    :nog:
+      :default: โนไก
+    :non:
+      :default: นอร์สโบราณ
+    :nov:
+      :default: โนเวียล
+    :nqo:
+      :default: เอ็นโก
+    :nr:
+      :default: เอ็นเดเบเลใต้
+    :nso:
+      :default: โซโทเหนือ
+    :nus:
+      :default: เนือร์
+    :nv:
+      :default: นาวาโฮ
+    :nwc:
+      :default: เนวาร์ดั้งเดิม
+    :ny:
+      :default: เนียนจา
+    :nym:
+      :default: เนียมเวซี
+    :nyn:
+      :default: เนียนโกเล
+    :nyo:
+      :default: นิโอโร
+    :nzi:
+      :default: นซิมา
+    :oc:
+      :default: อ็อกซิตัน
+    :oj:
+      :default: โอจิบวา
+    :ojb:
+      :default: โอจิบเวตะวันตกเฉียงเหนือ
+    :ojc:
+      :default: โอจิบเวตอนกลาง
+    :ojs:
+      :default: ออจิ-ครี
+    :ojw:
+      :default: โอจิบเวตะวันตก
+    :oka:
+      :default: โอคานากัน
+    :om:
+      :default: โอโรโม
+    :or:
+      :default: โอดิยา
+    :os:
+      :default: ออสเซเตีย
+    :osa:
+      :default: โอซากี
+    :ota:
+      :default: ตุรกีออตโตมัน
+    :pa:
+      :default: ปัญจาบ
+    :pag:
+      :default: ปังกาซีนัน
+    :pal:
+      :default: ปะห์ลาวี
+    :pam:
+      :default: ปัมปังกา
+    :pap:
+      :default: ปาเปียเมนโต
+    :pau:
+      :default: ปาเลา
+    :pcd:
+      :default: ปิการ์
+    :pcm:
+      :default: ไนจีเรียนพิดจิน
+    :pdc:
+      :default: เยอรมันเพนซิลเวเนีย
+    :pdt:
+      :default: เพลาท์ดิช
+    :peo:
+      :default: เปอร์เซียโบราณ
+    :pfl:
+      :default: เยอรมันพาลาทิเนต
+    :phn:
+      :default: ฟินิเชีย
+    :pi:
+      :default: บาลี
+    :pis:
+      :default: พิดจิน
+    :pl:
+      :default: โปแลนด์
+    :pms:
+      :default: พีดมอนต์
+    :pnt:
+      :default: พอนติก
+    :pon:
+      :default: พอห์นเพ
+    :pqm:
+      :default: มาเลไซท์-ปัสมาโควดี
+    :prg:
+      :default: ปรัสเซีย
+    :pro:
+      :default: โปรวองซาลโบราณ
+    :ps:
+      :default: พัชโต
+      :variant: พุชโต
+    :pt:
+      :default: โปรตุเกส
+    :pt-BR:
+      :default: โปรตุเกส - บราซิล
+    :pt-PT:
+      :default: โปรตุเกส - ยุโรป
+    :qu:
+      :default: เคชวา
+    :quc:
+      :default: กีเช
+    :qug:
+      :default: ควิชัวไฮแลนด์ชิมโบราโซ
+    :raj:
+      :default: ราชสถาน
+    :rap:
+      :default: ราปานูอี
+    :rar:
+      :default: ราโรทองกา
+    :rgn:
+      :default: โรมัณโญ
+    :rhg:
+      :default: โรฮิงญา
+    :rif:
+      :default: ริฟฟิอัน
+    :rm:
+      :default: โรแมนซ์
+    :rn:
+      :default: บุรุนดี
+    :ro:
+      :default: โรมาเนีย
+    :ro-MD:
+      :default: มอลโดวา
+    :rof:
+      :default: รอมโบ
+    :rom:
+      :default: โรมานี
+    :rtm:
+      :default: โรทูมัน
+    :ru:
+      :default: รัสเซีย
+    :rue:
+      :default: รูซิน
+    :rug:
+      :default: โรเวียนา
+    :rup:
+      :default: อาโรมาเนีย
+    :rw:
+      :default: รวันดา
+    :rwk:
+      :default: รวา
+    :sa:
+      :default: สันสกฤต
+    :sad:
+      :default: ซันดาเว
+    :sah:
+      :default: ซาคา
+    :sam:
+      :default: อราเมอิกซามาเรีย
+    :saq:
+      :default: แซมบูรู
+    :sas:
+      :default: ซาซัก
+    :sat:
+      :default: สันตาลี
+    :saz:
+      :default: เสาราษฏร์
+    :sba:
+      :default: กัมเบ
+    :sbp:
+      :default: แซงกู
+    :sc:
+      :default: ซาร์เดญา
+    :scn:
+      :default: ซิซิลี
+    :sco:
+      :default: สกอตส์
+    :sd:
+      :default: สินธิ
+    :sdc:
+      :default: ซาร์ดิเนียซาสซารี
+    :sdh:
+      :default: เคอร์ดิชใต้
+    :se:
+      :default: ซามิเหนือ
+    :see:
+      :default: เซนิกา
+    :seh:
+      :default: เซนา
+    :sei:
+      :default: เซรี
+    :sel:
+      :default: เซลคุป
+    :ses:
+      :default: โคย์ราโบโรเซนนี
+    :sg:
+      :default: ซันโก
+    :sga:
+      :default: ไอริชโบราณ
+    :sgs:
+      :default: ซาโมจิเตียน
+    :sh:
+      :default: เซอร์โบ-โครเอเชีย
+    :shi:
+      :default: ทาเชลีห์ท
+    :shn:
+      :default: ไทใหญ่
+    :shu:
+      :default: อาหรับ-ชาด
+    :si:
+      :default: สิงหล
+    :sid:
+      :default: ซิดาโม
+    :sk:
+      :default: สโลวัก
+    :sl:
+      :default: สโลวีเนีย
+    :slh:
+      :default: ลูชูตซีดใต้
+    :sli:
+      :default: ไซลีเซียตอนล่าง
+    :sly:
+      :default: เซลายาร์
+    :sm:
+      :default: ซามัว
+    :sma:
+      :default: ซามิใต้
+    :smj:
+      :default: ซามิลูเล
+    :smn:
+      :default: ซามิอีนารี
+    :sms:
+      :default: ซามิสคอลต์
+    :sn:
+      :default: โชนา
+    :snk:
+      :default: โซนีนเก
+    :so:
+      :default: โซมาลี
+    :sog:
+      :default: ซอกดีน
+    :sq:
+      :default: แอลเบเนีย
+    :sr:
+      :default: เซอร์เบีย
+    :srn:
+      :default: สรานานตองโก
+    :srr:
+      :default: เซแรร์
+    :ss:
+      :default: สวาติ
+    :ssy:
+      :default: ซาโฮ
+    :st:
+      :default: โซโทใต้
+    :stq:
+      :default: ฟรีเซียนซัทเธอร์แลนด์
+    :str:
+      :default: สเตรตส์ซาลิช
+    :su:
+      :default: ซุนดา
+    :suk:
+      :default: ซูคูมา
+    :sus:
+      :default: ซูซู
+    :sux:
+      :default: ซูเมอ
+    :sv:
+      :default: สวีเดน
+    :sw:
+      :default: สวาฮีลี
+    :sw-CD:
+      :default: สวาฮีลี - คองโก
+    :swb:
+      :default: โคเมอเรีย
+    :syc:
+      :default: ซีเรียแบบดั้งเดิม
+    :syr:
+      :default: ซีเรีย
+    :szl:
+      :default: ไซลีเซีย
+    :ta:
+      :default: ทมิฬ
+    :tce:
+      :default: ทัชโชนใต้
+    :tcy:
+      :default: ตูลู
+    :te:
+      :default: เตลูกู
+    :tem:
+      :default: ทิมเน
+    :teo:
+      :default: เตโซ
+    :ter:
+      :default: เทเรโน
+    :tet:
+      :default: เตตุม
+    :tg:
+      :default: ทาจิก
+    :tgx:
+      :default: ทากิช
+    :th:
+      :default: ไทย
+    :tht:
+      :default: ทาลทาน
+    :ti:
+      :default: ติกริญญา
+    :tig:
+      :default: ตีเกร
+    :tiv:
+      :default: ทิฟ
+    :tk:
+      :default: เติร์กเมน
+    :tkl:
+      :default: โตเกเลา
+    :tkr:
+      :default: แซคเซอร์
+    :tl:
+      :default: ตากาล็อก
+    :tlh:
+      :default: คลิงงอน
+    :tli:
+      :default: ทลิงกิต
+    :tly:
+      :default: ทาลิช
+    :tmh:
+      :default: ทามาเชก
+    :tn:
+      :default: สวานา
+    :to:
+      :default: ตองกา
+    :tog:
+      :default: ไนอะซาตองกา
+    :tok:
+      :default: โทคิโพนา
+    :tpi:
+      :default: ท็อกพิซิน
+    :tr:
+      :default: ตุรกี
+    :tru:
+      :default: ตูโรโย
+    :trv:
+      :default: ทาโรโก
+    :ts:
+      :default: ซองกา
+    :tsd:
+      :default: ซาโคเนีย
+    :tsi:
+      :default: ซิมชีแอน
+    :tt:
+      :default: ตาตาร์
+    :ttm:
+      :default: ทัชโชนเหนือ
+    :ttt:
+      :default: ตัตมุสลิม
+    :tum:
+      :default: ทุมบูกา
+    :tvl:
+      :default: ตูวาลู
+    :tw:
+      :default: ทวิ
+    :twq:
+      :default: ตัสซาวัค
+    :ty:
+      :default: ตาฮิตี
+    :tyv:
+      :default: ตูวา
+    :tzm:
+      :default: ทามาไซต์แอตลาสกลาง
+    :udm:
+      :default: อุดมูร์ต
+    :ug:
+      :default: อุยกูร์
+    :uga:
+      :default: ยูการิต
+    :uk:
+      :default: ยูเครน
+    :umb:
+      :default: อุมบุนดู
+    :und:
+      :default: ภาษาที่ไม่รู้จัก
+    :ur:
+      :default: อูรดู
+    :uz:
+      :default: อุซเบก
+    :vai:
+      :default: ไว
+    :ve:
+      :default: เวนดา
+    :vec:
+      :default: เวเนโต้
+    :vep:
+      :default: เวปส์
+    :vi:
+      :default: เวียดนาม
+    :vls:
+      :default: เฟลมิชตะวันตก
+    :vmf:
+      :default: เมน-ฟรานโกเนีย
+    :vmw:
+      :default: มากัววา
+    :vo:
+      :default: โวลาพึค
+    :vot:
+      :default: โวทิก
+    :vro:
+      :default: โวโร
+    :vun:
+      :default: วุนจู
+    :wa:
+      :default: วอลลูน
+    :wae:
+      :default: วัลเซอร์
+    :wal:
+      :default: โวแลตตา
+    :war:
+      :default: วาเรย์
+    :was:
+      :default: วาโช
+    :wbp:
+      :default: วอล์เพอร์รี
+    :wo:
+      :default: โวลอฟ
+    :wuu:
+      :default: จีนอู๋
+    :xal:
+      :default: คัลมืยค์
+    :xh:
+      :default: คะห์โอซา
+    :xmf:
+      :default: เมเกรเลีย
+    :xnr:
+      :default: กังกรี
+    :xog:
+      :default: โซกา
+    :yao:
+      :default: เย้า
+    :yap:
+      :default: ยัป
+    :yav:
+      :default: แยงเบน
+    :ybb:
+      :default: เยมบา
+    :yi:
+      :default: ยิดดิช
+    :yo:
+      :default: โยรูบา
+    :yrl:
+      :default: เหงงกาตุ
+    :yue:
+      :default: กวางตุ้ง
+      :menu: จีน (กวางตุ้ง)
+    :za:
+      :default: จ้วง
+    :zap:
+      :default: ซาโปเตก
+    :zbl:
+      :default: บลิสซิมโบลส์
+    :zea:
+      :default: เซแลนด์
+    :zen:
+      :default: เซนากา
+    :zgh:
+      :default: ทามาไซต์โมร็อกโกมาตรฐาน
+    :zh:
+      :default: จีน
+      :menu: จีนกลาง
+    :zh-Hans:
+      :default: จีนตัวย่อ
+      :long: จีนกลาง (ตัวย่อ)
+    :zh-Hant:
+      :default: จีนตัวเต็ม
+      :long: จีนกลาง (ตัวเต็ม)
+    :zu:
+      :default: ซูลู
+    :zun:
+      :default: ซูนิ
+    :zxx:
+      :default: ไม่มีข้อมูลภาษา
+    :zza:
+      :default: ซาซา

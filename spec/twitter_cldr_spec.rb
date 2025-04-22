@@ -26,6 +26,11 @@ describe TwitterCldr do
       expect(TwitterCldr.supported_locale?('en-GB')).to eq(true)
       expect(TwitterCldr.supported_locale?('zh-Hant')).to eq(true)
     end
+
+    it "should return false if the language isn't supported and ancestor fallbacks are disallowed" do
+      expect(TwitterCldr.supported_locale?("nn")).to eq(true)
+      expect(TwitterCldr.supported_locale?("nn", allow_ancestors: false)).to eq(false)
+    end
   end
 
   describe "#supported_locales" do
@@ -53,6 +58,19 @@ describe TwitterCldr do
       expect(TwitterCldr.normalize_locale(:'fr-ca')).to eq(:'fr-CA')
       expect(TwitterCldr.normalize_locale(:'fr-CA')).to eq(:'fr-CA')
       expect(TwitterCldr.normalize_locale(:'es-419')).to eq(:'es-419')
+    end
+
+    it "picks an ancestor locale if the given locale isn't supported but one of its ancestors is" do
+      expect(TwitterCldr.normalize_locale(:nn)).to eq(:no)
+    end
+
+    it "raises an error if the locale isn't supported" do
+      expect { TwitterCldr.normalize_locale(:xx) }.to raise_error(TwitterCldr::UnsupportedLocaleError)
+    end
+
+    it "raises an error if the language isn't supported and ancestor fallbacks are disallowed" do
+      expect { TwitterCldr.normalize_locale(:nn) }.to_not raise_error
+      expect { TwitterCldr.normalize_locale(:nn, allow_ancestors: false) }.to raise_error(TwitterCldr::UnsupportedLocaleError)
     end
   end
 

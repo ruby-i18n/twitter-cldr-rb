@@ -1,450 +1,904 @@
 ---
 :eo:
   :languages:
-    :aa: afara
-    :ab: abĥaza
-    :ace: aĉea
-    :ada: dangba
-    :ady: adigea
-    :af: afrikansa
-    :ain: ajnua
-    :ak: akana
-    :ale: aleuta
-    :alt: sud-altaja
-    :am: amhara
-    :an: aragona
-    :anp: angika
-    :apc: araba levantenia
-    :ar: araba
-    :ar-001: araba moderna norma
-    :arn: mapuĉa
-    :arp: arapaha
-    :ars: araba naĝda
-    :as: asama
-    :ast: astura
-    :atj: atikameka
-    :av: avara
-    :awa: avadhia
-    :ay: ajmara
-    :az: azerbajĝana
-    :ba: baŝkira
-    :bal: baluĉa
-    :ban: balia
-    :bas: basaa
-    :be: belorusa
-    :bem: bemba
-    :bew: batavia
-    :bez: benaa
-    :bg: bulgara
-    :bgc: harjana
-    :bho: boĝpura
-    :bi: Bislamo
-    :bin: edoa
-    :bla: nigrapieda
-    :blo: aniia
-    :bm: bambara
-    :bn: bengala
-    :bo: tibeta
-    :bqi: baĥtiara
-    :br: bretona
-    :brx: bodoa
-    :bs: bosna
-    :bua: burjata
-    :bug: buĝia
-    :byn: bilena
-    :ca: kataluna
-    :cay: kajuga
-    :ccp: ĉakma
-    :ce: ĉeĉena
-    :ceb: cebua
-    :cgg: kigaa
-    :ch: ĉamora
-    :chk: ĉuuka
-    :chm: maria
-    :cho: ĉaktaa
-    :chp: ĉipevajana
-    :chr: ĉeroka
-    :chy: ĉejena
-    :ckb: kurda centra
-    :clc: ĉilkotina
-    :co: korsika
-    :cop: kopta
-    :crg: miĉifa
-    :crj: kria jakob-golfa suda
-    :crk: kria preria
-    :crl: kria jakob-golfa norda
-    :crm: kria alka
-    :crr: algonkena (Norda Karolino)
-    :cs: ĉeĥa
-    :csw: kria marĉa
-    :cu: malnovslava
-    :cv: ĉuvaŝa
-    :cy: kimra
-    :da: dana
-    :dak: dakota
-    :dar: dargva
-    :dav: taitaa
-    :de: germana
-    :de-AT: germana aŭstra
-    :de-CH: germana svisa
-    :dgr: dogriba
-    :dje: zarmaa
-    :doi: dogra
-    :dsb: malsuprasoraba
-    :dua: dualaa
-    :dv: maldiva
-    :dyo: djola
-    :dz: Dzonko
-    :dzg: dazaa
-    :ebu: embua
-    :ee: evea
-    :efi: efika
-    :eka: ekaĝuka
-    :el: greka
-    :en: angla
-    :en-AU: angla aŭstralia
-    :en-CA: angla kanada
-    :en-GB: angla brita
-    :en-US: angla usona
-    :eo: Esperanto
-    :es: hispana
-    :es-419: hispana amerika
-    :es-ES: hispana eŭropa
-    :es-MX: hispana meksika
-    :et: estona
-    :eu: eŭska
-    :ewo: eunda
-    :fa: persa
-    :ff: fula
-    :fi: finna
-    :fil: filipina
-    :fj: fiĝia
-    :fo: feroa
-    :fon: fonua
-    :fr: franca
-    :fr-CA: franca kanada
-    :fr-CH: franca svisa
-    :frc: kaĵun-franca
-    :frr: nord-frisa
-    :fur: friula
-    :fy: okcident-frisa
-    :ga: irlanda
-    :gd: skot-gaela
-    :gez: geeza
-    :gil: kiribata
-    :gl: galega
-    :gn: gvarania
-    :gor: gorontala
-    :gsw: svisgermana
-    :gu: guĝarata
-    :guz: gusia
-    :gv: manksa
-    :gwi: gviĉina
-    :ha: haŭsa
-    :hai: haida
-    :haw: havaja
-    :hax: sud-haida
-    :he: hebrea
-    :hi: hindia
-    :hil: hiligajnona
-    :hmn: hmonga
-    :hnj: verd-hmonga
-    :hr: kroata
-    :hsb: suprasoraba
-    :ht: haitia kreola
-    :hu: hungara
-    :hup: hupa
-    :hur: halkomelema
-    :hy: armena
-    :hz: herera
-    :ia: Interlingvao
-    :iba: ibana
-    :ibb: ibibia
-    :id: indonezia
-    :ie: Interlingveo
-    :ig: igba
-    :ii: jia
-    :ik: injupiaka
-    :ikt: inuvialuktuna
-    :ilo: iloka
-    :inh: inguŝa
-    :io: Ido
-    :is: islanda
-    :isv: interslava
-    :it: itala
-    :iu: inuktituta
-    :ja: japana
-    :jbo: Loĵbano
-    :jmc: ĉaga (Kimaĉame)
-    :jv: java
-    :ka: kartvela
-    :kaa: karakalpaka
-    :kab: kabila
-    :kac: kaĉina
-    :kam: kambaa
-    :kbd: kabarda
-    :kde: makonda
-    :kea: kaboverda kreola
-    :kek: kekĉia
-    :kfo: malinka (Koro)
-    :kgp: kainganga
-    :kha: kasia
-    :ki: kikuja
-    :kj: kuanjama
-    :kk: kazaĥa
-    :kl: gronlanda
-    :kln: kalenĝina
-    :km: kmera
-    :kmb: kimbunda
-    :kn: kanara
-    :ko: korea
-    :kok: konkana
-    :kpe: kpelea
-    :kr: kanura
-    :krc: karaĉaj-balkara
-    :krl: karela
-    :kru: kuruksa
-    :ks: kaŝmira
-    :ksb: ŝambaa
-    :ksh: kolonja
-    :ku: kurmanĉa
-    :kum: kumika
-    :kv: komia
-    :kw: kornvala
-    :ky: kirgiza
-    :la: Latino
-    :lad: judhispana
-    :lag: rangia
-    :lb: luksemburga
-    :lez: lezga
-    :lg: ganda
-    :li: limburga
-    :lij: ligura
-    :lil: lilueta
-    :lkt: lakota
-    :lld: ladina
-    :lmo: lombarda
-    :ln: lingala
-    :lo: laŭa
-    :lou: luiziana kreola
-    :loz: lozia
-    :lrc: nord-lura
-    :lt: litova
-    :ltg: latgala
-    :lu: katanga-luba
-    :lua: kasaja-luba
-    :lun: lundaa
-    :luo: lua
-    :luy: luhia
-    :lv: latva
-    :lzz: laza
-    :mad: madura
-    :mag: magaha
-    :mai: majtila
-    :mak: makasara
-    :mas: masaja
-    :mdf: mokŝa
-    :men: mendea
-    :mer: merua
-    :mfe: maŭricia kreola
-    :mg: malagasa
-    :mgh: makua (Meetto)
-    :mh: marŝala
-    :mi: maoria
-    :mic: mikmaka
-    :min: minankabaŭa
-    :mk: makedona
-    :ml: malajalama
-    :mn: mongola
-    :mni: manipura
-    :moe: inua
-    :moh: mohoka
-    :mos: mosia
-    :mr: marata
-    :ms: malaja
-    :mt: malta
-    :mua: mundanga
-    :mul: pluraj lingvoj
-    :mus: krika
-    :mwl: miranda
-    :mww: blank-hmonga
-    :my: birma
-    :myv: erzja
-    :mzn: mazandarana
-    :na: naura
-    :nap: napola
-    :naq: nama
-    :nb: dannorvega
-    :nd: nord-matabela
-    :nds: platgermana
-    :ne: nepala
-    :new: nevara
-    :ng: ndonga
-    :nia: niasa
-    :niu: niua
-    :nl: nederlanda
-    :nl-BE: flandra
-    :nn: novnorvega
-    :no: norvega
-    :nog: nogaja
-    :nqo: N’Ko
-    :nr: sud-matabela
-    :nso: nord-sota
-    :nus: nuera
-    :nv: navaha
-    :ny: njanĝa
-    :nyn: njankora
-    :oc: okcitana
-    :ojb: oĝibva nordokcidenta
-    :ojc: oĝibva centra
-    :ojw: oĝibva okcidenta
-    :oka: okanagana
-    :om: oroma
-    :or: Orijo
-    :os: oseta
-    :pa: panĝaba
-    :pag: pangasina
-    :pam: pampanga
-    :pap: Papiamento
-    :pau: palaŭa
-    :pcm: niĝeria piĝino
-    :pi: palia
-    :pis: Piĵino
-    :pl: pola
-    :pms: piemonta
-    :pqm: malesita-pasamakvodja
-    :prg: prusa
-    :ps: paŝtua
-    :pt: portugala
-    :pt-BR: portugala brazila
-    :pt-PT: portugala eŭropa
-    :qu: keĉua
-    :quc: kiĉea
-    :raj: raĝastana
-    :rap: rapanuia
-    :rar: maoria kukinsula
-    :rhg: rohinĝa
-    :rif: rifa
-    :rm: romanĉa
-    :rn: burunda
-    :ro: rumana
-    :ro-MD: moldava
-    :rof: ĉaga (Kirombo)
-    :ru: rusa
-    :rup: arumana
-    :rw: ruanda
-    :rwk: ĉaga (Rwa)
-    :sa: Sanskrito
-    :sad: sandavea
-    :sah: jakuta
-    :saq: samburua
-    :sat: santala
-    :sba: gambaja
-    :sbp: sangua
-    :sc: sarda
-    :scn: sicilia
-    :sco: skota
-    :sd: sinda
-    :sdh: sud-kurda
-    :se: nord-samea
-    :sg: sangoa
-    :sgs: ĵemajtia
-    :sh: serbokroata
-    :shi: ŝelha
-    :shn: ŝana
-    :si: sinhala
-    :sid: sidama
-    :sk: slovaka
-    :skr: saraika
-    :sl: slovena
-    :slh: sud-laŝucida
-    :sm: samoa
-    :sma: sud-samea
-    :smj: lule-samea
-    :smn: anar-samea
-    :sms: skolt-samea
-    :sn: ŝona
-    :snk: soninka
-    :so: somala
-    :sq: albana
-    :sr: serba
-    :srn: surinama
-    :ss: svazia
-    :ssy: saha
-    :st: sota
-    :str: saliŝa nord-markola
-    :su: sunda
-    :suk: sukuma
-    :sv: sveda
-    :sw: svahila
-    :swb: komora
-    :syr: siria
-    :szl: silezi-pola
-    :ta: tamila
-    :tce: sud-tuĉona
-    :te: telugua
-    :tem: temna
-    :teo: tesa
-    :tet: tetuna
-    :tg: taĝika
-    :tgx: tagiŝa
-    :th: taja
-    :tht: taltana
-    :ti: tigraja
-    :tig: tigrea
-    :tk: turkmena
-    :tl: tagaloga
-    :tlh: klingona
-    :tli: tlingita
-    :tn: cvana
-    :to: tonga
-    :tok: Tokipono
-    :tpi: Tokpisino
-    :tr: turka
-    :trv: sedeka
-    :trw: torvalia
-    :ts: conga
-    :tt: tatara
-    :ttm: nord-tuĉona
-    :tum: tumbuka
-    :tvl: tuvala
-    :ty: tahitia
-    :tyv: tuva
-    :tzm: tamaziĥta mez-atlasa
-    :udm: udmurta
-    :ug: ujgura
-    :uk: ukraina
-    :umb: ovimbunda
-    :und: nekonata lingvo
-    :ur: Urduo
-    :uz: uzbeka
-    :vai: vaja
-    :ve: vendaa
-    :vec: venecia
-    :vi: vjetnama
-    :vmw: makua
-    :vo: Volapuko
-    :vun: ĉaga (Kivunjo)
-    :wa: valona
-    :wae: germana valza
-    :wal: velajtaa
-    :war: varaja
-    :wo: volofa
-    :wuu: vua
-    :xal: kalmuka
-    :xh: ksosa
-    :xnr: kangra
-    :xog: soga
-    :yi: judgermana
-    :yo: joruba
-    :yrl: nengatua
-    :yue: kantona
-    :za: ĝuanga
-    :zgh: tamaziĥta maroka norma
-    :zh: ĉina
-    :zh-Hans: ĉina simpligita
-    :zh-Hant: ĉina tradicia
-    :zu: zulua
-    :zun: zunjia
-    :zxx: nelingvaĵo
-    :zza: zazaa
+    :aa:
+      :default: afara
+    :ab:
+      :default: abĥaza
+    :ace:
+      :default: aĉea
+    :ada:
+      :default: dangba
+    :ady:
+      :default: adigea
+    :af:
+      :default: afrikansa
+    :ain:
+      :default: ajnua
+    :ak:
+      :default: akana
+    :ale:
+      :default: aleuta
+    :alt:
+      :default: sud-altaja
+    :am:
+      :default: amhara
+    :an:
+      :default: aragona
+    :anp:
+      :default: angika
+    :apc:
+      :default: araba levantenia
+    :ar:
+      :default: araba
+    :ar-001:
+      :default: araba moderna norma
+    :arn:
+      :default: mapuĉa
+    :arp:
+      :default: arapaha
+    :ars:
+      :default: araba naĝda
+    :as:
+      :default: asama
+    :ast:
+      :default: astura
+    :atj:
+      :default: atikameka
+    :av:
+      :default: avara
+    :awa:
+      :default: avadhia
+    :ay:
+      :default: ajmara
+    :az:
+      :default: azerbajĝana
+      :short: azera
+    :ba:
+      :default: baŝkira
+    :bal:
+      :default: baluĉa
+    :ban:
+      :default: balia
+    :bas:
+      :default: basaa
+    :be:
+      :default: belorusa
+    :bem:
+      :default: bemba
+    :bew:
+      :default: batavia
+    :bez:
+      :default: benaa
+    :bg:
+      :default: bulgara
+    :bgc:
+      :default: harjana
+    :bho:
+      :default: boĝpura
+    :bi:
+      :default: Bislamo
+    :bin:
+      :default: edoa
+    :bla:
+      :default: nigrapieda
+    :blo:
+      :default: aniia
+    :bm:
+      :default: bambara
+    :bn:
+      :default: bengala
+    :bo:
+      :default: tibeta
+    :bqi:
+      :default: baĥtiara
+    :br:
+      :default: bretona
+    :brx:
+      :default: bodoa
+    :bs:
+      :default: bosna
+    :bua:
+      :default: burjata
+    :bug:
+      :default: buĝia
+    :byn:
+      :default: bilena
+    :ca:
+      :default: kataluna
+    :cay:
+      :default: kajuga
+    :ccp:
+      :default: ĉakma
+    :ce:
+      :default: ĉeĉena
+    :ceb:
+      :default: cebua
+    :cgg:
+      :default: kigaa
+    :ch:
+      :default: ĉamora
+    :chk:
+      :default: ĉuuka
+    :chm:
+      :default: maria
+    :cho:
+      :default: ĉaktaa
+    :chp:
+      :default: ĉipevajana
+    :chr:
+      :default: ĉeroka
+    :chy:
+      :default: ĉejena
+    :ckb:
+      :default: kurda centra
+      :menu: kurda, centra
+      :variant: kurda, sorana
+    :clc:
+      :default: ĉilkotina
+    :co:
+      :default: korsika
+    :cop:
+      :default: kopta
+    :crg:
+      :default: miĉifa
+    :crj:
+      :default: kria jakob-golfa suda
+    :crk:
+      :default: kria preria
+    :crl:
+      :default: kria jakob-golfa norda
+    :crm:
+      :default: kria alka
+    :crr:
+      :default: algonkena (Norda Karolino)
+    :cs:
+      :default: ĉeĥa
+    :csw:
+      :default: kria marĉa
+    :cu:
+      :default: malnovslava
+    :cv:
+      :default: ĉuvaŝa
+    :cy:
+      :default: kimra
+    :da:
+      :default: dana
+    :dak:
+      :default: dakota
+    :dar:
+      :default: dargva
+    :dav:
+      :default: taitaa
+    :de:
+      :default: germana
+    :de-AT:
+      :default: germana aŭstra
+    :de-CH:
+      :default: germana svisa
+    :dgr:
+      :default: dogriba
+    :dje:
+      :default: zarmaa
+    :doi:
+      :default: dogra
+    :dsb:
+      :default: malsuprasoraba
+    :dua:
+      :default: dualaa
+    :dv:
+      :default: maldiva
+    :dyo:
+      :default: djola
+    :dz:
+      :default: Dzonko
+    :dzg:
+      :default: dazaa
+    :ebu:
+      :default: embua
+    :ee:
+      :default: evea
+    :efi:
+      :default: efika
+    :eka:
+      :default: ekaĝuka
+    :el:
+      :default: greka
+    :en:
+      :default: angla
+    :en-AU:
+      :default: angla aŭstralia
+    :en-CA:
+      :default: angla kanada
+    :en-GB:
+      :default: angla brita
+    :en-US:
+      :default: angla usona
+    :eo:
+      :default: Esperanto
+    :es:
+      :default: hispana
+    :es-419:
+      :default: hispana amerika
+    :es-ES:
+      :default: hispana eŭropa
+    :es-MX:
+      :default: hispana meksika
+    :et:
+      :default: estona
+    :eu:
+      :default: eŭska
+    :ewo:
+      :default: eunda
+    :fa:
+      :default: persa
+    :ff:
+      :default: fula
+    :fi:
+      :default: finna
+    :fil:
+      :default: filipina
+    :fj:
+      :default: fiĝia
+    :fo:
+      :default: feroa
+    :fon:
+      :default: fonua
+    :fr:
+      :default: franca
+    :fr-CA:
+      :default: franca kanada
+    :fr-CH:
+      :default: franca svisa
+    :frc:
+      :default: kaĵun-franca
+    :frr:
+      :default: nord-frisa
+    :fur:
+      :default: friula
+    :fy:
+      :default: okcident-frisa
+    :ga:
+      :default: irlanda
+    :gd:
+      :default: skot-gaela
+    :gez:
+      :default: geeza
+    :gil:
+      :default: kiribata
+    :gl:
+      :default: galega
+    :gn:
+      :default: gvarania
+    :gor:
+      :default: gorontala
+    :gsw:
+      :default: svisgermana
+    :gu:
+      :default: guĝarata
+    :guz:
+      :default: gusia
+    :gv:
+      :default: manksa
+    :gwi:
+      :default: gviĉina
+    :ha:
+      :default: haŭsa
+    :hai:
+      :default: haida
+    :haw:
+      :default: havaja
+    :hax:
+      :default: sud-haida
+    :he:
+      :default: hebrea
+    :hi:
+      :default: hindia
+    :hil:
+      :default: hiligajnona
+    :hmn:
+      :default: hmonga
+    :hnj:
+      :default: verd-hmonga
+    :hr:
+      :default: kroata
+    :hsb:
+      :default: suprasoraba
+    :ht:
+      :default: haitia kreola
+    :hu:
+      :default: hungara
+    :hup:
+      :default: hupa
+    :hur:
+      :default: halkomelema
+    :hy:
+      :default: armena
+    :hz:
+      :default: herera
+    :ia:
+      :default: Interlingvao
+    :iba:
+      :default: ibana
+    :ibb:
+      :default: ibibia
+    :id:
+      :default: indonezia
+    :ie:
+      :default: Interlingveo
+    :ig:
+      :default: igba
+    :ii:
+      :default: jia
+    :ik:
+      :default: injupiaka
+    :ikt:
+      :default: inuvialuktuna
+    :ilo:
+      :default: iloka
+    :inh:
+      :default: inguŝa
+    :io:
+      :default: Ido
+    :is:
+      :default: islanda
+    :isv:
+      :default: interslava
+    :it:
+      :default: itala
+    :iu:
+      :default: inuktituta
+    :ja:
+      :default: japana
+    :jbo:
+      :default: Loĵbano
+    :jmc:
+      :default: ĉaga (Kimaĉame)
+    :jv:
+      :default: java
+    :ka:
+      :default: kartvela
+    :kaa:
+      :default: karakalpaka
+    :kab:
+      :default: kabila
+    :kac:
+      :default: kaĉina
+    :kam:
+      :default: kambaa
+    :kbd:
+      :default: kabarda
+    :kde:
+      :default: makonda
+    :kea:
+      :default: kaboverda kreola
+    :kek:
+      :default: kekĉia
+    :kfo:
+      :default: malinka (Koro)
+    :kgp:
+      :default: kainganga
+    :kha:
+      :default: kasia
+    :ki:
+      :default: kikuja
+    :kj:
+      :default: kuanjama
+    :kk:
+      :default: kazaĥa
+    :kl:
+      :default: gronlanda
+    :kln:
+      :default: kalenĝina
+    :km:
+      :default: kmera
+    :kmb:
+      :default: kimbunda
+    :kn:
+      :default: kanara
+    :ko:
+      :default: korea
+    :kok:
+      :default: konkana
+    :kpe:
+      :default: kpelea
+    :kr:
+      :default: kanura
+    :krc:
+      :default: karaĉaj-balkara
+    :krl:
+      :default: karela
+    :kru:
+      :default: kuruksa
+    :ks:
+      :default: kaŝmira
+    :ksb:
+      :default: ŝambaa
+    :ksh:
+      :default: kolonja
+    :ku:
+      :default: kurmanĉa
+    :kum:
+      :default: kumika
+    :kv:
+      :default: komia
+    :kw:
+      :default: kornvala
+    :ky:
+      :default: kirgiza
+    :la:
+      :default: Latino
+    :lad:
+      :default: judhispana
+    :lag:
+      :default: rangia
+    :lb:
+      :default: luksemburga
+    :lez:
+      :default: lezga
+    :lg:
+      :default: ganda
+    :li:
+      :default: limburga
+    :lij:
+      :default: ligura
+    :lil:
+      :default: lilueta
+    :lkt:
+      :default: lakota
+    :lld:
+      :default: ladina
+    :lmo:
+      :default: lombarda
+    :ln:
+      :default: lingala
+    :lo:
+      :default: laŭa
+    :lou:
+      :default: luiziana kreola
+    :loz:
+      :default: lozia
+    :lrc:
+      :default: nord-lura
+    :lt:
+      :default: litova
+    :ltg:
+      :default: latgala
+    :lu:
+      :default: katanga-luba
+    :lua:
+      :default: kasaja-luba
+    :lun:
+      :default: lundaa
+    :luo:
+      :default: lua
+    :luy:
+      :default: luhia
+    :lv:
+      :default: latva
+    :lzz:
+      :default: laza
+    :mad:
+      :default: madura
+    :mag:
+      :default: magaha
+    :mai:
+      :default: majtila
+    :mak:
+      :default: makasara
+    :mas:
+      :default: masaja
+    :mdf:
+      :default: mokŝa
+    :men:
+      :default: mendea
+    :mer:
+      :default: merua
+    :mfe:
+      :default: maŭricia kreola
+    :mg:
+      :default: malagasa
+    :mgh:
+      :default: makua (Meetto)
+    :mh:
+      :default: marŝala
+    :mi:
+      :default: maoria
+    :mic:
+      :default: mikmaka
+    :min:
+      :default: minankabaŭa
+    :mk:
+      :default: makedona
+    :ml:
+      :default: malajalama
+    :mn:
+      :default: mongola
+    :mni:
+      :default: manipura
+    :moe:
+      :default: inua
+    :moh:
+      :default: mohoka
+    :mos:
+      :default: mosia
+    :mr:
+      :default: marata
+    :ms:
+      :default: malaja
+    :mt:
+      :default: malta
+    :mua:
+      :default: mundanga
+    :mul:
+      :default: pluraj lingvoj
+    :mus:
+      :default: krika
+    :mwl:
+      :default: miranda
+    :mww:
+      :default: blank-hmonga
+    :my:
+      :default: birma
+    :myv:
+      :default: erzja
+    :mzn:
+      :default: mazandarana
+    :na:
+      :default: naura
+    :nap:
+      :default: napola
+    :naq:
+      :default: nama
+    :nb:
+      :default: dannorvega
+    :nd:
+      :default: nord-matabela
+    :nds:
+      :default: platgermana
+    :ne:
+      :default: nepala
+    :new:
+      :default: nevara
+    :ng:
+      :default: ndonga
+    :nia:
+      :default: niasa
+    :niu:
+      :default: niua
+    :nl:
+      :default: nederlanda
+    :nl-BE:
+      :default: flandra
+    :nn:
+      :default: novnorvega
+    :no:
+      :default: norvega
+    :nog:
+      :default: nogaja
+    :nqo:
+      :default: N’Ko
+    :nr:
+      :default: sud-matabela
+    :nso:
+      :default: nord-sota
+    :nus:
+      :default: nuera
+    :nv:
+      :default: navaha
+    :ny:
+      :default: njanĝa
+    :nyn:
+      :default: njankora
+    :oc:
+      :default: okcitana
+    :ojb:
+      :default: oĝibva nordokcidenta
+    :ojc:
+      :default: oĝibva centra
+    :ojw:
+      :default: oĝibva okcidenta
+    :oka:
+      :default: okanagana
+    :om:
+      :default: oroma
+    :or:
+      :default: Orijo
+    :os:
+      :default: oseta
+    :pa:
+      :default: panĝaba
+    :pag:
+      :default: pangasina
+    :pam:
+      :default: pampanga
+    :pap:
+      :default: Papiamento
+    :pau:
+      :default: palaŭa
+    :pcm:
+      :default: niĝeria piĝino
+    :pi:
+      :default: palia
+    :pis:
+      :default: Piĵino
+    :pl:
+      :default: pola
+    :pms:
+      :default: piemonta
+    :pqm:
+      :default: malesita-pasamakvodja
+    :prg:
+      :default: prusa
+    :ps:
+      :default: paŝtua
+    :pt:
+      :default: portugala
+    :pt-BR:
+      :default: portugala brazila
+    :pt-PT:
+      :default: portugala eŭropa
+    :qu:
+      :default: keĉua
+    :quc:
+      :default: kiĉea
+    :raj:
+      :default: raĝastana
+    :rap:
+      :default: rapanuia
+    :rar:
+      :default: maoria kukinsula
+    :rhg:
+      :default: rohinĝa
+    :rif:
+      :default: rifa
+    :rm:
+      :default: romanĉa
+    :rn:
+      :default: burunda
+    :ro:
+      :default: rumana
+    :ro-MD:
+      :default: moldava
+    :rof:
+      :default: ĉaga (Kirombo)
+    :ru:
+      :default: rusa
+    :rup:
+      :default: arumana
+    :rw:
+      :default: ruanda
+    :rwk:
+      :default: ĉaga (Rwa)
+    :sa:
+      :default: Sanskrito
+    :sad:
+      :default: sandavea
+    :sah:
+      :default: jakuta
+    :saq:
+      :default: samburua
+    :sat:
+      :default: santala
+    :sba:
+      :default: gambaja
+    :sbp:
+      :default: sangua
+    :sc:
+      :default: sarda
+    :scn:
+      :default: sicilia
+    :sco:
+      :default: skota
+    :sd:
+      :default: sinda
+    :sdh:
+      :default: sud-kurda
+    :se:
+      :default: nord-samea
+    :sg:
+      :default: sangoa
+    :sgs:
+      :default: ĵemajtia
+    :sh:
+      :default: serbokroata
+    :shi:
+      :default: ŝelha
+    :shn:
+      :default: ŝana
+    :si:
+      :default: sinhala
+    :sid:
+      :default: sidama
+    :sk:
+      :default: slovaka
+    :skr:
+      :default: saraika
+    :sl:
+      :default: slovena
+    :slh:
+      :default: sud-laŝucida
+    :sm:
+      :default: samoa
+    :sma:
+      :default: sud-samea
+    :smj:
+      :default: lule-samea
+    :smn:
+      :default: anar-samea
+    :sms:
+      :default: skolt-samea
+    :sn:
+      :default: ŝona
+    :snk:
+      :default: soninka
+    :so:
+      :default: somala
+    :sq:
+      :default: albana
+    :sr:
+      :default: serba
+    :srn:
+      :default: surinama
+    :ss:
+      :default: svazia
+    :ssy:
+      :default: saha
+    :st:
+      :default: sota
+    :str:
+      :default: saliŝa nord-markola
+    :su:
+      :default: sunda
+    :suk:
+      :default: sukuma
+    :sv:
+      :default: sveda
+    :sw:
+      :default: svahila
+    :swb:
+      :default: komora
+    :syr:
+      :default: siria
+    :szl:
+      :default: silezi-pola
+    :ta:
+      :default: tamila
+    :tce:
+      :default: sud-tuĉona
+    :te:
+      :default: telugua
+    :tem:
+      :default: temna
+    :teo:
+      :default: tesa
+    :tet:
+      :default: tetuna
+    :tg:
+      :default: taĝika
+    :tgx:
+      :default: tagiŝa
+    :th:
+      :default: taja
+    :tht:
+      :default: taltana
+    :ti:
+      :default: tigraja
+    :tig:
+      :default: tigrea
+    :tk:
+      :default: turkmena
+    :tl:
+      :default: tagaloga
+    :tlh:
+      :default: klingona
+    :tli:
+      :default: tlingita
+    :tn:
+      :default: cvana
+    :to:
+      :default: tonga
+    :tok:
+      :default: Tokipono
+    :tpi:
+      :default: Tokpisino
+    :tr:
+      :default: turka
+    :trv:
+      :default: sedeka
+    :trw:
+      :default: torvalia
+    :ts:
+      :default: conga
+    :tt:
+      :default: tatara
+    :ttm:
+      :default: nord-tuĉona
+    :tum:
+      :default: tumbuka
+    :tvl:
+      :default: tuvala
+    :ty:
+      :default: tahitia
+    :tyv:
+      :default: tuva
+    :tzm:
+      :default: tamaziĥta mez-atlasa
+    :udm:
+      :default: udmurta
+    :ug:
+      :default: ujgura
+    :uk:
+      :default: ukraina
+    :umb:
+      :default: ovimbunda
+    :und:
+      :default: nekonata lingvo
+    :ur:
+      :default: Urduo
+    :uz:
+      :default: uzbeka
+    :vai:
+      :default: vaja
+    :ve:
+      :default: vendaa
+    :vec:
+      :default: venecia
+    :vi:
+      :default: vjetnama
+    :vmw:
+      :default: makua
+    :vo:
+      :default: Volapuko
+    :vun:
+      :default: ĉaga (Kivunjo)
+    :wa:
+      :default: valona
+    :wae:
+      :default: germana valza
+    :wal:
+      :default: velajtaa
+    :war:
+      :default: varaja
+    :wo:
+      :default: volofa
+    :wuu:
+      :default: vua
+    :xal:
+      :default: kalmuka
+    :xh:
+      :default: ksosa
+    :xnr:
+      :default: kangra
+    :xog:
+      :default: soga
+    :yi:
+      :default: judgermana
+    :yo:
+      :default: joruba
+    :yrl:
+      :default: nengatua
+    :yue:
+      :default: kantona
+      :menu: ĉina kantona
+    :za:
+      :default: ĝuanga
+    :zgh:
+      :default: tamaziĥta maroka norma
+    :zh:
+      :default: ĉina
+      :menu: ĉina, normlingvo
+    :zh-Hans:
+      :default: ĉina simpligita
+      :long: ĉina normlingvo simpligita
+    :zh-Hant:
+      :default: ĉina tradicia
+      :long: ĉina normlingvo tradicia
+    :zu:
+      :default: zulua
+    :zun:
+      :default: zunjia
+    :zxx:
+      :default: nelingvaĵo
+    :zza:
+      :default: zazaa
