@@ -110,7 +110,7 @@ module TwitterCldr
 
         def identify_subtags(locale_text)
           candidates = split(locale_text)
-          return unless candidates[0]
+          return [] unless candidates[0]
 
           subtags = []
 

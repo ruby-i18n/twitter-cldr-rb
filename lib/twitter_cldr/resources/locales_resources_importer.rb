@@ -52,7 +52,6 @@ module TwitterCldr
 
       LOCALE_COMPONENTS = %w[
         layout
-        languages
         currencies
         plural_rules
         fields

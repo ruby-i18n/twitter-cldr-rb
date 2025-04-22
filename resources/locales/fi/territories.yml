@@ -1,267 +1,608 @@
 ---
 :fi:
   :territories:
-    :ac: Ascension-saari
-    :ad: Andorra
-    :ae: Arabiemiirikunnat
-    :af: Afganistan
-    :ag: Antigua ja Barbuda
-    :ai: Anguilla
-    :al: Albania
-    :am: Armenia
-    :ao: Angola
-    :aq: Antarktis
-    :ar: Argentiina
-    :as: Amerikan Samoa
-    :at: Itävalta
-    :au: Australia
-    :aw: Aruba
-    :ax: Ahvenanmaa
-    :az: Azerbaidžan
-    :ba: Bosnia ja Hertsegovina
-    :bb: Barbados
-    :bd: Bangladesh
-    :be: Belgia
-    :bf: Burkina Faso
-    :bg: Bulgaria
-    :bh: Bahrain
-    :bi: Burundi
-    :bj: Benin
-    :bl: Saint-Barthélemy
-    :bm: Bermuda
-    :bn: Brunei
-    :bo: Bolivia
-    :bq: Karibian Alankomaat
-    :br: Brasilia
-    :bs: Bahama
-    :bt: Bhutan
-    :bv: Bouvet’nsaari
-    :bw: Botswana
-    :by: Valko-Venäjä
-    :bz: Belize
-    :ca: Kanada
-    :cc: Kookossaaret (Keelingsaaret)
-    :cd: Kongon demokraattinen tasavalta
-    :cf: Keski-Afrikan tasavalta
-    :cg: Kongon tasavalta
-    :ch: Sveitsi
-    :ci: Norsunluurannikko
-    :ck: Cookinsaaret
-    :cl: Chile
-    :cm: Kamerun
-    :cn: Kiina
-    :co: Kolumbia
-    :cp: Clippertoninsaari
-    :cq: Sark
-    :cr: Costa Rica
-    :cu: Kuuba
-    :cv: Kap Verde
-    :cw: Curaçao
-    :cx: Joulusaari
-    :cy: Kypros
-    :cz: Tšekki
-    :de: Saksa
-    :dg: Diego Garcia
-    :dj: Djibouti
-    :dk: Tanska
-    :dm: Dominica
-    :do: Dominikaaninen tasavalta
-    :dz: Algeria
-    :ea: Ceuta ja Melilla
-    :ec: Ecuador
-    :ee: Viro
-    :eg: Egypti
-    :eh: Länsi-Sahara
-    :er: Eritrea
-    :es: Espanja
-    :et: Etiopia
-    :eu: Euroopan unioni
-    :ez: euroalue
-    :fi: Suomi
-    :fj: Fidži
-    :fk: Falklandinsaaret
-    :fm: Mikronesia
-    :fo: Färsaaret
-    :fr: Ranska
-    :ga: Gabon
-    :gb: Iso-Britannia
-    :gd: Grenada
-    :ge: Georgia
-    :gf: Ranskan Guayana
-    :gg: Guernsey
-    :gh: Ghana
-    :gi: Gibraltar
-    :gl: Grönlanti
-    :gm: Gambia
-    :gn: Guinea
-    :gp: Guadeloupe
-    :gq: Päiväntasaajan Guinea
-    :gr: Kreikka
-    :gs: Etelä-Georgia ja Eteläiset Sandwichinsaaret
-    :gt: Guatemala
-    :gu: Guam
-    :gw: Guinea-Bissau
-    :gy: Guyana
-    :hk: Hongkong – Kiinan erityishallintoalue
-    :hm: Heard ja McDonaldinsaaret
-    :hn: Honduras
-    :hr: Kroatia
-    :ht: Haiti
-    :hu: Unkari
-    :ic: Kanariansaaret
-    :id: Indonesia
-    :ie: Irlanti
-    :il: Israel
-    :im: Mansaari
-    :in: Intia
-    :io: Brittiläinen Intian valtameren alue
-    :iq: Irak
-    :ir: Iran
-    :is: Islanti
-    :it: Italia
-    :je: Jersey
-    :jm: Jamaika
-    :jo: Jordania
-    :jp: Japani
-    :ke: Kenia
-    :kg: Kirgisia
-    :kh: Kambodža
-    :ki: Kiribati
-    :km: Komorit
-    :kn: Saint Kitts ja Nevis
-    :kp: Pohjois-Korea
-    :kr: Etelä-Korea
-    :kw: Kuwait
-    :ky: Caymansaaret
-    :kz: Kazakstan
-    :la: Laos
-    :lb: Libanon
-    :lc: Saint Lucia
-    :li: Liechtenstein
-    :lk: Sri Lanka
-    :lr: Liberia
-    :ls: Lesotho
-    :lt: Liettua
-    :lu: Luxemburg
-    :lv: Latvia
-    :ly: Libya
-    :ma: Marokko
-    :mc: Monaco
-    :md: Moldova
-    :me: Montenegro
-    :mf: Saint-Martin
-    :mg: Madagaskar
-    :mh: Marshallinsaaret
-    :mk: Pohjois-Makedonia
-    :ml: Mali
-    :mm: Myanmar (Burma)
-    :mn: Mongolia
-    :mo: Macao – Kiinan erityishallintoalue
-    :mp: Pohjois-Mariaanit
-    :mq: Martinique
-    :mr: Mauritania
-    :ms: Montserrat
-    :mt: Malta
-    :mu: Mauritius
-    :mv: Malediivit
-    :mw: Malawi
-    :mx: Meksiko
-    :my: Malesia
-    :mz: Mosambik
-    :na: Namibia
-    :nc: Uusi-Kaledonia
-    :ne: Niger
-    :nf: Norfolkinsaari
-    :ng: Nigeria
-    :ni: Nicaragua
-    :nl: Alankomaat
-    :no: Norja
-    :np: Nepal
-    :nr: Nauru
-    :nu: Niue
-    :nz: Uusi-Seelanti
-    :om: Oman
-    :pa: Panama
-    :pe: Peru
-    :pf: Ranskan Polynesia
-    :pg: Papua-Uusi-Guinea
-    :ph: Filippiinit
-    :pk: Pakistan
-    :pl: Puola
-    :pm: Saint-Pierre ja Miquelon
-    :pn: Pitcairn
-    :pr: Puerto Rico
-    :ps: Palestiinalaisalue
-    :pt: Portugali
-    :pw: Palau
-    :py: Paraguay
-    :qa: Qatar
-    :qo: Oseanian erillissaaret
-    :re: Réunion
-    :ro: Romania
-    :rs: Serbia
-    :ru: Venäjä
-    :rw: Ruanda
-    :sa: Saudi-Arabia
-    :sb: Salomonsaaret
-    :sc: Seychellit
-    :sd: Sudan
-    :se: Ruotsi
-    :sg: Singapore
-    :sh: Saint Helena, Ascension ja Tristan da Cunha
-    :si: Slovenia
-    :sj: Huippuvuoret ja Jan Mayen
-    :sk: Slovakia
-    :sl: Sierra Leone
-    :sm: San Marino
-    :sn: Senegal
-    :so: Somalia
-    :sr: Suriname
-    :ss: Etelä-Sudan
-    :st: São Tomé ja Príncipe
-    :sv: El Salvador
-    :sx: Sint Maarten
-    :sy: Syyria
-    :sz: Eswatini
-    :ta: Tristan da Cunha
-    :tc: Turks- ja Caicossaaret
-    :td: Tšad
-    :tf: Ranskan eteläiset ja antarktiset alueet
-    :tg: Togo
-    :th: Thaimaa
-    :tj: Tadžikistan
-    :tk: Tokelau
-    :tl: Itä-Timor
-    :tm: Turkmenistan
-    :tn: Tunisia
-    :to: Tonga
-    :tr: Turkki
-    :tt: Trinidad ja Tobago
-    :tv: Tuvalu
-    :tw: Taiwan
-    :tz: Tansania
-    :ua: Ukraina
-    :ug: Uganda
-    :um: Yhdysvaltain erillissaaret
-    :un: Yhdistyneet kansakunnat
-    :us: Yhdysvallat
-    :uy: Uruguay
-    :uz: Uzbekistan
-    :va: Vatikaani
-    :vc: Saint Vincent ja Grenadiinit
-    :ve: Venezuela
-    :vg: Brittiläiset Neitsytsaaret
-    :vi: Yhdysvaltain Neitsytsaaret
-    :vn: Vietnam
-    :vu: Vanuatu
-    :wf: Wallis ja Futuna
-    :ws: Samoa
-    :xa: pseudoaksentit
-    :xb: kaksisuuntainen pseudo
-    :xk: Kosovo
-    :ye: Jemen
-    :yt: Mayotte
-    :za: Etelä-Afrikka
-    :zm: Sambia
-    :zw: Zimbabwe
-    :zz: tuntematon alue
+    :001:
+      :default: maailma
+    :002:
+      :default: Afrikka
+    :003:
+      :default: Pohjois-Amerikka
+    :005:
+      :default: Etelä-Amerikka
+    :009:
+      :default: Oseania
+    :011:
+      :default: Länsi-Afrikka
+    :013:
+      :default: Väli-Amerikka
+    :014:
+      :default: Itä-Afrikka
+    :015:
+      :default: Pohjois-Afrikka
+    :017:
+      :default: Keski-Afrikka
+    :018:
+      :default: eteläinen Afrikka
+    :019:
+      :default: Amerikka
+    :021:
+      :default: pohjoinen Amerikka
+    :029:
+      :default: Karibia
+    :030:
+      :default: Itä-Aasia
+    :034:
+      :default: Etelä-Aasia
+    :035:
+      :default: Kaakkois-Aasia
+    :039:
+      :default: Etelä-Eurooppa
+    :053:
+      :default: Australaasia
+    :054:
+      :default: Melanesia
+    :057:
+      :default: Mikronesian alue
+    :061:
+      :default: Polynesia
+    :142:
+      :default: Aasia
+    :143:
+      :default: Keski-Aasia
+    :145:
+      :default: Länsi-Aasia
+    :150:
+      :default: Eurooppa
+    :151:
+      :default: Itä-Eurooppa
+    :154:
+      :default: Pohjois-Eurooppa
+    :155:
+      :default: Länsi-Eurooppa
+    :202:
+      :default: Saharan eteläpuolinen Afrikka
+    :419:
+      :default: Latinalainen Amerikka
+    :ac:
+      :default: Ascension-saari
+    :ad:
+      :default: Andorra
+    :ae:
+      :default: Arabiemiirikunnat
+    :af:
+      :default: Afganistan
+    :ag:
+      :default: Antigua ja Barbuda
+    :ai:
+      :default: Anguilla
+    :al:
+      :default: Albania
+    :am:
+      :default: Armenia
+    :ao:
+      :default: Angola
+    :aq:
+      :default: Antarktis
+    :ar:
+      :default: Argentiina
+    :as:
+      :default: Amerikan Samoa
+    :at:
+      :default: Itävalta
+    :au:
+      :default: Australia
+    :aw:
+      :default: Aruba
+    :ax:
+      :default: Ahvenanmaa
+    :az:
+      :default: Azerbaidžan
+    :ba:
+      :default: Bosnia ja Hertsegovina
+    :bb:
+      :default: Barbados
+    :bd:
+      :default: Bangladesh
+    :be:
+      :default: Belgia
+    :bf:
+      :default: Burkina Faso
+    :bg:
+      :default: Bulgaria
+    :bh:
+      :default: Bahrain
+    :bi:
+      :default: Burundi
+    :bj:
+      :default: Benin
+    :bl:
+      :default: Saint-Barthélemy
+    :bm:
+      :default: Bermuda
+    :bn:
+      :default: Brunei
+    :bo:
+      :default: Bolivia
+    :bq:
+      :default: Karibian Alankomaat
+    :br:
+      :default: Brasilia
+    :bs:
+      :default: Bahama
+    :bt:
+      :default: Bhutan
+    :bv:
+      :default: Bouvet’nsaari
+    :bw:
+      :default: Botswana
+    :by:
+      :default: Valko-Venäjä
+    :bz:
+      :default: Belize
+    :ca:
+      :default: Kanada
+    :cc:
+      :default: Kookossaaret (Keelingsaaret)
+    :cd:
+      :default: Kongon demokraattinen tasavalta
+      :variant: Kongo-Kinshasa
+    :cf:
+      :default: Keski-Afrikan tasavalta
+    :cg:
+      :default: Kongon tasavalta
+      :variant: Kongo-Brazzaville
+    :ch:
+      :default: Sveitsi
+    :ci:
+      :default: Norsunluurannikko
+      :variant: Côte d’Ivoire
+    :ck:
+      :default: Cookinsaaret
+    :cl:
+      :default: Chile
+    :cm:
+      :default: Kamerun
+    :cn:
+      :default: Kiina
+    :co:
+      :default: Kolumbia
+    :cp:
+      :default: Clippertoninsaari
+    :cq:
+      :default: Sark
+    :cr:
+      :default: Costa Rica
+    :cu:
+      :default: Kuuba
+    :cv:
+      :default: Kap Verde
+    :cw:
+      :default: Curaçao
+    :cx:
+      :default: Joulusaari
+    :cy:
+      :default: Kypros
+    :cz:
+      :default: Tšekki
+      :variant: Tšekin tasavalta
+    :de:
+      :default: Saksa
+    :dg:
+      :default: Diego Garcia
+    :dj:
+      :default: Djibouti
+    :dk:
+      :default: Tanska
+    :dm:
+      :default: Dominica
+    :do:
+      :default: Dominikaaninen tasavalta
+    :dz:
+      :default: Algeria
+    :ea:
+      :default: Ceuta ja Melilla
+    :ec:
+      :default: Ecuador
+    :ee:
+      :default: Viro
+    :eg:
+      :default: Egypti
+    :eh:
+      :default: Länsi-Sahara
+    :er:
+      :default: Eritrea
+    :es:
+      :default: Espanja
+    :et:
+      :default: Etiopia
+    :eu:
+      :default: Euroopan unioni
+    :ez:
+      :default: euroalue
+    :fi:
+      :default: Suomi
+    :fj:
+      :default: Fidži
+    :fk:
+      :default: Falklandinsaaret
+      :variant: Falklandinsaaret (Malvinassaaret)
+    :fm:
+      :default: Mikronesia
+    :fo:
+      :default: Färsaaret
+    :fr:
+      :default: Ranska
+    :ga:
+      :default: Gabon
+    :gb:
+      :default: Iso-Britannia
+      :short: Britannia
+    :gd:
+      :default: Grenada
+    :ge:
+      :default: Georgia
+    :gf:
+      :default: Ranskan Guayana
+    :gg:
+      :default: Guernsey
+    :gh:
+      :default: Ghana
+    :gi:
+      :default: Gibraltar
+    :gl:
+      :default: Grönlanti
+    :gm:
+      :default: Gambia
+    :gn:
+      :default: Guinea
+    :gp:
+      :default: Guadeloupe
+    :gq:
+      :default: Päiväntasaajan Guinea
+    :gr:
+      :default: Kreikka
+    :gs:
+      :default: Etelä-Georgia ja Eteläiset Sandwichinsaaret
+    :gt:
+      :default: Guatemala
+    :gu:
+      :default: Guam
+    :gw:
+      :default: Guinea-Bissau
+    :gy:
+      :default: Guyana
+    :hk:
+      :default: Hongkong – Kiinan erityishallintoalue
+      :short: Hongkong
+    :hm:
+      :default: Heard ja McDonaldinsaaret
+    :hn:
+      :default: Honduras
+    :hr:
+      :default: Kroatia
+    :ht:
+      :default: Haiti
+    :hu:
+      :default: Unkari
+    :ic:
+      :default: Kanariansaaret
+    :id:
+      :default: Indonesia
+    :ie:
+      :default: Irlanti
+    :il:
+      :default: Israel
+    :im:
+      :default: Mansaari
+    :in:
+      :default: Intia
+    :io:
+      :default: Brittiläinen Intian valtameren alue
+      :chagos: Chagossaaret
+    :iq:
+      :default: Irak
+    :ir:
+      :default: Iran
+    :is:
+      :default: Islanti
+    :it:
+      :default: Italia
+    :je:
+      :default: Jersey
+    :jm:
+      :default: Jamaika
+    :jo:
+      :default: Jordania
+    :jp:
+      :default: Japani
+    :ke:
+      :default: Kenia
+    :kg:
+      :default: Kirgisia
+    :kh:
+      :default: Kambodža
+    :ki:
+      :default: Kiribati
+    :km:
+      :default: Komorit
+    :kn:
+      :default: Saint Kitts ja Nevis
+    :kp:
+      :default: Pohjois-Korea
+    :kr:
+      :default: Etelä-Korea
+    :kw:
+      :default: Kuwait
+    :ky:
+      :default: Caymansaaret
+    :kz:
+      :default: Kazakstan
+    :la:
+      :default: Laos
+    :lb:
+      :default: Libanon
+    :lc:
+      :default: Saint Lucia
+    :li:
+      :default: Liechtenstein
+    :lk:
+      :default: Sri Lanka
+    :lr:
+      :default: Liberia
+    :ls:
+      :default: Lesotho
+    :lt:
+      :default: Liettua
+    :lu:
+      :default: Luxemburg
+    :lv:
+      :default: Latvia
+    :ly:
+      :default: Libya
+    :ma:
+      :default: Marokko
+    :mc:
+      :default: Monaco
+    :md:
+      :default: Moldova
+    :me:
+      :default: Montenegro
+    :mf:
+      :default: Saint-Martin
+    :mg:
+      :default: Madagaskar
+    :mh:
+      :default: Marshallinsaaret
+    :mk:
+      :default: Pohjois-Makedonia
+    :ml:
+      :default: Mali
+    :mm:
+      :default: Myanmar (Burma)
+    :mn:
+      :default: Mongolia
+    :mo:
+      :default: Macao – Kiinan erityishallintoalue
+      :short: Macao
+    :mp:
+      :default: Pohjois-Mariaanit
+    :mq:
+      :default: Martinique
+    :mr:
+      :default: Mauritania
+    :ms:
+      :default: Montserrat
+    :mt:
+      :default: Malta
+    :mu:
+      :default: Mauritius
+    :mv:
+      :default: Malediivit
+    :mw:
+      :default: Malawi
+    :mx:
+      :default: Meksiko
+    :my:
+      :default: Malesia
+    :mz:
+      :default: Mosambik
+    :na:
+      :default: Namibia
+    :nc:
+      :default: Uusi-Kaledonia
+    :ne:
+      :default: Niger
+    :nf:
+      :default: Norfolkinsaari
+    :ng:
+      :default: Nigeria
+    :ni:
+      :default: Nicaragua
+    :nl:
+      :default: Alankomaat
+    :no:
+      :default: Norja
+    :np:
+      :default: Nepal
+    :nr:
+      :default: Nauru
+    :nu:
+      :default: Niue
+    :nz:
+      :default: Uusi-Seelanti
+      :variant: Aotearoa
+    :om:
+      :default: Oman
+    :pa:
+      :default: Panama
+    :pe:
+      :default: Peru
+    :pf:
+      :default: Ranskan Polynesia
+    :pg:
+      :default: Papua-Uusi-Guinea
+    :ph:
+      :default: Filippiinit
+    :pk:
+      :default: Pakistan
+    :pl:
+      :default: Puola
+    :pm:
+      :default: Saint-Pierre ja Miquelon
+    :pn:
+      :default: Pitcairn
+    :pr:
+      :default: Puerto Rico
+    :ps:
+      :default: Palestiinalaisalue
+      :short: Palestiina
+    :pt:
+      :default: Portugali
+    :pw:
+      :default: Palau
+    :py:
+      :default: Paraguay
+    :qa:
+      :default: Qatar
+    :qo:
+      :default: Oseanian erillissaaret
+    :re:
+      :default: Réunion
+    :ro:
+      :default: Romania
+    :rs:
+      :default: Serbia
+    :ru:
+      :default: Venäjä
+    :rw:
+      :default: Ruanda
+    :sa:
+      :default: Saudi-Arabia
+    :sb:
+      :default: Salomonsaaret
+    :sc:
+      :default: Seychellit
+    :sd:
+      :default: Sudan
+    :se:
+      :default: Ruotsi
+    :sg:
+      :default: Singapore
+    :sh:
+      :default: Saint Helena, Ascension ja Tristan da Cunha
+    :si:
+      :default: Slovenia
+    :sj:
+      :default: Huippuvuoret ja Jan Mayen
+    :sk:
+      :default: Slovakia
+    :sl:
+      :default: Sierra Leone
+    :sm:
+      :default: San Marino
+    :sn:
+      :default: Senegal
+    :so:
+      :default: Somalia
+    :sr:
+      :default: Suriname
+    :ss:
+      :default: Etelä-Sudan
+    :st:
+      :default: São Tomé ja Príncipe
+    :sv:
+      :default: El Salvador
+    :sx:
+      :default: Sint Maarten
+    :sy:
+      :default: Syyria
+    :sz:
+      :default: Eswatini
+      :variant: Swazimaa
+    :ta:
+      :default: Tristan da Cunha
+    :tc:
+      :default: Turks- ja Caicossaaret
+    :td:
+      :default: Tšad
+    :tf:
+      :default: Ranskan eteläiset ja antarktiset alueet
+    :tg:
+      :default: Togo
+    :th:
+      :default: Thaimaa
+    :tj:
+      :default: Tadžikistan
+    :tk:
+      :default: Tokelau
+    :tl:
+      :default: Itä-Timor
+      :variant: Timor-Leste
+    :tm:
+      :default: Turkmenistan
+    :tn:
+      :default: Tunisia
+    :to:
+      :default: Tonga
+    :tr:
+      :default: Turkki
+    :tt:
+      :default: Trinidad ja Tobago
+    :tv:
+      :default: Tuvalu
+    :tw:
+      :default: Taiwan
+    :tz:
+      :default: Tansania
+    :ua:
+      :default: Ukraina
+    :ug:
+      :default: Uganda
+    :um:
+      :default: Yhdysvaltain erillissaaret
+    :un:
+      :default: Yhdistyneet kansakunnat
+      :short: YK
+    :us:
+      :default: Yhdysvallat
+      :short: USA
+    :uy:
+      :default: Uruguay
+    :uz:
+      :default: Uzbekistan
+    :va:
+      :default: Vatikaani
+    :vc:
+      :default: Saint Vincent ja Grenadiinit
+    :ve:
+      :default: Venezuela
+    :vg:
+      :default: Brittiläiset Neitsytsaaret
+    :vi:
+      :default: Yhdysvaltain Neitsytsaaret
+    :vn:
+      :default: Vietnam
+    :vu:
+      :default: Vanuatu
+    :wf:
+      :default: Wallis ja Futuna
+    :ws:
+      :default: Samoa
+    :xa:
+      :default: pseudoaksentit
+    :xb:
+      :default: kaksisuuntainen pseudo
+    :xk:
+      :default: Kosovo
+    :ye:
+      :default: Jemen
+    :yt:
+      :default: Mayotte
+    :za:
+      :default: Etelä-Afrikka
+    :zm:
+      :default: Sambia
+    :zw:
+      :default: Zimbabwe
+    :zz:
+      :default: tuntematon alue

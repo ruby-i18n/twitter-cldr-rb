@@ -1,458 +1,922 @@
 ---
 :af:
   :languages:
-    :aa: Afar
-    :ab: Abkasies
-    :ace: Atsjenees
-    :ach: Akoli
-    :ada: Adangme
-    :ady: Adyghe
-    :af: Afrikaans
-    :agq: Aghem
-    :ain: Ainu
-    :ak: Akan
-    :ale: Aleut
-    :alt: Suid-Altai
-    :am: Amharies
-    :an: Aragonees
-    :ann: Obolo
-    :anp: Angika
-    :ar: Arabies
-    :ar-001: Moderne Standaardarabies
-    :arc: Aramees
-    :arn: Mapuche
-    :arp: Arapaho
-    :ars: Najdi-Arabies
-    :as: Assamees
-    :asa: Asu
-    :ast: Asturies
-    :atj: Atikamekw
-    :av: Avaries
-    :awa: Awadhi
-    :ay: Aymara
-    :az: Azerbeidjans
-    :ba: Baskir
-    :bal: Baloetsji
-    :ban: Balinees
-    :bas: Basaa
-    :be: Belarussies
-    :bem: Bemba
-    :bez: Bena
-    :bg: Bulgaars
-    :bgc: Haryanvi
-    :bgn: Wes-Balochi
-    :bho: Bhojpuri
-    :bi: Bislama
-    :bin: Bini
-    :bla: Siksika
-    :blo: Anii
-    :bm: Bambara
-    :bn: Bengaals
-    :bo: Tibettaans
-    :br: Bretons
-    :brx: Bodo
-    :bs: Bosnies
-    :bug: Buginees
-    :byn: Blin
-    :ca: Katalaans
-    :cay: Cayuga
-    :ccp: Tsjaakma
-    :ce: Tsjetsjeens
-    :ceb: Cebuano
-    :cgg: Kiga
-    :ch: Chamorro
-    :chk: Chuukees
-    :chm: Mari
-    :cho: Choctaw
-    :chp: Chipewyan
-    :chr: Cherokees
-    :chy: Cheyennees
-    :ckb: Sorani
-    :clc: Tzilkotin
-    :co: Korsikaans
-    :cop: Kopties
-    :crg: Michif
-    :crj: Suidoos-Cree
-    :crk: Laagvlakte-Cree
-    :crl: Noordoos-Cree
-    :crm: Moose Cree
-    :crr: Carolina-Algonkin
-    :crs: Seselwa Franskreools
-    :cs: Tsjeggies
-    :csw: Swampy Cree
-    :cu: Kerkslawies
-    :cv: Chuvash
-    :cy: Wallies
-    :da: Deens
-    :dak: Dakotaans
-    :dar: Dakota
-    :dav: Taita
-    :de: Duits
-    :dgr: Dogrib
-    :dje: Zarma
-    :doi: Dogri
-    :dsb: Nedersorbies
-    :dua: Duala
-    :dv: Divehi
-    :dyo: Jola-Fonyi
-    :dz: Dzongkha
-    :dzg: Dazaga
-    :ebu: Embu
-    :ee: Ewe
-    :efi: Efik
-    :egy: Antieke Egipties
-    :eka: Ekajuk
-    :el: Grieks
-    :en: Engels
-    :eo: Esperanto
-    :es: Spaans
-    :et: Estnies
-    :eu: Baskies
-    :ewo: Ewondo
-    :fa: Persies
-    :fa-AF: Dari
-    :ff: Fulah
-    :fi: Fins
-    :fil: Filippyns
-    :fj: Fidjiaans
-    :fo: Faroëes
-    :fon: Fon
-    :fr: Frans
-    :frc: Cajun
-    :frr: Noord-Fries
-    :fur: Friuliaans
-    :fy: Fries
-    :ga: Iers
-    :gaa: Gaa
-    :gag: Gagauz
-    :gan: Gan-Sjinees
-    :gd: Skotse Gallies
-    :gez: Geez
-    :gil: Gilbertees
-    :gl: Galisies
-    :gn: Guarani
-    :gor: Gorontalo
-    :got: Goties
-    :grc: Antieke Grieks
-    :gsw: Switserse Duits
-    :gu: Goedjarati
-    :guz: Gusii
-    :gv: Manx
-    :gwi: Gwichʼin
-    :ha: Hausa
-    :hai: Haida
-    :hak: Hakka-Sjinees
-    :haw: Hawais
-    :hax: Suid-Haida
-    :he: Hebreeus
-    :hi: Hindi
-    :hi-Latn: Hindi (Latynse alfabet)
-    :hil: Hiligaynon
-    :hit: Hetities
-    :hmn: Hmong
-    :hr: Kroaties
-    :hsb: Oppersorbies
-    :hsn: Xiang-Sjinees
-    :ht: Haïtiaans
-    :hu: Hongaars
-    :hup: Hupa
-    :hur: Halkomelem
-    :hy: Armeens
-    :hz: Herero
-    :ia: Interlingua
-    :iba: Ibanees
-    :ibb: Ibibio
-    :id: Indonesies
-    :ie: Interlingue
-    :ig: Igbo
-    :ii: Sichuan Yi
-    :ikt: Wes-Kanadese Inoektitoet
-    :ilo: Iloko
-    :inh: Ingush
-    :io: Ido
-    :is: Yslands
-    :it: Italiaans
-    :iu: Inoektitoet
-    :ja: Japannees
-    :jbo: Lojban
-    :jgo: Ngomba
-    :jmc: Machame
-    :jv: Javaans
-    :ka: Georgies
-    :kab: Kabyle
-    :kac: Kachin
-    :kaj: Jju
-    :kam: Kamba
-    :kbd: Kabardiaans
-    :kcg: Tyap
-    :kde: Makonde
-    :kea: Kabuverdianu
-    :kfo: Koro
-    :kg: Kongolees
-    :kgp: Kaingang
-    :kha: Khasi
-    :khq: Koyra Chiini
-    :ki: Kikuyu
-    :kj: Kuanyama
-    :kk: Kazaks
-    :kkj: Kako
-    :kl: Kalaallisut
-    :kln: Kalenjin
-    :km: Khmer
-    :kmb: Kimbundu
-    :kn: Kannada
-    :ko: Koreaans
-    :koi: Komi-Permyaks
-    :kok: Konkani
-    :kpe: Kpellees
-    :kr: Kanuri
-    :krc: Karachay-Balkar
-    :krl: Karelies
-    :kru: Kurukh
-    :ks: Kasjmiri
-    :ksb: Shambala
-    :ksf: Bafia
-    :ksh: Keuls
-    :ku: Koermandji
-    :kum: Kumyk
-    :kv: Komi
-    :kw: Kornies
-    :kwk: Kwak’wala
-    :kxv: Kuvi
-    :ky: Kirgisies
-    :la: Latyn
-    :lad: Ladino
-    :lag: Langi
-    :lb: Luxemburgs
-    :lez: Lezghies
-    :lg: Ganda
-    :li: Limburgs
-    :lij: Liguries
-    :lil: Lillooet
-    :lkt: Lakota
-    :lmo: Lombardies
-    :ln: Lingaals
-    :lo: Lao
-    :lou: Louisiana Kreool
-    :loz: Lozi
-    :lrc: Noord-Luri
-    :lsm: Saamia
-    :lt: Litaus
-    :lu: Luba-Katanga
-    :lua: Luba-Lulua
-    :lun: Lunda
-    :luo: Luo
-    :lus: Mizo
-    :luy: Luyia
-    :lv: Letties
-    :mad: Madurees
-    :mag: Magahi
-    :mai: Maithili
-    :mak: Makasar
-    :mas: Masai
-    :mdf: Moksha
-    :men: Mende
-    :mer: Meru
-    :mfe: Morisjen
-    :mg: Malgassies
-    :mgh: Makhuwa-Meetto
-    :mgo: Meta’
-    :mh: Marshallees
-    :mi: Maori
-    :mic: Micmac
-    :min: Minangkabaus
-    :mk: Masedonies
-    :ml: Malabaars
-    :mn: Mongools
-    :mni: Manipuri
-    :moe: Innu-aimun
-    :moh: Mohawk
-    :mos: Mossi
-    :mr: Marathi
-    :ms: Maleis
-    :mt: Maltees
-    :mua: Mundang
-    :mul: Verskeie tale
-    :mus: Kreek
-    :mwl: Mirandees
-    :my: Birmaans
-    :myv: Erzya
-    :mzn: Masanderani
-    :na: Nauru
-    :nan: Min Nan-Sjinees
-    :nap: Neapolitaans
-    :naq: Nama
-    :nb: Boeknoors
-    :nd: Noord-Ndebele
-    :nds: Nederduits
-    :nds-NL: Nedersaksies
-    :ne: Nepalees
-    :new: Newari
-    :ng: Ndonga
-    :nia: Nias
-    :niu: Niueaans
-    :nl: Nederlands
-    :nl-BE: Vlaams
-    :nmg: Kwasio
-    :nn: Nuwe Noors
-    :nnh: Ngiemboon
-    :no: Noors
-    :nog: Nogai
-    :nqo: N’Ko
-    :nr: Suid-Ndebele
-    :nso: Noord-Sotho
-    :nus: Nuer
-    :nv: Navajo
-    :ny: Nyanja
-    :nyn: Nyankole
-    :oc: Oksitaans
-    :ojb: Noordwes-Ojibwa
-    :ojc: Sentraal-Ojibwa
-    :ojs: Oji-Cree
-    :ojw: Wes-Ojibwa
-    :oka: Okanagan
-    :om: Oromo
-    :or: Odia
-    :os: Osseties
-    :pa: Pandjabi
-    :pag: Pangasinan
-    :pam: Pampanga
-    :pap: Papiamento
-    :pau: Palauaans
-    :pcm: Nigeriese Pidgin
-    :phn: Fenisies
-    :pis: Pijin
-    :pl: Pools
-    :pms: Piëmontees
-    :pqm: Maliseet-Passamaquoddy
-    :prg: Pruisies
-    :ps: Pasjtoe
-    :pt: Portugees
-    :qu: Quechua
-    :quc: K’iche’
-    :raj: Rajasthani
-    :rap: Rapanui
-    :rar: Rarotongaans
-    :rhg: Rohingya
-    :rm: Reto-Romaans
-    :rn: Rundi
-    :ro: Roemeens
-    :rof: Rombo
-    :ru: Russies
-    :rup: Aromanies
-    :rw: Rwandees
-    :rwk: Rwa
-    :sa: Sanskrit
-    :sad: Sandawees
-    :sah: Jakoeties
-    :saq: Samburu
-    :sat: Santalies
-    :sba: Ngambay
-    :sbp: Sangu
-    :sc: Sardinies
-    :scn: Sisiliaans
-    :sco: Skots
-    :sd: Sindhi
-    :sdh: Suid-Koerdies
-    :se: Noord-Sami
-    :seh: Sena
-    :ses: Koyraboro Senni
-    :sg: Sango
-    :sh: Serwo-Kroaties
-    :shi: Tachelhit
-    :shn: Shan
-    :si: Sinhala
-    :sk: Slowaaks
-    :sl: Sloweens
-    :slh: Suid-Lushootseed
-    :sm: Samoaans
-    :sma: Suid-Sami
-    :smj: Lule Sami
-    :smn: Inari Sami
-    :sms: Skolt Sami
-    :sn: Shona
-    :snk: Soninke
-    :so: Somalies
-    :sq: Albanees
-    :sr: Serwies
-    :srn: Sranan Tongo
-    :ss: Swazi
-    :ssy: Saho
-    :st: Suid-Sotho
-    :str: Straits Salish
-    :su: Sundanees
-    :suk: Sukuma
-    :sv: Sweeds
-    :sw: Swahili
-    :swb: Comoraans
-    :syr: Siries
-    :szl: Silesies
-    :ta: Tamil
-    :tce: Suid-Tutchone
-    :te: Teloegoe
-    :tem: Timne
-    :teo: Teso
-    :tet: Tetoem
-    :tg: Tadjiks
-    :tgx: Tagish
-    :th: Thai
-    :tht: Tahltan
-    :ti: Tigrinja
-    :tig: Tigre
-    :tk: Turkmeens
-    :tlh: Klingon
-    :tli: Tlingit
-    :tn: Tswana
-    :to: Tongaans
-    :tok: Toki Pona
-    :tpi: Tok Pisin
-    :tr: Turks
-    :trv: Taroko
-    :ts: Tsonga
-    :tt: Tataars
-    :ttm: Noord-Tutchone
-    :tum: Toemboeka
-    :tvl: Tuvalu
-    :tw: Twi
-    :twq: Tasawaq
-    :ty: Tahities
-    :tyv: Tuvinees
-    :tzm: Sentraal-Atlas-Tamazight
-    :udm: Udmurt
-    :ug: Uighur
-    :uk: Oekraïens
-    :umb: Umbundu
-    :und: Onbekende taal
-    :ur: Oerdoe
-    :uz: Oesbekies
-    :vai: Vai
-    :ve: Venda
-    :vec: Venesiaans
-    :vi: Viëtnamees
-    :vmw: Makhuwa
-    :vo: Volapük
-    :vun: Vunjo
-    :wa: Walloon
-    :wae: Walser
-    :wal: Wolaytta
-    :war: Waray
-    :wbp: Warlpiri
-    :wo: Wolof
-    :wuu: Wu-Sjinees
-    :xal: Kalmyk
-    :xh: Xhosa
-    :xnr: Kangri
-    :xog: Soga
-    :yav: Yangben
-    :ybb: Yemba
-    :yi: Jiddisj
-    :yo: Joroeba
-    :yrl: Nheengatu
-    :yue: Kantonees
-    :za: Zhuang
-    :zgh: Standaard Marokkaanse Tamazight
-    :zh: Chinees
-    :zu: Zoeloe
-    :zun: Zuni
-    :zxx: Geen taalinhoud nie
-    :zza: Zaza
+    :aa:
+      :default: Afar
+    :ab:
+      :default: Abkasies
+    :ace:
+      :default: Atsjenees
+    :ach:
+      :default: Akoli
+    :ada:
+      :default: Adangme
+    :ady:
+      :default: Adyghe
+    :af:
+      :default: Afrikaans
+    :agq:
+      :default: Aghem
+    :ain:
+      :default: Ainu
+    :ak:
+      :default: Akan
+    :ale:
+      :default: Aleut
+    :alt:
+      :default: Suid-Altai
+    :am:
+      :default: Amharies
+    :an:
+      :default: Aragonees
+    :ann:
+      :default: Obolo
+    :anp:
+      :default: Angika
+    :ar:
+      :default: Arabies
+    :ar-001:
+      :default: Moderne Standaardarabies
+    :arc:
+      :default: Aramees
+    :arn:
+      :default: Mapuche
+    :arp:
+      :default: Arapaho
+    :ars:
+      :default: Najdi-Arabies
+    :as:
+      :default: Assamees
+    :asa:
+      :default: Asu
+    :ast:
+      :default: Asturies
+    :atj:
+      :default: Atikamekw
+    :av:
+      :default: Avaries
+    :awa:
+      :default: Awadhi
+    :ay:
+      :default: Aymara
+    :az:
+      :default: Azerbeidjans
+      :short: Azeri
+    :ba:
+      :default: Baskir
+    :bal:
+      :default: Baloetsji
+    :ban:
+      :default: Balinees
+    :bas:
+      :default: Basaa
+    :be:
+      :default: Belarussies
+    :bem:
+      :default: Bemba
+    :bez:
+      :default: Bena
+    :bg:
+      :default: Bulgaars
+    :bgc:
+      :default: Haryanvi
+    :bgn:
+      :default: Wes-Balochi
+    :bho:
+      :default: Bhojpuri
+    :bi:
+      :default: Bislama
+    :bin:
+      :default: Bini
+    :bla:
+      :default: Siksika
+    :blo:
+      :default: Anii
+    :bm:
+      :default: Bambara
+    :bn:
+      :default: Bengaals
+    :bo:
+      :default: Tibettaans
+    :br:
+      :default: Bretons
+    :brx:
+      :default: Bodo
+    :bs:
+      :default: Bosnies
+    :bug:
+      :default: Buginees
+    :byn:
+      :default: Blin
+    :ca:
+      :default: Katalaans
+    :cay:
+      :default: Cayuga
+    :ccp:
+      :default: Tsjaakma
+    :ce:
+      :default: Tsjetsjeens
+    :ceb:
+      :default: Cebuano
+    :cgg:
+      :default: Kiga
+    :ch:
+      :default: Chamorro
+    :chk:
+      :default: Chuukees
+    :chm:
+      :default: Mari
+    :cho:
+      :default: Choctaw
+    :chp:
+      :default: Chipewyan
+    :chr:
+      :default: Cherokees
+    :chy:
+      :default: Cheyennees
+    :ckb:
+      :default: Sorani
+      :variant: Koerdies Sorani
+    :clc:
+      :default: Tzilkotin
+    :co:
+      :default: Korsikaans
+    :cop:
+      :default: Kopties
+    :crg:
+      :default: Michif
+    :crj:
+      :default: Suidoos-Cree
+    :crk:
+      :default: Laagvlakte-Cree
+    :crl:
+      :default: Noordoos-Cree
+    :crm:
+      :default: Moose Cree
+    :crr:
+      :default: Carolina-Algonkin
+    :crs:
+      :default: Seselwa Franskreools
+    :cs:
+      :default: Tsjeggies
+    :csw:
+      :default: Swampy Cree
+    :cu:
+      :default: Kerkslawies
+    :cv:
+      :default: Chuvash
+    :cy:
+      :default: Wallies
+    :da:
+      :default: Deens
+    :dak:
+      :default: Dakotaans
+    :dar:
+      :default: Dakota
+    :dav:
+      :default: Taita
+    :de:
+      :default: Duits
+    :dgr:
+      :default: Dogrib
+    :dje:
+      :default: Zarma
+    :doi:
+      :default: Dogri
+    :dsb:
+      :default: Nedersorbies
+    :dua:
+      :default: Duala
+    :dv:
+      :default: Divehi
+    :dyo:
+      :default: Jola-Fonyi
+    :dz:
+      :default: Dzongkha
+    :dzg:
+      :default: Dazaga
+    :ebu:
+      :default: Embu
+    :ee:
+      :default: Ewe
+    :efi:
+      :default: Efik
+    :egy:
+      :default: Antieke Egipties
+    :eka:
+      :default: Ekajuk
+    :el:
+      :default: Grieks
+    :en:
+      :default: Engels
+    :eo:
+      :default: Esperanto
+    :es:
+      :default: Spaans
+    :et:
+      :default: Estnies
+    :eu:
+      :default: Baskies
+    :ewo:
+      :default: Ewondo
+    :fa:
+      :default: Persies
+    :fa-AF:
+      :default: Dari
+    :ff:
+      :default: Fulah
+    :fi:
+      :default: Fins
+    :fil:
+      :default: Filippyns
+    :fj:
+      :default: Fidjiaans
+    :fo:
+      :default: Faroëes
+    :fon:
+      :default: Fon
+    :fr:
+      :default: Frans
+    :frc:
+      :default: Cajun
+    :frr:
+      :default: Noord-Fries
+    :fur:
+      :default: Friuliaans
+    :fy:
+      :default: Fries
+    :ga:
+      :default: Iers
+    :gaa:
+      :default: Gaa
+    :gag:
+      :default: Gagauz
+    :gan:
+      :default: Gan-Sjinees
+    :gd:
+      :default: Skotse Gallies
+    :gez:
+      :default: Geez
+    :gil:
+      :default: Gilbertees
+    :gl:
+      :default: Galisies
+    :gn:
+      :default: Guarani
+    :gor:
+      :default: Gorontalo
+    :got:
+      :default: Goties
+    :grc:
+      :default: Antieke Grieks
+    :gsw:
+      :default: Switserse Duits
+    :gu:
+      :default: Goedjarati
+    :guz:
+      :default: Gusii
+    :gv:
+      :default: Manx
+    :gwi:
+      :default: Gwichʼin
+    :ha:
+      :default: Hausa
+    :hai:
+      :default: Haida
+    :hak:
+      :default: Hakka-Sjinees
+    :haw:
+      :default: Hawais
+    :hax:
+      :default: Suid-Haida
+    :he:
+      :default: Hebreeus
+    :hi:
+      :default: Hindi
+    :hi-Latn:
+      :default: Hindi (Latynse alfabet)
+      :variant: Hingels
+    :hil:
+      :default: Hiligaynon
+    :hit:
+      :default: Hetities
+    :hmn:
+      :default: Hmong
+    :hr:
+      :default: Kroaties
+    :hsb:
+      :default: Oppersorbies
+    :hsn:
+      :default: Xiang-Sjinees
+    :ht:
+      :default: Haïtiaans
+    :hu:
+      :default: Hongaars
+    :hup:
+      :default: Hupa
+    :hur:
+      :default: Halkomelem
+    :hy:
+      :default: Armeens
+    :hz:
+      :default: Herero
+    :ia:
+      :default: Interlingua
+    :iba:
+      :default: Ibanees
+    :ibb:
+      :default: Ibibio
+    :id:
+      :default: Indonesies
+    :ie:
+      :default: Interlingue
+    :ig:
+      :default: Igbo
+    :ii:
+      :default: Sichuan Yi
+    :ikt:
+      :default: Wes-Kanadese Inoektitoet
+    :ilo:
+      :default: Iloko
+    :inh:
+      :default: Ingush
+    :io:
+      :default: Ido
+    :is:
+      :default: Yslands
+    :it:
+      :default: Italiaans
+    :iu:
+      :default: Inoektitoet
+    :ja:
+      :default: Japannees
+    :jbo:
+      :default: Lojban
+    :jgo:
+      :default: Ngomba
+    :jmc:
+      :default: Machame
+    :jv:
+      :default: Javaans
+    :ka:
+      :default: Georgies
+    :kab:
+      :default: Kabyle
+    :kac:
+      :default: Kachin
+    :kaj:
+      :default: Jju
+    :kam:
+      :default: Kamba
+    :kbd:
+      :default: Kabardiaans
+    :kcg:
+      :default: Tyap
+    :kde:
+      :default: Makonde
+    :kea:
+      :default: Kabuverdianu
+    :kfo:
+      :default: Koro
+    :kg:
+      :default: Kongolees
+    :kgp:
+      :default: Kaingang
+    :kha:
+      :default: Khasi
+    :khq:
+      :default: Koyra Chiini
+    :ki:
+      :default: Kikuyu
+    :kj:
+      :default: Kuanyama
+    :kk:
+      :default: Kazaks
+    :kkj:
+      :default: Kako
+    :kl:
+      :default: Kalaallisut
+    :kln:
+      :default: Kalenjin
+    :km:
+      :default: Khmer
+    :kmb:
+      :default: Kimbundu
+    :kn:
+      :default: Kannada
+    :ko:
+      :default: Koreaans
+    :koi:
+      :default: Komi-Permyaks
+    :kok:
+      :default: Konkani
+    :kpe:
+      :default: Kpellees
+    :kr:
+      :default: Kanuri
+    :krc:
+      :default: Karachay-Balkar
+    :krl:
+      :default: Karelies
+    :kru:
+      :default: Kurukh
+    :ks:
+      :default: Kasjmiri
+    :ksb:
+      :default: Shambala
+    :ksf:
+      :default: Bafia
+    :ksh:
+      :default: Keuls
+    :ku:
+      :default: Koermandji
+    :kum:
+      :default: Kumyk
+    :kv:
+      :default: Komi
+    :kw:
+      :default: Kornies
+    :kwk:
+      :default: Kwak’wala
+    :kxv:
+      :default: Kuvi
+    :ky:
+      :default: Kirgisies
+    :la:
+      :default: Latyn
+    :lad:
+      :default: Ladino
+    :lag:
+      :default: Langi
+    :lb:
+      :default: Luxemburgs
+    :lez:
+      :default: Lezghies
+    :lg:
+      :default: Ganda
+    :li:
+      :default: Limburgs
+    :lij:
+      :default: Liguries
+    :lil:
+      :default: Lillooet
+    :lkt:
+      :default: Lakota
+    :lmo:
+      :default: Lombardies
+    :ln:
+      :default: Lingaals
+    :lo:
+      :default: Lao
+    :lou:
+      :default: Louisiana Kreool
+    :loz:
+      :default: Lozi
+    :lrc:
+      :default: Noord-Luri
+    :lsm:
+      :default: Saamia
+    :lt:
+      :default: Litaus
+    :lu:
+      :default: Luba-Katanga
+    :lua:
+      :default: Luba-Lulua
+    :lun:
+      :default: Lunda
+    :luo:
+      :default: Luo
+    :lus:
+      :default: Mizo
+    :luy:
+      :default: Luyia
+    :lv:
+      :default: Letties
+    :mad:
+      :default: Madurees
+    :mag:
+      :default: Magahi
+    :mai:
+      :default: Maithili
+    :mak:
+      :default: Makasar
+    :mas:
+      :default: Masai
+    :mdf:
+      :default: Moksha
+    :men:
+      :default: Mende
+    :mer:
+      :default: Meru
+    :mfe:
+      :default: Morisjen
+    :mg:
+      :default: Malgassies
+    :mgh:
+      :default: Makhuwa-Meetto
+    :mgo:
+      :default: Meta’
+    :mh:
+      :default: Marshallees
+    :mi:
+      :default: Maori
+    :mic:
+      :default: Micmac
+    :min:
+      :default: Minangkabaus
+    :mk:
+      :default: Masedonies
+    :ml:
+      :default: Malabaars
+    :mn:
+      :default: Mongools
+    :mni:
+      :default: Manipuri
+    :moe:
+      :default: Innu-aimun
+    :moh:
+      :default: Mohawk
+    :mos:
+      :default: Mossi
+    :mr:
+      :default: Marathi
+    :ms:
+      :default: Maleis
+    :mt:
+      :default: Maltees
+    :mua:
+      :default: Mundang
+    :mul:
+      :default: Verskeie tale
+    :mus:
+      :default: Kreek
+    :mwl:
+      :default: Mirandees
+    :my:
+      :default: Birmaans
+    :myv:
+      :default: Erzya
+    :mzn:
+      :default: Masanderani
+    :na:
+      :default: Nauru
+    :nan:
+      :default: Min Nan-Sjinees
+    :nap:
+      :default: Neapolitaans
+    :naq:
+      :default: Nama
+    :nb:
+      :default: Boeknoors
+    :nd:
+      :default: Noord-Ndebele
+    :nds:
+      :default: Nederduits
+    :nds-NL:
+      :default: Nedersaksies
+    :ne:
+      :default: Nepalees
+    :new:
+      :default: Newari
+    :ng:
+      :default: Ndonga
+    :nia:
+      :default: Nias
+    :niu:
+      :default: Niueaans
+    :nl:
+      :default: Nederlands
+    :nl-BE:
+      :default: Vlaams
+    :nmg:
+      :default: Kwasio
+    :nn:
+      :default: Nuwe Noors
+    :nnh:
+      :default: Ngiemboon
+    :no:
+      :default: Noors
+    :nog:
+      :default: Nogai
+    :nqo:
+      :default: N’Ko
+    :nr:
+      :default: Suid-Ndebele
+    :nso:
+      :default: Noord-Sotho
+    :nus:
+      :default: Nuer
+    :nv:
+      :default: Navajo
+    :ny:
+      :default: Nyanja
+    :nyn:
+      :default: Nyankole
+    :oc:
+      :default: Oksitaans
+    :ojb:
+      :default: Noordwes-Ojibwa
+    :ojc:
+      :default: Sentraal-Ojibwa
+    :ojs:
+      :default: Oji-Cree
+    :ojw:
+      :default: Wes-Ojibwa
+    :oka:
+      :default: Okanagan
+    :om:
+      :default: Oromo
+    :or:
+      :default: Odia
+    :os:
+      :default: Osseties
+    :pa:
+      :default: Pandjabi
+    :pag:
+      :default: Pangasinan
+    :pam:
+      :default: Pampanga
+    :pap:
+      :default: Papiamento
+    :pau:
+      :default: Palauaans
+    :pcm:
+      :default: Nigeriese Pidgin
+    :phn:
+      :default: Fenisies
+    :pis:
+      :default: Pijin
+    :pl:
+      :default: Pools
+    :pms:
+      :default: Piëmontees
+    :pqm:
+      :default: Maliseet-Passamaquoddy
+    :prg:
+      :default: Pruisies
+    :ps:
+      :default: Pasjtoe
+    :pt:
+      :default: Portugees
+    :qu:
+      :default: Quechua
+    :quc:
+      :default: K’iche’
+    :raj:
+      :default: Rajasthani
+    :rap:
+      :default: Rapanui
+    :rar:
+      :default: Rarotongaans
+    :rhg:
+      :default: Rohingya
+    :rm:
+      :default: Reto-Romaans
+    :rn:
+      :default: Rundi
+    :ro:
+      :default: Roemeens
+    :rof:
+      :default: Rombo
+    :ru:
+      :default: Russies
+    :rup:
+      :default: Aromanies
+    :rw:
+      :default: Rwandees
+    :rwk:
+      :default: Rwa
+    :sa:
+      :default: Sanskrit
+    :sad:
+      :default: Sandawees
+    :sah:
+      :default: Jakoeties
+    :saq:
+      :default: Samburu
+    :sat:
+      :default: Santalies
+    :sba:
+      :default: Ngambay
+    :sbp:
+      :default: Sangu
+    :sc:
+      :default: Sardinies
+    :scn:
+      :default: Sisiliaans
+    :sco:
+      :default: Skots
+    :sd:
+      :default: Sindhi
+    :sdh:
+      :default: Suid-Koerdies
+    :se:
+      :default: Noord-Sami
+    :seh:
+      :default: Sena
+    :ses:
+      :default: Koyraboro Senni
+    :sg:
+      :default: Sango
+    :sh:
+      :default: Serwo-Kroaties
+    :shi:
+      :default: Tachelhit
+    :shn:
+      :default: Shan
+    :si:
+      :default: Sinhala
+    :sk:
+      :default: Slowaaks
+    :sl:
+      :default: Sloweens
+    :slh:
+      :default: Suid-Lushootseed
+    :sm:
+      :default: Samoaans
+    :sma:
+      :default: Suid-Sami
+    :smj:
+      :default: Lule Sami
+    :smn:
+      :default: Inari Sami
+    :sms:
+      :default: Skolt Sami
+    :sn:
+      :default: Shona
+    :snk:
+      :default: Soninke
+    :so:
+      :default: Somalies
+    :sq:
+      :default: Albanees
+    :sr:
+      :default: Serwies
+    :srn:
+      :default: Sranan Tongo
+    :ss:
+      :default: Swazi
+    :ssy:
+      :default: Saho
+    :st:
+      :default: Suid-Sotho
+    :str:
+      :default: Straits Salish
+    :su:
+      :default: Sundanees
+    :suk:
+      :default: Sukuma
+    :sv:
+      :default: Sweeds
+    :sw:
+      :default: Swahili
+    :swb:
+      :default: Comoraans
+    :syr:
+      :default: Siries
+    :szl:
+      :default: Silesies
+    :ta:
+      :default: Tamil
+    :tce:
+      :default: Suid-Tutchone
+    :te:
+      :default: Teloegoe
+    :tem:
+      :default: Timne
+    :teo:
+      :default: Teso
+    :tet:
+      :default: Tetoem
+    :tg:
+      :default: Tadjiks
+    :tgx:
+      :default: Tagish
+    :th:
+      :default: Thai
+    :tht:
+      :default: Tahltan
+    :ti:
+      :default: Tigrinja
+    :tig:
+      :default: Tigre
+    :tk:
+      :default: Turkmeens
+    :tlh:
+      :default: Klingon
+    :tli:
+      :default: Tlingit
+    :tn:
+      :default: Tswana
+    :to:
+      :default: Tongaans
+    :tok:
+      :default: Toki Pona
+    :tpi:
+      :default: Tok Pisin
+    :tr:
+      :default: Turks
+    :trv:
+      :default: Taroko
+    :ts:
+      :default: Tsonga
+    :tt:
+      :default: Tataars
+    :ttm:
+      :default: Noord-Tutchone
+    :tum:
+      :default: Toemboeka
+    :tvl:
+      :default: Tuvalu
+    :tw:
+      :default: Twi
+    :twq:
+      :default: Tasawaq
+    :ty:
+      :default: Tahities
+    :tyv:
+      :default: Tuvinees
+    :tzm:
+      :default: Sentraal-Atlas-Tamazight
+    :udm:
+      :default: Udmurt
+    :ug:
+      :default: Uighur
+    :uk:
+      :default: Oekraïens
+    :umb:
+      :default: Umbundu
+    :und:
+      :default: Onbekende taal
+    :ur:
+      :default: Oerdoe
+    :uz:
+      :default: Oesbekies
+    :vai:
+      :default: Vai
+    :ve:
+      :default: Venda
+    :vec:
+      :default: Venesiaans
+    :vi:
+      :default: Viëtnamees
+    :vmw:
+      :default: Makhuwa
+    :vo:
+      :default: Volapük
+    :vun:
+      :default: Vunjo
+    :wa:
+      :default: Walloon
+    :wae:
+      :default: Walser
+    :wal:
+      :default: Wolaytta
+    :war:
+      :default: Waray
+    :wbp:
+      :default: Warlpiri
+    :wo:
+      :default: Wolof
+    :wuu:
+      :default: Wu-Sjinees
+    :xal:
+      :default: Kalmyk
+    :xh:
+      :default: Xhosa
+    :xnr:
+      :default: Kangri
+    :xog:
+      :default: Soga
+    :yav:
+      :default: Yangben
+    :ybb:
+      :default: Yemba
+    :yi:
+      :default: Jiddisj
+    :yo:
+      :default: Joroeba
+    :yrl:
+      :default: Nheengatu
+    :yue:
+      :default: Kantonees
+      :menu: Kantonese Chinees
+    :za:
+      :default: Zhuang
+    :zgh:
+      :default: Standaard Marokkaanse Tamazight
+    :zh:
+      :default: Chinees
+      :menu: Mandarynse Chinees
+    :zh-Hans:
+      :long: Mandarynse Chinees (Vereenvoudig)
+    :zh-Hant:
+      :long: Mandarynse Chinees (Tradisioneel)
+    :zu:
+      :default: Zoeloe
+    :zun:
+      :default: Zuni
+    :zxx:
+      :default: Geen taalinhoud nie
+    :zza:
+      :default: Zaza

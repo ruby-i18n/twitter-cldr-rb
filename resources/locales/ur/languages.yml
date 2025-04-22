@@ -1,466 +1,937 @@
 ---
 :ur:
   :languages:
-    :aa: افار
-    :ab: ابقازیان
-    :ace: اچائینیز
-    :ach: اکولی
-    :ada: ادانگمے
-    :ady: ادیگھے
-    :af: افریقی
-    :agq: اغم
-    :ain: اینو
-    :ak: اکان
-    :ale: الیوت
-    :alt: جنوبی الٹائی
-    :am: امہاری
-    :an: اراگونیز
-    :ann: اوبولو
-    :anp: انگیکا
-    :ar: عربی
-    :ar-001: ماڈرن اسٹینڈرڈ عربی
-    :arn: ماپوچے
-    :arp: اراپاہو
-    :ars: نجدی عربی
-    :as: آسامی
-    :asa: آسو
-    :ast: اسٹوریائی
-    :atj: اٹیکامیکو
-    :av: اواری
-    :awa: اوادھی
-    :ay: ایمارا
-    :az: آذربائیجانی
-    :az-Arab: آزربائیجانی (عربی)
-    :ba: باشکیر
-    :bal: بلوچی
-    :ban: بالینیز
-    :bas: باسا
-    :be: بیلاروسی
-    :bem: بیمبا
-    :bez: بینا
-    :bg: بلغاری
-    :bgc: ہریانوی
-    :bgn: مغربی بلوچی
-    :bho: بھوجپوری
-    :bi: بسلاما
-    :bin: بینی
-    :bla: سکسیکا
-    :blo: عانی
-    :bm: بمبارا
-    :bn: بنگلہ
-    :bo: تبتی
-    :br: بریٹن
-    :brx: بوڑو
-    :bs: بوسنیائی
-    :bug: بگینیز
-    :byn: بلین
-    :ca: کیٹالان
-    :cay: کایوگا
-    :ccp: چکمہ
-    :ce: چیچن
-    :ceb: سیبوآنو
-    :cgg: چیگا
-    :ch: چیمارو
-    :chk: چوکیز
-    :chm: ماری
-    :cho: چاکٹاؤ
-    :chp: چپوائن
-    :chr: چیروکی
-    :chy: چینّے
-    :ckb: سینٹرل کردش
-    :clc: چلکوٹن
-    :co: کوراسیکن
-    :crg: میچیف
-    :crj: جنوب مشرقی کری
-    :crk: پلینز کری
-    :crl: شمال مشرقی کری
-    :crm: موس کری
-    :crr: کیرولینا الگونکوئن
-    :crs: سیسلوا کریولے فرانسیسی
-    :cs: چیک
-    :csw: سوامپی کری
-    :cu: چرچ سلاوک
-    :cv: چوواش
-    :cy: ویلش
-    :da: ڈینش
-    :dak: ڈاکوٹا
-    :dar: درگوا
-    :dav: تائتا
-    :de: جرمن
-    :de-AT: آسٹریائی جرمن
-    :de-CH: سوئس ہائی جرمن
-    :dgr: دوگریب
-    :dje: زرما
-    :doi: ڈوگری
-    :dsb: ذیلی سربیائی
-    :dua: دوالا
-    :dv: ڈیویہی
-    :dyo: جولا فونيا
-    :dz: ژونگکھا
-    :dzg: دزاگا
-    :ebu: امبو
-    :ee: ایو
-    :efi: ایفِک
-    :eka: ایکاجوک
-    :el: یونانی
-    :en: انگریزی
-    :en-AU: آسٹریلیائی انگریزی
-    :en-CA: کینیڈین انگریزی
-    :en-GB: برطانوی انگریزی
-    :en-US: امریکی انگریزی
-    :eo: ایسپرانٹو
-    :es: ہسپانوی
-    :es-419: لاطینی امریکی ہسپانوی
-    :es-ES: یورپی ہسپانوی
-    :es-MX: میکسیکن ہسپانوی
-    :et: اسٹونین
-    :eu: باسکی
-    :ewo: ایوانڈو
-    :fa: فارسی
-    :fa-AF: دری
-    :ff: فولہ
-    :fi: فینیش
-    :fil: فلیپینو
-    :fj: فجی
-    :fo: فیروئیز
-    :fon: فون
-    :fr: فرانسیسی
-    :fr-CA: کینیڈین فرانسیسی
-    :fr-CH: سوئس فرینچ
-    :frc: کاجن فرانسیسی
-    :frr: شمالی فریزئین
-    :fur: فریولیائی
-    :fy: مغربی فریسیئن
-    :ga: آئرش
-    :gaa: گا
-    :gag: غاغاوز
-    :gan: gan
-    :gd: سکاٹش گیلک
-    :gez: گیز
-    :gil: گلبرتیز
-    :gl: گالیشیائی
-    :gn: گُارانی
-    :gor: گورانٹالو
-    :gsw: سوئس جرمن
-    :gu: گجراتی
-    :guz: گسی
-    :gv: مینکس
-    :gwi: گوئچ ان
-    :ha: ہؤسا
-    :hai: ہائیڈا
-    :haw: ہوائی
-    :hax: جنوبی ہائیڈا
-    :he: عبرانی
-    :hi: ہندی
-    :hil: ہالیگینون
-    :hmn: ہمانگ
-    :hr: کراتی
-    :hsb: اپر سربیائی
-    :ht: ہیتی
-    :hu: ہنگیرین
-    :hup: ہیوپا
-    :hur: ہالکومیلم
-    :hy: آرمینیائی
-    :hz: ہریرو
-    :ia: بین لسانیات
-    :iba: ایبان
-    :ibb: ابی بیو
-    :id: انڈونیثیائی
-    :ie: غربی
-    :ig: اِگبو
-    :ii: سچوان ای
-    :ikt: مغربی کینیڈین اینُکٹیٹٹ
-    :ilo: ایلوکو
-    :inh: انگوش
-    :io: ایڈو
-    :is: آئس لینڈک
-    :it: اطالوی
-    :iu: اینُکٹیٹٹ
-    :ja: جاپانی
-    :jbo: لوجبان
-    :jgo: نگومبا
-    :jmc: ماشیم
-    :jv: جاوی
-    :ka: جارجیائی
-    :kab: قبائلی
-    :kac: کاچن
-    :kaj: جے جو
-    :kam: کامبا
-    :kbd: کبارڈین
-    :kcg: تیاپ
-    :kde: ماکونده
-    :kea: کابويرديانو
-    :kfo: کورو
-    :kg: کانگو
-    :kgp: کینگینگ
-    :kha: کھاسی
-    :khq: کويرا شيني
-    :ki: کیکویو
-    :kj: کونیاما
-    :kk: قازق
-    :kkj: کاکو
-    :kl: کالاليست
-    :kln: کالينجين
-    :km: خمیر
-    :kmb: کیمبونڈو
-    :kn: کنّاڈا
-    :ko: کوریائی
-    :koi: کومی پرمیاک
-    :kok: کونکنی
-    :kpe: کیپیلّے
-    :kr: کنوری
-    :krc: کراچے بالکر
-    :krl: کیرلین
-    :kru: کوروکھ
-    :ks: کشمیری
-    :ksb: شامبالا
-    :ksf: بافيا
-    :ksh: کولوگنیائی
-    :ku: کرمانجی
-    :kum: کومیک
-    :kv: کومی
-    :kw: کورنش
-    :kwk: کیواکوالا
-    :kxv: کووی
-    :ky: کرغیزی
-    :la: لاطینی
-    :lad: لیڈینو
-    :lag: لانگی
-    :lb: لکسمبرگیش
-    :lez: لیزگیان
-    :lg: گینڈا
-    :li: لیمبرگش
-    :lij: لیگوریائی
-    :lil: للوئیٹ
-    :lkt: لاکوٹا
-    :lmo: لومبارڈ
-    :ln: لِنگَلا
-    :lo: لاؤ
-    :lou: لوزیانا کریول
-    :loz: لوزی
-    :lrc: شمالی لری
-    :lsm: سامیہ
-    :lt: لیتھوینین
-    :lu: لبا-کاتانجا
-    :lua: لیوبا لولوآ
-    :lun: لونڈا
-    :luo: لو
-    :lus: میزو
-    :luy: لویا
-    :lv: لیٹوین
-    :mad: مدورسی
-    :mag: مگاہی
-    :mai: میتھلی
-    :mak: مکاسر
-    :mas: مسائی
-    :mdf: موکشا
-    :men: میندے
-    :mer: میرو
-    :mfe: موریسیین
-    :mg: ملاگاسی
-    :mgh: ماخاوا-ميتو
-    :mgo: میٹا
-    :mh: مارشلیز
-    :mi: ماؤری
-    :mic: مکمیک
-    :min: منانگکباؤ
-    :mk: مقدونیائی
-    :ml: ملیالم
-    :mn: منگولین
-    :mni: منی پوری
-    :moe: انو ایمن
-    :moh: موہاک
-    :mos: موسی
-    :mr: مراٹھی
-    :ms: مالے
-    :mt: مالٹی
-    :mua: منڈانگ
-    :mul: متعدد زبانیں
-    :mus: کریک
-    :mwl: میرانڈیز
-    :my: برمی
-    :myv: ارزیا
-    :mzn: مزندرانی
-    :na: ناؤرو
-    :nap: نیاپولیٹن
-    :naq: ناما
-    :nb: نارویجین بوکمل
-    :nd: شمالی دبیل
-    :nds: ادنی جرمن
-    :nds-NL: ادنی سیکسن
-    :ne: نیپالی
-    :new: نیواری
-    :ng: نڈونگا
-    :nia: نیاس
-    :niu: نیویائی
-    :nl: ڈچ
-    :nl-BE: فلیمِش
-    :nmg: کوايسو
-    :nn: نارویجین نینورسک
-    :nnh: نگیمبون
-    :no: نارویجین
-    :nog: نوگائی
-    :nqo: اینکو
-    :nr: جنوبی نڈیبیلی
-    :nso: شمالی سوتھو
-    :nus: نویر
-    :nv: نواجو
-    :ny: نیانجا
-    :nyn: نینکول
-    :oc: آکسیٹان
-    :ojb: شمال مغربی اوجبوا
-    :ojc: سینٹرل اوجبوا
-    :ojs: اوجی کری
-    :ojw: مغربی اوجبوا
-    :oka: اوکناگن
-    :om: اورومو
-    :or: اڑیہ
-    :os: اوسیٹک
-    :pa: پنجابی
-    :pag: پنگاسنان
-    :pam: پامپنگا
-    :pap: پاپیامینٹو
-    :pau: پالاون
-    :pcm: نائجیریائی پڈگن
-    :pis: پجن
-    :pl: پولش
-    :pms: پیڈمونٹیز
-    :pqm: مالیسیٹ پاساماکوڈی
-    :prg: پارسی
-    :ps: پشتو
-    :pt: پُرتگالی
-    :pt-BR: برازیلی پرتگالی
-    :pt-PT: یورپی پرتگالی
-    :qu: کویچوآ
-    :quc: کيشی
-    :raj: راجستھانی
-    :rap: رپانوی
-    :rar: راروتونگان
-    :rhg: روہنگیا
-    :rm: رومانش
-    :rn: رونڈی
-    :ro: رومینین
-    :ro-MD: مالدووا
-    :rof: رومبو
-    :ru: روسی
-    :rup: ارومانی
-    :rw: کینیاروانڈا
-    :rwk: روا
-    :sa: سنسکرت
-    :sad: سنڈاوے
-    :sah: ساکھا
-    :saq: سامبورو
-    :sat: سنتالی
-    :sba: نگامبے
-    :sbp: سانگو
-    :sc: سردینین
-    :scn: سیسیلین
-    :sco: سکاٹ
-    :sd: سندھی
-    :sdh: جنوبی کرد
-    :se: شمالی سامی
-    :seh: سینا
-    :ses: کويرابورو سينی
-    :sg: ساںغو
-    :sh: سربو-کروئیشین
-    :shi: تشلحيت
-    :shn: شان
-    :si: سنہالا
-    :sk: سلوواک
-    :sl: سلووینیائی
-    :slh: جنوبی لوشوٹسیڈ
-    :sm: ساموآن
-    :sma: جنوبی سامی
-    :smj: لول سامی
-    :smn: اناری سامی
-    :sms: سکولٹ سامی
-    :sn: شونا
-    :snk: سوننکے
-    :so: صومالی
-    :sq: البانی
-    :sr: سربین
-    :srn: سرانن ٹونگو
-    :ss: سواتی
-    :ssy: ساہو
-    :st: جنوبی سوتھو
-    :str: سٹریٹس سالِش
-    :su: سنڈانیز
-    :suk: سکوما
-    :sv: سویڈش
-    :sw: سواحلی
-    :sw-CD: کانگو سواحلی
-    :swb: کوموریائی
-    :syr: سریانی
-    :szl: سیلیزیائی
-    :ta: تمل
-    :tce: جنوبی ٹچون
-    :te: تیلگو
-    :tem: ٹمنے
-    :teo: تیسو
-    :tet: ٹیٹم
-    :tg: تاجک
-    :tgx: ٹاگش
-    :th: تھائی
-    :tht: ٹاہلٹن
-    :ti: ٹگرینیا
-    :tig: ٹگرے
-    :tk: ترکمان
-    :tl: ٹیگا لوگ
-    :tlh: کلنگن
-    :tli: ٹلنگٹ
-    :tn: سوانا
-    :to: ٹونگن
-    :tok: ٹوکی پونا
-    :tpi: ٹوک پِسِن
-    :tr: ترکی
-    :trv: ٹوروکو
-    :ts: زونگا
-    :tt: تاتار
-    :ttm: شمالی ٹچون
-    :tum: ٹمبوکا
-    :tvl: تووالو
-    :tw: توی
-    :twq: تاساواق
-    :ty: تاہیتی
-    :tyv: تووینین
-    :tzm: سینٹرل ایٹلس ٹمازائٹ
-    :udm: ادمورت
-    :ug: یوئگہر
-    :uk: یوکرینیائی
-    :umb: اومبوندو
-    :und: نامعلوم زبان
-    :ur: اردو
-    :uz: ازبیک
-    :vai: وائی
-    :ve: وینڈا
-    :vec: وینسی
-    :vi: ویتنامی
-    :vmw: ماکوائی
-    :vo: وولاپوک
-    :vun: ونجو
-    :wa: والون
-    :wae: والسر
-    :wal: وولایتا
-    :war: وارے
-    :wbp: وارلپیری
-    :wo: وولوف
-    :wuu: وو چائینیز
-    :xal: کالمیک
-    :xh: ژوسا
-    :xnr: کانگری
-    :xog: سوگا
-    :yav: یانگبین
-    :ybb: یمبا
-    :yi: یدش
-    :yo: یوروبا
-    :yrl: نینگاٹو
-    :yue: کینٹونیز
-    :za: ژوانگی
-    :zgh: اسٹینڈرڈ مراقشی تمازیقی
-    :zh: چینی
-    :zh-Hans: چینی (آسان کردہ)
-    :zh-Hant: روایتی چینی
-    :zu: زولو
-    :zun: زونی
-    :zxx: کوئی لسانی مواد نہیں
-    :zza: زازا
+    :aa:
+      :default: افار
+    :ab:
+      :default: ابقازیان
+    :ace:
+      :default: اچائینیز
+    :ach:
+      :default: اکولی
+    :ada:
+      :default: ادانگمے
+    :ady:
+      :default: ادیگھے
+    :af:
+      :default: افریقی
+    :agq:
+      :default: اغم
+    :ain:
+      :default: اینو
+    :ak:
+      :default: اکان
+    :ale:
+      :default: الیوت
+    :alt:
+      :default: جنوبی الٹائی
+    :am:
+      :default: امہاری
+    :an:
+      :default: اراگونیز
+    :ann:
+      :default: اوبولو
+    :anp:
+      :default: انگیکا
+    :ar:
+      :default: عربی
+    :ar-001:
+      :default: ماڈرن اسٹینڈرڈ عربی
+    :arn:
+      :default: ماپوچے
+    :arp:
+      :default: اراپاہو
+    :ars:
+      :default: نجدی عربی
+    :as:
+      :default: آسامی
+    :asa:
+      :default: آسو
+    :ast:
+      :default: اسٹوریائی
+    :atj:
+      :default: اٹیکامیکو
+    :av:
+      :default: اواری
+    :awa:
+      :default: اوادھی
+    :ay:
+      :default: ایمارا
+    :az:
+      :default: آذربائیجانی
+      :short: ازیری
+    :az-Arab:
+      :default: آزربائیجانی (عربی)
+    :ba:
+      :default: باشکیر
+    :bal:
+      :default: بلوچی
+    :ban:
+      :default: بالینیز
+    :bas:
+      :default: باسا
+    :be:
+      :default: بیلاروسی
+    :bem:
+      :default: بیمبا
+    :bez:
+      :default: بینا
+    :bg:
+      :default: بلغاری
+    :bgc:
+      :default: ہریانوی
+    :bgn:
+      :default: مغربی بلوچی
+    :bho:
+      :default: بھوجپوری
+    :bi:
+      :default: بسلاما
+    :bin:
+      :default: بینی
+    :bla:
+      :default: سکسیکا
+    :blo:
+      :default: عانی
+    :bm:
+      :default: بمبارا
+    :bn:
+      :default: بنگلہ
+    :bo:
+      :default: تبتی
+    :br:
+      :default: بریٹن
+    :brx:
+      :default: بوڑو
+    :bs:
+      :default: بوسنیائی
+    :bug:
+      :default: بگینیز
+    :byn:
+      :default: بلین
+    :ca:
+      :default: کیٹالان
+    :cay:
+      :default: کایوگا
+    :ccp:
+      :default: چکمہ
+    :ce:
+      :default: چیچن
+    :ceb:
+      :default: سیبوآنو
+    :cgg:
+      :default: چیگا
+    :ch:
+      :default: چیمارو
+    :chk:
+      :default: چوکیز
+    :chm:
+      :default: ماری
+    :cho:
+      :default: چاکٹاؤ
+    :chp:
+      :default: چپوائن
+    :chr:
+      :default: چیروکی
+    :chy:
+      :default: چینّے
+    :ckb:
+      :default: سینٹرل کردش
+      :variant: سورانی کردش
+    :clc:
+      :default: چلکوٹن
+    :co:
+      :default: کوراسیکن
+    :crg:
+      :default: میچیف
+    :crj:
+      :default: جنوب مشرقی کری
+    :crk:
+      :default: پلینز کری
+    :crl:
+      :default: شمال مشرقی کری
+    :crm:
+      :default: موس کری
+    :crr:
+      :default: کیرولینا الگونکوئن
+    :crs:
+      :default: سیسلوا کریولے فرانسیسی
+    :cs:
+      :default: چیک
+    :csw:
+      :default: سوامپی کری
+    :cu:
+      :default: چرچ سلاوک
+    :cv:
+      :default: چوواش
+    :cy:
+      :default: ویلش
+    :da:
+      :default: ڈینش
+    :dak:
+      :default: ڈاکوٹا
+    :dar:
+      :default: درگوا
+    :dav:
+      :default: تائتا
+    :de:
+      :default: جرمن
+    :de-AT:
+      :default: آسٹریائی جرمن
+    :de-CH:
+      :default: سوئس ہائی جرمن
+    :dgr:
+      :default: دوگریب
+    :dje:
+      :default: زرما
+    :doi:
+      :default: ڈوگری
+    :dsb:
+      :default: ذیلی سربیائی
+    :dua:
+      :default: دوالا
+    :dv:
+      :default: ڈیویہی
+    :dyo:
+      :default: جولا فونيا
+    :dz:
+      :default: ژونگکھا
+    :dzg:
+      :default: دزاگا
+    :ebu:
+      :default: امبو
+    :ee:
+      :default: ایو
+    :efi:
+      :default: ایفِک
+    :eka:
+      :default: ایکاجوک
+    :el:
+      :default: یونانی
+    :en:
+      :default: انگریزی
+    :en-AU:
+      :default: آسٹریلیائی انگریزی
+    :en-CA:
+      :default: کینیڈین انگریزی
+    :en-GB:
+      :default: برطانوی انگریزی
+    :en-US:
+      :default: امریکی انگریزی
+    :eo:
+      :default: ایسپرانٹو
+    :es:
+      :default: ہسپانوی
+    :es-419:
+      :default: لاطینی امریکی ہسپانوی
+    :es-ES:
+      :default: یورپی ہسپانوی
+    :es-MX:
+      :default: میکسیکن ہسپانوی
+    :et:
+      :default: اسٹونین
+    :eu:
+      :default: باسکی
+    :ewo:
+      :default: ایوانڈو
+    :fa:
+      :default: فارسی
+    :fa-AF:
+      :default: دری
+    :ff:
+      :default: فولہ
+    :fi:
+      :default: فینیش
+    :fil:
+      :default: فلیپینو
+    :fj:
+      :default: فجی
+    :fo:
+      :default: فیروئیز
+    :fon:
+      :default: فون
+    :fr:
+      :default: فرانسیسی
+    :fr-CA:
+      :default: کینیڈین فرانسیسی
+    :fr-CH:
+      :default: سوئس فرینچ
+    :frc:
+      :default: کاجن فرانسیسی
+    :frr:
+      :default: شمالی فریزئین
+    :fur:
+      :default: فریولیائی
+    :fy:
+      :default: مغربی فریسیئن
+    :ga:
+      :default: آئرش
+    :gaa:
+      :default: گا
+    :gag:
+      :default: غاغاوز
+    :gan:
+      :default: gan
+    :gd:
+      :default: سکاٹش گیلک
+    :gez:
+      :default: گیز
+    :gil:
+      :default: گلبرتیز
+    :gl:
+      :default: گالیشیائی
+    :gn:
+      :default: گُارانی
+    :gor:
+      :default: گورانٹالو
+    :gsw:
+      :default: سوئس جرمن
+    :gu:
+      :default: گجراتی
+    :guz:
+      :default: گسی
+    :gv:
+      :default: مینکس
+    :gwi:
+      :default: گوئچ ان
+    :ha:
+      :default: ہؤسا
+    :hai:
+      :default: ہائیڈا
+    :haw:
+      :default: ہوائی
+    :hax:
+      :default: جنوبی ہائیڈا
+    :he:
+      :default: عبرانی
+    :hi:
+      :default: ہندی
+    :hi-Latn:
+      :variant: ہنگلش
+    :hil:
+      :default: ہالیگینون
+    :hmn:
+      :default: ہمانگ
+    :hr:
+      :default: کراتی
+    :hsb:
+      :default: اپر سربیائی
+    :ht:
+      :default: ہیتی
+    :hu:
+      :default: ہنگیرین
+    :hup:
+      :default: ہیوپا
+    :hur:
+      :default: ہالکومیلم
+    :hy:
+      :default: آرمینیائی
+    :hz:
+      :default: ہریرو
+    :ia:
+      :default: بین لسانیات
+    :iba:
+      :default: ایبان
+    :ibb:
+      :default: ابی بیو
+    :id:
+      :default: انڈونیثیائی
+    :ie:
+      :default: غربی
+    :ig:
+      :default: اِگبو
+    :ii:
+      :default: سچوان ای
+    :ikt:
+      :default: مغربی کینیڈین اینُکٹیٹٹ
+    :ilo:
+      :default: ایلوکو
+    :inh:
+      :default: انگوش
+    :io:
+      :default: ایڈو
+    :is:
+      :default: آئس لینڈک
+    :it:
+      :default: اطالوی
+    :iu:
+      :default: اینُکٹیٹٹ
+    :ja:
+      :default: جاپانی
+    :jbo:
+      :default: لوجبان
+    :jgo:
+      :default: نگومبا
+    :jmc:
+      :default: ماشیم
+    :jv:
+      :default: جاوی
+    :ka:
+      :default: جارجیائی
+    :kab:
+      :default: قبائلی
+    :kac:
+      :default: کاچن
+    :kaj:
+      :default: جے جو
+    :kam:
+      :default: کامبا
+    :kbd:
+      :default: کبارڈین
+    :kcg:
+      :default: تیاپ
+    :kde:
+      :default: ماکونده
+    :kea:
+      :default: کابويرديانو
+    :kfo:
+      :default: کورو
+    :kg:
+      :default: کانگو
+    :kgp:
+      :default: کینگینگ
+    :kha:
+      :default: کھاسی
+    :khq:
+      :default: کويرا شيني
+    :ki:
+      :default: کیکویو
+    :kj:
+      :default: کونیاما
+    :kk:
+      :default: قازق
+    :kkj:
+      :default: کاکو
+    :kl:
+      :default: کالاليست
+    :kln:
+      :default: کالينجين
+    :km:
+      :default: خمیر
+    :kmb:
+      :default: کیمبونڈو
+    :kn:
+      :default: کنّاڈا
+    :ko:
+      :default: کوریائی
+    :koi:
+      :default: کومی پرمیاک
+    :kok:
+      :default: کونکنی
+    :kpe:
+      :default: کیپیلّے
+    :kr:
+      :default: کنوری
+    :krc:
+      :default: کراچے بالکر
+    :krl:
+      :default: کیرلین
+    :kru:
+      :default: کوروکھ
+    :ks:
+      :default: کشمیری
+    :ksb:
+      :default: شامبالا
+    :ksf:
+      :default: بافيا
+    :ksh:
+      :default: کولوگنیائی
+    :ku:
+      :default: کرمانجی
+    :kum:
+      :default: کومیک
+    :kv:
+      :default: کومی
+    :kw:
+      :default: کورنش
+    :kwk:
+      :default: کیواکوالا
+    :kxv:
+      :default: کووی
+    :ky:
+      :default: کرغیزی
+    :la:
+      :default: لاطینی
+    :lad:
+      :default: لیڈینو
+    :lag:
+      :default: لانگی
+    :lb:
+      :default: لکسمبرگیش
+    :lez:
+      :default: لیزگیان
+    :lg:
+      :default: گینڈا
+    :li:
+      :default: لیمبرگش
+    :lij:
+      :default: لیگوریائی
+    :lil:
+      :default: للوئیٹ
+    :lkt:
+      :default: لاکوٹا
+    :lmo:
+      :default: لومبارڈ
+    :ln:
+      :default: لِنگَلا
+    :lo:
+      :default: لاؤ
+    :lou:
+      :default: لوزیانا کریول
+    :loz:
+      :default: لوزی
+    :lrc:
+      :default: شمالی لری
+    :lsm:
+      :default: سامیہ
+    :lt:
+      :default: لیتھوینین
+    :lu:
+      :default: لبا-کاتانجا
+    :lua:
+      :default: لیوبا لولوآ
+    :lun:
+      :default: لونڈا
+    :luo:
+      :default: لو
+    :lus:
+      :default: میزو
+    :luy:
+      :default: لویا
+    :lv:
+      :default: لیٹوین
+    :mad:
+      :default: مدورسی
+    :mag:
+      :default: مگاہی
+    :mai:
+      :default: میتھلی
+    :mak:
+      :default: مکاسر
+    :mas:
+      :default: مسائی
+    :mdf:
+      :default: موکشا
+    :men:
+      :default: میندے
+    :mer:
+      :default: میرو
+    :mfe:
+      :default: موریسیین
+    :mg:
+      :default: ملاگاسی
+    :mgh:
+      :default: ماخاوا-ميتو
+    :mgo:
+      :default: میٹا
+    :mh:
+      :default: مارشلیز
+    :mi:
+      :default: ماؤری
+    :mic:
+      :default: مکمیک
+    :min:
+      :default: منانگکباؤ
+    :mk:
+      :default: مقدونیائی
+    :ml:
+      :default: ملیالم
+    :mn:
+      :default: منگولین
+    :mni:
+      :default: منی پوری
+    :moe:
+      :default: انو ایمن
+    :moh:
+      :default: موہاک
+    :mos:
+      :default: موسی
+    :mr:
+      :default: مراٹھی
+    :ms:
+      :default: مالے
+    :mt:
+      :default: مالٹی
+    :mua:
+      :default: منڈانگ
+    :mul:
+      :default: متعدد زبانیں
+    :mus:
+      :default: کریک
+    :mwl:
+      :default: میرانڈیز
+    :my:
+      :default: برمی
+    :myv:
+      :default: ارزیا
+    :mzn:
+      :default: مزندرانی
+    :na:
+      :default: ناؤرو
+    :nap:
+      :default: نیاپولیٹن
+    :naq:
+      :default: ناما
+    :nb:
+      :default: نارویجین بوکمل
+    :nd:
+      :default: شمالی دبیل
+    :nds:
+      :default: ادنی جرمن
+    :nds-NL:
+      :default: ادنی سیکسن
+    :ne:
+      :default: نیپالی
+    :new:
+      :default: نیواری
+    :ng:
+      :default: نڈونگا
+    :nia:
+      :default: نیاس
+    :niu:
+      :default: نیویائی
+    :nl:
+      :default: ڈچ
+    :nl-BE:
+      :default: فلیمِش
+    :nmg:
+      :default: کوايسو
+    :nn:
+      :default: نارویجین نینورسک
+    :nnh:
+      :default: نگیمبون
+    :no:
+      :default: نارویجین
+    :nog:
+      :default: نوگائی
+    :nqo:
+      :default: اینکو
+    :nr:
+      :default: جنوبی نڈیبیلی
+    :nso:
+      :default: شمالی سوتھو
+    :nus:
+      :default: نویر
+    :nv:
+      :default: نواجو
+    :ny:
+      :default: نیانجا
+    :nyn:
+      :default: نینکول
+    :oc:
+      :default: آکسیٹان
+    :ojb:
+      :default: شمال مغربی اوجبوا
+    :ojc:
+      :default: سینٹرل اوجبوا
+    :ojs:
+      :default: اوجی کری
+    :ojw:
+      :default: مغربی اوجبوا
+    :oka:
+      :default: اوکناگن
+    :om:
+      :default: اورومو
+    :or:
+      :default: اڑیہ
+    :os:
+      :default: اوسیٹک
+    :pa:
+      :default: پنجابی
+    :pag:
+      :default: پنگاسنان
+    :pam:
+      :default: پامپنگا
+    :pap:
+      :default: پاپیامینٹو
+    :pau:
+      :default: پالاون
+    :pcm:
+      :default: نائجیریائی پڈگن
+    :pis:
+      :default: پجن
+    :pl:
+      :default: پولش
+    :pms:
+      :default: پیڈمونٹیز
+    :pqm:
+      :default: مالیسیٹ پاساماکوڈی
+    :prg:
+      :default: پارسی
+    :ps:
+      :default: پشتو
+    :pt:
+      :default: پُرتگالی
+    :pt-BR:
+      :default: برازیلی پرتگالی
+    :pt-PT:
+      :default: یورپی پرتگالی
+    :qu:
+      :default: کویچوآ
+    :quc:
+      :default: کيشی
+    :raj:
+      :default: راجستھانی
+    :rap:
+      :default: رپانوی
+    :rar:
+      :default: راروتونگان
+    :rhg:
+      :default: روہنگیا
+    :rm:
+      :default: رومانش
+    :rn:
+      :default: رونڈی
+    :ro:
+      :default: رومینین
+    :ro-MD:
+      :default: مالدووا
+    :rof:
+      :default: رومبو
+    :ru:
+      :default: روسی
+    :rup:
+      :default: ارومانی
+    :rw:
+      :default: کینیاروانڈا
+    :rwk:
+      :default: روا
+    :sa:
+      :default: سنسکرت
+    :sad:
+      :default: سنڈاوے
+    :sah:
+      :default: ساکھا
+    :saq:
+      :default: سامبورو
+    :sat:
+      :default: سنتالی
+    :sba:
+      :default: نگامبے
+    :sbp:
+      :default: سانگو
+    :sc:
+      :default: سردینین
+    :scn:
+      :default: سیسیلین
+    :sco:
+      :default: سکاٹ
+    :sd:
+      :default: سندھی
+    :sdh:
+      :default: جنوبی کرد
+    :se:
+      :default: شمالی سامی
+    :seh:
+      :default: سینا
+    :ses:
+      :default: کويرابورو سينی
+    :sg:
+      :default: ساںغو
+    :sh:
+      :default: سربو-کروئیشین
+    :shi:
+      :default: تشلحيت
+    :shn:
+      :default: شان
+    :si:
+      :default: سنہالا
+    :sk:
+      :default: سلوواک
+    :sl:
+      :default: سلووینیائی
+    :slh:
+      :default: جنوبی لوشوٹسیڈ
+    :sm:
+      :default: ساموآن
+    :sma:
+      :default: جنوبی سامی
+    :smj:
+      :default: لول سامی
+    :smn:
+      :default: اناری سامی
+    :sms:
+      :default: سکولٹ سامی
+    :sn:
+      :default: شونا
+    :snk:
+      :default: سوننکے
+    :so:
+      :default: صومالی
+    :sq:
+      :default: البانی
+    :sr:
+      :default: سربین
+    :srn:
+      :default: سرانن ٹونگو
+    :ss:
+      :default: سواتی
+    :ssy:
+      :default: ساہو
+    :st:
+      :default: جنوبی سوتھو
+    :str:
+      :default: سٹریٹس سالِش
+    :su:
+      :default: سنڈانیز
+    :suk:
+      :default: سکوما
+    :sv:
+      :default: سویڈش
+    :sw:
+      :default: سواحلی
+    :sw-CD:
+      :default: کانگو سواحلی
+    :swb:
+      :default: کوموریائی
+    :syr:
+      :default: سریانی
+    :szl:
+      :default: سیلیزیائی
+    :ta:
+      :default: تمل
+    :tce:
+      :default: جنوبی ٹچون
+    :te:
+      :default: تیلگو
+    :tem:
+      :default: ٹمنے
+    :teo:
+      :default: تیسو
+    :tet:
+      :default: ٹیٹم
+    :tg:
+      :default: تاجک
+    :tgx:
+      :default: ٹاگش
+    :th:
+      :default: تھائی
+    :tht:
+      :default: ٹاہلٹن
+    :ti:
+      :default: ٹگرینیا
+    :tig:
+      :default: ٹگرے
+    :tk:
+      :default: ترکمان
+    :tl:
+      :default: ٹیگا لوگ
+    :tlh:
+      :default: کلنگن
+    :tli:
+      :default: ٹلنگٹ
+    :tn:
+      :default: سوانا
+    :to:
+      :default: ٹونگن
+    :tok:
+      :default: ٹوکی پونا
+    :tpi:
+      :default: ٹوک پِسِن
+    :tr:
+      :default: ترکی
+    :trv:
+      :default: ٹوروکو
+    :ts:
+      :default: زونگا
+    :tt:
+      :default: تاتار
+    :ttm:
+      :default: شمالی ٹچون
+    :tum:
+      :default: ٹمبوکا
+    :tvl:
+      :default: تووالو
+    :tw:
+      :default: توی
+    :twq:
+      :default: تاساواق
+    :ty:
+      :default: تاہیتی
+    :tyv:
+      :default: تووینین
+    :tzm:
+      :default: سینٹرل ایٹلس ٹمازائٹ
+    :udm:
+      :default: ادمورت
+    :ug:
+      :default: یوئگہر
+    :uk:
+      :default: یوکرینیائی
+    :umb:
+      :default: اومبوندو
+    :und:
+      :default: نامعلوم زبان
+    :ur:
+      :default: اردو
+    :uz:
+      :default: ازبیک
+    :vai:
+      :default: وائی
+    :ve:
+      :default: وینڈا
+    :vec:
+      :default: وینسی
+    :vi:
+      :default: ویتنامی
+    :vmw:
+      :default: ماکوائی
+    :vo:
+      :default: وولاپوک
+    :vun:
+      :default: ونجو
+    :wa:
+      :default: والون
+    :wae:
+      :default: والسر
+    :wal:
+      :default: وولایتا
+    :war:
+      :default: وارے
+    :wbp:
+      :default: وارلپیری
+    :wo:
+      :default: وولوف
+    :wuu:
+      :default: وو چائینیز
+    :xal:
+      :default: کالمیک
+    :xh:
+      :default: ژوسا
+    :xnr:
+      :default: کانگری
+    :xog:
+      :default: سوگا
+    :yav:
+      :default: یانگبین
+    :ybb:
+      :default: یمبا
+    :yi:
+      :default: یدش
+    :yo:
+      :default: یوروبا
+    :yrl:
+      :default: نینگاٹو
+    :yue:
+      :default: کینٹونیز
+      :menu: چینی، کینٹونیز
+    :za:
+      :default: ژوانگی
+    :zgh:
+      :default: اسٹینڈرڈ مراقشی تمازیقی
+    :zh:
+      :default: چینی
+      :menu: چینی، مندارن
+    :zh-Hans:
+      :default: چینی (آسان کردہ)
+      :long: سادہ مندارن چینی
+    :zh-Hant:
+      :default: روایتی چینی
+      :long: روایتی مندارن چینی
+    :zu:
+      :default: زولو
+    :zun:
+      :default: زونی
+    :zxx:
+      :default: کوئی لسانی مواد نہیں
+    :zza:
+      :default: زازا

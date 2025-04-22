@@ -1,567 +1,1142 @@
 ---
 :ro:
   :languages:
-    :aa: afar
-    :ab: abhază
-    :ace: aceh
-    :ach: acoli
-    :ada: adangme
-    :ady: adyghe
-    :ae: avestană
-    :af: afrikaans
-    :afh: afrihili
-    :agq: aghem
-    :ain: ainu
-    :ak: akan
-    :akk: akkadiană
-    :ale: aleută
-    :alt: altaică meridională
-    :am: amharică
-    :an: aragoneză
-    :ang: engleză veche
-    :ann: obolo
-    :anp: angika
-    :ar: arabă
-    :ar-001: arabă standard modernă
-    :arc: aramaică
-    :arn: mapuche
-    :arp: arapaho
-    :ars: arabă najdi
-    :arw: arawak
-    :as: asameză
-    :asa: asu
-    :ast: asturiană
-    :atj: atikamekw
-    :av: avară
-    :awa: awadhi
-    :ay: aymara
-    :az: azeră
-    :ba: bașkiră
-    :bal: baluchi
-    :ban: balineză
-    :bas: basaa
-    :bax: bamun
-    :bbj: ghomala
-    :be: belarusă
-    :bej: beja
-    :bem: bemba
-    :bez: bena
-    :bfd: bafut
-    :bg: bulgară
-    :bgc: haryanvi
-    :bgn: baluchi occidentală
-    :bho: bhojpuri
-    :bi: bislama
-    :bik: bikol
-    :bin: bini
-    :bkm: kom
-    :bla: siksika
-    :blo: anii
-    :bm: bambara
-    :bn: bengaleză
-    :bo: tibetană
-    :br: bretonă
-    :bra: braj
-    :brx: bodo
-    :bs: bosniacă
-    :bss: akoose
-    :bua: buriat
-    :bug: bugineză
-    :bum: bulu
-    :byn: blin
-    :byv: medumba
-    :ca: catalană
-    :cad: caddo
-    :car: carib
-    :cay: cayuga
-    :cch: atsam
-    :ccp: chakma
-    :ce: cecenă
-    :ceb: cebuană
-    :cgg: chiga
-    :ch: chamorro
-    :chb: chibcha
-    :chg: chagatai
-    :chk: chuukese
-    :chm: mari
-    :chn: jargon chinook
-    :cho: choctaw
-    :chp: chipewyan
-    :chr: cherokee
-    :chy: cheyenne
-    :ckb: kurdă centrală
-    :clc: chilcotin
-    :co: corsicană
-    :cop: coptă
-    :cr: cree
-    :crg: michif
-    :crh: turcă crimeeană
-    :crj: cree de sud-est
-    :crk: cree (Prerii)
-    :crl: cree de nord-est
-    :crm: cree (Moose)
-    :crr: algonquiană Carolina
-    :crs: creolă franceză seselwa
-    :cs: cehă
-    :csb: cașubiană
-    :csw: cree (Mlaștini)
-    :cu: slavonă
-    :cv: ciuvașă
-    :cy: galeză
-    :da: daneză
-    :dak: dakota
-    :dar: dargwa
-    :dav: taita
-    :de: germană
-    :de-CH: germană standard (Elveția)
-    :del: delaware
-    :den: slave
-    :dgr: dogrib
-    :din: dinka
-    :dje: zarma
-    :doi: dogri
-    :dsb: sorabă de jos
-    :dua: duala
-    :dum: neerlandeză medie
-    :dv: divehi
-    :dyo: jola-fonyi
-    :dyu: dyula
-    :dz: dzongkha
-    :dzg: dazaga
-    :ebu: embu
-    :ee: ewe
-    :efi: efik
-    :egy: egipteană veche
-    :eka: ekajuk
-    :el: greacă
-    :elx: elamită
-    :en: engleză
-    :enm: engleză medie
-    :eo: esperanto
-    :es: spaniolă
-    :es-ES: spaniolă (Europa)
-    :et: estonă
-    :eu: bască
-    :ewo: ewondo
-    :fa: persană
-    :fa-AF: dari
-    :fan: fang
-    :fat: fanti
-    :ff: fulah
-    :fi: finlandeză
-    :fil: filipineză
-    :fj: fijiană
-    :fo: feroeză
-    :fon: fon
-    :fr: franceză
-    :frc: franceză cajun
-    :frm: franceză medie
-    :fro: franceză veche
-    :frr: frizonă nordică
-    :frs: frizonă orientală
-    :fur: friulană
-    :fy: frizonă occidentală
-    :ga: irlandeză
-    :gaa: ga
-    :gag: găgăuză
-    :gan: chineză gan
-    :gay: gayo
-    :gba: gbaya
-    :gd: gaelică scoțiană
-    :gez: geez
-    :gil: gilbertină
-    :gl: galiciană
-    :gmh: germană înaltă medie
-    :gn: guarani
-    :goh: germană înaltă veche
-    :gon: gondi
-    :gor: gorontalo
-    :got: gotică
-    :grb: grebo
-    :grc: greacă veche
-    :gsw: germană (Elveția)
-    :gu: gujarati
-    :guz: gusii
-    :gv: manx
-    :gwi: gwichʼin
-    :ha: hausa
-    :hai: haida
-    :hak: chineză hakka
-    :haw: hawaiiană
-    :hax: haida de sud
-    :he: ebraică
-    :hi: hindi
-    :hil: hiligaynon
-    :hit: hitită
-    :hmn: hmong
-    :ho: hiri motu
-    :hr: croată
-    :hsb: sorabă de sus
-    :hsn: chineză xiang
-    :ht: haitiană
-    :hu: maghiară
-    :hup: hupa
-    :hur: halkomelem
-    :hy: armeană
-    :hz: herero
-    :ia: interlingua
-    :iba: iban
-    :ibb: ibibio
-    :id: indoneziană
-    :ie: interlingue
-    :ig: igbo
-    :ii: yi din Sichuan
-    :ik: inupiak
-    :ikt: inuktitut canadiană occidentală
-    :ilo: iloko
-    :inh: ingușă
-    :io: ido
-    :is: islandeză
-    :it: italiană
-    :iu: inuktitut
-    :ja: japoneză
-    :jbo: lojban
-    :jgo: ngomba
-    :jmc: machame
-    :jpr: iudeo-persană
-    :jrb: iudeo-arabă
-    :jv: javaneză
-    :ka: georgiană
-    :kaa: karakalpak
-    :kab: kabyle
-    :kac: kachin
-    :kaj: jju
-    :kam: kamba
-    :kaw: kawi
-    :kbd: kabardian
-    :kbl: kanembu
-    :kcg: tyap
-    :kde: makonde
-    :kea: kabuverdianu
-    :kfo: koro
-    :kg: congoleză
-    :kgp: kaingang
-    :kha: khasi
-    :kho: khotaneză
-    :khq: koyra chiini
-    :ki: kikuyu
-    :kj: kuanyama
-    :kk: kazahă
-    :kkj: kako
-    :kl: kalaallisut
-    :kln: kalenjin
-    :km: khmeră
-    :kmb: kimbundu
-    :kn: kannada
-    :ko: coreeană
-    :koi: komi-permiak
-    :kok: konkani
-    :kos: kosrae
-    :kpe: kpelle
-    :kr: kanuri
-    :krc: karaceai-balkar
-    :krl: kareliană
-    :kru: kurukh
-    :ks: cașmiră
-    :ksb: shambala
-    :ksf: bafia
-    :ksh: kölsch
-    :ku: kurmangi
-    :kum: kumyk
-    :kut: kutenai
-    :kv: komi
-    :kw: cornică
-    :kwk: kwakʼwala
-    :kxv: kuvi
-    :ky: kârgâză
-    :la: latină
-    :lad: ladino
-    :lag: langi
-    :lah: lahnda
-    :lam: lamba
-    :lb: luxemburgheză
-    :lez: lezghian
-    :lg: ganda
-    :li: limburgheză
-    :lij: liguriană
-    :lil: lillooet
-    :lkt: lakota
-    :lmo: lombardă
-    :ln: lingala
-    :lo: laoțiană
-    :lol: mongo
-    :lou: creolă (Louisiana)
-    :loz: lozi
-    :lrc: luri de nord
-    :lsm: saamia
-    :lt: lituaniană
-    :lu: luba-katanga
-    :lua: luba-lulua
-    :lui: luiseno
-    :lun: lunda
-    :lus: mizo
-    :luy: luyia
-    :lv: letonă
-    :mad: madureză
-    :maf: mafa
-    :mag: magahi
-    :mai: maithili
-    :mak: makasar
-    :man: mandingo
-    :mas: masai
-    :mde: maba
-    :mdf: moksha
-    :mdr: mandar
-    :men: mende
-    :mer: meru
-    :mfe: morisyen
-    :mg: malgașă
-    :mga: irlandeză medie
-    :mgh: makhuwa-meetto
-    :mgo: meta’
-    :mh: marshalleză
-    :mi: maori
-    :mic: micmac
-    :min: minangkabau
-    :mk: macedoneană
-    :ml: malayalam
-    :mn: mongolă
-    :mnc: manciuriană
-    :mni: manipuri
-    :moe: innu-aimun
-    :moh: mohawk
-    :mos: mossi
-    :mr: marathi
-    :ms: malaeză
-    :mt: malteză
-    :mua: mundang
-    :mul: mai multe limbi
-    :mus: creek
-    :mwl: mirandeză
-    :mwr: marwari
-    :my: birmană
-    :mye: myene
-    :myv: erzya
-    :mzn: mazanderani
-    :na: nauru
-    :nan: chineză min nan
-    :nap: napolitană
-    :naq: nama
-    :nb: norvegiană bokmål
-    :nd: ndebele de nord
-    :nds: germana de jos
-    :nds-NL: saxona de jos
-    :ne: nepaleză
-    :new: newari
-    :ng: ndonga
-    :nia: nias
-    :niu: niueană
-    :nl: neerlandeză
-    :nl-BE: flamandă
-    :nmg: kwasio
-    :nn: norvegiană nynorsk
-    :nnh: ngiemboon
-    :no: norvegiană
-    :nog: nogai
-    :non: nordică veche
-    :nqo: n’ko
-    :nr: ndebele de sud
-    :nso: sotho de nord
-    :nus: nuer
-    :nv: navajo
-    :nwc: newari clasică
-    :ny: nyanja
-    :nym: nyamwezi
-    :nyn: nyankole
-    :nyo: nyoro
-    :nzi: nzima
-    :oc: occitană
-    :oj: ojibwa
-    :ojb: ojibwa de nord-vest
-    :ojc: ojibwa centrală
-    :ojs: oji-cree
-    :ojw: ojibwa de vest
-    :oka: okanagan
-    :om: oromo
-    :or: odia
-    :os: osetă
-    :osa: osage
-    :ota: turcă otomană
-    :pa: punjabi
-    :pag: pangasinan
-    :pal: pahlavi
-    :pam: pampanga
-    :pap: papiamento
-    :pau: palauană
-    :pcm: pidgin nigerian
-    :peo: persană veche
-    :phn: feniciană
-    :pi: pali
-    :pis: pijin
-    :pl: poloneză
-    :pms: piemonteză
-    :pon: pohnpeiană
-    :pqm: maliseet-passamaquoddy
-    :prg: prusacă
-    :pro: provensală veche
-    :ps: paștună
-    :pt: portugheză
-    :pt-PT: portugheză (Europa)
-    :qu: quechua
-    :quc: quiché
-    :raj: rajasthani
-    :rap: rapanui
-    :rar: rarotongan
-    :rhg: rohingya
-    :rm: romanșă
-    :rn: kirundi
-    :ro: română
-    :rof: rombo
-    :rom: romani
-    :ru: rusă
-    :rup: aromână
-    :rw: kinyarwanda
-    :rwk: rwa
-    :sa: sanscrită
-    :sad: sandawe
-    :sah: sakha
-    :sam: aramaică samariteană
-    :saq: samburu
-    :sas: sasak
-    :sat: santali
-    :sba: ngambay
-    :sbp: sangu
-    :sc: sardiniană
-    :scn: siciliană
-    :sco: scots
-    :sd: sindhi
-    :sdh: kurdă de sud
-    :se: sami de nord
-    :see: seneca
-    :seh: sena
-    :sel: selkup
-    :ses: koyraboro Senni
-    :sg: sango
-    :sga: irlandeză veche
-    :sh: sârbo-croată
-    :shi: tachelhit
-    :shn: shan
-    :shu: arabă ciadiană
-    :si: singhaleză
-    :sid: sidamo
-    :sk: slovacă
-    :sl: slovenă
-    :slh: lushootseed de usd
-    :sm: samoană
-    :sma: sami de sud
-    :smj: sami lule
-    :smn: sami inari
-    :sms: sami skolt
-    :sn: shona
-    :snk: soninke
-    :so: somaleză
-    :sog: sogdien
-    :sq: albaneză
-    :sr: sârbă
-    :srn: sranan tongo
-    :srr: serer
-    :ss: swati
-    :ssy: saho
-    :st: sesotho
-    :str: salish (Strâmtori)
-    :su: sundaneză
-    :suk: sukuma
-    :sus: susu
-    :sux: sumeriană
-    :sv: suedeză
-    :sw: swahili
-    :sw-CD: swahili (R.D. Congo)
-    :swb: comoreză
-    :syc: siriacă clasică
-    :syr: siriacă
-    :szl: sileziană
-    :ta: tamilă
-    :tce: tutchone de sud
-    :te: telugu
-    :tem: timne
-    :teo: teso
-    :ter: tereno
-    :tet: tetum
-    :tg: tadjică
-    :tgx: tagish
-    :th: thailandeză
-    :tht: tahltan
-    :ti: tigrină
-    :tig: tigre
-    :tiv: tiv
-    :tk: turkmenă
-    :tkl: tokelau
-    :tl: tagalog
-    :tlh: klingoniană
-    :tli: tlingit
-    :tmh: tamashek
-    :tn: setswana
-    :to: tongană
-    :tog: nyasa tonga
-    :tok: toki pona
-    :tpi: tok pisin
-    :tr: turcă
-    :trv: taroko
-    :ts: tsonga
-    :tsi: tsimshian
-    :tt: tătară
-    :ttm: tutchone de nord
-    :tum: tumbuka
-    :tvl: tuvalu
-    :tw: twi
-    :twq: tasawaq
-    :ty: tahitiană
-    :tyv: tuvană
-    :tzm: tamazight din Atlasul Central
-    :udm: udmurt
-    :ug: uigură
-    :uga: ugaritică
-    :uk: ucraineană
-    :umb: umbundu
-    :und: limbă necunoscută
-    :ur: urdu
-    :uz: uzbecă
-    :ve: venda
-    :vec: venetă
-    :vi: vietnameză
-    :vmw: makhuwa
-    :vo: volapuk
-    :vot: votică
-    :vun: vunjo
-    :wa: valonă
-    :wae: walser
-    :wal: wolaita
-    :war: waray
-    :was: washo
-    :wbp: warlpiri
-    :wo: wolof
-    :wuu: chineză wu
-    :xal: calmucă
-    :xh: xhosa
-    :xnr: kangri
-    :xog: soga
-    :yao: yao
-    :yap: yapeză
-    :yav: yangben
-    :ybb: yemba
-    :yi: idiș
-    :yo: yoruba
-    :yrl: nheengatu
-    :yue: cantoneză
-    :za: zhuang
-    :zap: zapotecă
-    :zbl: simboluri Bilss
-    :zen: zenaga
-    :zgh: tamazight standard marocană
-    :zh: chineză
-    :zh-Hans: chineză simplificată
-    :zh-Hant: chineză tradițională
-    :zu: zulu
-    :zun: zuni
-    :zxx: fară conținut lingvistic
-    :zza: zaza
+    :aa:
+      :default: afar
+    :ab:
+      :default: abhază
+    :ace:
+      :default: aceh
+    :ach:
+      :default: acoli
+    :ada:
+      :default: adangme
+    :ady:
+      :default: adyghe
+    :ae:
+      :default: avestană
+    :af:
+      :default: afrikaans
+    :afh:
+      :default: afrihili
+    :agq:
+      :default: aghem
+    :ain:
+      :default: ainu
+    :ak:
+      :default: akan
+    :akk:
+      :default: akkadiană
+    :ale:
+      :default: aleută
+    :alt:
+      :default: altaică meridională
+    :am:
+      :default: amharică
+    :an:
+      :default: aragoneză
+    :ang:
+      :default: engleză veche
+    :ann:
+      :default: obolo
+    :anp:
+      :default: angika
+    :ar:
+      :default: arabă
+    :ar-001:
+      :default: arabă standard modernă
+    :arc:
+      :default: aramaică
+    :arn:
+      :default: mapuche
+    :arp:
+      :default: arapaho
+    :ars:
+      :default: arabă najdi
+    :arw:
+      :default: arawak
+    :as:
+      :default: asameză
+    :asa:
+      :default: asu
+    :ast:
+      :default: asturiană
+    :atj:
+      :default: atikamekw
+    :av:
+      :default: avară
+    :awa:
+      :default: awadhi
+    :ay:
+      :default: aymara
+    :az:
+      :default: azeră
+    :ba:
+      :default: bașkiră
+    :bal:
+      :default: baluchi
+    :ban:
+      :default: balineză
+    :bas:
+      :default: basaa
+    :bax:
+      :default: bamun
+    :bbj:
+      :default: ghomala
+    :be:
+      :default: belarusă
+    :bej:
+      :default: beja
+    :bem:
+      :default: bemba
+    :bez:
+      :default: bena
+    :bfd:
+      :default: bafut
+    :bg:
+      :default: bulgară
+    :bgc:
+      :default: haryanvi
+    :bgn:
+      :default: baluchi occidentală
+    :bho:
+      :default: bhojpuri
+    :bi:
+      :default: bislama
+    :bik:
+      :default: bikol
+    :bin:
+      :default: bini
+    :bkm:
+      :default: kom
+    :bla:
+      :default: siksika
+    :blo:
+      :default: anii
+    :bm:
+      :default: bambara
+    :bn:
+      :default: bengaleză
+    :bo:
+      :default: tibetană
+    :br:
+      :default: bretonă
+    :bra:
+      :default: braj
+    :brx:
+      :default: bodo
+    :bs:
+      :default: bosniacă
+    :bss:
+      :default: akoose
+    :bua:
+      :default: buriat
+    :bug:
+      :default: bugineză
+    :bum:
+      :default: bulu
+    :byn:
+      :default: blin
+    :byv:
+      :default: medumba
+    :ca:
+      :default: catalană
+    :cad:
+      :default: caddo
+    :car:
+      :default: carib
+    :cay:
+      :default: cayuga
+    :cch:
+      :default: atsam
+    :ccp:
+      :default: chakma
+    :ce:
+      :default: cecenă
+    :ceb:
+      :default: cebuană
+    :cgg:
+      :default: chiga
+    :ch:
+      :default: chamorro
+    :chb:
+      :default: chibcha
+    :chg:
+      :default: chagatai
+    :chk:
+      :default: chuukese
+    :chm:
+      :default: mari
+    :chn:
+      :default: jargon chinook
+    :cho:
+      :default: choctaw
+    :chp:
+      :default: chipewyan
+    :chr:
+      :default: cherokee
+    :chy:
+      :default: cheyenne
+    :ckb:
+      :default: kurdă centrală
+      :menu: kurdă, centrală
+      :variant: kurdă sorani
+    :clc:
+      :default: chilcotin
+    :co:
+      :default: corsicană
+    :cop:
+      :default: coptă
+    :cr:
+      :default: cree
+    :crg:
+      :default: michif
+    :crh:
+      :default: turcă crimeeană
+    :crj:
+      :default: cree de sud-est
+    :crk:
+      :default: cree (Prerii)
+    :crl:
+      :default: cree de nord-est
+    :crm:
+      :default: cree (Moose)
+    :crr:
+      :default: algonquiană Carolina
+    :crs:
+      :default: creolă franceză seselwa
+    :cs:
+      :default: cehă
+    :csb:
+      :default: cașubiană
+    :csw:
+      :default: cree (Mlaștini)
+    :cu:
+      :default: slavonă
+    :cv:
+      :default: ciuvașă
+    :cy:
+      :default: galeză
+    :da:
+      :default: daneză
+    :dak:
+      :default: dakota
+    :dar:
+      :default: dargwa
+    :dav:
+      :default: taita
+    :de:
+      :default: germană
+    :de-CH:
+      :default: germană standard (Elveția)
+    :del:
+      :default: delaware
+    :den:
+      :default: slave
+    :dgr:
+      :default: dogrib
+    :din:
+      :default: dinka
+    :dje:
+      :default: zarma
+    :doi:
+      :default: dogri
+    :dsb:
+      :default: sorabă de jos
+    :dua:
+      :default: duala
+    :dum:
+      :default: neerlandeză medie
+    :dv:
+      :default: divehi
+    :dyo:
+      :default: jola-fonyi
+    :dyu:
+      :default: dyula
+    :dz:
+      :default: dzongkha
+    :dzg:
+      :default: dazaga
+    :ebu:
+      :default: embu
+    :ee:
+      :default: ewe
+    :efi:
+      :default: efik
+    :egy:
+      :default: egipteană veche
+    :eka:
+      :default: ekajuk
+    :el:
+      :default: greacă
+    :elx:
+      :default: elamită
+    :en:
+      :default: engleză
+    :en-GB:
+      :short: engleză (UK)
+    :enm:
+      :default: engleză medie
+    :eo:
+      :default: esperanto
+    :es:
+      :default: spaniolă
+    :es-ES:
+      :default: spaniolă (Europa)
+    :et:
+      :default: estonă
+    :eu:
+      :default: bască
+    :ewo:
+      :default: ewondo
+    :fa:
+      :default: persană
+    :fa-AF:
+      :default: dari
+    :fan:
+      :default: fang
+    :fat:
+      :default: fanti
+    :ff:
+      :default: fulah
+    :fi:
+      :default: finlandeză
+    :fil:
+      :default: filipineză
+    :fj:
+      :default: fijiană
+    :fo:
+      :default: feroeză
+    :fon:
+      :default: fon
+    :fr:
+      :default: franceză
+    :frc:
+      :default: franceză cajun
+    :frm:
+      :default: franceză medie
+    :fro:
+      :default: franceză veche
+    :frr:
+      :default: frizonă nordică
+    :frs:
+      :default: frizonă orientală
+    :fur:
+      :default: friulană
+    :fy:
+      :default: frizonă occidentală
+    :ga:
+      :default: irlandeză
+    :gaa:
+      :default: ga
+    :gag:
+      :default: găgăuză
+    :gan:
+      :default: chineză gan
+    :gay:
+      :default: gayo
+    :gba:
+      :default: gbaya
+    :gd:
+      :default: gaelică scoțiană
+    :gez:
+      :default: geez
+    :gil:
+      :default: gilbertină
+    :gl:
+      :default: galiciană
+    :gmh:
+      :default: germană înaltă medie
+    :gn:
+      :default: guarani
+    :goh:
+      :default: germană înaltă veche
+    :gon:
+      :default: gondi
+    :gor:
+      :default: gorontalo
+    :got:
+      :default: gotică
+    :grb:
+      :default: grebo
+    :grc:
+      :default: greacă veche
+    :gsw:
+      :default: germană (Elveția)
+    :gu:
+      :default: gujarati
+    :guz:
+      :default: gusii
+    :gv:
+      :default: manx
+    :gwi:
+      :default: gwichʼin
+    :ha:
+      :default: hausa
+    :hai:
+      :default: haida
+    :hak:
+      :default: chineză hakka
+    :haw:
+      :default: hawaiiană
+    :hax:
+      :default: haida de sud
+    :he:
+      :default: ebraică
+    :hi:
+      :default: hindi
+    :hi-Latn:
+      :variant: hinglish
+    :hil:
+      :default: hiligaynon
+    :hit:
+      :default: hitită
+    :hmn:
+      :default: hmong
+    :ho:
+      :default: hiri motu
+    :hr:
+      :default: croată
+    :hsb:
+      :default: sorabă de sus
+    :hsn:
+      :default: chineză xiang
+    :ht:
+      :default: haitiană
+    :hu:
+      :default: maghiară
+    :hup:
+      :default: hupa
+    :hur:
+      :default: halkomelem
+    :hy:
+      :default: armeană
+    :hz:
+      :default: herero
+    :ia:
+      :default: interlingua
+    :iba:
+      :default: iban
+    :ibb:
+      :default: ibibio
+    :id:
+      :default: indoneziană
+    :ie:
+      :default: interlingue
+    :ig:
+      :default: igbo
+    :ii:
+      :default: yi din Sichuan
+    :ik:
+      :default: inupiak
+    :ikt:
+      :default: inuktitut canadiană occidentală
+    :ilo:
+      :default: iloko
+    :inh:
+      :default: ingușă
+    :io:
+      :default: ido
+    :is:
+      :default: islandeză
+    :it:
+      :default: italiană
+    :iu:
+      :default: inuktitut
+    :ja:
+      :default: japoneză
+    :jbo:
+      :default: lojban
+    :jgo:
+      :default: ngomba
+    :jmc:
+      :default: machame
+    :jpr:
+      :default: iudeo-persană
+    :jrb:
+      :default: iudeo-arabă
+    :jv:
+      :default: javaneză
+    :ka:
+      :default: georgiană
+    :kaa:
+      :default: karakalpak
+    :kab:
+      :default: kabyle
+    :kac:
+      :default: kachin
+    :kaj:
+      :default: jju
+    :kam:
+      :default: kamba
+    :kaw:
+      :default: kawi
+    :kbd:
+      :default: kabardian
+    :kbl:
+      :default: kanembu
+    :kcg:
+      :default: tyap
+    :kde:
+      :default: makonde
+    :kea:
+      :default: kabuverdianu
+    :kfo:
+      :default: koro
+    :kg:
+      :default: congoleză
+    :kgp:
+      :default: kaingang
+    :kha:
+      :default: khasi
+    :kho:
+      :default: khotaneză
+    :khq:
+      :default: koyra chiini
+    :ki:
+      :default: kikuyu
+    :kj:
+      :default: kuanyama
+    :kk:
+      :default: kazahă
+    :kkj:
+      :default: kako
+    :kl:
+      :default: kalaallisut
+    :kln:
+      :default: kalenjin
+    :km:
+      :default: khmeră
+    :kmb:
+      :default: kimbundu
+    :kn:
+      :default: kannada
+    :ko:
+      :default: coreeană
+    :koi:
+      :default: komi-permiak
+    :kok:
+      :default: konkani
+    :kos:
+      :default: kosrae
+    :kpe:
+      :default: kpelle
+    :kr:
+      :default: kanuri
+    :krc:
+      :default: karaceai-balkar
+    :krl:
+      :default: kareliană
+    :kru:
+      :default: kurukh
+    :ks:
+      :default: cașmiră
+    :ksb:
+      :default: shambala
+    :ksf:
+      :default: bafia
+    :ksh:
+      :default: kölsch
+    :ku:
+      :default: kurmangi
+    :kum:
+      :default: kumyk
+    :kut:
+      :default: kutenai
+    :kv:
+      :default: komi
+    :kw:
+      :default: cornică
+    :kwk:
+      :default: kwakʼwala
+    :kxv:
+      :default: kuvi
+    :ky:
+      :default: kârgâză
+    :la:
+      :default: latină
+    :lad:
+      :default: ladino
+    :lag:
+      :default: langi
+    :lah:
+      :default: lahnda
+    :lam:
+      :default: lamba
+    :lb:
+      :default: luxemburgheză
+    :lez:
+      :default: lezghian
+    :lg:
+      :default: ganda
+    :li:
+      :default: limburgheză
+    :lij:
+      :default: liguriană
+    :lil:
+      :default: lillooet
+    :lkt:
+      :default: lakota
+    :lmo:
+      :default: lombardă
+    :ln:
+      :default: lingala
+    :lo:
+      :default: laoțiană
+    :lol:
+      :default: mongo
+    :lou:
+      :default: creolă (Louisiana)
+    :loz:
+      :default: lozi
+    :lrc:
+      :default: luri de nord
+    :lsm:
+      :default: saamia
+    :lt:
+      :default: lituaniană
+    :lu:
+      :default: luba-katanga
+    :lua:
+      :default: luba-lulua
+    :lui:
+      :default: luiseno
+    :lun:
+      :default: lunda
+    :lus:
+      :default: mizo
+    :luy:
+      :default: luyia
+    :lv:
+      :default: letonă
+    :mad:
+      :default: madureză
+    :maf:
+      :default: mafa
+    :mag:
+      :default: magahi
+    :mai:
+      :default: maithili
+    :mak:
+      :default: makasar
+    :man:
+      :default: mandingo
+    :mas:
+      :default: masai
+    :mde:
+      :default: maba
+    :mdf:
+      :default: moksha
+    :mdr:
+      :default: mandar
+    :men:
+      :default: mende
+    :mer:
+      :default: meru
+    :mfe:
+      :default: morisyen
+    :mg:
+      :default: malgașă
+    :mga:
+      :default: irlandeză medie
+    :mgh:
+      :default: makhuwa-meetto
+    :mgo:
+      :default: meta’
+    :mh:
+      :default: marshalleză
+    :mi:
+      :default: maori
+    :mic:
+      :default: micmac
+    :min:
+      :default: minangkabau
+    :mk:
+      :default: macedoneană
+    :ml:
+      :default: malayalam
+    :mn:
+      :default: mongolă
+    :mnc:
+      :default: manciuriană
+    :mni:
+      :default: manipuri
+    :moe:
+      :default: innu-aimun
+    :moh:
+      :default: mohawk
+    :mos:
+      :default: mossi
+    :mr:
+      :default: marathi
+    :ms:
+      :default: malaeză
+    :mt:
+      :default: malteză
+    :mua:
+      :default: mundang
+    :mul:
+      :default: mai multe limbi
+    :mus:
+      :default: creek
+    :mwl:
+      :default: mirandeză
+    :mwr:
+      :default: marwari
+    :my:
+      :default: birmană
+    :mye:
+      :default: myene
+    :myv:
+      :default: erzya
+    :mzn:
+      :default: mazanderani
+    :na:
+      :default: nauru
+    :nan:
+      :default: chineză min nan
+    :nap:
+      :default: napolitană
+    :naq:
+      :default: nama
+    :nb:
+      :default: norvegiană bokmål
+    :nd:
+      :default: ndebele de nord
+    :nds:
+      :default: germana de jos
+    :nds-NL:
+      :default: saxona de jos
+    :ne:
+      :default: nepaleză
+    :new:
+      :default: newari
+    :ng:
+      :default: ndonga
+    :nia:
+      :default: nias
+    :niu:
+      :default: niueană
+    :nl:
+      :default: neerlandeză
+    :nl-BE:
+      :default: flamandă
+    :nmg:
+      :default: kwasio
+    :nn:
+      :default: norvegiană nynorsk
+    :nnh:
+      :default: ngiemboon
+    :no:
+      :default: norvegiană
+    :nog:
+      :default: nogai
+    :non:
+      :default: nordică veche
+    :nqo:
+      :default: n’ko
+    :nr:
+      :default: ndebele de sud
+    :nso:
+      :default: sotho de nord
+    :nus:
+      :default: nuer
+    :nv:
+      :default: navajo
+    :nwc:
+      :default: newari clasică
+    :ny:
+      :default: nyanja
+    :nym:
+      :default: nyamwezi
+    :nyn:
+      :default: nyankole
+    :nyo:
+      :default: nyoro
+    :nzi:
+      :default: nzima
+    :oc:
+      :default: occitană
+    :oj:
+      :default: ojibwa
+    :ojb:
+      :default: ojibwa de nord-vest
+    :ojc:
+      :default: ojibwa centrală
+    :ojs:
+      :default: oji-cree
+    :ojw:
+      :default: ojibwa de vest
+    :oka:
+      :default: okanagan
+    :om:
+      :default: oromo
+    :or:
+      :default: odia
+    :os:
+      :default: osetă
+    :osa:
+      :default: osage
+    :ota:
+      :default: turcă otomană
+    :pa:
+      :default: punjabi
+    :pag:
+      :default: pangasinan
+    :pal:
+      :default: pahlavi
+    :pam:
+      :default: pampanga
+    :pap:
+      :default: papiamento
+    :pau:
+      :default: palauană
+    :pcm:
+      :default: pidgin nigerian
+    :peo:
+      :default: persană veche
+    :phn:
+      :default: feniciană
+    :pi:
+      :default: pali
+    :pis:
+      :default: pijin
+    :pl:
+      :default: poloneză
+    :pms:
+      :default: piemonteză
+    :pon:
+      :default: pohnpeiană
+    :pqm:
+      :default: maliseet-passamaquoddy
+    :prg:
+      :default: prusacă
+    :pro:
+      :default: provensală veche
+    :ps:
+      :default: paștună
+      :variant: pushto
+    :pt:
+      :default: portugheză
+    :pt-PT:
+      :default: portugheză (Europa)
+    :qu:
+      :default: quechua
+    :quc:
+      :default: quiché
+    :raj:
+      :default: rajasthani
+    :rap:
+      :default: rapanui
+    :rar:
+      :default: rarotongan
+    :rhg:
+      :default: rohingya
+    :rm:
+      :default: romanșă
+    :rn:
+      :default: kirundi
+    :ro:
+      :default: română
+    :rof:
+      :default: rombo
+    :rom:
+      :default: romani
+    :ru:
+      :default: rusă
+    :rup:
+      :default: aromână
+    :rw:
+      :default: kinyarwanda
+    :rwk:
+      :default: rwa
+    :sa:
+      :default: sanscrită
+    :sad:
+      :default: sandawe
+    :sah:
+      :default: sakha
+    :sam:
+      :default: aramaică samariteană
+    :saq:
+      :default: samburu
+    :sas:
+      :default: sasak
+    :sat:
+      :default: santali
+    :sba:
+      :default: ngambay
+    :sbp:
+      :default: sangu
+    :sc:
+      :default: sardiniană
+    :scn:
+      :default: siciliană
+    :sco:
+      :default: scots
+    :sd:
+      :default: sindhi
+    :sdh:
+      :default: kurdă de sud
+    :se:
+      :default: sami de nord
+    :see:
+      :default: seneca
+    :seh:
+      :default: sena
+    :sel:
+      :default: selkup
+    :ses:
+      :default: koyraboro Senni
+    :sg:
+      :default: sango
+    :sga:
+      :default: irlandeză veche
+    :sh:
+      :default: sârbo-croată
+    :shi:
+      :default: tachelhit
+    :shn:
+      :default: shan
+    :shu:
+      :default: arabă ciadiană
+    :si:
+      :default: singhaleză
+    :sid:
+      :default: sidamo
+    :sk:
+      :default: slovacă
+    :sl:
+      :default: slovenă
+    :slh:
+      :default: lushootseed de usd
+    :sm:
+      :default: samoană
+    :sma:
+      :default: sami de sud
+    :smj:
+      :default: sami lule
+    :smn:
+      :default: sami inari
+    :sms:
+      :default: sami skolt
+    :sn:
+      :default: shona
+    :snk:
+      :default: soninke
+    :so:
+      :default: somaleză
+    :sog:
+      :default: sogdien
+    :sq:
+      :default: albaneză
+    :sr:
+      :default: sârbă
+    :srn:
+      :default: sranan tongo
+    :srr:
+      :default: serer
+    :ss:
+      :default: swati
+    :ssy:
+      :default: saho
+    :st:
+      :default: sesotho
+    :str:
+      :default: salish (Strâmtori)
+    :su:
+      :default: sundaneză
+    :suk:
+      :default: sukuma
+    :sus:
+      :default: susu
+    :sux:
+      :default: sumeriană
+    :sv:
+      :default: suedeză
+    :sw:
+      :default: swahili
+    :sw-CD:
+      :default: swahili (R.D. Congo)
+    :swb:
+      :default: comoreză
+    :syc:
+      :default: siriacă clasică
+    :syr:
+      :default: siriacă
+    :szl:
+      :default: sileziană
+    :ta:
+      :default: tamilă
+    :tce:
+      :default: tutchone de sud
+    :te:
+      :default: telugu
+    :tem:
+      :default: timne
+    :teo:
+      :default: teso
+    :ter:
+      :default: tereno
+    :tet:
+      :default: tetum
+    :tg:
+      :default: tadjică
+    :tgx:
+      :default: tagish
+    :th:
+      :default: thailandeză
+    :tht:
+      :default: tahltan
+    :ti:
+      :default: tigrină
+    :tig:
+      :default: tigre
+    :tiv:
+      :default: tiv
+    :tk:
+      :default: turkmenă
+    :tkl:
+      :default: tokelau
+    :tl:
+      :default: tagalog
+    :tlh:
+      :default: klingoniană
+    :tli:
+      :default: tlingit
+    :tmh:
+      :default: tamashek
+    :tn:
+      :default: setswana
+    :to:
+      :default: tongană
+    :tog:
+      :default: nyasa tonga
+    :tok:
+      :default: toki pona
+    :tpi:
+      :default: tok pisin
+    :tr:
+      :default: turcă
+    :trv:
+      :default: taroko
+    :ts:
+      :default: tsonga
+    :tsi:
+      :default: tsimshian
+    :tt:
+      :default: tătară
+    :ttm:
+      :default: tutchone de nord
+    :tum:
+      :default: tumbuka
+    :tvl:
+      :default: tuvalu
+    :tw:
+      :default: twi
+    :twq:
+      :default: tasawaq
+    :ty:
+      :default: tahitiană
+    :tyv:
+      :default: tuvană
+    :tzm:
+      :default: tamazight din Atlasul Central
+    :udm:
+      :default: udmurt
+    :ug:
+      :default: uigură
+    :uga:
+      :default: ugaritică
+    :uk:
+      :default: ucraineană
+    :umb:
+      :default: umbundu
+    :und:
+      :default: limbă necunoscută
+    :ur:
+      :default: urdu
+    :uz:
+      :default: uzbecă
+    :ve:
+      :default: venda
+    :vec:
+      :default: venetă
+    :vi:
+      :default: vietnameză
+    :vmw:
+      :default: makhuwa
+    :vo:
+      :default: volapuk
+    :vot:
+      :default: votică
+    :vun:
+      :default: vunjo
+    :wa:
+      :default: valonă
+    :wae:
+      :default: walser
+    :wal:
+      :default: wolaita
+    :war:
+      :default: waray
+    :was:
+      :default: washo
+    :wbp:
+      :default: warlpiri
+    :wo:
+      :default: wolof
+    :wuu:
+      :default: chineză wu
+    :xal:
+      :default: calmucă
+    :xh:
+      :default: xhosa
+    :xnr:
+      :default: kangri
+    :xog:
+      :default: soga
+    :yao:
+      :default: yao
+    :yap:
+      :default: yapeză
+    :yav:
+      :default: yangben
+    :ybb:
+      :default: yemba
+    :yi:
+      :default: idiș
+    :yo:
+      :default: yoruba
+    :yrl:
+      :default: nheengatu
+    :yue:
+      :default: cantoneză
+      :menu: chineză, cantoneză
+    :za:
+      :default: zhuang
+    :zap:
+      :default: zapotecă
+    :zbl:
+      :default: simboluri Bilss
+    :zen:
+      :default: zenaga
+    :zgh:
+      :default: tamazight standard marocană
+    :zh:
+      :default: chineză
+      :menu: chineză, mandarină
+    :zh-Hans:
+      :default: chineză simplificată
+      :long: chineză mandarină simplificată
+    :zh-Hant:
+      :default: chineză tradițională
+      :long: chineză mandarină tradițională
+    :zu:
+      :default: zulu
+    :zun:
+      :default: zuni
+    :zxx:
+      :default: fară conținut lingvistic
+    :zza:
+      :default: zaza

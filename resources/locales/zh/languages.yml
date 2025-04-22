@@ -1,586 +1,1179 @@
 ---
 :zh:
   :languages:
-    :aa: 阿法尔语
-    :ab: 阿布哈西亚语
-    :ace: 亚齐语
-    :ach: 阿乔利语
-    :ada: 阿当梅语
-    :ady: 阿迪格语
-    :ae: 阿维斯塔语
-    :af: 南非荷兰语
-    :afh: 阿弗里希利语
-    :agq: 亚罕语
-    :ain: 阿伊努语
-    :ak: 阿肯语
-    :akk: 阿卡德语
-    :ale: 阿留申语
-    :alt: 南阿尔泰语
-    :am: 阿姆哈拉语
-    :an: 阿拉贡语
-    :ang: 古英语
-    :ann: 奥博洛语
-    :anp: 昂加语
-    :ar: 阿拉伯语
-    :ar-001: 现代标准阿拉伯语
-    :arc: 阿拉米语
-    :arn: 马普切语
-    :arp: 阿拉帕霍语
-    :ars: 纳吉迪阿拉伯语
-    :arw: 阿拉瓦克语
-    :as: 阿萨姆语
-    :asa: 帕雷语
-    :ast: 阿斯图里亚斯语
-    :atj: 阿提卡米克语
-    :av: 阿瓦尔语
-    :awa: 阿瓦德语
-    :ay: 艾马拉语
-    :az: 阿塞拜疆语
-    :az-Arab: 南阿塞拜疆语
-    :ba: 巴什基尔语
-    :bal: 俾路支语
-    :ban: 巴厘语
-    :bas: 巴萨语
-    :bax: 巴姆穆语
-    :bbj: 戈马拉语
-    :be: 白俄罗斯语
-    :bej: 贝沙语
-    :bem: 本巴语
-    :bez: 贝纳语
-    :bfd: 巴非特语
-    :bg: 保加利亚语
-    :bgc: 哈里亚纳语
-    :bgn: 西俾路支语
-    :bho: 博杰普尔语
-    :bi: 比斯拉马语
-    :bik: 比科尔语
-    :bin: 比尼语
-    :bkm: 科姆语
-    :bla: 西克西卡语
-    :blo: 阿尼语
-    :bm: 班巴拉语
-    :bn: 孟加拉语
-    :bo: 藏语
-    :br: 布列塔尼语
-    :bra: 布拉杰语
-    :brx: 博多语
-    :bs: 波斯尼亚语
-    :bss: 阿库色语
-    :bua: 布里亚特语
-    :bug: 布吉语
-    :bum: 布鲁语
-    :byn: 比林语
-    :byv: 梅敦巴语
-    :ca: 加泰罗尼亚语
-    :cad: 卡多语
-    :car: 加勒比语
-    :cay: 卡尤加语
-    :cch: 阿灿语
-    :ccp: 查克玛语
-    :ce: 车臣语
-    :ceb: 宿务语
-    :cgg: 奇加语
-    :ch: 查莫罗语
-    :chb: 奇布查语
-    :chg: 察合台语
-    :chk: 楚克语
-    :chm: 马里语
-    :chn: 奇努克混合语
-    :cho: 乔克托语
-    :chp: 奇佩维安语
-    :chr: 切罗基语
-    :chy: 夏延语
-    :ckb: 中库尔德语
-    :clc: 奇尔科廷语
-    :co: 科西嘉语
-    :cop: 科普特语
-    :cr: 克里语
-    :crg: 米其芙语
-    :crh: 克里米亚鞑靼语
-    :crj: 东南部克里语
-    :crk: 平原克里语
-    :crl: 东北部克里语
-    :crm: 穆斯克里语
-    :crr: 卡罗莱纳州阿尔冈昆语
-    :crs: 塞舌尔克里奥尔语
-    :cs: 捷克语
-    :csb: 卡舒比语
-    :csw: 沼泽克里语
-    :cu: 教会斯拉夫语
-    :cv: 楚瓦什语
-    :cy: 威尔士语
-    :da: 丹麦语
-    :dak: 达科他语
-    :dar: 达尔格瓦语
-    :dav: 台塔语
-    :de: 德语
-    :de-AT: 奥地利德语
-    :de-CH: 瑞士高地德语
-    :del: 特拉华语
-    :den: 史拉维语
-    :dgr: 多格里布语
-    :din: 丁卡语
-    :dje: 哲尔马语
-    :doi: 多格拉语
-    :dsb: 下索布语
-    :dua: 杜阿拉语
-    :dum: 中古荷兰语
-    :dv: 迪维希语
-    :dyo: 朱拉语
-    :dyu: 迪尤拉语
-    :dz: 宗卡语
-    :dzg: 达扎葛语
-    :ebu: 恩布语
-    :ee: 埃维语
-    :efi: 埃菲克语
-    :egy: 古埃及语
-    :eka: 艾卡朱克语
-    :el: 希腊语
-    :elx: 埃兰语
-    :en: 英语
-    :en-AU: 澳大利亚英语
-    :en-CA: 加拿大英语
-    :en-GB: 英国英语
-    :en-US: 美国英语
-    :enm: 中古英语
-    :eo: 世界语
-    :es: 西班牙语
-    :es-419: 拉丁美洲西班牙语
-    :es-ES: 欧洲西班牙语
-    :es-MX: 墨西哥西班牙语
-    :et: 爱沙尼亚语
-    :eu: 巴斯克语
-    :ewo: 埃翁多语
-    :fa: 波斯语
-    :fa-AF: 达里语
-    :fan: 芳格语
-    :fat: 芳蒂语
-    :ff: 富拉语
-    :fi: 芬兰语
-    :fil: 菲律宾语
-    :fj: 斐济语
-    :fo: 法罗语
-    :fon: 丰语
-    :fr: 法语
-    :fr-CA: 加拿大法语
-    :fr-CH: 瑞士法语
-    :frc: 卡真法语
-    :frm: 中古法语
-    :fro: 古法语
-    :frr: 北弗里西亚语
-    :frs: 东弗里西亚语
-    :fur: 弗留利语
-    :fy: 西弗里西亚语
-    :ga: 爱尔兰语
-    :gaa: 加族语
-    :gag: 加告兹语
-    :gan: 赣语
-    :gay: 迦约语
-    :gba: 格巴亚语
-    :gd: 苏格兰盖尔语
-    :gez: 吉兹语
-    :gil: 吉尔伯特语
-    :gl: 加利西亚语
-    :gmh: 中古高地德语
-    :gn: 瓜拉尼语
-    :goh: 古高地德语
-    :gon: 冈德语
-    :gor: 哥伦打洛语
-    :got: 哥特语
-    :grb: 格列博语
-    :grc: 古希腊语
-    :gsw: 瑞士德语
-    :gu: 古吉拉特语
-    :guz: 古西语
-    :gv: 马恩语
-    :gwi: 哥威迅语
-    :ha: 豪萨语
-    :hai: 海达语
-    :hak: 客家语
-    :haw: 夏威夷语
-    :hax: 南海达语
-    :he: 希伯来语
-    :hi: 印地语
-    :hi-Latn: 印地语（拉丁字母）
-    :hil: 希利盖农语
-    :hit: 赫梯语
-    :hmn: 苗语
-    :ho: 希里莫图语
-    :hr: 克罗地亚语
-    :hsb: 上索布语
-    :hsn: 湘语
-    :ht: 海地克里奥尔语
-    :hu: 匈牙利语
-    :hup: 胡帕语
-    :hur: 哈尔魁梅林语
-    :hy: 亚美尼亚语
-    :hz: 赫雷罗语
-    :ia: 国际语
-    :iba: 伊班语
-    :ibb: 伊比比奥语
-    :id: 印度尼西亚语
-    :ie: 国际文字（E）
-    :ig: 伊博语
-    :ii: 凉山彝语
-    :ik: 伊努皮克语
-    :ikt: 西加拿大因纽特语
-    :ilo: 伊洛卡诺语
-    :inh: 印古什语
-    :io: 伊多语
-    :is: 冰岛语
-    :it: 意大利语
-    :iu: 因纽特语
-    :ja: 日语
-    :jbo: 逻辑语
-    :jgo: 恩艮巴语
-    :jmc: 马切姆语
-    :jpr: 犹太波斯语
-    :jrb: 犹太阿拉伯语
-    :jv: 爪哇语
-    :ka: 格鲁吉亚语
-    :kaa: 卡拉卡尔帕克语
-    :kab: 卡拜尔语
-    :kac: 克钦语
-    :kaj: 卡捷语
-    :kam: 卡姆巴语
-    :kaw: 卡威语
-    :kbd: 卡巴尔德语
-    :kbl: 加涅姆布语
-    :kcg: 卡塔布语
-    :kde: 马孔德语
-    :kea: 卡布佛得鲁语
-    :kfo: 克罗语
-    :kg: 刚果语
-    :kgp: 坎刚语
-    :kha: 卡西语
-    :kho: 和田语
-    :khq: 西桑海语
-    :ki: 吉库尤语
-    :kj: 宽亚玛语
-    :kk: 哈萨克语
-    :kkj: 卡库语
-    :kl: 格陵兰语
-    :kln: 卡伦金语
-    :km: 高棉语
-    :kmb: 金邦杜语
-    :kn: 卡纳达语
-    :ko: 韩语
-    :koi: 科米-彼尔米亚克语
-    :kok: 孔卡尼语
-    :kos: 科斯拉伊语
-    :kpe: 克佩列语
-    :kr: 卡努里语
-    :krc: 卡拉恰伊巴尔卡尔语
-    :krl: 卡累利阿语
-    :kru: 库鲁克语
-    :ks: 克什米尔语
-    :ksb: 香巴拉语
-    :ksf: 巴菲亚语
-    :ksh: 科隆语
-    :ku: 北库尔德语
-    :kum: 库梅克语
-    :kut: 库特奈语
-    :kv: 科米语
-    :kw: 康沃尔语
-    :kwk: 夸夸瓦拉语
-    :kxv: 库维语
-    :ky: 吉尔吉斯语
-    :la: 拉丁语
-    :lad: 拉迪诺语
-    :lag: 朗吉语
-    :lah: 西旁遮普语
-    :lam: 兰巴语
-    :lb: 卢森堡语
-    :lez: 列兹金语
-    :lg: 卢干达语
-    :li: 林堡语
-    :lij: 利古里亚语
-    :lil: 利洛埃特语
-    :lkt: 拉科塔语
-    :lmo: 伦巴第语
-    :ln: 林加拉语
-    :lo: 老挝语
-    :lol: 蒙戈语
-    :lou: 路易斯安那克里奥尔语
-    :loz: 洛齐语
-    :lrc: 北卢尔语
-    :lsm: 萨米亚语
-    :lt: 立陶宛语
-    :lu: 鲁巴加丹加语
-    :lua: 卢巴-卢拉语
-    :lui: 卢伊塞诺语
-    :lun: 隆达语
-    :luo: 卢奥语
-    :lus: 米佐语
-    :luy: 卢雅语
-    :lv: 拉脱维亚语
-    :mad: 马都拉语
-    :maf: 马法语
-    :mag: 摩揭陀语
-    :mai: 迈蒂利语
-    :mak: 望加锡语
-    :man: 曼丁哥语
-    :mas: 马赛语
-    :mde: 马坝语
-    :mdf: 莫克沙语
-    :mdr: 曼达尔语
-    :men: 门德语
-    :mer: 梅鲁语
-    :mfe: 毛里求斯克里奥尔语
-    :mg: 马拉加斯语
-    :mga: 中古爱尔兰语
-    :mgh: 马库阿-梅托语
-    :mgo: 梅塔语
-    :mh: 马绍尔语
-    :mi: 毛利语
-    :mic: 密克马克语
-    :min: 米南佳保语
-    :mk: 马其顿语
-    :ml: 马拉雅拉姆语
-    :mn: 蒙古语
-    :mnc: 满语
-    :mni: 曼尼普尔语
-    :moe: 因努埃蒙语
-    :moh: 摩霍克语
-    :mos: 莫西语
-    :mr: 马拉地语
-    :ms: 马来语
-    :mt: 马耳他语
-    :mua: 蒙当语
-    :mul: 多语种
-    :mus: 克里克语
-    :mwl: 米兰德斯语
-    :mwr: 马尔瓦里语
-    :my: 缅甸语
-    :mye: 姆耶内语
-    :myv: 厄尔兹亚语
-    :mzn: 马赞德兰语
-    :na: 瑙鲁语
-    :nan: 闽南语
-    :nap: 那不勒斯语
-    :naq: 纳马语
-    :nb: 书面挪威语
-    :nd: 北恩德贝勒语
-    :nds: 低地德语
-    :nds-NL: 低萨克森语
-    :ne: 尼泊尔语
-    :new: 尼瓦尔语
-    :ng: 恩东加语
-    :nia: 尼亚斯语
-    :niu: 纽埃语
-    :nl: 荷兰语
-    :nl-BE: 弗拉芒语
-    :nmg: 夸西奥语
-    :nn: 挪威尼诺斯克语
-    :nnh: 恩甘澎语
-    :no: 挪威语
-    :nog: 诺盖语
-    :non: 古诺尔斯语
-    :nqo: 西非书面文字
-    :nr: 南恩德贝勒语
-    :nso: 北索托语
-    :nus: 努埃尔语
-    :nv: 纳瓦霍语
-    :nwc: 古典尼瓦尔语
-    :ny: 齐切瓦语
-    :nym: 尼扬韦齐语
-    :nyn: 尼昂科勒语
-    :nyo: 尼奥罗语
-    :nzi: 恩济马语
-    :oc: 奥克语
-    :oj: 奥吉布瓦语
-    :ojb: 西北部奥吉布瓦语
-    :ojc: 中奥吉布瓦语
-    :ojs: 欧吉克里语
-    :ojw: 西奥吉布瓦语
-    :oka: 欧肯那根语
-    :om: 奥罗莫语
-    :or: 奥里亚语
-    :os: 奥塞梯语
-    :osa: 欧塞奇语
-    :ota: 奥斯曼土耳其语
-    :pa: 旁遮普语
-    :pag: 邦阿西南语
-    :pal: 巴拉维语
-    :pam: 邦板牙语
-    :pap: 帕皮阿门托语
-    :pau: 帕劳语
-    :pcm: 尼日利亚皮钦语
-    :peo: 古波斯语
-    :phn: 腓尼基语
-    :pi: 巴利语
-    :pis: 皮京语
-    :pl: 波兰语
-    :pms: 皮埃蒙特语
-    :pon: 波纳佩语
-    :pqm: 马利塞-帕萨马科迪语
-    :prg: 普鲁士语
-    :pro: 古普罗文斯语
-    :ps: 普什图语
-    :pt: 葡萄牙语
-    :pt-BR: 巴西葡萄牙语
-    :pt-PT: 欧洲葡萄牙语
-    :qu: 克丘亚语
-    :quc: 基切语
-    :raj: 拉贾斯坦语
-    :rap: 拉帕努伊语
-    :rar: 拉罗汤加语
-    :rhg: 罗兴亚语
-    :rif: 里夫语
-    :rm: 罗曼什语
-    :rn: 隆迪语
-    :ro: 罗马尼亚语
-    :ro-MD: 摩尔多瓦语
-    :rof: 兰博语
-    :rom: 吉普赛语
-    :ru: 俄语
-    :rup: 阿罗马尼亚语
-    :rw: 卢旺达语
-    :rwk: 罗瓦语
-    :sa: 梵语
-    :sad: 桑达韦语
-    :sah: 萨哈语
-    :sam: 萨马利亚阿拉姆语
-    :saq: 桑布鲁语
-    :sas: 萨萨克语
-    :sat: 桑塔利语
-    :sba: 甘拜语
-    :sbp: 桑古语
-    :sc: 萨丁语
-    :scn: 西西里语
-    :sco: 苏格兰语
-    :sd: 信德语
-    :sdh: 南库尔德语
-    :se: 北方萨米语
-    :see: 塞内卡语
-    :seh: 塞纳语
-    :sel: 塞尔库普语
-    :ses: 东桑海语
-    :sg: 桑戈语
-    :sga: 古爱尔兰语
-    :sh: 塞尔维亚-克罗地亚语
-    :shi: 希尔哈语
-    :shn: 掸语
-    :shu: 乍得阿拉伯语
-    :si: 僧伽罗语
-    :sid: 悉达摩语
-    :sk: 斯洛伐克语
-    :skr: 色莱基语
-    :sl: 斯洛文尼亚语
-    :slh: 南卢舒特种子语
-    :sm: 萨摩亚语
-    :sma: 南萨米语
-    :smj: 吕勒萨米语
-    :smn: 伊纳里萨米语
-    :sms: 斯科特萨米语
-    :sn: 绍纳语
-    :snk: 索宁克语
-    :so: 索马里语
-    :sog: 粟特语
-    :sq: 阿尔巴尼亚语
-    :sr: 塞尔维亚语
-    :srn: 苏里南汤加语
-    :srr: 塞雷尔语
-    :ss: 斯瓦蒂语
-    :ssy: 萨霍语
-    :st: 南索托语
-    :str: 海峡萨利希语
-    :su: 巽他语
-    :suk: 苏库马语
-    :sus: 苏苏语
-    :sux: 苏美尔语
-    :sv: 瑞典语
-    :sw: 斯瓦希里语
-    :sw-CD: 刚果斯瓦希里语
-    :swb: 科摩罗语
-    :syc: 古典叙利亚语
-    :syr: 叙利亚语
-    :szl: 西里西亚语
-    :ta: 泰米尔语
-    :tce: 南塔穹语
-    :te: 泰卢固语
-    :tem: 泰姆奈语
-    :teo: 特索语
-    :ter: 特伦诺语
-    :tet: 德顿语
-    :tg: 塔吉克语
-    :tgx: 塔吉什语
-    :th: 泰语
-    :tht: 塔尔坦语
-    :ti: 提格利尼亚语
-    :tig: 提格雷语
-    :tiv: 蒂夫语
-    :tk: 土库曼语
-    :tkl: 托克劳语
-    :tl: 他加禄语
-    :tlh: 克林贡语
-    :tli: 特林吉特语
-    :tmh: 塔马奇克语
-    :tn: 茨瓦纳语
-    :to: 汤加语
-    :tog: 尼亚萨汤加语
-    :tok: 道本语
-    :tpi: 托克皮辛语
-    :tr: 土耳其语
-    :trv: 赛德克语
-    :trw: 托尔瓦利语
-    :ts: 聪加语
-    :tsi: 钦西安语
-    :tt: 鞑靼语
-    :ttm: 北塔穹语
-    :tum: 通布卡语
-    :tvl: 图瓦卢语
-    :tw: 契维语
-    :twq: 北桑海语
-    :ty: 塔希提语
-    :tyv: 图瓦语
-    :tzm: 塔马齐格特语
-    :udm: 乌德穆尔特语
-    :ug: 维吾尔语
-    :uga: 乌加里特语
-    :uk: 乌克兰语
-    :umb: 翁本杜语
-    :und: 未知语言
-    :ur: 乌尔都语
-    :uz: 乌兹别克语
-    :vai: 瓦伊语
-    :ve: 文达语
-    :vec: 威尼斯语
-    :vep: 维普森语
-    :vi: 越南语
-    :vmw: 马库阿语
-    :vo: 沃拉普克语
-    :vot: 沃提克语
-    :vun: 温旧语
-    :wa: 瓦隆语
-    :wae: 瓦尔瑟语
-    :wal: 瓦拉莫语
-    :war: 瓦瑞语
-    :was: 瓦绍语
-    :wbp: 瓦尔皮瑞语
-    :wo: 沃洛夫语
-    :wuu: 吴语
-    :xal: 卡尔梅克语
-    :xh: 科萨语
-    :xnr: 康格里语
-    :xog: 索加语
-    :yao: 尧语
-    :yap: 雅浦语
-    :yav: 洋卞语
-    :ybb: 耶姆巴语
-    :yi: 意第绪语
-    :yo: 约鲁巴语
-    :yrl: 恩加图语
-    :yue: 粤语
-    :za: 壮语
-    :zap: 萨波蒂克语
-    :zbl: 布里斯符号
-    :zen: 泽纳加语
-    :zgh: 标准摩洛哥塔马塞特语
-    :zh: 中文
-    :zh-Hans: 简体中文
-    :zh-Hant: 繁体中文
-    :zu: 祖鲁语
-    :zun: 祖尼语
-    :zxx: 无语言内容
-    :zza: 扎扎语
+    :aa:
+      :default: 阿法尔语
+    :ab:
+      :default: 阿布哈西亚语
+    :ace:
+      :default: 亚齐语
+    :ach:
+      :default: 阿乔利语
+    :ada:
+      :default: 阿当梅语
+    :ady:
+      :default: 阿迪格语
+    :ae:
+      :default: 阿维斯塔语
+    :af:
+      :default: 南非荷兰语
+    :afh:
+      :default: 阿弗里希利语
+    :agq:
+      :default: 亚罕语
+    :ain:
+      :default: 阿伊努语
+    :ak:
+      :default: 阿肯语
+    :akk:
+      :default: 阿卡德语
+    :ale:
+      :default: 阿留申语
+    :alt:
+      :default: 南阿尔泰语
+    :am:
+      :default: 阿姆哈拉语
+    :an:
+      :default: 阿拉贡语
+    :ang:
+      :default: 古英语
+    :ann:
+      :default: 奥博洛语
+    :anp:
+      :default: 昂加语
+    :ar:
+      :default: 阿拉伯语
+    :ar-001:
+      :default: 现代标准阿拉伯语
+    :arc:
+      :default: 阿拉米语
+    :arn:
+      :default: 马普切语
+    :arp:
+      :default: 阿拉帕霍语
+    :ars:
+      :default: 纳吉迪阿拉伯语
+      :menu: 阿拉伯语（纳吉迪）
+    :arw:
+      :default: 阿拉瓦克语
+    :as:
+      :default: 阿萨姆语
+    :asa:
+      :default: 帕雷语
+    :ast:
+      :default: 阿斯图里亚斯语
+    :atj:
+      :default: 阿提卡米克语
+    :av:
+      :default: 阿瓦尔语
+    :awa:
+      :default: 阿瓦德语
+    :ay:
+      :default: 艾马拉语
+    :az:
+      :default: 阿塞拜疆语
+      :short: 阿塞语
+    :az-Arab:
+      :default: 南阿塞拜疆语
+    :ba:
+      :default: 巴什基尔语
+    :bal:
+      :default: 俾路支语
+    :ban:
+      :default: 巴厘语
+    :bas:
+      :default: 巴萨语
+    :bax:
+      :default: 巴姆穆语
+    :bbj:
+      :default: 戈马拉语
+    :be:
+      :default: 白俄罗斯语
+    :bej:
+      :default: 贝沙语
+    :bem:
+      :default: 本巴语
+    :bez:
+      :default: 贝纳语
+    :bfd:
+      :default: 巴非特语
+    :bg:
+      :default: 保加利亚语
+    :bgc:
+      :default: 哈里亚纳语
+    :bgn:
+      :default: 西俾路支语
+    :bho:
+      :default: 博杰普尔语
+    :bi:
+      :default: 比斯拉马语
+    :bik:
+      :default: 比科尔语
+    :bin:
+      :default: 比尼语
+    :bkm:
+      :default: 科姆语
+    :bla:
+      :default: 西克西卡语
+    :blo:
+      :default: 阿尼语
+    :bm:
+      :default: 班巴拉语
+    :bn:
+      :default: 孟加拉语
+    :bo:
+      :default: 藏语
+    :br:
+      :default: 布列塔尼语
+    :bra:
+      :default: 布拉杰语
+    :brx:
+      :default: 博多语
+    :bs:
+      :default: 波斯尼亚语
+    :bss:
+      :default: 阿库色语
+    :bua:
+      :default: 布里亚特语
+    :bug:
+      :default: 布吉语
+    :bum:
+      :default: 布鲁语
+    :byn:
+      :default: 比林语
+    :byv:
+      :default: 梅敦巴语
+    :ca:
+      :default: 加泰罗尼亚语
+    :cad:
+      :default: 卡多语
+    :car:
+      :default: 加勒比语
+    :cay:
+      :default: 卡尤加语
+    :cch:
+      :default: 阿灿语
+    :ccp:
+      :default: 查克玛语
+    :ce:
+      :default: 车臣语
+    :ceb:
+      :default: 宿务语
+    :cgg:
+      :default: 奇加语
+    :ch:
+      :default: 查莫罗语
+    :chb:
+      :default: 奇布查语
+    :chg:
+      :default: 察合台语
+    :chk:
+      :default: 楚克语
+    :chm:
+      :default: 马里语
+    :chn:
+      :default: 奇努克混合语
+    :cho:
+      :default: 乔克托语
+    :chp:
+      :default: 奇佩维安语
+    :chr:
+      :default: 切罗基语
+    :chy:
+      :default: 夏延语
+    :ckb:
+      :default: 中库尔德语
+      :variant: 索拉尼库尔德语
+    :clc:
+      :default: 奇尔科廷语
+    :co:
+      :default: 科西嘉语
+    :cop:
+      :default: 科普特语
+    :cr:
+      :default: 克里语
+    :crg:
+      :default: 米其芙语
+    :crh:
+      :default: 克里米亚鞑靼语
+    :crj:
+      :default: 东南部克里语
+    :crk:
+      :default: 平原克里语
+    :crl:
+      :default: 东北部克里语
+    :crm:
+      :default: 穆斯克里语
+    :crr:
+      :default: 卡罗莱纳州阿尔冈昆语
+    :crs:
+      :default: 塞舌尔克里奥尔语
+    :cs:
+      :default: 捷克语
+    :csb:
+      :default: 卡舒比语
+    :csw:
+      :default: 沼泽克里语
+    :cu:
+      :default: 教会斯拉夫语
+    :cv:
+      :default: 楚瓦什语
+    :cy:
+      :default: 威尔士语
+    :da:
+      :default: 丹麦语
+    :dak:
+      :default: 达科他语
+    :dar:
+      :default: 达尔格瓦语
+    :dav:
+      :default: 台塔语
+    :de:
+      :default: 德语
+    :de-AT:
+      :default: 奥地利德语
+    :de-CH:
+      :default: 瑞士高地德语
+    :del:
+      :default: 特拉华语
+    :den:
+      :default: 史拉维语
+    :dgr:
+      :default: 多格里布语
+    :din:
+      :default: 丁卡语
+    :dje:
+      :default: 哲尔马语
+    :doi:
+      :default: 多格拉语
+    :dsb:
+      :default: 下索布语
+    :dua:
+      :default: 杜阿拉语
+    :dum:
+      :default: 中古荷兰语
+    :dv:
+      :default: 迪维希语
+    :dyo:
+      :default: 朱拉语
+    :dyu:
+      :default: 迪尤拉语
+    :dz:
+      :default: 宗卡语
+    :dzg:
+      :default: 达扎葛语
+    :ebu:
+      :default: 恩布语
+    :ee:
+      :default: 埃维语
+    :efi:
+      :default: 埃菲克语
+    :egy:
+      :default: 古埃及语
+    :eka:
+      :default: 艾卡朱克语
+    :el:
+      :default: 希腊语
+    :elx:
+      :default: 埃兰语
+    :en:
+      :default: 英语
+    :en-AU:
+      :default: 澳大利亚英语
+    :en-CA:
+      :default: 加拿大英语
+    :en-GB:
+      :default: 英国英语
+      :short: 英式英语
+    :en-US:
+      :default: 美国英语
+      :short: 美式英语
+    :enm:
+      :default: 中古英语
+    :eo:
+      :default: 世界语
+    :es:
+      :default: 西班牙语
+    :es-419:
+      :default: 拉丁美洲西班牙语
+    :es-ES:
+      :default: 欧洲西班牙语
+    :es-MX:
+      :default: 墨西哥西班牙语
+    :et:
+      :default: 爱沙尼亚语
+    :eu:
+      :default: 巴斯克语
+    :ewo:
+      :default: 埃翁多语
+    :fa:
+      :default: 波斯语
+    :fa-AF:
+      :default: 达里语
+    :fan:
+      :default: 芳格语
+    :fat:
+      :default: 芳蒂语
+    :ff:
+      :default: 富拉语
+    :fi:
+      :default: 芬兰语
+    :fil:
+      :default: 菲律宾语
+    :fj:
+      :default: 斐济语
+    :fo:
+      :default: 法罗语
+    :fon:
+      :default: 丰语
+    :fr:
+      :default: 法语
+    :fr-CA:
+      :default: 加拿大法语
+    :fr-CH:
+      :default: 瑞士法语
+    :frc:
+      :default: 卡真法语
+    :frm:
+      :default: 中古法语
+    :fro:
+      :default: 古法语
+    :frr:
+      :default: 北弗里西亚语
+    :frs:
+      :default: 东弗里西亚语
+    :fur:
+      :default: 弗留利语
+    :fy:
+      :default: 西弗里西亚语
+    :ga:
+      :default: 爱尔兰语
+    :gaa:
+      :default: 加族语
+    :gag:
+      :default: 加告兹语
+    :gan:
+      :default: 赣语
+    :gay:
+      :default: 迦约语
+    :gba:
+      :default: 格巴亚语
+    :gd:
+      :default: 苏格兰盖尔语
+    :gez:
+      :default: 吉兹语
+    :gil:
+      :default: 吉尔伯特语
+    :gl:
+      :default: 加利西亚语
+    :gmh:
+      :default: 中古高地德语
+    :gn:
+      :default: 瓜拉尼语
+    :goh:
+      :default: 古高地德语
+    :gon:
+      :default: 冈德语
+    :gor:
+      :default: 哥伦打洛语
+    :got:
+      :default: 哥特语
+    :grb:
+      :default: 格列博语
+    :grc:
+      :default: 古希腊语
+    :gsw:
+      :default: 瑞士德语
+    :gu:
+      :default: 古吉拉特语
+    :guz:
+      :default: 古西语
+    :gv:
+      :default: 马恩语
+    :gwi:
+      :default: 哥威迅语
+    :ha:
+      :default: 豪萨语
+    :hai:
+      :default: 海达语
+    :hak:
+      :default: 客家语
+    :haw:
+      :default: 夏威夷语
+    :hax:
+      :default: 南海达语
+    :he:
+      :default: 希伯来语
+    :hi:
+      :default: 印地语
+    :hi-Latn:
+      :default: 印地语（拉丁字母）
+      :variant: 印地英语
+    :hil:
+      :default: 希利盖农语
+    :hit:
+      :default: 赫梯语
+    :hmn:
+      :default: 苗语
+    :ho:
+      :default: 希里莫图语
+    :hr:
+      :default: 克罗地亚语
+    :hsb:
+      :default: 上索布语
+    :hsn:
+      :default: 湘语
+    :ht:
+      :default: 海地克里奥尔语
+    :hu:
+      :default: 匈牙利语
+    :hup:
+      :default: 胡帕语
+    :hur:
+      :default: 哈尔魁梅林语
+    :hy:
+      :default: 亚美尼亚语
+    :hz:
+      :default: 赫雷罗语
+    :ia:
+      :default: 国际语
+    :iba:
+      :default: 伊班语
+    :ibb:
+      :default: 伊比比奥语
+    :id:
+      :default: 印度尼西亚语
+    :ie:
+      :default: 国际文字（E）
+    :ig:
+      :default: 伊博语
+    :ii:
+      :default: 凉山彝语
+    :ik:
+      :default: 伊努皮克语
+    :ikt:
+      :default: 西加拿大因纽特语
+    :ilo:
+      :default: 伊洛卡诺语
+    :inh:
+      :default: 印古什语
+    :io:
+      :default: 伊多语
+    :is:
+      :default: 冰岛语
+    :it:
+      :default: 意大利语
+    :iu:
+      :default: 因纽特语
+    :ja:
+      :default: 日语
+    :jbo:
+      :default: 逻辑语
+    :jgo:
+      :default: 恩艮巴语
+    :jmc:
+      :default: 马切姆语
+    :jpr:
+      :default: 犹太波斯语
+    :jrb:
+      :default: 犹太阿拉伯语
+    :jv:
+      :default: 爪哇语
+    :ka:
+      :default: 格鲁吉亚语
+    :kaa:
+      :default: 卡拉卡尔帕克语
+    :kab:
+      :default: 卡拜尔语
+    :kac:
+      :default: 克钦语
+    :kaj:
+      :default: 卡捷语
+    :kam:
+      :default: 卡姆巴语
+    :kaw:
+      :default: 卡威语
+    :kbd:
+      :default: 卡巴尔德语
+    :kbl:
+      :default: 加涅姆布语
+    :kcg:
+      :default: 卡塔布语
+    :kde:
+      :default: 马孔德语
+    :kea:
+      :default: 卡布佛得鲁语
+    :kfo:
+      :default: 克罗语
+    :kg:
+      :default: 刚果语
+    :kgp:
+      :default: 坎刚语
+    :kha:
+      :default: 卡西语
+    :kho:
+      :default: 和田语
+    :khq:
+      :default: 西桑海语
+    :ki:
+      :default: 吉库尤语
+    :kj:
+      :default: 宽亚玛语
+    :kk:
+      :default: 哈萨克语
+    :kkj:
+      :default: 卡库语
+    :kl:
+      :default: 格陵兰语
+    :kln:
+      :default: 卡伦金语
+    :km:
+      :default: 高棉语
+    :kmb:
+      :default: 金邦杜语
+    :kn:
+      :default: 卡纳达语
+    :ko:
+      :default: 韩语
+    :koi:
+      :default: 科米-彼尔米亚克语
+    :kok:
+      :default: 孔卡尼语
+    :kos:
+      :default: 科斯拉伊语
+    :kpe:
+      :default: 克佩列语
+    :kr:
+      :default: 卡努里语
+    :krc:
+      :default: 卡拉恰伊巴尔卡尔语
+    :krl:
+      :default: 卡累利阿语
+    :kru:
+      :default: 库鲁克语
+    :ks:
+      :default: 克什米尔语
+    :ksb:
+      :default: 香巴拉语
+    :ksf:
+      :default: 巴菲亚语
+    :ksh:
+      :default: 科隆语
+    :ku:
+      :default: 北库尔德语
+    :kum:
+      :default: 库梅克语
+    :kut:
+      :default: 库特奈语
+    :kv:
+      :default: 科米语
+    :kw:
+      :default: 康沃尔语
+    :kwk:
+      :default: 夸夸瓦拉语
+    :kxv:
+      :default: 库维语
+    :ky:
+      :default: 吉尔吉斯语
+    :la:
+      :default: 拉丁语
+    :lad:
+      :default: 拉迪诺语
+    :lag:
+      :default: 朗吉语
+    :lah:
+      :default: 西旁遮普语
+    :lam:
+      :default: 兰巴语
+    :lb:
+      :default: 卢森堡语
+    :lez:
+      :default: 列兹金语
+    :lg:
+      :default: 卢干达语
+    :li:
+      :default: 林堡语
+    :lij:
+      :default: 利古里亚语
+    :lil:
+      :default: 利洛埃特语
+    :lkt:
+      :default: 拉科塔语
+    :lmo:
+      :default: 伦巴第语
+    :ln:
+      :default: 林加拉语
+    :lo:
+      :default: 老挝语
+    :lol:
+      :default: 蒙戈语
+    :lou:
+      :default: 路易斯安那克里奥尔语
+    :loz:
+      :default: 洛齐语
+    :lrc:
+      :default: 北卢尔语
+    :lsm:
+      :default: 萨米亚语
+    :lt:
+      :default: 立陶宛语
+    :lu:
+      :default: 鲁巴加丹加语
+    :lua:
+      :default: 卢巴-卢拉语
+    :lui:
+      :default: 卢伊塞诺语
+    :lun:
+      :default: 隆达语
+    :luo:
+      :default: 卢奥语
+    :lus:
+      :default: 米佐语
+    :luy:
+      :default: 卢雅语
+    :lv:
+      :default: 拉脱维亚语
+    :mad:
+      :default: 马都拉语
+    :maf:
+      :default: 马法语
+    :mag:
+      :default: 摩揭陀语
+    :mai:
+      :default: 迈蒂利语
+    :mak:
+      :default: 望加锡语
+    :man:
+      :default: 曼丁哥语
+    :mas:
+      :default: 马赛语
+    :mde:
+      :default: 马坝语
+    :mdf:
+      :default: 莫克沙语
+    :mdr:
+      :default: 曼达尔语
+    :men:
+      :default: 门德语
+    :mer:
+      :default: 梅鲁语
+    :mfe:
+      :default: 毛里求斯克里奥尔语
+    :mg:
+      :default: 马拉加斯语
+    :mga:
+      :default: 中古爱尔兰语
+    :mgh:
+      :default: 马库阿-梅托语
+    :mgo:
+      :default: 梅塔语
+    :mh:
+      :default: 马绍尔语
+    :mi:
+      :default: 毛利语
+    :mic:
+      :default: 密克马克语
+    :min:
+      :default: 米南佳保语
+    :mk:
+      :default: 马其顿语
+    :ml:
+      :default: 马拉雅拉姆语
+    :mn:
+      :default: 蒙古语
+    :mnc:
+      :default: 满语
+    :mni:
+      :default: 曼尼普尔语
+    :moe:
+      :default: 因努埃蒙语
+    :moh:
+      :default: 摩霍克语
+    :mos:
+      :default: 莫西语
+    :mr:
+      :default: 马拉地语
+    :ms:
+      :default: 马来语
+    :mt:
+      :default: 马耳他语
+    :mua:
+      :default: 蒙当语
+    :mul:
+      :default: 多语种
+    :mus:
+      :default: 克里克语
+    :mwl:
+      :default: 米兰德斯语
+    :mwr:
+      :default: 马尔瓦里语
+    :my:
+      :default: 缅甸语
+    :mye:
+      :default: 姆耶内语
+    :myv:
+      :default: 厄尔兹亚语
+    :mzn:
+      :default: 马赞德兰语
+    :na:
+      :default: 瑙鲁语
+    :nan:
+      :default: 闽南语
+    :nap:
+      :default: 那不勒斯语
+    :naq:
+      :default: 纳马语
+    :nb:
+      :default: 书面挪威语
+    :nd:
+      :default: 北恩德贝勒语
+    :nds:
+      :default: 低地德语
+    :nds-NL:
+      :default: 低萨克森语
+    :ne:
+      :default: 尼泊尔语
+    :new:
+      :default: 尼瓦尔语
+    :ng:
+      :default: 恩东加语
+    :nia:
+      :default: 尼亚斯语
+    :niu:
+      :default: 纽埃语
+    :nl:
+      :default: 荷兰语
+    :nl-BE:
+      :default: 弗拉芒语
+    :nmg:
+      :default: 夸西奥语
+    :nn:
+      :default: 挪威尼诺斯克语
+    :nnh:
+      :default: 恩甘澎语
+    :no:
+      :default: 挪威语
+    :nog:
+      :default: 诺盖语
+    :non:
+      :default: 古诺尔斯语
+    :nqo:
+      :default: 西非书面文字
+    :nr:
+      :default: 南恩德贝勒语
+    :nso:
+      :default: 北索托语
+    :nus:
+      :default: 努埃尔语
+    :nv:
+      :default: 纳瓦霍语
+    :nwc:
+      :default: 古典尼瓦尔语
+    :ny:
+      :default: 齐切瓦语
+    :nym:
+      :default: 尼扬韦齐语
+    :nyn:
+      :default: 尼昂科勒语
+    :nyo:
+      :default: 尼奥罗语
+    :nzi:
+      :default: 恩济马语
+    :oc:
+      :default: 奥克语
+    :oj:
+      :default: 奥吉布瓦语
+    :ojb:
+      :default: 西北部奥吉布瓦语
+    :ojc:
+      :default: 中奥吉布瓦语
+    :ojs:
+      :default: 欧吉克里语
+    :ojw:
+      :default: 西奥吉布瓦语
+    :oka:
+      :default: 欧肯那根语
+    :om:
+      :default: 奥罗莫语
+    :or:
+      :default: 奥里亚语
+    :os:
+      :default: 奥塞梯语
+    :osa:
+      :default: 欧塞奇语
+    :ota:
+      :default: 奥斯曼土耳其语
+    :pa:
+      :default: 旁遮普语
+    :pag:
+      :default: 邦阿西南语
+    :pal:
+      :default: 巴拉维语
+    :pam:
+      :default: 邦板牙语
+    :pap:
+      :default: 帕皮阿门托语
+    :pau:
+      :default: 帕劳语
+    :pcm:
+      :default: 尼日利亚皮钦语
+    :peo:
+      :default: 古波斯语
+    :phn:
+      :default: 腓尼基语
+    :pi:
+      :default: 巴利语
+    :pis:
+      :default: 皮京语
+    :pl:
+      :default: 波兰语
+    :pms:
+      :default: 皮埃蒙特语
+    :pon:
+      :default: 波纳佩语
+    :pqm:
+      :default: 马利塞-帕萨马科迪语
+    :prg:
+      :default: 普鲁士语
+    :pro:
+      :default: 古普罗文斯语
+    :ps:
+      :default: 普什图语
+    :pt:
+      :default: 葡萄牙语
+    :pt-BR:
+      :default: 巴西葡萄牙语
+    :pt-PT:
+      :default: 欧洲葡萄牙语
+    :qu:
+      :default: 克丘亚语
+    :quc:
+      :default: 基切语
+    :raj:
+      :default: 拉贾斯坦语
+    :rap:
+      :default: 拉帕努伊语
+    :rar:
+      :default: 拉罗汤加语
+    :rhg:
+      :default: 罗兴亚语
+    :rif:
+      :default: 里夫语
+    :rm:
+      :default: 罗曼什语
+    :rn:
+      :default: 隆迪语
+    :ro:
+      :default: 罗马尼亚语
+    :ro-MD:
+      :default: 摩尔多瓦语
+    :rof:
+      :default: 兰博语
+    :rom:
+      :default: 吉普赛语
+    :ru:
+      :default: 俄语
+    :rup:
+      :default: 阿罗马尼亚语
+    :rw:
+      :default: 卢旺达语
+    :rwk:
+      :default: 罗瓦语
+    :sa:
+      :default: 梵语
+    :sad:
+      :default: 桑达韦语
+    :sah:
+      :default: 萨哈语
+    :sam:
+      :default: 萨马利亚阿拉姆语
+    :saq:
+      :default: 桑布鲁语
+    :sas:
+      :default: 萨萨克语
+    :sat:
+      :default: 桑塔利语
+    :sba:
+      :default: 甘拜语
+    :sbp:
+      :default: 桑古语
+    :sc:
+      :default: 萨丁语
+    :scn:
+      :default: 西西里语
+    :sco:
+      :default: 苏格兰语
+    :sd:
+      :default: 信德语
+    :sdh:
+      :default: 南库尔德语
+    :se:
+      :default: 北方萨米语
+    :see:
+      :default: 塞内卡语
+    :seh:
+      :default: 塞纳语
+    :sel:
+      :default: 塞尔库普语
+    :ses:
+      :default: 东桑海语
+    :sg:
+      :default: 桑戈语
+    :sga:
+      :default: 古爱尔兰语
+    :sh:
+      :default: 塞尔维亚-克罗地亚语
+    :shi:
+      :default: 希尔哈语
+    :shn:
+      :default: 掸语
+    :shu:
+      :default: 乍得阿拉伯语
+    :si:
+      :default: 僧伽罗语
+    :sid:
+      :default: 悉达摩语
+    :sk:
+      :default: 斯洛伐克语
+    :skr:
+      :default: 色莱基语
+    :sl:
+      :default: 斯洛文尼亚语
+    :slh:
+      :default: 南卢舒特种子语
+    :sm:
+      :default: 萨摩亚语
+    :sma:
+      :default: 南萨米语
+    :smj:
+      :default: 吕勒萨米语
+    :smn:
+      :default: 伊纳里萨米语
+    :sms:
+      :default: 斯科特萨米语
+    :sn:
+      :default: 绍纳语
+    :snk:
+      :default: 索宁克语
+    :so:
+      :default: 索马里语
+    :sog:
+      :default: 粟特语
+    :sq:
+      :default: 阿尔巴尼亚语
+    :sr:
+      :default: 塞尔维亚语
+    :srn:
+      :default: 苏里南汤加语
+    :srr:
+      :default: 塞雷尔语
+    :ss:
+      :default: 斯瓦蒂语
+    :ssy:
+      :default: 萨霍语
+    :st:
+      :default: 南索托语
+    :str:
+      :default: 海峡萨利希语
+    :su:
+      :default: 巽他语
+    :suk:
+      :default: 苏库马语
+    :sus:
+      :default: 苏苏语
+    :sux:
+      :default: 苏美尔语
+    :sv:
+      :default: 瑞典语
+    :sw:
+      :default: 斯瓦希里语
+    :sw-CD:
+      :default: 刚果斯瓦希里语
+    :swb:
+      :default: 科摩罗语
+    :syc:
+      :default: 古典叙利亚语
+    :syr:
+      :default: 叙利亚语
+    :szl:
+      :default: 西里西亚语
+    :ta:
+      :default: 泰米尔语
+    :tce:
+      :default: 南塔穹语
+    :te:
+      :default: 泰卢固语
+    :tem:
+      :default: 泰姆奈语
+    :teo:
+      :default: 特索语
+    :ter:
+      :default: 特伦诺语
+    :tet:
+      :default: 德顿语
+    :tg:
+      :default: 塔吉克语
+    :tgx:
+      :default: 塔吉什语
+    :th:
+      :default: 泰语
+    :tht:
+      :default: 塔尔坦语
+    :ti:
+      :default: 提格利尼亚语
+    :tig:
+      :default: 提格雷语
+    :tiv:
+      :default: 蒂夫语
+    :tk:
+      :default: 土库曼语
+    :tkl:
+      :default: 托克劳语
+    :tl:
+      :default: 他加禄语
+    :tlh:
+      :default: 克林贡语
+    :tli:
+      :default: 特林吉特语
+    :tmh:
+      :default: 塔马奇克语
+    :tn:
+      :default: 茨瓦纳语
+    :to:
+      :default: 汤加语
+    :tog:
+      :default: 尼亚萨汤加语
+    :tok:
+      :default: 道本语
+    :tpi:
+      :default: 托克皮辛语
+    :tr:
+      :default: 土耳其语
+    :trv:
+      :default: 赛德克语
+    :trw:
+      :default: 托尔瓦利语
+    :ts:
+      :default: 聪加语
+    :tsi:
+      :default: 钦西安语
+    :tt:
+      :default: 鞑靼语
+    :ttm:
+      :default: 北塔穹语
+    :tum:
+      :default: 通布卡语
+    :tvl:
+      :default: 图瓦卢语
+    :tw:
+      :default: 契维语
+    :twq:
+      :default: 北桑海语
+    :ty:
+      :default: 塔希提语
+    :tyv:
+      :default: 图瓦语
+    :tzm:
+      :default: 塔马齐格特语
+    :udm:
+      :default: 乌德穆尔特语
+    :ug:
+      :default: 维吾尔语
+    :uga:
+      :default: 乌加里特语
+    :uk:
+      :default: 乌克兰语
+    :umb:
+      :default: 翁本杜语
+    :und:
+      :default: 未知语言
+    :ur:
+      :default: 乌尔都语
+    :uz:
+      :default: 乌兹别克语
+    :vai:
+      :default: 瓦伊语
+    :ve:
+      :default: 文达语
+    :vec:
+      :default: 威尼斯语
+    :vep:
+      :default: 维普森语
+    :vi:
+      :default: 越南语
+    :vmw:
+      :default: 马库阿语
+    :vo:
+      :default: 沃拉普克语
+    :vot:
+      :default: 沃提克语
+    :vun:
+      :default: 温旧语
+    :wa:
+      :default: 瓦隆语
+    :wae:
+      :default: 瓦尔瑟语
+    :wal:
+      :default: 瓦拉莫语
+    :war:
+      :default: 瓦瑞语
+    :was:
+      :default: 瓦绍语
+    :wbp:
+      :default: 瓦尔皮瑞语
+    :wo:
+      :default: 沃洛夫语
+    :wuu:
+      :default: 吴语
+    :xal:
+      :default: 卡尔梅克语
+    :xh:
+      :default: 科萨语
+    :xnr:
+      :default: 康格里语
+    :xog:
+      :default: 索加语
+    :yao:
+      :default: 尧语
+    :yap:
+      :default: 雅浦语
+    :yav:
+      :default: 洋卞语
+    :ybb:
+      :default: 耶姆巴语
+    :yi:
+      :default: 意第绪语
+    :yo:
+      :default: 约鲁巴语
+    :yrl:
+      :default: 恩加图语
+    :yue:
+      :default: 粤语
+      :menu: 广东话
+    :za:
+      :default: 壮语
+    :zap:
+      :default: 萨波蒂克语
+    :zbl:
+      :default: 布里斯符号
+    :zen:
+      :default: 泽纳加语
+    :zgh:
+      :default: 标准摩洛哥塔马塞特语
+    :zh:
+      :default: 中文
+      :menu: 普通话
+    :zh-Hans:
+      :default: 简体中文
+      :long: 现代标准汉语（简体）
+    :zh-Hant:
+      :default: 繁体中文
+      :long: 现代标准汉语（繁体）
+    :zu:
+      :default: 祖鲁语
+    :zun:
+      :default: 祖尼语
+    :zxx:
+      :default: 无语言内容
+    :zza:
+      :default: 扎扎语

@@ -1,567 +1,1143 @@
 ---
 :kn:
   :languages:
-    :aa: ಅಫಾರ್
-    :ab: ಅಬ್ಖಾಜಿಯನ್
-    :ace: ಅಛಿನೀಸ್
-    :ach: ಅಕೋಲಿ
-    :ada: ಅಡಂಗ್ಮೆ
-    :ady: ಅಡೈಘೆ
-    :ae: ಅವೆಸ್ಟನ್
-    :af: ಆಫ್ರಿಕಾನ್ಸ್
-    :afh: ಆಫ್ರಿಹಿಲಿ
-    :agq: ಅಘೆಮ್
-    :ain: ಐನು
-    :ak: ಅಕಾನ್
-    :akk: ಅಕ್ಕಾಡಿಯನ್
-    :ale: ಅಲೆಯುಟ್
-    :alt: ದಕ್ಷಿಣ ಅಲ್ಟಾಯ್
-    :am: ಅಂಹರಿಕ್
-    :an: ಅರಗೊನೀಸ್
-    :ang: ಪ್ರಾಚೀನ ಇಂಗ್ಲೀಷ್
-    :ann: ಒಬೊಲೊ
-    :anp: ಆಂಗಿಕಾ
-    :ar: ಅರೇಬಿಕ್
-    :ar-001: ಆಧುನಿಕ ಪ್ರಮಾಣಿತ ಅರೇಬಿಕ್
-    :arc: ಅರಾಮಿಕ್
-    :arn: ಮಪುಚೆ
-    :arp: ಅರಪಾಹೋ
-    :ars: ನ್ಯಾಜ್ಡಿ ಅರೇಬಿಕ್
-    :arw: ಅರಾವಾಕ್
-    :as: ಅಸ್ಸಾಮೀಸ್
-    :asa: ಅಸು
-    :ast: ಆಸ್ಟುರಿಯನ್
-    :atj: ಅತಿಕಮೆಕ್
-    :av: ಅವರಿಕ್
-    :awa: ಅವಧಿ
-    :ay: ಅಯ್ಮಾರಾ
-    :az: ಅಜೆರ್ಬೈಜಾನಿ
-    :ba: ಬಶ್ಕಿರ್
-    :bal: ಬಲೂಚಿ
-    :ban: ಬಲಿನೀಸ್
-    :bas: ಬಸಾ
-    :be: ಬೆಲರೂಸಿಯನ್
-    :bej: ಬೇಜಾ
-    :bem: ಬೆಂಬಾ
-    :bez: ಬೆನ
-    :bg: ಬಲ್ಗೇರಿಯನ್
-    :bgc: ಹರ್ಯಾನ್ವಿ
-    :bgn: ಪಶ್ಚಿಮ ಬಲೊಚಿ
-    :bho: ಭೋಜಪುರಿ
-    :bi: ಬಿಸ್ಲಾಮಾ
-    :bik: ಬಿಕೊಲ್
-    :bin: ಬಿನಿ
-    :bla: ಸಿಕ್ಸಿಕಾ
-    :blo: ಅನೀ
-    :bm: ಬಂಬಾರಾ
-    :bn: ಬಾಂಗ್ಲಾ
-    :bo: ಟಿಬೇಟಿಯನ್
-    :br: ಬ್ರೆಟನ್
-    :bra: ಬ್ರಜ್
-    :brx: ಬೋಡೊ
-    :bs: ಬೋಸ್ನಿಯನ್
-    :bua: ಬುರಿಯಟ್
-    :bug: ಬುಗಿನೀಸ್
-    :byn: ಬ್ಲಿನ್
-    :ca: ಕೆಟಲಾನ್
-    :cad: ಕ್ಯಾಡ್ಡೋ
-    :car: ಕಾರಿಬ್
-    :cay: ಕಯುಗಾ
-    :cch: ಅಟ್ಸಮ್
-    :ccp: ಚಕ್ಮಾ
-    :ce: ಚಚೆನ್
-    :ceb: ಸೆಬುವಾನೊ
-    :cgg: ಚಿಗಾ
-    :ch: ಕಮೊರೊ
-    :chb: ಚಿಬ್ಚಾ
-    :chg: ಚಗಟಾಯ್
-    :chk: ಚೂಕಿಸೆ
-    :chm: ಮಾರಿ
-    :chn: ಚಿನೂಕ್ ಜಾರ್ಗೋನ್
-    :cho: ಚೋಕ್ಟಾವ್
-    :chp: ಚಿಪೆವ್ಯಾನ್
-    :chr: ಚೆರೋಕಿ
-    :chy: ಚೀಯೆನ್ನೇ
-    :ckb: ಮಧ್ಯ ಕುರ್ದಿಶ್
-    :clc: ಚಿಲ್ಕೋಟಿನ್
-    :co: ಕೋರ್ಸಿಕನ್
-    :cop: ಕೊಪ್ಟಿಕ್
-    :cr: ಕ್ರೀ
-    :crg: ಮಿಚಿಫ್
-    :crh: ಕ್ರಿಮೀಯನ್ ಟರ್ಕಿಷ್
-    :crj: ದಕ್ಷಿಣ ಪೂರ್ವ ಕ್ರೀ
-    :crk: ಪ್ಲೇನ್ಸ್ ಕ್ರೀ
-    :crl: ಉತ್ತರ ಪೂರ್ವ ಕ್ರೀ
-    :crm: ಮೂಸ್ ಕ್ರೀ
-    :crr: ಕೆರೊಲಿನಾ ಅಲ್ಗೊಂಕ್ವಿಯನ್
-    :crs: ಸೆಸೆಲ್ವಾ ಕ್ರಯೋಲ್ ಫ್ರೆಂಚ್
-    :cs: ಜೆಕ್
-    :csb: ಕಶುಬಿಯನ್
-    :csw: ಸ್ವಾಂಪಿ ಕ್ರೀ
-    :cu: ಚರ್ಚ್ ಸ್ಲಾವಿಕ್
-    :cv: ಚುವಾಶ್
-    :cy: ವೆಲ್ಶ್
-    :da: ಡ್ಯಾನಿಶ್
-    :dak: ಡಕೋಟಾ
-    :dar: ದರ್ಗ್ವಾ
-    :dav: ಟೈಟ
-    :de: ಜರ್ಮನ್
-    :de-AT: ಆಸ್ಟ್ರಿಯನ್ ಜರ್ಮನ್
-    :de-CH: ಸ್ವಿಸ್ ಹೈ ಜರ್ಮನ್
-    :del: ಡೆಲಾವೇರ್
-    :den: ಸ್ಲೇವ್
-    :dgr: ಡೋಗ್ರಿಬ್
-    :din: ಡಿಂಕಾ
-    :dje: ಜರ್ಮಾ
-    :doi: ಡೋಗ್ರಿ
-    :dsb: ಲೋವರ್ ಸರ್ಬಿಯನ್
-    :dua: ಡುವಾಲಾ
-    :dum: ಮಧ್ಯ ಡಚ್
-    :dv: ದಿವೆಹಿ
-    :dyo: ಜೊಲ-ಫೊನ್ಯಿ
-    :dyu: ಡ್ಯೂಲಾ
-    :dz: ಜೋಂಗ್‌ಖಾ
-    :dzg: ಡಜಾಗ
-    :ebu: ಎಂಬು
-    :ee: ಈವ್
-    :efi: ಎಫಿಕ್
-    :egy: ಪ್ರಾಚೀನ ಈಜಿಪ್ಟಿಯನ್
-    :eka: ಎಕಾಜುಕ್
-    :el: ಗ್ರೀಕ್
-    :elx: ಎಲಾಮೈಟ್
-    :en: ಇಂಗ್ಲಿಷ್
-    :en-AU: ಆಸ್ಟ್ರೇಲಿಯನ್ ಇಂಗ್ಲಿಷ್
-    :en-CA: ಕೆನೆಡಿಯನ್ ಇಂಗ್ಲಿಷ್
-    :en-GB: ಬ್ರಿಟಿಷ್ ಇಂಗ್ಲಿಷ್
-    :en-US: ಅಮೆರಿಕನ್ ಇಂಗ್ಲಿಷ್
-    :enm: ಮಧ್ಯ ಇಂಗ್ಲೀಷ್
-    :eo: ಎಸ್ಪೆರಾಂಟೊ
-    :es: ಸ್ಪ್ಯಾನಿಷ್
-    :es-419: ಲ್ಯಾಟಿನ್ ಅಮೇರಿಕನ್ ಸ್ಪ್ಯಾನಿಷ್
-    :es-ES: ಯುರೋಪಿಯನ್ ಸ್ಪ್ಯಾನಿಷ್
-    :es-MX: ಮೆಕ್ಸಿಕನ್ ಸ್ಪ್ಯಾನಿಷ್
-    :et: ಎಸ್ಟೊನಿಯನ್
-    :eu: ಬಾಸ್ಕ್
-    :ewo: ಇವಾಂಡೋ
-    :fa: ಪರ್ಶಿಯನ್
-    :fa-AF: ದರಿ
-    :fan: ಫಾಂಗ್
-    :fat: ಫಾಂಟಿ
-    :ff: ಫುಲಾ
-    :fi: ಫಿನ್ನಿಶ್
-    :fil: ಫಿಲಿಪಿನೊ
-    :fj: ಫಿಜಿಯನ್
-    :fo: ಫರೋಸಿ
-    :fon: ಫೋನ್
-    :fr: ಫ್ರೆಂಚ್
-    :fr-CA: ಕೆನೆಡಿಯನ್ ಫ್ರೆಂಚ್
-    :fr-CH: ಸ್ವಿಸ್ ಫ್ರೆಂಚ್
-    :frc: ಕಾಜುನ್ ಫ್ರೆಂಚ್
-    :frm: ಮಧ್ಯ ಫ್ರೆಂಚ್
-    :fro: ಪ್ರಾಚೀನ ಫ್ರೆಂಚ್
-    :frr: ಉತ್ತರ ಫ್ರಿಸಿಯನ್
-    :frs: ಪೂರ್ವ ಫ್ರಿಸಿಯನ್
-    :fur: ಫ್ರಿಯುಲಿಯನ್
-    :fy: ಪಶ್ಚಿಮ ಫ್ರಿಸಿಯನ್
-    :ga: ಐರಿಷ್
-    :gaa: ಗ
-    :gag: ಗಗೌಜ್
-    :gan: ಗಾನ್ ಚೀನೀಸ್
-    :gay: ಗಾಯೋ
-    :gba: ಗ್ಬಾಯಾ
-    :gd: ಸ್ಕಾಟಿಶ್ ಗೆಲಿಕ್
-    :gez: ಗೀಝ್
-    :gil: ಗಿಲ್ಬರ್ಟೀಸ್
-    :gl: ಗ್ಯಾಲಿಶಿಯನ್
-    :gmh: ಮಧ್ಯ ಹೈ ಜರ್ಮನ್
-    :gn: ಗೌರಾನಿ
-    :goh: ಪ್ರಾಚೀನ ಹೈ ಜರ್ಮನ್
-    :gon: ಗೊಂಡಿ
-    :gor: ಗೊರೊಂಟಾಲೋ
-    :got: ಗೋಥಿಕ್
-    :grb: ಗ್ರೇಬೋ
-    :grc: ಪ್ರಾಚೀನ ಗ್ರೀಕ್
-    :gsw: ಸ್ವಿಸ್ ಜರ್ಮನ್
-    :gu: ಗುಜರಾತಿ
-    :guz: ಗುಸಿ
-    :gv: ಮ್ಯಾಂಕ್ಸ್
-    :gwi: ಗ್ವಿಚ್‌ಇನ್
-    :ha: ಹೌಸಾ
-    :hai: ಹೈಡಾ
-    :hak: ಹಕ್
-    :haw: ಹವಾಯಿಯನ್
-    :hax: ದಕ್ಷಿಣ ಹೈಡಾ
-    :he: ಹೀಬ್ರೂ
-    :hi: ಹಿಂದಿ
-    :hil: ಹಿಲಿಗೇನನ್
-    :hit: ಹಿಟ್ಟಿಟೆ
-    :hmn: ಮೋಂಗ್
-    :ho: ಹಿರಿ ಮೊಟು
-    :hr: ಕ್ರೊಯೇಶಿಯನ್
-    :hsb: ಅಪ್ಪರ್ ಸರ್ಬಿಯನ್
-    :hsn: ಶಯಾಂಗ್ ಚೀನೀಸೇ
-    :ht: ಹೈಟಿಯನ್ ಕ್ರಿಯೋಲಿ
-    :hu: ಹಂಗೇರಿಯನ್
-    :hup: ಹೂಪಾ
-    :hur: ಹಾಲ್ಕೊಮೆಲೆಮ್
-    :hy: ಅರ್ಮೇನಿಯನ್
-    :hz: ಹೆರೆರೊ
-    :ia: ಇಂಟರ್‌ಲಿಂಗ್ವಾ
-    :iba: ಇಬಾನ್
-    :ibb: ಇಬಿಬಿಯೋ
-    :id: ಇಂಡೋನೇಶಿಯನ್
-    :ie: ಇಂಟರ್‌ಲಿಂಗ್
-    :ig: ಇಗ್ಬೊ
-    :ii: ಸಿಚುಅನ್ ಯಿ
-    :ik: ಇನುಪಿಯಾಕ್
-    :ikt: ಪಶ್ಚಿಮ ಕೆನಡಿಯನ್ ಇನುಕ್ಟಿಟುಟ್
-    :ilo: ಇಲ್ಲಿಕೋ
-    :inh: ಇಂಗುಷ್
-    :io: ಇಡೊ
-    :is: ಐಸ್‌ಲ್ಯಾಂಡಿಕ್
-    :it: ಇಟಾಲಿಯನ್
-    :iu: ಇನುಕ್ಟಿಟುಟ್
-    :ja: ಜಾಪನೀಸ್
-    :jbo: ಲೊಜ್ಬಾನ್
-    :jgo: ನೊಂಬಾ
-    :jmc: ಮ್ಯಕಮೆ
-    :jpr: ಜೂಡಿಯೋ-ಪರ್ಶಿಯನ್
-    :jrb: ಜೂಡಿಯೋ-ಅರೇಬಿಕ್
-    :jv: ಜಾವಾನೀಸ್
-    :ka: ಜಾರ್ಜಿಯನ್
-    :kaa: ಕಾರಾ-ಕಲ್ಪಾಕ್
-    :kab: ಕಬೈಲ್
-    :kac: ಕಚಿನ್
-    :kaj: ಜ್ಜು
-    :kam: ಕಂಬಾ
-    :kaw: ಕಾವಿ
-    :kbd: ಕಬರ್ಡಿಯನ್
-    :kcg: ಟ್ಯಾಪ್
-    :kde: ಮ್ಯಾಕೊಂಡ್
-    :kea: ಕಬುವೆರ್ಡಿಯನು
-    :kfo: ಕೋರೋ
-    :kg: ಕಾಂಗೋ
-    :kgp: ಕೈಗಂಗ್
-    :kha: ಖಾಸಿ
-    :kho: ಖೋಟಾನೀಸ್
-    :khq: ಕೊಯ್ರ ಚೀನಿ
-    :ki: ಕಿಕುಯು
-    :kj: ಕ್ವಾನ್‌ಯಾಮಾ
-    :kk: ಕಝಕ್
-    :kkj: ಕಾಕೊ
-    :kl: ಕಲಾಲ್ಲಿಸುಟ್
-    :kln: ಕಲೆಂಜಿನ್
-    :km: ಖಮೇರ್
-    :kmb: ಕಿಂಬುಂಡು
-    :kn: ಕನ್ನಡ
-    :ko: ಕೊರಿಯನ್
-    :koi: ಕೋಮಿ-ಪರ್ಮ್ಯಕ್
-    :kok: ಕೊಂಕಣಿ
-    :kos: ಕೊಸರಿಯನ್
-    :kpe: ಕಪೆಲ್ಲೆ
-    :kr: ಕನುರಿ
-    :krc: ಕರಚಯ್-ಬಲ್ಕಾರ್
-    :krl: ಕರೇಲಿಯನ್
-    :kru: ಕುರುಖ್
-    :ks: ಕಾಶ್ಮೀರಿ
-    :ksb: ಶಂಬಲ
-    :ksf: ಬಫಿಯ
-    :ksh: ಕಲೊಗ್ನಿಯನ್
-    :ku: ಕುರ್ಮಂಜಿ
-    :kum: ಕುಮೈಕ್
-    :kut: ಕುಟೇನಾಯ್
-    :kv: ಕೋಮಿ
-    :kw: ಕಾರ್ನಿಷ್
-    :kwk: ಕ್ವಾಕ್‌ವಾಲಾ
-    :kxv: ಕುವಿ
-    :ky: ಕಿರ್ಗಿಜ್
-    :la: ಲ್ಯಾಟಿನ್
-    :lad: ಲ್ಯಾಡಿನೋ
-    :lag: ಲಾಂಗಿ
-    :lah: ಲಹಂಡಾ
-    :lam: ಲಂಬಾ
-    :lb: ಲಕ್ಸಂಬರ್ಗಿಷ್
-    :lez: ಲೆಜ್ಘಿಯನ್
-    :lg: ಗಾಂಡಾ
-    :li: ಲಿಂಬರ್ಗಿಶ್
-    :lij: ಲಿಗುರಿಯನ್
-    :lil: ಲಿಲ್ಲೂವೆಟ್
-    :lkt: ಲಕೊಟ
-    :lmo: ಲೋಂಬರ್ಡ್
-    :ln: ಲಿಂಗಾಲ
-    :lo: ಲಾವೋ
-    :lol: ಮೊಂಗೋ
-    :lou: ಲೂಯಿಸಿಯಾನ ಕ್ರಿಯೋಲ್
-    :loz: ಲೋಝಿ
-    :lrc: ಉತ್ತರ ಲೂರಿ
-    :lsm: ಸಾಮಿಯಾ
-    :lt: ಲಿಥುವೇನಿಯನ್
-    :lu: ಲೂಬಾ-ಕಟಾಂಗಾ
-    :lua: ಲುಬ-ಲುಲಾ
-    :lui: ಲೂಯಿಸೆನೋ
-    :lun: ಲುಂಡಾ
-    :luo: ಲುವೋ
-    :lus: ಮಿಝೋ
-    :luy: ಲುಯಿಯ
-    :lv: ಲಾಟ್ವಿಯನ್
-    :mad: ಮದುರೀಸ್
-    :mag: ಮಗಾಹಿ
-    :mai: ಮೈಥಿಲಿ
-    :mak: ಮಕಾಸರ್
-    :man: ಮಂಡಿಂಗೊ
-    :mas: ಮಸಾಯ್
-    :mdf: ಮೋಕ್ಷ
-    :mdr: ಮಂದಾರ್
-    :men: ಮೆಂಡೆ
-    :mer: ಮೆರು
-    :mfe: ಮೊರಿಸನ್
-    :mg: ಮಲಗಾಸಿ
-    :mga: ಮಧ್ಯ ಐರಿಷ್
-    :mgh: ಮ್ಯಖುವಾ- ಮೀಟ್ಟೊ
-    :mgo: ಮೆಟಾ
-    :mh: ಮಾರ್ಶಲ್ಲೀಸ್
-    :mi: ಮಾವೋರಿ
-    :mic: ಮಿಕ್‌ಮ್ಯಾಕ್
-    :min: ಮಿನಂಗ್‌ಕಬಾವು
-    :mk: ಮೆಸಿಡೋನಿಯನ್
-    :ml: ಮಲಯಾಳಂ
-    :mn: ಮಂಗೋಲಿಯನ್
-    :mnc: ಮಂಚು
-    :mni: ಮಣಿಪುರಿ
-    :moe: ಇನ್ನು-ಐಮುನ್
-    :moh: ಮೊಹಾವ್ಕ್
-    :mos: ಮೊಸ್ಸಿ
-    :mr: ಮರಾಠಿ
-    :ms: ಮಲಯ್
-    :mt: ಮಾಲ್ಟೀಸ್
-    :mua: ಮುಂಡಂಗ್
-    :mul: ಬಹುಸಂಖ್ಯೆಯ ಭಾಷೆಗಳು
-    :mus: ಕ್ರೀಕ್
-    :mwl: ಮಿರಾಂಡೀಸ್
-    :mwr: ಮಾರ್ವಾಡಿ
-    :my: ಬರ್ಮೀಸ್
-    :myv: ಎರ್ಝ್ಯಾ
-    :mzn: ಮಜಂದೆರಾನಿ
-    :na: ನೌರು
-    :nan: ನಾನ್
-    :nap: ನಿಯಾಪೊಲಿಟನ್
-    :naq: ನಮ
-    :nb: ನಾರ್ವೆಜಿಯನ್ ಬೊಕ್ಮಲ್
-    :nd: ಉತ್ತರ ದೆಬೆಲೆ
-    :nds: ಲೋ ಜರ್ಮನ್
-    :nds-NL: ಲೋ ಸ್ಯಾಕ್ಸನ್
-    :ne: ನೇಪಾಳಿ
-    :new: ನೇವಾರೀ
-    :ng: ಡೋಂಗಾ
-    :nia: ನಿಯಾಸ್
-    :niu: ನಿಯುವನ್
-    :nl: ಡಚ್
-    :nl-BE: ಫ್ಲೆಮಿಷ್
-    :nmg: ಖ್ವಾಸಿಯೊ
-    :nn: ನಾರ್ವೇಜಿಯನ್ ನೈನಾರ್ಸ್ಕ್
-    :nnh: ನಿಂಬೂನ್
-    :no: ನಾರ್ವೇಜಿಯನ್
-    :nog: ನೊಗಾಯ್
-    :non: ಪ್ರಾಚೀನ ನೋರ್ಸ್
-    :nqo: ಎನ್‌ಕೋ
-    :nr: ದಕ್ಷಿಣ ದೆಬೆಲೆ
-    :nso: ಉತ್ತರ ಸೋಥೋ
-    :nus: ನೂಯರ್
-    :nv: ನವಾಜೊ
-    :nwc: ಶಾಸ್ತ್ರೀಯ ನೇವಾರಿ
-    :ny: ನ್ಯಾಂಜಾ
-    :nym: ನ್ಯಾಮ್‌ವೆಂಜಿ
-    :nyn: ನ್ಯಾನ್‌ಕೋಲೆ
-    :nyo: ನ್ಯೋರೋ
-    :nzi: ಜೀಮಾ
-    :oc: ಒಸಿಟನ್
-    :oj: ಒಜಿಬ್ವಾ
-    :ojb: ವಾಯುವ್ಯ ಓಜಿಬ್ವಾ
-    :ojc: ಮಧ್ಯ ಓಜಿಬ್ವಾ
-    :ojs: ಓಜಿ-ಕ್ರೀ
-    :ojw: ಪಶ್ಚಿಮ ಓಜಿಬ್ವಾ
-    :oka: ಒಕನಾಗನ್
-    :om: ಒರೊಮೊ
-    :or: ಒಡಿಯ
-    :os: ಒಸ್ಸೆಟಿಕ್
-    :osa: ಓಸಾಜ್
-    :ota: ಒಟ್ಟೋಮನ್ ತುರ್ಕಿಷ್
-    :pa: ಪಂಜಾಬಿ
-    :pag: ಪಂಗಾಸಿನನ್
-    :pal: ಪಹ್ಲವಿ
-    :pam: ಪಂಪಾಂಗಾ
-    :pap: ಪಪಿಯಾಮೆಂಟೊ
-    :pau: ಪಲುಆನ್
-    :pcm: ನೈಜೀರಿಯನ್ ಪಿಡ್ಗಿನ್
-    :peo: ಪ್ರಾಚೀನ ಪರ್ಶಿಯನ್
-    :phn: ಫೀನಿಷಿಯನ್
-    :pi: ಪಾಲಿ
-    :pis: ಪಿಜಿನ್
-    :pl: ಪೊಲಿಶ್
-    :pms: ಪೀಡ್‌ಮಾಂಟೀಸ್
-    :pon: ಪೋನ್‌‌ಪಿಯನ್
-    :pqm: ಮ್ಯಾಲಿಸೀಟ್-ಪಸ್ಸಾಮಕ್ವಾಡ್ಡಿ
-    :prg: ಪ್ರಶಿಯನ್
-    :pro: ಪ್ರಾಚೀನ ಪ್ರೊವೆನ್ಶಿಯಲ್
-    :ps: ಪಾಷ್ಟೋ
-    :pt: ಪೋರ್ಚುಗೀಸ್
-    :pt-BR: ಬ್ರೆಜಿಲಿಯನ್ ಪೋರ್ಚುಗೀಸ್
-    :pt-PT: ಯೂರೋಪಿಯನ್ ಪೋರ್ಚುಗೀಸ್
-    :qu: ಕ್ವೆಚುವಾ
-    :quc: ಕಿಷೆ
-    :raj: ರಾಜಸ್ಥಾನಿ
-    :rap: ರಾಪಾನುಯಿ
-    :rar: ರಾರೋಟೊಂಗನ್
-    :rhg: ರೋಹಿಂಗ್ಯಾ
-    :rm: ರೊಮಾನ್ಶ್
-    :rn: ರುಂಡಿ
-    :ro: ರೊಮೇನಿಯನ್
-    :ro-MD: ಮಾಲ್ಡೇವಿಯನ್
-    :rof: ರೊಂಬೊ
-    :rom: ರೋಮಾನಿ
-    :ru: ರಷ್ಯನ್
-    :rup: ಅರೋಮಾನಿಯನ್
-    :rw: ಕಿನ್ಯಾರ್‌ವಾಂಡಾ
-    :rwk: ರುವ
-    :sa: ಸಂಸ್ಕೃತ
-    :sad: ಸಂಡಾವೇ
-    :sah: ಸಖಾ
-    :sam: ಸಮರಿಟನ್ ಅರಾಮಿಕ್
-    :saq: ಸಂಬುರು
-    :sas: ಸಸಾಕ್
-    :sat: ಸಂತಾಲಿ
-    :sba: ನಂಬೇ
-    :sbp: ಸಂಗು
-    :sc: ಸರ್ಡೀನಿಯನ್
-    :scn: ಸಿಸಿಲಿಯನ್
-    :sco: ಸ್ಕೋಟ್ಸ್
-    :sd: ಸಿಂಧಿ
-    :sdh: ದಕ್ಷಿಣ ಕುರ್ದಿಶ್
-    :se: ಉತ್ತರ ಸಾಮಿ
-    :seh: ಸೆನ
-    :sel: ಸೆಲ್ಕಪ್
-    :ses: ಕೊಯ್ರಬೊರೊ ಸೆನ್ನಿ
-    :sg: ಸಾಂಗೋ
-    :sga: ಪ್ರಾಚೀನ ಐರಿಷ್
-    :sh: ಸರ್ಬೋ-ಕ್ರೊಯೇಶಿಯನ್
-    :shi: ಟಷೆಲ್‍ಹಿಟ್
-    :shn: ಶಾನ್
-    :si: ಸಿಂಹಳ
-    :sid: ಸಿಡಾಮೋ
-    :sk: ಸ್ಲೋವಾಕ್
-    :sl: ಸ್ಲೋವೇನಿಯನ್
-    :slh: ದಕ್ಷಿಣ ಲುಶೂಟ್‌ಸೀಡ್
-    :sm: ಸಮೋವನ್
-    :sma: ದಕ್ಷಿಣ ಸಾಮಿ
-    :smj: ಲೂಲ್ ಸಾಮಿ
-    :smn: ಇನಾರಿ ಸಮೀ
-    :sms: ಸ್ಕೋಟ್ ಸಾಮಿ
-    :sn: ಶೋನಾ
-    :snk: ಸೋನಿಂಕೆ
-    :so: ಸೊಮಾಲಿ
-    :sog: ಸೋಗ್ಡಿಯನ್
-    :sq: ಅಲ್ಬೇನಿಯನ್
-    :sr: ಸೆರ್ಬಿಯನ್
-    :srn: ಸ್ರಾನನ್ ಟೋಂಗೋ
-    :srr: ಸೇರೇರ್
-    :ss: ಸ್ವಾತಿ
-    :ssy: ಸಹೊ
-    :st: ದಕ್ಷಿಣ ಸೋಥೋ
-    :str: ಸ್ಟ್ರೇಟ್ಸ್ ಸೆಲಿಶ್
-    :su: ಸುಂಡಾನೀಸ್
-    :suk: ಸುಕುಮಾ
-    :sus: ಸುಸು
-    :sux: ಸುಮೇರಿಯನ್
-    :sv: ಸ್ವೀಡಿಷ್
-    :sw: ಸ್ವಹಿಲಿ
-    :sw-CD: ಕಾಂಗೊ ಸ್ವಹಿಲಿ
-    :swb: ಕೊಮೊರಿಯನ್
-    :syc: ಶಾಸ್ತ್ರೀಯ ಸಿರಿಯಕ್
-    :syr: ಸಿರಿಯಾಕ್
-    :szl: ಸಿಲೆಸಿಯನ್
-    :ta: ತಮಿಳು
-    :tce: ದಕ್ಷಿಣ ಟಚ್‌ವನ್
-    :te: ತೆಲುಗು
-    :tem: ಟಿಮ್ನೆ
-    :teo: ಟೆಸೊ
-    :ter: ಟೆರೆನೋ
-    :tet: ಟೇಟಮ್
-    :tg: ತಾಜಿಕ್
-    :tgx: ಟಾಗಿಶ್
-    :th: ಥಾಯ್
-    :tht: ಟಾಹ್ಲ್ಟನ್
-    :ti: ಟಿಗ್ರಿನ್ಯಾ
-    :tig: ಟೈಗ್ರೆ
-    :tiv: ಟಿವ್
-    :tk: ಟರ್ಕ್‌ಮೆನ್
-    :tkl: ಟೊಕೆಲಾವ್
-    :tl: ಟ್ಯಾಗಲೋಗ್
-    :tlh: ಕ್ಲಿಂಗನ್
-    :tli: ಟ್ಲಿಂಗಿಟ್
-    :tmh: ಟಮಾಷೆಕ್
-    :tn: ಸ್ವಾನಾ
-    :to: ಟೋಂಗನ್
-    :tog: ನ್ಯಾಸಾ ಟೋಂಗಾ
-    :tok: ಟೋಕಿ ಪೋನಾ
-    :tpi: ಟೋಕ್ ಪಿಸಿನ್
-    :tr: ಟರ್ಕಿಶ್
-    :trv: ಟರೊಕೊ
-    :ts: ಸೋಂಗಾ
-    :tsi: ಸಿಂಶಿಯನ್
-    :tt: ಟಾಟರ್
-    :ttm: ಉತ್ತರ ಟಚ್‌ವನ್
-    :tum: ತುಂಬುಕಾ
-    :tvl: ಟುವಾಲು
-    :tw: ಟ್ವಿ
-    :twq: ಟಸವಕ್
-    :ty: ಟಹೀಟಿಯನ್
-    :tyv: ಟುವಿನಿಯನ್
-    :tzm: ಮಧ್ಯ ಅಟ್ಲಾಸ್ ಟಮಜೈಟ್
-    :udm: ಉಡ್‌ಮುರ್ಟ್
-    :ug: ಉಯಿಘರ್
-    :uga: ಉಗಾರಿಟಿಕ್
-    :uk: ಉಕ್ರೇನಿಯನ್
-    :umb: ಉಂಬುಂಡು
-    :und: ಅಪರಿಚಿತ ಭಾಷೆ
-    :ur: ಉರ್ದು
-    :uz: ಉಜ್ಬೇಕ್
-    :vai: ವಾಯಿ
-    :ve: ವೆಂಡಾ
-    :vec: ವೆನಿಶಿಯನ್
-    :vi: ವಿಯೆಟ್ನಾಮೀಸ್
-    :vmw: ಮಖುವಾ
-    :vo: ವೋಲಾಪುಕ್
-    :vot: ವೋಟಿಕ್
-    :vun: ವುಂಜೊ
-    :wa: ವಾಲೂನ್
-    :wae: ವಾಲ್ಸರ್
-    :wal: ವಲಾಯ್ತಾ
-    :war: ವರಾಯ್
-    :was: ವಾಷೋ
-    :wbp: ವಾರ್ಲ್‌ಪಿರಿ
-    :wo: ವೋಲೋಫ್
-    :wuu: ವು ಚೈನೀಸ್
-    :xal: ಕಲ್ಮೈಕ್
-    :xh: ಕ್ಸೋಸ
-    :xnr: ಕಂಗ್ರಿ
-    :xog: ಸೊಗ
-    :yao: ಯಾವೊ
-    :yap: ಯಪೀಸೆ
-    :yav: ಯಾಂಗ್ಬೆನ್
-    :ybb: ಯೆಂಬಾ
-    :yi: ಯಿಡ್ಡಿಶ್
-    :yo: ಯೊರುಬಾ
-    :yrl: ನಿಂಗಾಟು
-    :yue: ಕ್ಯಾಂಟನೀಸ್
-    :za: ಝೂವಾಂಗ್
-    :zap: ಝೋಪೊಟೆಕ್
-    :zbl: ಬ್ಲಿಸ್ಸಿಂಬಲ್ಸ್
-    :zen: ಝೆನಾಗಾ
-    :zgh: ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಮೊರೊಕ್ಕನ್ ಟಮಜೈಟ್
-    :zh: ಚೈನೀಸ್
-    :zh-Hans: ಸರಳೀಕೃತ ಚೈನೀಸ್
-    :zh-Hant: ಸಾಂಪ್ರದಾಯಿಕ ಚೈನೀಸ್
-    :zu: ಜುಲು
-    :zun: ಝೂನಿ
-    :zxx: ಯಾವುದೇ ಭಾಷಾಸಂಬಂಧಿ ವಿಷಯವಿಲ್ಲ
-    :zza: ಜಾಝಾ
+    :aa:
+      :default: ಅಫಾರ್
+    :ab:
+      :default: ಅಬ್ಖಾಜಿಯನ್
+    :ace:
+      :default: ಅಛಿನೀಸ್
+    :ach:
+      :default: ಅಕೋಲಿ
+    :ada:
+      :default: ಅಡಂಗ್ಮೆ
+    :ady:
+      :default: ಅಡೈಘೆ
+    :ae:
+      :default: ಅವೆಸ್ಟನ್
+    :af:
+      :default: ಆಫ್ರಿಕಾನ್ಸ್
+    :afh:
+      :default: ಆಫ್ರಿಹಿಲಿ
+    :agq:
+      :default: ಅಘೆಮ್
+    :ain:
+      :default: ಐನು
+    :ak:
+      :default: ಅಕಾನ್
+    :akk:
+      :default: ಅಕ್ಕಾಡಿಯನ್
+    :ale:
+      :default: ಅಲೆಯುಟ್
+    :alt:
+      :default: ದಕ್ಷಿಣ ಅಲ್ಟಾಯ್
+    :am:
+      :default: ಅಂಹರಿಕ್
+    :an:
+      :default: ಅರಗೊನೀಸ್
+    :ang:
+      :default: ಪ್ರಾಚೀನ ಇಂಗ್ಲೀಷ್
+    :ann:
+      :default: ಒಬೊಲೊ
+    :anp:
+      :default: ಆಂಗಿಕಾ
+    :ar:
+      :default: ಅರೇಬಿಕ್
+    :ar-001:
+      :default: ಆಧುನಿಕ ಪ್ರಮಾಣಿತ ಅರೇಬಿಕ್
+    :arc:
+      :default: ಅರಾಮಿಕ್
+    :arn:
+      :default: ಮಪುಚೆ
+    :arp:
+      :default: ಅರಪಾಹೋ
+    :ars:
+      :default: ನ್ಯಾಜ್ಡಿ ಅರೇಬಿಕ್
+    :arw:
+      :default: ಅರಾವಾಕ್
+    :as:
+      :default: ಅಸ್ಸಾಮೀಸ್
+    :asa:
+      :default: ಅಸು
+    :ast:
+      :default: ಆಸ್ಟುರಿಯನ್
+    :atj:
+      :default: ಅತಿಕಮೆಕ್
+    :av:
+      :default: ಅವರಿಕ್
+    :awa:
+      :default: ಅವಧಿ
+    :ay:
+      :default: ಅಯ್ಮಾರಾ
+    :az:
+      :default: ಅಜೆರ್ಬೈಜಾನಿ
+      :short: ಅಝೆರಿ
+    :ba:
+      :default: ಬಶ್ಕಿರ್
+    :bal:
+      :default: ಬಲೂಚಿ
+    :ban:
+      :default: ಬಲಿನೀಸ್
+    :bas:
+      :default: ಬಸಾ
+    :be:
+      :default: ಬೆಲರೂಸಿಯನ್
+    :bej:
+      :default: ಬೇಜಾ
+    :bem:
+      :default: ಬೆಂಬಾ
+    :bez:
+      :default: ಬೆನ
+    :bg:
+      :default: ಬಲ್ಗೇರಿಯನ್
+    :bgc:
+      :default: ಹರ್ಯಾನ್ವಿ
+    :bgn:
+      :default: ಪಶ್ಚಿಮ ಬಲೊಚಿ
+    :bho:
+      :default: ಭೋಜಪುರಿ
+    :bi:
+      :default: ಬಿಸ್ಲಾಮಾ
+    :bik:
+      :default: ಬಿಕೊಲ್
+    :bin:
+      :default: ಬಿನಿ
+    :bla:
+      :default: ಸಿಕ್ಸಿಕಾ
+    :blo:
+      :default: ಅನೀ
+    :bm:
+      :default: ಬಂಬಾರಾ
+    :bn:
+      :default: ಬಾಂಗ್ಲಾ
+    :bo:
+      :default: ಟಿಬೇಟಿಯನ್
+    :br:
+      :default: ಬ್ರೆಟನ್
+    :bra:
+      :default: ಬ್ರಜ್
+    :brx:
+      :default: ಬೋಡೊ
+    :bs:
+      :default: ಬೋಸ್ನಿಯನ್
+    :bua:
+      :default: ಬುರಿಯಟ್
+    :bug:
+      :default: ಬುಗಿನೀಸ್
+    :byn:
+      :default: ಬ್ಲಿನ್
+    :ca:
+      :default: ಕೆಟಲಾನ್
+    :cad:
+      :default: ಕ್ಯಾಡ್ಡೋ
+    :car:
+      :default: ಕಾರಿಬ್
+    :cay:
+      :default: ಕಯುಗಾ
+    :cch:
+      :default: ಅಟ್ಸಮ್
+    :ccp:
+      :default: ಚಕ್ಮಾ
+    :ce:
+      :default: ಚಚೆನ್
+    :ceb:
+      :default: ಸೆಬುವಾನೊ
+    :cgg:
+      :default: ಚಿಗಾ
+    :ch:
+      :default: ಕಮೊರೊ
+    :chb:
+      :default: ಚಿಬ್ಚಾ
+    :chg:
+      :default: ಚಗಟಾಯ್
+    :chk:
+      :default: ಚೂಕಿಸೆ
+    :chm:
+      :default: ಮಾರಿ
+    :chn:
+      :default: ಚಿನೂಕ್ ಜಾರ್ಗೋನ್
+    :cho:
+      :default: ಚೋಕ್ಟಾವ್
+    :chp:
+      :default: ಚಿಪೆವ್ಯಾನ್
+    :chr:
+      :default: ಚೆರೋಕಿ
+    :chy:
+      :default: ಚೀಯೆನ್ನೇ
+    :ckb:
+      :default: ಮಧ್ಯ ಕುರ್ದಿಶ್
+      :variant: ಕುರ್ದಿಶ್, ಸೊರಾನಿ
+    :clc:
+      :default: ಚಿಲ್ಕೋಟಿನ್
+    :co:
+      :default: ಕೋರ್ಸಿಕನ್
+    :cop:
+      :default: ಕೊಪ್ಟಿಕ್
+    :cr:
+      :default: ಕ್ರೀ
+    :crg:
+      :default: ಮಿಚಿಫ್
+    :crh:
+      :default: ಕ್ರಿಮೀಯನ್ ಟರ್ಕಿಷ್
+    :crj:
+      :default: ದಕ್ಷಿಣ ಪೂರ್ವ ಕ್ರೀ
+    :crk:
+      :default: ಪ್ಲೇನ್ಸ್ ಕ್ರೀ
+    :crl:
+      :default: ಉತ್ತರ ಪೂರ್ವ ಕ್ರೀ
+    :crm:
+      :default: ಮೂಸ್ ಕ್ರೀ
+    :crr:
+      :default: ಕೆರೊಲಿನಾ ಅಲ್ಗೊಂಕ್ವಿಯನ್
+    :crs:
+      :default: ಸೆಸೆಲ್ವಾ ಕ್ರಯೋಲ್ ಫ್ರೆಂಚ್
+    :cs:
+      :default: ಜೆಕ್
+    :csb:
+      :default: ಕಶುಬಿಯನ್
+    :csw:
+      :default: ಸ್ವಾಂಪಿ ಕ್ರೀ
+    :cu:
+      :default: ಚರ್ಚ್ ಸ್ಲಾವಿಕ್
+    :cv:
+      :default: ಚುವಾಶ್
+    :cy:
+      :default: ವೆಲ್ಶ್
+    :da:
+      :default: ಡ್ಯಾನಿಶ್
+    :dak:
+      :default: ಡಕೋಟಾ
+    :dar:
+      :default: ದರ್ಗ್ವಾ
+    :dav:
+      :default: ಟೈಟ
+    :de:
+      :default: ಜರ್ಮನ್
+    :de-AT:
+      :default: ಆಸ್ಟ್ರಿಯನ್ ಜರ್ಮನ್
+    :de-CH:
+      :default: ಸ್ವಿಸ್ ಹೈ ಜರ್ಮನ್
+    :del:
+      :default: ಡೆಲಾವೇರ್
+    :den:
+      :default: ಸ್ಲೇವ್
+    :dgr:
+      :default: ಡೋಗ್ರಿಬ್
+    :din:
+      :default: ಡಿಂಕಾ
+    :dje:
+      :default: ಜರ್ಮಾ
+    :doi:
+      :default: ಡೋಗ್ರಿ
+    :dsb:
+      :default: ಲೋವರ್ ಸರ್ಬಿಯನ್
+    :dua:
+      :default: ಡುವಾಲಾ
+    :dum:
+      :default: ಮಧ್ಯ ಡಚ್
+    :dv:
+      :default: ದಿವೆಹಿ
+    :dyo:
+      :default: ಜೊಲ-ಫೊನ್ಯಿ
+    :dyu:
+      :default: ಡ್ಯೂಲಾ
+    :dz:
+      :default: ಜೋಂಗ್‌ಖಾ
+    :dzg:
+      :default: ಡಜಾಗ
+    :ebu:
+      :default: ಎಂಬು
+    :ee:
+      :default: ಈವ್
+    :efi:
+      :default: ಎಫಿಕ್
+    :egy:
+      :default: ಪ್ರಾಚೀನ ಈಜಿಪ್ಟಿಯನ್
+    :eka:
+      :default: ಎಕಾಜುಕ್
+    :el:
+      :default: ಗ್ರೀಕ್
+    :elx:
+      :default: ಎಲಾಮೈಟ್
+    :en:
+      :default: ಇಂಗ್ಲಿಷ್
+    :en-AU:
+      :default: ಆಸ್ಟ್ರೇಲಿಯನ್ ಇಂಗ್ಲಿಷ್
+    :en-CA:
+      :default: ಕೆನೆಡಿಯನ್ ಇಂಗ್ಲಿಷ್
+    :en-GB:
+      :default: ಬ್ರಿಟಿಷ್ ಇಂಗ್ಲಿಷ್
+      :short: ಯು.ಕೆ. ಇಂಗ್ಲಿಷ್
+    :en-US:
+      :default: ಅಮೆರಿಕನ್ ಇಂಗ್ಲಿಷ್
+      :short: ಯು.ಎಸ್. ಇಂಗ್ಲಿಷ್
+    :enm:
+      :default: ಮಧ್ಯ ಇಂಗ್ಲೀಷ್
+    :eo:
+      :default: ಎಸ್ಪೆರಾಂಟೊ
+    :es:
+      :default: ಸ್ಪ್ಯಾನಿಷ್
+    :es-419:
+      :default: ಲ್ಯಾಟಿನ್ ಅಮೇರಿಕನ್ ಸ್ಪ್ಯಾನಿಷ್
+    :es-ES:
+      :default: ಯುರೋಪಿಯನ್ ಸ್ಪ್ಯಾನಿಷ್
+    :es-MX:
+      :default: ಮೆಕ್ಸಿಕನ್ ಸ್ಪ್ಯಾನಿಷ್
+    :et:
+      :default: ಎಸ್ಟೊನಿಯನ್
+    :eu:
+      :default: ಬಾಸ್ಕ್
+    :ewo:
+      :default: ಇವಾಂಡೋ
+    :fa:
+      :default: ಪರ್ಶಿಯನ್
+    :fa-AF:
+      :default: ದರಿ
+    :fan:
+      :default: ಫಾಂಗ್
+    :fat:
+      :default: ಫಾಂಟಿ
+    :ff:
+      :default: ಫುಲಾ
+    :fi:
+      :default: ಫಿನ್ನಿಶ್
+    :fil:
+      :default: ಫಿಲಿಪಿನೊ
+    :fj:
+      :default: ಫಿಜಿಯನ್
+    :fo:
+      :default: ಫರೋಸಿ
+    :fon:
+      :default: ಫೋನ್
+    :fr:
+      :default: ಫ್ರೆಂಚ್
+    :fr-CA:
+      :default: ಕೆನೆಡಿಯನ್ ಫ್ರೆಂಚ್
+    :fr-CH:
+      :default: ಸ್ವಿಸ್ ಫ್ರೆಂಚ್
+    :frc:
+      :default: ಕಾಜುನ್ ಫ್ರೆಂಚ್
+    :frm:
+      :default: ಮಧ್ಯ ಫ್ರೆಂಚ್
+    :fro:
+      :default: ಪ್ರಾಚೀನ ಫ್ರೆಂಚ್
+    :frr:
+      :default: ಉತ್ತರ ಫ್ರಿಸಿಯನ್
+    :frs:
+      :default: ಪೂರ್ವ ಫ್ರಿಸಿಯನ್
+    :fur:
+      :default: ಫ್ರಿಯುಲಿಯನ್
+    :fy:
+      :default: ಪಶ್ಚಿಮ ಫ್ರಿಸಿಯನ್
+    :ga:
+      :default: ಐರಿಷ್
+    :gaa:
+      :default: ಗ
+    :gag:
+      :default: ಗಗೌಜ್
+    :gan:
+      :default: ಗಾನ್ ಚೀನೀಸ್
+    :gay:
+      :default: ಗಾಯೋ
+    :gba:
+      :default: ಗ್ಬಾಯಾ
+    :gd:
+      :default: ಸ್ಕಾಟಿಶ್ ಗೆಲಿಕ್
+    :gez:
+      :default: ಗೀಝ್
+    :gil:
+      :default: ಗಿಲ್ಬರ್ಟೀಸ್
+    :gl:
+      :default: ಗ್ಯಾಲಿಶಿಯನ್
+    :gmh:
+      :default: ಮಧ್ಯ ಹೈ ಜರ್ಮನ್
+    :gn:
+      :default: ಗೌರಾನಿ
+    :goh:
+      :default: ಪ್ರಾಚೀನ ಹೈ ಜರ್ಮನ್
+    :gon:
+      :default: ಗೊಂಡಿ
+    :gor:
+      :default: ಗೊರೊಂಟಾಲೋ
+    :got:
+      :default: ಗೋಥಿಕ್
+    :grb:
+      :default: ಗ್ರೇಬೋ
+    :grc:
+      :default: ಪ್ರಾಚೀನ ಗ್ರೀಕ್
+    :gsw:
+      :default: ಸ್ವಿಸ್ ಜರ್ಮನ್
+    :gu:
+      :default: ಗುಜರಾತಿ
+    :guz:
+      :default: ಗುಸಿ
+    :gv:
+      :default: ಮ್ಯಾಂಕ್ಸ್
+    :gwi:
+      :default: ಗ್ವಿಚ್‌ಇನ್
+    :ha:
+      :default: ಹೌಸಾ
+    :hai:
+      :default: ಹೈಡಾ
+    :hak:
+      :default: ಹಕ್
+    :haw:
+      :default: ಹವಾಯಿಯನ್
+    :hax:
+      :default: ದಕ್ಷಿಣ ಹೈಡಾ
+    :he:
+      :default: ಹೀಬ್ರೂ
+    :hi:
+      :default: ಹಿಂದಿ
+    :hi-Latn:
+      :variant: ಹಿಂಗ್ಲಿಷ್
+    :hil:
+      :default: ಹಿಲಿಗೇನನ್
+    :hit:
+      :default: ಹಿಟ್ಟಿಟೆ
+    :hmn:
+      :default: ಮೋಂಗ್
+    :ho:
+      :default: ಹಿರಿ ಮೊಟು
+    :hr:
+      :default: ಕ್ರೊಯೇಶಿಯನ್
+    :hsb:
+      :default: ಅಪ್ಪರ್ ಸರ್ಬಿಯನ್
+    :hsn:
+      :default: ಶಯಾಂಗ್ ಚೀನೀಸೇ
+    :ht:
+      :default: ಹೈಟಿಯನ್ ಕ್ರಿಯೋಲಿ
+    :hu:
+      :default: ಹಂಗೇರಿಯನ್
+    :hup:
+      :default: ಹೂಪಾ
+    :hur:
+      :default: ಹಾಲ್ಕೊಮೆಲೆಮ್
+    :hy:
+      :default: ಅರ್ಮೇನಿಯನ್
+    :hz:
+      :default: ಹೆರೆರೊ
+    :ia:
+      :default: ಇಂಟರ್‌ಲಿಂಗ್ವಾ
+    :iba:
+      :default: ಇಬಾನ್
+    :ibb:
+      :default: ಇಬಿಬಿಯೋ
+    :id:
+      :default: ಇಂಡೋನೇಶಿಯನ್
+    :ie:
+      :default: ಇಂಟರ್‌ಲಿಂಗ್
+    :ig:
+      :default: ಇಗ್ಬೊ
+    :ii:
+      :default: ಸಿಚುಅನ್ ಯಿ
+    :ik:
+      :default: ಇನುಪಿಯಾಕ್
+    :ikt:
+      :default: ಪಶ್ಚಿಮ ಕೆನಡಿಯನ್ ಇನುಕ್ಟಿಟುಟ್
+    :ilo:
+      :default: ಇಲ್ಲಿಕೋ
+    :inh:
+      :default: ಇಂಗುಷ್
+    :io:
+      :default: ಇಡೊ
+    :is:
+      :default: ಐಸ್‌ಲ್ಯಾಂಡಿಕ್
+    :it:
+      :default: ಇಟಾಲಿಯನ್
+    :iu:
+      :default: ಇನುಕ್ಟಿಟುಟ್
+    :ja:
+      :default: ಜಾಪನೀಸ್
+    :jbo:
+      :default: ಲೊಜ್ಬಾನ್
+    :jgo:
+      :default: ನೊಂಬಾ
+    :jmc:
+      :default: ಮ್ಯಕಮೆ
+    :jpr:
+      :default: ಜೂಡಿಯೋ-ಪರ್ಶಿಯನ್
+    :jrb:
+      :default: ಜೂಡಿಯೋ-ಅರೇಬಿಕ್
+    :jv:
+      :default: ಜಾವಾನೀಸ್
+    :ka:
+      :default: ಜಾರ್ಜಿಯನ್
+    :kaa:
+      :default: ಕಾರಾ-ಕಲ್ಪಾಕ್
+    :kab:
+      :default: ಕಬೈಲ್
+    :kac:
+      :default: ಕಚಿನ್
+    :kaj:
+      :default: ಜ್ಜು
+    :kam:
+      :default: ಕಂಬಾ
+    :kaw:
+      :default: ಕಾವಿ
+    :kbd:
+      :default: ಕಬರ್ಡಿಯನ್
+    :kcg:
+      :default: ಟ್ಯಾಪ್
+    :kde:
+      :default: ಮ್ಯಾಕೊಂಡ್
+    :kea:
+      :default: ಕಬುವೆರ್ಡಿಯನು
+    :kfo:
+      :default: ಕೋರೋ
+    :kg:
+      :default: ಕಾಂಗೋ
+    :kgp:
+      :default: ಕೈಗಂಗ್
+    :kha:
+      :default: ಖಾಸಿ
+    :kho:
+      :default: ಖೋಟಾನೀಸ್
+    :khq:
+      :default: ಕೊಯ್ರ ಚೀನಿ
+    :ki:
+      :default: ಕಿಕುಯು
+    :kj:
+      :default: ಕ್ವಾನ್‌ಯಾಮಾ
+    :kk:
+      :default: ಕಝಕ್
+    :kkj:
+      :default: ಕಾಕೊ
+    :kl:
+      :default: ಕಲಾಲ್ಲಿಸುಟ್
+    :kln:
+      :default: ಕಲೆಂಜಿನ್
+    :km:
+      :default: ಖಮೇರ್
+    :kmb:
+      :default: ಕಿಂಬುಂಡು
+    :kn:
+      :default: ಕನ್ನಡ
+    :ko:
+      :default: ಕೊರಿಯನ್
+    :koi:
+      :default: ಕೋಮಿ-ಪರ್ಮ್ಯಕ್
+    :kok:
+      :default: ಕೊಂಕಣಿ
+    :kos:
+      :default: ಕೊಸರಿಯನ್
+    :kpe:
+      :default: ಕಪೆಲ್ಲೆ
+    :kr:
+      :default: ಕನುರಿ
+    :krc:
+      :default: ಕರಚಯ್-ಬಲ್ಕಾರ್
+    :krl:
+      :default: ಕರೇಲಿಯನ್
+    :kru:
+      :default: ಕುರುಖ್
+    :ks:
+      :default: ಕಾಶ್ಮೀರಿ
+    :ksb:
+      :default: ಶಂಬಲ
+    :ksf:
+      :default: ಬಫಿಯ
+    :ksh:
+      :default: ಕಲೊಗ್ನಿಯನ್
+    :ku:
+      :default: ಕುರ್ಮಂಜಿ
+    :kum:
+      :default: ಕುಮೈಕ್
+    :kut:
+      :default: ಕುಟೇನಾಯ್
+    :kv:
+      :default: ಕೋಮಿ
+    :kw:
+      :default: ಕಾರ್ನಿಷ್
+    :kwk:
+      :default: ಕ್ವಾಕ್‌ವಾಲಾ
+    :kxv:
+      :default: ಕುವಿ
+    :ky:
+      :default: ಕಿರ್ಗಿಜ್
+    :la:
+      :default: ಲ್ಯಾಟಿನ್
+    :lad:
+      :default: ಲ್ಯಾಡಿನೋ
+    :lag:
+      :default: ಲಾಂಗಿ
+    :lah:
+      :default: ಲಹಂಡಾ
+    :lam:
+      :default: ಲಂಬಾ
+    :lb:
+      :default: ಲಕ್ಸಂಬರ್ಗಿಷ್
+    :lez:
+      :default: ಲೆಜ್ಘಿಯನ್
+    :lg:
+      :default: ಗಾಂಡಾ
+    :li:
+      :default: ಲಿಂಬರ್ಗಿಶ್
+    :lij:
+      :default: ಲಿಗುರಿಯನ್
+    :lil:
+      :default: ಲಿಲ್ಲೂವೆಟ್
+    :lkt:
+      :default: ಲಕೊಟ
+    :lmo:
+      :default: ಲೋಂಬರ್ಡ್
+    :ln:
+      :default: ಲಿಂಗಾಲ
+    :lo:
+      :default: ಲಾವೋ
+    :lol:
+      :default: ಮೊಂಗೋ
+    :lou:
+      :default: ಲೂಯಿಸಿಯಾನ ಕ್ರಿಯೋಲ್
+    :loz:
+      :default: ಲೋಝಿ
+    :lrc:
+      :default: ಉತ್ತರ ಲೂರಿ
+    :lsm:
+      :default: ಸಾಮಿಯಾ
+    :lt:
+      :default: ಲಿಥುವೇನಿಯನ್
+    :lu:
+      :default: ಲೂಬಾ-ಕಟಾಂಗಾ
+    :lua:
+      :default: ಲುಬ-ಲುಲಾ
+    :lui:
+      :default: ಲೂಯಿಸೆನೋ
+    :lun:
+      :default: ಲುಂಡಾ
+    :luo:
+      :default: ಲುವೋ
+    :lus:
+      :default: ಮಿಝೋ
+    :luy:
+      :default: ಲುಯಿಯ
+    :lv:
+      :default: ಲಾಟ್ವಿಯನ್
+    :mad:
+      :default: ಮದುರೀಸ್
+    :mag:
+      :default: ಮಗಾಹಿ
+    :mai:
+      :default: ಮೈಥಿಲಿ
+    :mak:
+      :default: ಮಕಾಸರ್
+    :man:
+      :default: ಮಂಡಿಂಗೊ
+    :mas:
+      :default: ಮಸಾಯ್
+    :mdf:
+      :default: ಮೋಕ್ಷ
+    :mdr:
+      :default: ಮಂದಾರ್
+    :men:
+      :default: ಮೆಂಡೆ
+    :mer:
+      :default: ಮೆರು
+    :mfe:
+      :default: ಮೊರಿಸನ್
+    :mg:
+      :default: ಮಲಗಾಸಿ
+    :mga:
+      :default: ಮಧ್ಯ ಐರಿಷ್
+    :mgh:
+      :default: ಮ್ಯಖುವಾ- ಮೀಟ್ಟೊ
+    :mgo:
+      :default: ಮೆಟಾ
+    :mh:
+      :default: ಮಾರ್ಶಲ್ಲೀಸ್
+    :mi:
+      :default: ಮಾವೋರಿ
+    :mic:
+      :default: ಮಿಕ್‌ಮ್ಯಾಕ್
+    :min:
+      :default: ಮಿನಂಗ್‌ಕಬಾವು
+    :mk:
+      :default: ಮೆಸಿಡೋನಿಯನ್
+    :ml:
+      :default: ಮಲಯಾಳಂ
+    :mn:
+      :default: ಮಂಗೋಲಿಯನ್
+    :mnc:
+      :default: ಮಂಚು
+    :mni:
+      :default: ಮಣಿಪುರಿ
+    :moe:
+      :default: ಇನ್ನು-ಐಮುನ್
+    :moh:
+      :default: ಮೊಹಾವ್ಕ್
+    :mos:
+      :default: ಮೊಸ್ಸಿ
+    :mr:
+      :default: ಮರಾಠಿ
+    :ms:
+      :default: ಮಲಯ್
+    :mt:
+      :default: ಮಾಲ್ಟೀಸ್
+    :mua:
+      :default: ಮುಂಡಂಗ್
+    :mul:
+      :default: ಬಹುಸಂಖ್ಯೆಯ ಭಾಷೆಗಳು
+    :mus:
+      :default: ಕ್ರೀಕ್
+    :mwl:
+      :default: ಮಿರಾಂಡೀಸ್
+    :mwr:
+      :default: ಮಾರ್ವಾಡಿ
+    :my:
+      :default: ಬರ್ಮೀಸ್
+    :myv:
+      :default: ಎರ್ಝ್ಯಾ
+    :mzn:
+      :default: ಮಜಂದೆರಾನಿ
+    :na:
+      :default: ನೌರು
+    :nan:
+      :default: ನಾನ್
+    :nap:
+      :default: ನಿಯಾಪೊಲಿಟನ್
+    :naq:
+      :default: ನಮ
+    :nb:
+      :default: ನಾರ್ವೆಜಿಯನ್ ಬೊಕ್ಮಲ್
+    :nd:
+      :default: ಉತ್ತರ ದೆಬೆಲೆ
+    :nds:
+      :default: ಲೋ ಜರ್ಮನ್
+    :nds-NL:
+      :default: ಲೋ ಸ್ಯಾಕ್ಸನ್
+    :ne:
+      :default: ನೇಪಾಳಿ
+    :new:
+      :default: ನೇವಾರೀ
+    :ng:
+      :default: ಡೋಂಗಾ
+    :nia:
+      :default: ನಿಯಾಸ್
+    :niu:
+      :default: ನಿಯುವನ್
+    :nl:
+      :default: ಡಚ್
+    :nl-BE:
+      :default: ಫ್ಲೆಮಿಷ್
+    :nmg:
+      :default: ಖ್ವಾಸಿಯೊ
+    :nn:
+      :default: ನಾರ್ವೇಜಿಯನ್ ನೈನಾರ್ಸ್ಕ್
+    :nnh:
+      :default: ನಿಂಬೂನ್
+    :no:
+      :default: ನಾರ್ವೇಜಿಯನ್
+    :nog:
+      :default: ನೊಗಾಯ್
+    :non:
+      :default: ಪ್ರಾಚೀನ ನೋರ್ಸ್
+    :nqo:
+      :default: ಎನ್‌ಕೋ
+    :nr:
+      :default: ದಕ್ಷಿಣ ದೆಬೆಲೆ
+    :nso:
+      :default: ಉತ್ತರ ಸೋಥೋ
+    :nus:
+      :default: ನೂಯರ್
+    :nv:
+      :default: ನವಾಜೊ
+    :nwc:
+      :default: ಶಾಸ್ತ್ರೀಯ ನೇವಾರಿ
+    :ny:
+      :default: ನ್ಯಾಂಜಾ
+    :nym:
+      :default: ನ್ಯಾಮ್‌ವೆಂಜಿ
+    :nyn:
+      :default: ನ್ಯಾನ್‌ಕೋಲೆ
+    :nyo:
+      :default: ನ್ಯೋರೋ
+    :nzi:
+      :default: ಜೀಮಾ
+    :oc:
+      :default: ಒಸಿಟನ್
+    :oj:
+      :default: ಒಜಿಬ್ವಾ
+    :ojb:
+      :default: ವಾಯುವ್ಯ ಓಜಿಬ್ವಾ
+    :ojc:
+      :default: ಮಧ್ಯ ಓಜಿಬ್ವಾ
+    :ojs:
+      :default: ಓಜಿ-ಕ್ರೀ
+    :ojw:
+      :default: ಪಶ್ಚಿಮ ಓಜಿಬ್ವಾ
+    :oka:
+      :default: ಒಕನಾಗನ್
+    :om:
+      :default: ಒರೊಮೊ
+    :or:
+      :default: ಒಡಿಯ
+    :os:
+      :default: ಒಸ್ಸೆಟಿಕ್
+    :osa:
+      :default: ಓಸಾಜ್
+    :ota:
+      :default: ಒಟ್ಟೋಮನ್ ತುರ್ಕಿಷ್
+    :pa:
+      :default: ಪಂಜಾಬಿ
+    :pag:
+      :default: ಪಂಗಾಸಿನನ್
+    :pal:
+      :default: ಪಹ್ಲವಿ
+    :pam:
+      :default: ಪಂಪಾಂಗಾ
+    :pap:
+      :default: ಪಪಿಯಾಮೆಂಟೊ
+    :pau:
+      :default: ಪಲುಆನ್
+    :pcm:
+      :default: ನೈಜೀರಿಯನ್ ಪಿಡ್ಗಿನ್
+    :peo:
+      :default: ಪ್ರಾಚೀನ ಪರ್ಶಿಯನ್
+    :phn:
+      :default: ಫೀನಿಷಿಯನ್
+    :pi:
+      :default: ಪಾಲಿ
+    :pis:
+      :default: ಪಿಜಿನ್
+    :pl:
+      :default: ಪೊಲಿಶ್
+    :pms:
+      :default: ಪೀಡ್‌ಮಾಂಟೀಸ್
+    :pon:
+      :default: ಪೋನ್‌‌ಪಿಯನ್
+    :pqm:
+      :default: ಮ್ಯಾಲಿಸೀಟ್-ಪಸ್ಸಾಮಕ್ವಾಡ್ಡಿ
+    :prg:
+      :default: ಪ್ರಶಿಯನ್
+    :pro:
+      :default: ಪ್ರಾಚೀನ ಪ್ರೊವೆನ್ಶಿಯಲ್
+    :ps:
+      :default: ಪಾಷ್ಟೋ
+      :variant: ಪುಶ್ತೋ
+    :pt:
+      :default: ಪೋರ್ಚುಗೀಸ್
+    :pt-BR:
+      :default: ಬ್ರೆಜಿಲಿಯನ್ ಪೋರ್ಚುಗೀಸ್
+    :pt-PT:
+      :default: ಯೂರೋಪಿಯನ್ ಪೋರ್ಚುಗೀಸ್
+    :qu:
+      :default: ಕ್ವೆಚುವಾ
+    :quc:
+      :default: ಕಿಷೆ
+    :raj:
+      :default: ರಾಜಸ್ಥಾನಿ
+    :rap:
+      :default: ರಾಪಾನುಯಿ
+    :rar:
+      :default: ರಾರೋಟೊಂಗನ್
+    :rhg:
+      :default: ರೋಹಿಂಗ್ಯಾ
+    :rm:
+      :default: ರೊಮಾನ್ಶ್
+    :rn:
+      :default: ರುಂಡಿ
+    :ro:
+      :default: ರೊಮೇನಿಯನ್
+    :ro-MD:
+      :default: ಮಾಲ್ಡೇವಿಯನ್
+    :rof:
+      :default: ರೊಂಬೊ
+    :rom:
+      :default: ರೋಮಾನಿ
+    :ru:
+      :default: ರಷ್ಯನ್
+    :rup:
+      :default: ಅರೋಮಾನಿಯನ್
+    :rw:
+      :default: ಕಿನ್ಯಾರ್‌ವಾಂಡಾ
+    :rwk:
+      :default: ರುವ
+    :sa:
+      :default: ಸಂಸ್ಕೃತ
+    :sad:
+      :default: ಸಂಡಾವೇ
+    :sah:
+      :default: ಸಖಾ
+    :sam:
+      :default: ಸಮರಿಟನ್ ಅರಾಮಿಕ್
+    :saq:
+      :default: ಸಂಬುರು
+    :sas:
+      :default: ಸಸಾಕ್
+    :sat:
+      :default: ಸಂತಾಲಿ
+    :sba:
+      :default: ನಂಬೇ
+    :sbp:
+      :default: ಸಂಗು
+    :sc:
+      :default: ಸರ್ಡೀನಿಯನ್
+    :scn:
+      :default: ಸಿಸಿಲಿಯನ್
+    :sco:
+      :default: ಸ್ಕೋಟ್ಸ್
+    :sd:
+      :default: ಸಿಂಧಿ
+    :sdh:
+      :default: ದಕ್ಷಿಣ ಕುರ್ದಿಶ್
+    :se:
+      :default: ಉತ್ತರ ಸಾಮಿ
+    :seh:
+      :default: ಸೆನ
+    :sel:
+      :default: ಸೆಲ್ಕಪ್
+    :ses:
+      :default: ಕೊಯ್ರಬೊರೊ ಸೆನ್ನಿ
+    :sg:
+      :default: ಸಾಂಗೋ
+    :sga:
+      :default: ಪ್ರಾಚೀನ ಐರಿಷ್
+    :sh:
+      :default: ಸರ್ಬೋ-ಕ್ರೊಯೇಶಿಯನ್
+    :shi:
+      :default: ಟಷೆಲ್‍ಹಿಟ್
+    :shn:
+      :default: ಶಾನ್
+    :si:
+      :default: ಸಿಂಹಳ
+    :sid:
+      :default: ಸಿಡಾಮೋ
+    :sk:
+      :default: ಸ್ಲೋವಾಕ್
+    :sl:
+      :default: ಸ್ಲೋವೇನಿಯನ್
+    :slh:
+      :default: ದಕ್ಷಿಣ ಲುಶೂಟ್‌ಸೀಡ್
+    :sm:
+      :default: ಸಮೋವನ್
+    :sma:
+      :default: ದಕ್ಷಿಣ ಸಾಮಿ
+    :smj:
+      :default: ಲೂಲ್ ಸಾಮಿ
+    :smn:
+      :default: ಇನಾರಿ ಸಮೀ
+    :sms:
+      :default: ಸ್ಕೋಟ್ ಸಾಮಿ
+    :sn:
+      :default: ಶೋನಾ
+    :snk:
+      :default: ಸೋನಿಂಕೆ
+    :so:
+      :default: ಸೊಮಾಲಿ
+    :sog:
+      :default: ಸೋಗ್ಡಿಯನ್
+    :sq:
+      :default: ಅಲ್ಬೇನಿಯನ್
+    :sr:
+      :default: ಸೆರ್ಬಿಯನ್
+    :srn:
+      :default: ಸ್ರಾನನ್ ಟೋಂಗೋ
+    :srr:
+      :default: ಸೇರೇರ್
+    :ss:
+      :default: ಸ್ವಾತಿ
+    :ssy:
+      :default: ಸಹೊ
+    :st:
+      :default: ದಕ್ಷಿಣ ಸೋಥೋ
+    :str:
+      :default: ಸ್ಟ್ರೇಟ್ಸ್ ಸೆಲಿಶ್
+    :su:
+      :default: ಸುಂಡಾನೀಸ್
+    :suk:
+      :default: ಸುಕುಮಾ
+    :sus:
+      :default: ಸುಸು
+    :sux:
+      :default: ಸುಮೇರಿಯನ್
+    :sv:
+      :default: ಸ್ವೀಡಿಷ್
+    :sw:
+      :default: ಸ್ವಹಿಲಿ
+    :sw-CD:
+      :default: ಕಾಂಗೊ ಸ್ವಹಿಲಿ
+    :swb:
+      :default: ಕೊಮೊರಿಯನ್
+    :syc:
+      :default: ಶಾಸ್ತ್ರೀಯ ಸಿರಿಯಕ್
+    :syr:
+      :default: ಸಿರಿಯಾಕ್
+    :szl:
+      :default: ಸಿಲೆಸಿಯನ್
+    :ta:
+      :default: ತಮಿಳು
+    :tce:
+      :default: ದಕ್ಷಿಣ ಟಚ್‌ವನ್
+    :te:
+      :default: ತೆಲುಗು
+    :tem:
+      :default: ಟಿಮ್ನೆ
+    :teo:
+      :default: ಟೆಸೊ
+    :ter:
+      :default: ಟೆರೆನೋ
+    :tet:
+      :default: ಟೇಟಮ್
+    :tg:
+      :default: ತಾಜಿಕ್
+    :tgx:
+      :default: ಟಾಗಿಶ್
+    :th:
+      :default: ಥಾಯ್
+    :tht:
+      :default: ಟಾಹ್ಲ್ಟನ್
+    :ti:
+      :default: ಟಿಗ್ರಿನ್ಯಾ
+    :tig:
+      :default: ಟೈಗ್ರೆ
+    :tiv:
+      :default: ಟಿವ್
+    :tk:
+      :default: ಟರ್ಕ್‌ಮೆನ್
+    :tkl:
+      :default: ಟೊಕೆಲಾವ್
+    :tl:
+      :default: ಟ್ಯಾಗಲೋಗ್
+    :tlh:
+      :default: ಕ್ಲಿಂಗನ್
+    :tli:
+      :default: ಟ್ಲಿಂಗಿಟ್
+    :tmh:
+      :default: ಟಮಾಷೆಕ್
+    :tn:
+      :default: ಸ್ವಾನಾ
+    :to:
+      :default: ಟೋಂಗನ್
+    :tog:
+      :default: ನ್ಯಾಸಾ ಟೋಂಗಾ
+    :tok:
+      :default: ಟೋಕಿ ಪೋನಾ
+    :tpi:
+      :default: ಟೋಕ್ ಪಿಸಿನ್
+    :tr:
+      :default: ಟರ್ಕಿಶ್
+    :trv:
+      :default: ಟರೊಕೊ
+    :ts:
+      :default: ಸೋಂಗಾ
+    :tsi:
+      :default: ಸಿಂಶಿಯನ್
+    :tt:
+      :default: ಟಾಟರ್
+    :ttm:
+      :default: ಉತ್ತರ ಟಚ್‌ವನ್
+    :tum:
+      :default: ತುಂಬುಕಾ
+    :tvl:
+      :default: ಟುವಾಲು
+    :tw:
+      :default: ಟ್ವಿ
+    :twq:
+      :default: ಟಸವಕ್
+    :ty:
+      :default: ಟಹೀಟಿಯನ್
+    :tyv:
+      :default: ಟುವಿನಿಯನ್
+    :tzm:
+      :default: ಮಧ್ಯ ಅಟ್ಲಾಸ್ ಟಮಜೈಟ್
+    :udm:
+      :default: ಉಡ್‌ಮುರ್ಟ್
+    :ug:
+      :default: ಉಯಿಘರ್
+      :variant: ಉಯ್‌ಗರ್
+    :uga:
+      :default: ಉಗಾರಿಟಿಕ್
+    :uk:
+      :default: ಉಕ್ರೇನಿಯನ್
+    :umb:
+      :default: ಉಂಬುಂಡು
+    :und:
+      :default: ಅಪರಿಚಿತ ಭಾಷೆ
+    :ur:
+      :default: ಉರ್ದು
+    :uz:
+      :default: ಉಜ್ಬೇಕ್
+    :vai:
+      :default: ವಾಯಿ
+    :ve:
+      :default: ವೆಂಡಾ
+    :vec:
+      :default: ವೆನಿಶಿಯನ್
+    :vi:
+      :default: ವಿಯೆಟ್ನಾಮೀಸ್
+    :vmw:
+      :default: ಮಖುವಾ
+    :vo:
+      :default: ವೋಲಾಪುಕ್
+    :vot:
+      :default: ವೋಟಿಕ್
+    :vun:
+      :default: ವುಂಜೊ
+    :wa:
+      :default: ವಾಲೂನ್
+    :wae:
+      :default: ವಾಲ್ಸರ್
+    :wal:
+      :default: ವಲಾಯ್ತಾ
+    :war:
+      :default: ವರಾಯ್
+    :was:
+      :default: ವಾಷೋ
+    :wbp:
+      :default: ವಾರ್ಲ್‌ಪಿರಿ
+    :wo:
+      :default: ವೋಲೋಫ್
+    :wuu:
+      :default: ವು ಚೈನೀಸ್
+    :xal:
+      :default: ಕಲ್ಮೈಕ್
+    :xh:
+      :default: ಕ್ಸೋಸ
+    :xnr:
+      :default: ಕಂಗ್ರಿ
+    :xog:
+      :default: ಸೊಗ
+    :yao:
+      :default: ಯಾವೊ
+    :yap:
+      :default: ಯಪೀಸೆ
+    :yav:
+      :default: ಯಾಂಗ್ಬೆನ್
+    :ybb:
+      :default: ಯೆಂಬಾ
+    :yi:
+      :default: ಯಿಡ್ಡಿಶ್
+    :yo:
+      :default: ಯೊರುಬಾ
+    :yrl:
+      :default: ನಿಂಗಾಟು
+    :yue:
+      :default: ಕ್ಯಾಂಟನೀಸ್
+      :menu: ಚೈನೀಸ್, ಕ್ಯಾಂಟೊನೀಸ್
+    :za:
+      :default: ಝೂವಾಂಗ್
+    :zap:
+      :default: ಝೋಪೊಟೆಕ್
+    :zbl:
+      :default: ಬ್ಲಿಸ್ಸಿಂಬಲ್ಸ್
+    :zen:
+      :default: ಝೆನಾಗಾ
+    :zgh:
+      :default: ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಮೊರೊಕ್ಕನ್ ಟಮಜೈಟ್
+    :zh:
+      :default: ಚೈನೀಸ್
+      :menu: ಚೈನೀಸ್, ಮ್ಯಾಂಡರಿನ್
+    :zh-Hans:
+      :default: ಸರಳೀಕೃತ ಚೈನೀಸ್
+      :long: ಸರಳೀಕೃತ ಮ್ಯಾಂಡರಿನ್ ಚೈನೀಸ್
+    :zh-Hant:
+      :default: ಸಾಂಪ್ರದಾಯಿಕ ಚೈನೀಸ್
+      :long: ಸಾಂಪ್ರದಾಯಿಕ ಮ್ಯಾಂಡರಿನ್ ಚೈನೀಸ್
+    :zu:
+      :default: ಜುಲು
+    :zun:
+      :default: ಝೂನಿ
+    :zxx:
+      :default: ಯಾವುದೇ ಭಾಷಾಸಂಬಂಧಿ ವಿಷಯವಿಲ್ಲ
+    :zza:
+      :default: ಜಾಝಾ

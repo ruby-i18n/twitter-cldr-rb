@@ -174,6 +174,31 @@ namespace :update do
     TwitterCldr::Resources::LanguageCodesImporter.new.import
   end
 
+  desc 'Import languages'
+  task :languages do
+    TwitterCldr::Resources::LanguagesImporter.new.import
+  end
+
+  desc 'Import scripts'
+  task :scripts do
+    TwitterCldr::Resources::ScriptsImporter.new.import
+  end
+
+  desc 'Import variants'
+  task :variants do
+    TwitterCldr::Resources::VariantsImporter.new.import
+  end
+
+  desc 'Import characters'
+  task :characters do
+    TwitterCldr::Resources::CharactersImporter.new.import
+  end
+
+  desc 'Import types'
+  task :types do
+    TwitterCldr::Resources::TypesImporter.new.import
+  end
+
   desc 'Update collation data'
   task :collation_data do
     TwitterCldr::Resources::CollationDataImporter.new.import
@@ -257,6 +282,16 @@ namespace :update do
   desc 'Import hyphenation dictionaries'
   task :hyphenation_dictionaries do
     TwitterCldr::Resources::HyphenationImporter.new.import
+  end
+
+  desc 'Import locale display patterns'
+  task :locale_display_patterns do
+    TwitterCldr::Resources::LocaleDisplayPatternsImporter.new.import
+  end
+
+  desc 'Import locale display name conformance tests'
+  task :locale_display_name_conformance_tests do
+    TwitterCldr::Resources::LocaleDisplayNameConformanceTestsImporter.new.import
   end
 
   desc 'Update README'

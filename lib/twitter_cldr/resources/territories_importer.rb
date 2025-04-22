@@ -62,12 +62,17 @@ module TwitterCldr
         private
 
         def territories
-          doc.xpath('//ldml/localeDisplayNames/territories/territory').inject({}) do |result, node|
-            unless cldr_req.draft?(node) || cldr_req.alt?(node)
-              result[node.attribute('type').value.downcase.to_sym] = node.content
-            end
+          doc.xpath('//ldml/localeDisplayNames/territories/territory').each_with_object({}) do |node, memo|
+            next if cldr_req.draft?(node)
 
-            result
+            terr_code = node.attribute('type').value.downcase.to_sym
+            memo[terr_code] ||= {}
+
+            if cldr_req.alt?(node)
+              memo[terr_code][cldr_req.alt(node)] = node.content
+            else
+              memo[terr_code][:default] = node.content
+            end
           end
         end
 

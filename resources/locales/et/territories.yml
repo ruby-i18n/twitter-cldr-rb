@@ -1,267 +1,608 @@
 ---
 :et:
   :territories:
-    :ac: Ascensioni saar
-    :ad: Andorra
-    :ae: Araabia Ühendemiraadid
-    :af: Afganistan
-    :ag: Antigua ja Barbuda
-    :ai: Anguilla
-    :al: Albaania
-    :am: Armeenia
-    :ao: Angola
-    :aq: Antarktika
-    :ar: Argentina
-    :as: Ameerika Samoa
-    :at: Austria
-    :au: Austraalia
-    :aw: Aruba
-    :ax: Ahvenamaa
-    :az: Aserbaidžaan
-    :ba: Bosnia ja Hertsegoviina
-    :bb: Barbados
-    :bd: Bangladesh
-    :be: Belgia
-    :bf: Burkina Faso
-    :bg: Bulgaaria
-    :bh: Bahrein
-    :bi: Burundi
-    :bj: Benin
-    :bl: Saint-Barthélemy
-    :bm: Bermuda
-    :bn: Brunei
-    :bo: Boliivia
-    :bq: Kariibi Madalmaad
-    :br: Brasiilia
-    :bs: Bahama
-    :bt: Bhutan
-    :bv: Bouvet’ saar
-    :bw: Botswana
-    :by: Valgevene
-    :bz: Belize
-    :ca: Kanada
-    :cc: Kookossaared
-    :cd: Kongo DV
-    :cf: Kesk-Aafrika Vabariik
-    :cg: Kongo Vabariik
-    :ch: Šveits
-    :ci: Elevandiluurannik
-    :ck: Cooki saared
-    :cl: Tšiili
-    :cm: Kamerun
-    :cn: Hiina
-    :co: Colombia
-    :cp: Clippertoni saar
-    :cq: Sark
-    :cr: Costa Rica
-    :cu: Kuuba
-    :cv: Roheneemesaared
-    :cw: Curaçao
-    :cx: Jõulusaar
-    :cy: Küpros
-    :cz: Tšehhi
-    :de: Saksamaa
-    :dg: Diego Garcia
-    :dj: Djibouti
-    :dk: Taani
-    :dm: Dominica
-    :do: Dominikaani Vabariik
-    :dz: Alžeeria
-    :ea: Ceuta ja Melilla
-    :ec: Ecuador
-    :ee: Eesti
-    :eg: Egiptus
-    :eh: Lääne-Sahara
-    :er: Eritrea
-    :es: Hispaania
-    :et: Etioopia
-    :eu: Euroopa Liit
-    :ez: euroala
-    :fi: Soome
-    :fj: Fidži
-    :fk: Falklandi saared
-    :fm: Mikroneesia
-    :fo: Fääri saared
-    :fr: Prantsusmaa
-    :ga: Gabon
-    :gb: Ühendkuningriik
-    :gd: Grenada
-    :ge: Gruusia
-    :gf: Prantsuse Guajaana
-    :gg: Guernsey
-    :gh: Ghana
-    :gi: Gibraltar
-    :gl: Gröönimaa
-    :gm: Gambia
-    :gn: Guinea
-    :gp: Guadeloupe
-    :gq: Ekvatoriaal-Guinea
-    :gr: Kreeka
-    :gs: Lõuna-Georgia ja Lõuna-Sandwichi saared
-    :gt: Guatemala
-    :gu: Guam
-    :gw: Guinea-Bissau
-    :gy: Guyana
-    :hk: Hongkongi erihalduspiirkond
-    :hm: Heardi ja McDonaldi saared
-    :hn: Honduras
-    :hr: Horvaatia
-    :ht: Haiti
-    :hu: Ungari
-    :ic: Kanaari saared
-    :id: Indoneesia
-    :ie: Iirimaa
-    :il: Iisrael
-    :im: Mani saar
-    :in: India
-    :io: Briti India ookeani ala
-    :iq: Iraak
-    :ir: Iraan
-    :is: Island
-    :it: Itaalia
-    :je: Jersey
-    :jm: Jamaica
-    :jo: Jordaania
-    :jp: Jaapan
-    :ke: Keenia
-    :kg: Kõrgõzstan
-    :kh: Kambodža
-    :ki: Kiribati
-    :km: Komoorid
-    :kn: Saint Kitts ja Nevis
-    :kp: Põhja-Korea
-    :kr: Lõuna-Korea
-    :kw: Kuveit
-    :ky: Kaimanisaared
-    :kz: Kasahstan
-    :la: Laos
-    :lb: Liibanon
-    :lc: Saint Lucia
-    :li: Liechtenstein
-    :lk: Sri Lanka
-    :lr: Libeeria
-    :ls: Lesotho
-    :lt: Leedu
-    :lu: Luksemburg
-    :lv: Läti
-    :ly: Liibüa
-    :ma: Maroko
-    :mc: Monaco
-    :md: Moldova
-    :me: Montenegro
-    :mf: Saint-Martin
-    :mg: Madagaskar
-    :mh: Marshalli Saared
-    :mk: Põhja-Makedoonia
-    :ml: Mali
-    :mm: Myanmar (Birma)
-    :mn: Mongoolia
-    :mo: Macau erihalduspiirkond
-    :mp: Põhja-Mariaanid
-    :mq: Martinique
-    :mr: Mauritaania
-    :ms: Montserrat
-    :mt: Malta
-    :mu: Mauritius
-    :mv: Maldiivid
-    :mw: Malawi
-    :mx: Mehhiko
-    :my: Malaisia
-    :mz: Mosambiik
-    :na: Namiibia
-    :nc: Uus-Kaledoonia
-    :ne: Niger
-    :nf: Norfolk
-    :ng: Nigeeria
-    :ni: Nicaragua
-    :nl: Holland
-    :no: Norra
-    :np: Nepal
-    :nr: Nauru
-    :nu: Niue
-    :nz: Uus-Meremaa
-    :om: Omaan
-    :pa: Panama
-    :pe: Peruu
-    :pf: Prantsuse Polüneesia
-    :pg: Paapua Uus-Guinea
-    :ph: Filipiinid
-    :pk: Pakistan
-    :pl: Poola
-    :pm: Saint-Pierre ja Miquelon
-    :pn: Pitcairni saared
-    :pr: Puerto Rico
-    :ps: Palestiina alad
-    :pt: Portugal
-    :pw: Belau
-    :py: Paraguay
-    :qa: Katar
-    :qo: Okeaania hajasaared
-    :re: Réunion
-    :ro: Rumeenia
-    :rs: Serbia
-    :ru: Venemaa
-    :rw: Rwanda
-    :sa: Saudi Araabia
-    :sb: Saalomoni Saared
-    :sc: Seišellid
-    :sd: Sudaan
-    :se: Rootsi
-    :sg: Singapur
-    :sh: Saint Helena
-    :si: Sloveenia
-    :sj: Svalbard ja Jan Mayen
-    :sk: Slovakkia
-    :sl: Sierra Leone
-    :sm: San Marino
-    :sn: Senegal
-    :so: Somaalia
-    :sr: Suriname
-    :ss: Lõuna-Sudaan
-    :st: São Tomé ja Príncipe
-    :sv: El Salvador
-    :sx: Sint Maarten
-    :sy: Süüria
-    :sz: Svaasimaa
-    :ta: Tristan da Cunha
-    :tc: Turks ja Caicos
-    :td: Tšaad
-    :tf: Prantsuse Lõunaalad
-    :tg: Togo
-    :th: Tai
-    :tj: Tadžikistan
-    :tk: Tokelau
-    :tl: Ida-Timor
-    :tm: Türkmenistan
-    :tn: Tuneesia
-    :to: Tonga
-    :tr: Türgi
-    :tt: Trinidad ja Tobago
-    :tv: Tuvalu
-    :tw: Taiwan
-    :tz: Tansaania
-    :ua: Ukraina
-    :ug: Uganda
-    :um: Ühendriikide hajasaared
-    :un: Ühinenud Rahvaste Organisatsioon
-    :us: Ameerika Ühendriigid
-    :uy: Uruguay
-    :uz: Usbekistan
-    :va: Vatikan
-    :vc: Saint Vincent ja Grenadiinid
-    :ve: Venezuela
-    :vg: Briti Neitsisaared
-    :vi: USA Neitsisaared
-    :vn: Vietnam
-    :vu: Vanuatu
-    :wf: Wallis ja Futuna
-    :ws: Samoa
-    :xa: pseudo-aktsent
-    :xb: pseudobidi
-    :xk: Kosovo
-    :ye: Jeemen
-    :yt: Mayotte
-    :za: Lõuna-Aafrika Vabariik
-    :zm: Sambia
-    :zw: Zimbabwe
-    :zz: tundmatu piirkond
+    :001:
+      :default: maailm
+    :002:
+      :default: Aafrika
+    :003:
+      :default: Põhja-Ameerika
+    :005:
+      :default: Lõuna-Ameerika
+    :009:
+      :default: Okeaania
+    :011:
+      :default: Lääne-Aafrika
+    :013:
+      :default: Kesk-Ameerika
+    :014:
+      :default: Ida-Aafrika
+    :015:
+      :default: Põhja-Aafrika
+    :017:
+      :default: Kesk-Aafrika
+    :018:
+      :default: Lõuna-Aafrika
+    :019:
+      :default: Ameerika
+    :021:
+      :default: Ameerika põhjaosa
+    :029:
+      :default: Kariibi piirkond
+    :030:
+      :default: Ida-Aasia
+    :034:
+      :default: Lõuna-Aasia
+    :035:
+      :default: Kagu-Aasia
+    :039:
+      :default: Lõuna-Euroopa
+    :053:
+      :default: Australaasia
+    :054:
+      :default: Melaneesia
+    :057:
+      :default: Mikroneesia (piirkond)
+    :061:
+      :default: Polüneesia
+    :142:
+      :default: Aasia
+    :143:
+      :default: Kesk-Aasia
+    :145:
+      :default: Lääne-Aasia
+    :150:
+      :default: Euroopa
+    :151:
+      :default: Ida-Euroopa
+    :154:
+      :default: Põhja-Euroopa
+    :155:
+      :default: Lääne-Euroopa
+    :202:
+      :default: Sahara-tagune Aafrika
+    :419:
+      :default: Ladina-Ameerika
+    :ac:
+      :default: Ascensioni saar
+    :ad:
+      :default: Andorra
+    :ae:
+      :default: Araabia Ühendemiraadid
+    :af:
+      :default: Afganistan
+    :ag:
+      :default: Antigua ja Barbuda
+    :ai:
+      :default: Anguilla
+    :al:
+      :default: Albaania
+    :am:
+      :default: Armeenia
+    :ao:
+      :default: Angola
+    :aq:
+      :default: Antarktika
+    :ar:
+      :default: Argentina
+    :as:
+      :default: Ameerika Samoa
+    :at:
+      :default: Austria
+    :au:
+      :default: Austraalia
+    :aw:
+      :default: Aruba
+    :ax:
+      :default: Ahvenamaa
+    :az:
+      :default: Aserbaidžaan
+    :ba:
+      :default: Bosnia ja Hertsegoviina
+    :bb:
+      :default: Barbados
+    :bd:
+      :default: Bangladesh
+    :be:
+      :default: Belgia
+    :bf:
+      :default: Burkina Faso
+    :bg:
+      :default: Bulgaaria
+    :bh:
+      :default: Bahrein
+    :bi:
+      :default: Burundi
+    :bj:
+      :default: Benin
+    :bl:
+      :default: Saint-Barthélemy
+    :bm:
+      :default: Bermuda
+    :bn:
+      :default: Brunei
+    :bo:
+      :default: Boliivia
+    :bq:
+      :default: Kariibi Madalmaad
+    :br:
+      :default: Brasiilia
+    :bs:
+      :default: Bahama
+    :bt:
+      :default: Bhutan
+    :bv:
+      :default: Bouvet’ saar
+    :bw:
+      :default: Botswana
+    :by:
+      :default: Valgevene
+    :bz:
+      :default: Belize
+    :ca:
+      :default: Kanada
+    :cc:
+      :default: Kookossaared
+    :cd:
+      :default: Kongo DV
+      :variant: Kongo-Kinshasa
+    :cf:
+      :default: Kesk-Aafrika Vabariik
+    :cg:
+      :default: Kongo Vabariik
+      :variant: Kongo-Brazzaville
+    :ch:
+      :default: Šveits
+    :ci:
+      :default: Elevandiluurannik
+      :variant: Côte d’Ivoire
+    :ck:
+      :default: Cooki saared
+    :cl:
+      :default: Tšiili
+    :cm:
+      :default: Kamerun
+    :cn:
+      :default: Hiina
+    :co:
+      :default: Colombia
+    :cp:
+      :default: Clippertoni saar
+    :cq:
+      :default: Sark
+    :cr:
+      :default: Costa Rica
+    :cu:
+      :default: Kuuba
+    :cv:
+      :default: Roheneemesaared
+    :cw:
+      :default: Curaçao
+    :cx:
+      :default: Jõulusaar
+    :cy:
+      :default: Küpros
+    :cz:
+      :default: Tšehhi
+      :variant: Tšehhi Vabariik
+    :de:
+      :default: Saksamaa
+    :dg:
+      :default: Diego Garcia
+    :dj:
+      :default: Djibouti
+    :dk:
+      :default: Taani
+    :dm:
+      :default: Dominica
+    :do:
+      :default: Dominikaani Vabariik
+    :dz:
+      :default: Alžeeria
+    :ea:
+      :default: Ceuta ja Melilla
+    :ec:
+      :default: Ecuador
+    :ee:
+      :default: Eesti
+    :eg:
+      :default: Egiptus
+    :eh:
+      :default: Lääne-Sahara
+    :er:
+      :default: Eritrea
+    :es:
+      :default: Hispaania
+    :et:
+      :default: Etioopia
+    :eu:
+      :default: Euroopa Liit
+    :ez:
+      :default: euroala
+    :fi:
+      :default: Soome
+    :fj:
+      :default: Fidži
+    :fk:
+      :default: Falklandi saared
+      :variant: Falklandi saared (Malviini saared)
+    :fm:
+      :default: Mikroneesia
+    :fo:
+      :default: Fääri saared
+    :fr:
+      :default: Prantsusmaa
+    :ga:
+      :default: Gabon
+    :gb:
+      :default: Ühendkuningriik
+      :short: ÜK
+    :gd:
+      :default: Grenada
+    :ge:
+      :default: Gruusia
+    :gf:
+      :default: Prantsuse Guajaana
+    :gg:
+      :default: Guernsey
+    :gh:
+      :default: Ghana
+    :gi:
+      :default: Gibraltar
+    :gl:
+      :default: Gröönimaa
+    :gm:
+      :default: Gambia
+    :gn:
+      :default: Guinea
+    :gp:
+      :default: Guadeloupe
+    :gq:
+      :default: Ekvatoriaal-Guinea
+    :gr:
+      :default: Kreeka
+    :gs:
+      :default: Lõuna-Georgia ja Lõuna-Sandwichi saared
+    :gt:
+      :default: Guatemala
+    :gu:
+      :default: Guam
+    :gw:
+      :default: Guinea-Bissau
+    :gy:
+      :default: Guyana
+    :hk:
+      :default: Hongkongi erihalduspiirkond
+      :short: Hongkong
+    :hm:
+      :default: Heardi ja McDonaldi saared
+    :hn:
+      :default: Honduras
+    :hr:
+      :default: Horvaatia
+    :ht:
+      :default: Haiti
+    :hu:
+      :default: Ungari
+    :ic:
+      :default: Kanaari saared
+    :id:
+      :default: Indoneesia
+    :ie:
+      :default: Iirimaa
+    :il:
+      :default: Iisrael
+    :im:
+      :default: Mani saar
+    :in:
+      :default: India
+    :io:
+      :default: Briti India ookeani ala
+      :chagos: Chagose saared
+    :iq:
+      :default: Iraak
+    :ir:
+      :default: Iraan
+    :is:
+      :default: Island
+    :it:
+      :default: Itaalia
+    :je:
+      :default: Jersey
+    :jm:
+      :default: Jamaica
+    :jo:
+      :default: Jordaania
+    :jp:
+      :default: Jaapan
+    :ke:
+      :default: Keenia
+    :kg:
+      :default: Kõrgõzstan
+    :kh:
+      :default: Kambodža
+    :ki:
+      :default: Kiribati
+    :km:
+      :default: Komoorid
+    :kn:
+      :default: Saint Kitts ja Nevis
+    :kp:
+      :default: Põhja-Korea
+    :kr:
+      :default: Lõuna-Korea
+    :kw:
+      :default: Kuveit
+    :ky:
+      :default: Kaimanisaared
+    :kz:
+      :default: Kasahstan
+    :la:
+      :default: Laos
+    :lb:
+      :default: Liibanon
+    :lc:
+      :default: Saint Lucia
+    :li:
+      :default: Liechtenstein
+    :lk:
+      :default: Sri Lanka
+    :lr:
+      :default: Libeeria
+    :ls:
+      :default: Lesotho
+    :lt:
+      :default: Leedu
+    :lu:
+      :default: Luksemburg
+    :lv:
+      :default: Läti
+    :ly:
+      :default: Liibüa
+    :ma:
+      :default: Maroko
+    :mc:
+      :default: Monaco
+    :md:
+      :default: Moldova
+    :me:
+      :default: Montenegro
+    :mf:
+      :default: Saint-Martin
+    :mg:
+      :default: Madagaskar
+    :mh:
+      :default: Marshalli Saared
+    :mk:
+      :default: Põhja-Makedoonia
+    :ml:
+      :default: Mali
+    :mm:
+      :default: Myanmar (Birma)
+    :mn:
+      :default: Mongoolia
+    :mo:
+      :default: Macau erihalduspiirkond
+      :short: Macau
+    :mp:
+      :default: Põhja-Mariaanid
+    :mq:
+      :default: Martinique
+    :mr:
+      :default: Mauritaania
+    :ms:
+      :default: Montserrat
+    :mt:
+      :default: Malta
+    :mu:
+      :default: Mauritius
+    :mv:
+      :default: Maldiivid
+    :mw:
+      :default: Malawi
+    :mx:
+      :default: Mehhiko
+    :my:
+      :default: Malaisia
+    :mz:
+      :default: Mosambiik
+    :na:
+      :default: Namiibia
+    :nc:
+      :default: Uus-Kaledoonia
+    :ne:
+      :default: Niger
+    :nf:
+      :default: Norfolk
+    :ng:
+      :default: Nigeeria
+    :ni:
+      :default: Nicaragua
+    :nl:
+      :default: Holland
+    :no:
+      :default: Norra
+    :np:
+      :default: Nepal
+    :nr:
+      :default: Nauru
+    :nu:
+      :default: Niue
+    :nz:
+      :default: Uus-Meremaa
+      :variant: Aotearoa Uus-Meremaa
+    :om:
+      :default: Omaan
+    :pa:
+      :default: Panama
+    :pe:
+      :default: Peruu
+    :pf:
+      :default: Prantsuse Polüneesia
+    :pg:
+      :default: Paapua Uus-Guinea
+    :ph:
+      :default: Filipiinid
+    :pk:
+      :default: Pakistan
+    :pl:
+      :default: Poola
+    :pm:
+      :default: Saint-Pierre ja Miquelon
+    :pn:
+      :default: Pitcairni saared
+    :pr:
+      :default: Puerto Rico
+    :ps:
+      :default: Palestiina alad
+      :short: Palestiina
+    :pt:
+      :default: Portugal
+    :pw:
+      :default: Belau
+    :py:
+      :default: Paraguay
+    :qa:
+      :default: Katar
+    :qo:
+      :default: Okeaania hajasaared
+    :re:
+      :default: Réunion
+    :ro:
+      :default: Rumeenia
+    :rs:
+      :default: Serbia
+    :ru:
+      :default: Venemaa
+    :rw:
+      :default: Rwanda
+    :sa:
+      :default: Saudi Araabia
+    :sb:
+      :default: Saalomoni Saared
+    :sc:
+      :default: Seišellid
+    :sd:
+      :default: Sudaan
+    :se:
+      :default: Rootsi
+    :sg:
+      :default: Singapur
+    :sh:
+      :default: Saint Helena
+    :si:
+      :default: Sloveenia
+    :sj:
+      :default: Svalbard ja Jan Mayen
+    :sk:
+      :default: Slovakkia
+    :sl:
+      :default: Sierra Leone
+    :sm:
+      :default: San Marino
+    :sn:
+      :default: Senegal
+    :so:
+      :default: Somaalia
+    :sr:
+      :default: Suriname
+    :ss:
+      :default: Lõuna-Sudaan
+    :st:
+      :default: São Tomé ja Príncipe
+    :sv:
+      :default: El Salvador
+    :sx:
+      :default: Sint Maarten
+    :sy:
+      :default: Süüria
+    :sz:
+      :default: Svaasimaa
+      :variant: eSwatini
+    :ta:
+      :default: Tristan da Cunha
+    :tc:
+      :default: Turks ja Caicos
+    :td:
+      :default: Tšaad
+    :tf:
+      :default: Prantsuse Lõunaalad
+    :tg:
+      :default: Togo
+    :th:
+      :default: Tai
+    :tj:
+      :default: Tadžikistan
+    :tk:
+      :default: Tokelau
+    :tl:
+      :default: Ida-Timor
+      :variant: Timor-Leste
+    :tm:
+      :default: Türkmenistan
+    :tn:
+      :default: Tuneesia
+    :to:
+      :default: Tonga
+    :tr:
+      :default: Türgi
+    :tt:
+      :default: Trinidad ja Tobago
+    :tv:
+      :default: Tuvalu
+    :tw:
+      :default: Taiwan
+    :tz:
+      :default: Tansaania
+    :ua:
+      :default: Ukraina
+    :ug:
+      :default: Uganda
+    :um:
+      :default: Ühendriikide hajasaared
+    :un:
+      :default: Ühinenud Rahvaste Organisatsioon
+      :short: ÜRO
+    :us:
+      :default: Ameerika Ühendriigid
+      :short: USA
+    :uy:
+      :default: Uruguay
+    :uz:
+      :default: Usbekistan
+    :va:
+      :default: Vatikan
+    :vc:
+      :default: Saint Vincent ja Grenadiinid
+    :ve:
+      :default: Venezuela
+    :vg:
+      :default: Briti Neitsisaared
+    :vi:
+      :default: USA Neitsisaared
+    :vn:
+      :default: Vietnam
+    :vu:
+      :default: Vanuatu
+    :wf:
+      :default: Wallis ja Futuna
+    :ws:
+      :default: Samoa
+    :xa:
+      :default: pseudo-aktsent
+    :xb:
+      :default: pseudobidi
+    :xk:
+      :default: Kosovo
+    :ye:
+      :default: Jeemen
+    :yt:
+      :default: Mayotte
+    :za:
+      :default: Lõuna-Aafrika Vabariik
+    :zm:
+      :default: Sambia
+    :zw:
+      :default: Zimbabwe
+    :zz:
+      :default: tundmatu piirkond

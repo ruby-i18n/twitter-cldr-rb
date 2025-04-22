@@ -1,579 +1,1167 @@
 ---
 :pt-PT:
   :languages:
-    :aa: afar
-    :ab: abcázio
-    :ace: achém
-    :ach: acoli
-    :ada: adangme
-    :ady: adigue
-    :ae: avéstico
-    :af: africanês
-    :afh: afrihili
-    :agq: aghem
-    :ain: ainu
-    :ak: akan
-    :akk: acadiano
-    :ale: aleúte
-    :alt: altai do sul
-    :am: amárico
-    :an: aragonês
-    :ang: inglês antigo
-    :ann: obolo
-    :anp: angika
-    :ar: árabe
-    :ar-001: árabe moderno padrão
-    :arc: aramaico
-    :arn: mapuche
-    :arp: arapaho
-    :ars: árabe do Négede
-    :arw: arauaqui
-    :as: assamês
-    :asa: asu
-    :ast: asturiano
-    :atj: atikamekw
-    :av: avar
-    :awa: awadhi
-    :ay: aimará
-    :az: azerbaijano
-    :az-Arab: azeri sul
-    :ba: bashkir
-    :bal: balúchi
-    :ban: balinês
-    :bas: basa
-    :bax: bamun
-    :bbj: ghomala
-    :be: bielorrusso
-    :bej: beja
-    :bem: bemba
-    :bez: bena
-    :bfd: bafut
-    :bg: búlgaro
-    :bgc: hariani
-    :bgn: balúchi ocidental
-    :bho: bhojpuri
-    :bi: bislamá
-    :bik: bikol
-    :bin: bini
-    :bkm: kom
-    :bla: siksika
-    :blo: anii
-    :bm: bambara
-    :bn: bengalês
-    :bo: tibetano
-    :br: bretão
-    :bra: braj
-    :brx: bodo
-    :bs: bósnio
-    :bss: akoose
-    :bua: buriat
-    :bug: buginês
-    :bum: bulu
-    :byn: blin
-    :byv: medumba
-    :ca: catalão
-    :cad: caddo
-    :car: caribe
-    :cay: cayuga
-    :cch: atsam
-    :ccp: changma
-    :ce: checheno
-    :ceb: cebuano
-    :cgg: chiga
-    :ch: chamorro
-    :chb: chibcha
-    :chg: chagatai
-    :chk: chuquês
-    :chm: mari
-    :chn: jargão chinook
-    :cho: choctaw
-    :chp: chipewyan
-    :chr: cherokee
-    :chy: cheyenne
-    :ckb: curdo central
-    :clc: chilcotin
-    :co: córsico
-    :cop: copta
-    :cr: cree
-    :crg: michif
-    :crh: tártara da Crimeia
-    :crj: cree do sudeste
-    :crk: cree das planícies
-    :crl: cree do nordeste
-    :crm: moose cree
-    :crr: algonquiano de Carolina
-    :crs: francês crioulo seselwa
-    :cs: checo
-    :csb: kashubian
-    :csw: cree swampy
-    :cu: eslavo eclesiástico
-    :cv: chuvash
-    :cy: galês
-    :da: dinamarquês
-    :dak: dacota
-    :dar: dargwa
-    :dav: taita
-    :de: alemão
-    :de-CH: alto alemão suíço
-    :del: delaware
-    :den: slave
-    :dgr: dogrib
-    :din: dinka
-    :dje: zarma
-    :doi: dogri
-    :dsb: baixo sorábio
-    :dua: duala
-    :dum: holandês médio
-    :dv: divehi
-    :dyo: jola-fonyi
-    :dyu: diúla
-    :dz: dzonga
-    :dzg: dazaga
-    :ebu: embu
-    :ee: ewe
-    :efi: efik
-    :egy: egípcio clássico
-    :eka: ekajuk
-    :el: grego
-    :elx: elamite
-    :en: inglês
-    :enm: inglês médio
-    :eo: esperanto
-    :es: espanhol
-    :et: estónio
-    :eu: basco
-    :ewo: ewondo
-    :fa: persa
-    :fa-AF: dari
-    :fan: fangue
-    :fat: fanti
-    :ff: fula
-    :fi: finlandês
-    :fil: filipino
-    :fj: fijiano
-    :fo: feroês
-    :fon: fon
-    :fr: francês
-    :frc: francês cajun
-    :frm: francês médio
-    :fro: francês antigo
-    :frr: frísio setentrional
-    :frs: frísio oriental
-    :fur: friulano
-    :fy: frísico ocidental
-    :ga: irlandês
-    :gaa: ga
-    :gag: gagauz
-    :gan: gan
-    :gay: gayo
-    :gba: gbaia
-    :gd: gaélico escocês
-    :gez: geʼez
-    :gil: gilbertês
-    :gl: galego
-    :gmh: alto alemão médio
-    :gn: guarani
-    :goh: alemão alto antigo
-    :gon: gondi
-    :gor: gorontalo
-    :got: gótico
-    :grb: grebo
-    :grc: grego clássico
-    :gsw: alemão suíço
-    :gu: guzerate
-    :guz: gusii
-    :gv: manx
-    :gwi: gwichʼin
-    :ha: haúça
-    :hai: haida
-    :hak: hacá
-    :haw: havaiano
-    :hax: haida do sul
-    :he: hebraico
-    :hi: hindi
-    :hil: hiligaynon
-    :hit: hitita
-    :hmn: hmong
-    :ho: hiri motu
-    :hr: croata
-    :hsb: alto sorábio
-    :hsn: xiang
-    :ht: haitiano
-    :hu: húngaro
-    :hup: hupa
-    :hur: halkomelem
-    :hy: arménio
-    :hz: herero
-    :ia: interlíngua
-    :iba: iban
-    :ibb: ibibio
-    :id: indonésio
-    :ie: interlingue
-    :ig: igbo
-    :ii: sichuan yi
-    :ik: inupiaque
-    :ikt: inuktitut canadiano ocidental
-    :ilo: ilocano
-    :inh: inguche
-    :io: ido
-    :is: islandês
-    :it: italiano
-    :iu: inuktitut
-    :ja: japonês
-    :jbo: lojban
-    :jgo: nguemba
-    :jmc: machame
-    :jpr: judaico-persa
-    :jrb: judaico-arábico
-    :jv: javanês
-    :ka: georgiano
-    :kaa: kara-kalpak
-    :kab: kabyle
-    :kac: kachin
-    :kaj: jju
-    :kam: kamba
-    :kaw: kawi
-    :kbd: cabardiano
-    :kbl: kanembu
-    :kcg: tyap
-    :kde: maconde
-    :kea: crioulo cabo-verdiano
-    :kfo: koro
-    :kg: congolês
-    :kgp: caingangue
-    :kha: khasi
-    :kho: khotanês
-    :khq: koyra chiini
-    :ki: quicuio
-    :kj: cuanhama
-    :kk: cazaque
-    :kkj: kako
-    :kl: gronelandês
-    :kln: kalenjin
-    :km: khmer
-    :kmb: quimbundo
-    :kn: canarim
-    :ko: coreano
-    :koi: komi-permyak
-    :kok: concani
-    :kos: kosraean
-    :kpe: kpelle
-    :kr: canúri
-    :krc: carachaio-bálcaro
-    :krl: carélio
-    :kru: kurukh
-    :ks: caxemira
-    :ksb: shambala
-    :ksf: bafia
-    :ksh: kölsch
-    :ku: curmânji
-    :kum: kumyk
-    :kut: kutenai
-    :kv: komi
-    :kw: córnico
-    :kwk: kwakʼwala
-    :kxv: kuvi
-    :ky: quirguiz
-    :la: latim
-    :lad: ladino
-    :lag: langi
-    :lah: lahnda
-    :lam: lamba
-    :lb: luxemburguês
-    :lez: lezghiano
-    :lg: ganda
-    :li: limburguês
-    :lij: ligure
-    :lil: lillooet
-    :lkt: lacota
-    :lmo: lombardo
-    :ln: lingala
-    :lo: laosiano
-    :lol: mongo
-    :lou: crioulo de Louisiana
-    :loz: lozi
-    :lrc: luri do norte
-    :lsm: saamia
-    :lt: lituano
-    :lu: luba-catanga
-    :lua: luba-lulua
-    :lui: luiseno
-    :lun: lunda
-    :lus: mizo
-    :luy: luyia
-    :lv: letão
-    :mad: madurês
-    :maf: mafa
-    :mag: magahi
-    :mai: maithili
-    :mak: makassarês
-    :man: mandinga
-    :mas: massai
-    :mde: maba
-    :mdf: mocsa
-    :mdr: mandar
-    :men: mende
-    :mer: meru
-    :mfe: crioulo mauriciano
-    :mg: malgaxe
-    :mga: irlandês médio
-    :mgh: macua-mêto
-    :mgo: meta’
-    :mh: marshalês
-    :mi: maori
-    :mic: miquemaque
-    :min: minangkabau
-    :mk: macedónio
-    :ml: malaiala
-    :mn: mongol
-    :mnc: manchu
-    :mni: manipuri
-    :moe: innu-aimun
-    :moh: mohawk
-    :mos: mossi
-    :mr: marata
-    :ms: malaio
-    :mt: maltês
-    :mua: mundang
-    :mul: vários idiomas
-    :mus: creek
-    :mwl: mirandês
-    :mwr: marwari
-    :my: birmanês
-    :mye: myene
-    :myv: erzya
-    :mzn: mazandarani
-    :na: nauruano
-    :nan: min nan
-    :nap: napolitano
-    :naq: nama
-    :nb: norueguês bokmål
-    :nd: ndebele do norte
-    :nds: baixo-alemão
-    :nds-NL: baixo-saxão
-    :ne: nepalês
-    :new: newari
-    :ng: dongo
-    :nia: nias
-    :niu: niueano
-    :nl: neerlandês
-    :nl-BE: flamengo
-    :nmg: kwasio
-    :nn: norueguês nynorsk
-    :nnh: ngiemboon
-    :no: norueguês
-    :nog: nogai
-    :non: nórdico antigo
-    :nqo: n’ko
-    :nr: ndebele do sul
-    :nso: soto setentrional
-    :nus: nuer
-    :nv: navajo
-    :nwc: newari clássico
-    :ny: nianja
-    :nym: nyamwezi
-    :nyn: nyankole
-    :nyo: nyoro
-    :nzi: nzima
-    :oc: occitano
-    :oj: ojibwa
-    :ojb: ojibwa do noroeste
-    :ojc: ojibwa central
-    :ojs: oji-cree
-    :ojw: ojibwa ocidental
-    :oka: okanagan
-    :om: oromo
-    :or: oriá
-    :os: ossético
-    :osa: osage
-    :ota: turco otomano
-    :pa: panjabi
-    :pag: língua pangasinesa
-    :pal: pálavi
-    :pam: pampango
-    :pap: papiamento
-    :pau: palauano
-    :pcm: pidgin nigeriano
-    :peo: persa antigo
-    :phn: fenício
-    :pi: páli
-    :pis: pijin
-    :pl: polaco
-    :pms: piemontês
-    :pon: língua pohnpeica
-    :pqm: malecite–passamaquoddy
-    :prg: prussiano
-    :pro: provençal antigo
-    :ps: pastó
-    :pt: português
-    :qu: quíchua
-    :quc: quiché
-    :raj: rajastanês
-    :rap: rapanui
-    :rar: rarotongano
-    :rhg: rohingya
-    :rm: romanche
-    :rn: rundi
-    :ro: romeno
-    :ro-MD: moldávio
-    :rof: rombo
-    :rom: romani
-    :ru: russo
-    :rup: aromeno
-    :rw: quiniaruanda
-    :rwk: rwa
-    :sa: sânscrito
-    :sad: sandawe
-    :sah: sakha
-    :sam: aramaico samaritano
-    :saq: samburu
-    :sas: sasak
-    :sat: santali
-    :sba: ngambay
-    :sbp: sangu
-    :sc: sardo
-    :scn: siciliano
-    :sco: scots
-    :sd: sindi
-    :sdh: curdo meridional
-    :se: sami do norte
-    :see: seneca
-    :seh: sena
-    :sel: selkup
-    :ses: koyraboro senni
-    :sg: sango
-    :sga: irlandês antigo
-    :sh: servo-croata
-    :shi: tachelhit
-    :shn: shan
-    :shu: árabe do Chade
-    :si: cingalês
-    :sid: sidamo
-    :sk: eslovaco
-    :sl: esloveno
-    :slh: lushootseed do sul
-    :sm: samoano
-    :sma: sami do sul
-    :smj: sami de Lule
-    :smn: inari sami
-    :sms: sami de Skolt
-    :sn: shona
-    :snk: soninquê
-    :so: somali
-    :sog: sogdiano
-    :sq: albanês
-    :sr: sérvio
-    :srn: surinamês
-    :srr: serere
-    :ss: suázi
-    :ssy: saho
-    :st: sesoto
-    :str: salish dos estreitos
-    :su: sundanês
-    :suk: sukuma
-    :sus: susu
-    :sux: sumério
-    :sv: sueco
-    :sw: suaíli
-    :sw-CD: suaíli do Congo
-    :swb: comoriano
-    :syc: siríaco clássico
-    :syr: siríaco
-    :szl: silesiano
-    :ta: tâmil
-    :tce: tutchone do sul
-    :te: telugu
-    :tem: temne
-    :teo: teso
-    :ter: tereno
-    :tet: tétum
-    :tg: tajique
-    :tgx: tagish
-    :th: tailandês
-    :tht: tahltan
-    :ti: tigrínia
-    :tig: tigré
-    :tiv: tiv
-    :tk: turcomano
-    :tkl: toquelauano
-    :tl: tagalo
-    :tlh: klingon
-    :tli: tlinguite
-    :tmh: tamaxeque
-    :tn: tswana
-    :to: tonga
-    :tog: tonganês de Nyasa
-    :tok: toki pona
-    :tpi: tok pisin
-    :tr: turco
-    :trv: taroko
-    :ts: tsonga
-    :tsi: tsimshiano
-    :tt: tatar
-    :ttm: tutchone do norte
-    :tum: tumbuka
-    :tvl: tuvaluano
-    :tw: twi
-    :twq: tasawaq
-    :ty: taitiano
-    :tyv: tuviniano
-    :tzm: tamazigue do Atlas Central
-    :udm: udmurte
-    :ug: uigur
-    :uga: ugarítico
-    :uk: ucraniano
-    :umb: umbundu
-    :und: idioma desconhecido
-    :ur: urdu
-    :uz: usbeque
-    :ve: venda
-    :vec: véneto
-    :vi: vietnamita
-    :vmw: macua
-    :vo: volapuque
-    :vot: vótico
-    :vun: vunjo
-    :wa: valão
-    :wae: walser
-    :wal: wolaytta
-    :war: waray
-    :was: washo
-    :wbp: warlpiri
-    :wo: uólofe
-    :wuu: wu
-    :xal: kalmyk
-    :xh: xosa
-    :xnr: kangri
-    :xog: soga
-    :yao: yao
-    :yap: yapese
-    :yav: yangben
-    :ybb: yemba
-    :yi: iídiche
-    :yo: ioruba
-    :yrl: nheengatu
-    :yue: cantonês
-    :za: zhuang
-    :zap: zapoteco
-    :zbl: símbolos blis
-    :zen: zenaga
-    :zgh: tamazight marroquino padrão
-    :zh: chinês
-    :zh-Hans: chinês simplificado
-    :zh-Hant: chinês tradicional
-    :zu: zulu
-    :zun: zuni
-    :zxx: sem conteúdo linguístico
-    :zza: zaza
-    :de-AT: alemão austríaco
-    :en-AU: inglês australiano
-    :en-CA: inglês canadiano
-    :en-GB: inglês britânico
-    :en-US: inglês americano
-    :es-419: espanhol latino-americano
-    :es-ES: espanhol europeu
-    :es-MX: espanhol mexicano
-    :fr-CA: francês canadiano
-    :fr-CH: francês suíço
-    :pt-BR: português do Brasil
-    :pt-PT: português europeu
+    :aa:
+      :default: afar
+    :ab:
+      :default: abcázio
+    :ace:
+      :default: achém
+    :ach:
+      :default: acoli
+    :ada:
+      :default: adangme
+    :ady:
+      :default: adigue
+    :ae:
+      :default: avéstico
+    :af:
+      :default: africanês
+    :afh:
+      :default: afrihili
+    :agq:
+      :default: aghem
+    :ain:
+      :default: ainu
+    :ak:
+      :default: akan
+    :akk:
+      :default: acadiano
+    :ale:
+      :default: aleúte
+    :alt:
+      :default: altai do sul
+    :am:
+      :default: amárico
+    :an:
+      :default: aragonês
+    :ang:
+      :default: inglês antigo
+    :ann:
+      :default: obolo
+    :anp:
+      :default: angika
+    :ar:
+      :default: árabe
+    :ar-001:
+      :default: árabe moderno padrão
+    :arc:
+      :default: aramaico
+    :arn:
+      :default: mapuche
+    :arp:
+      :default: arapaho
+    :ars:
+      :default: árabe do Négede
+    :arw:
+      :default: arauaqui
+    :as:
+      :default: assamês
+    :asa:
+      :default: asu
+    :ast:
+      :default: asturiano
+    :atj:
+      :default: atikamekw
+    :av:
+      :default: avar
+    :awa:
+      :default: awadhi
+    :ay:
+      :default: aimará
+    :az:
+      :default: azerbaijano
+      :short: azeri
+    :az-Arab:
+      :default: azeri sul
+    :ba:
+      :default: bashkir
+    :bal:
+      :default: balúchi
+    :ban:
+      :default: balinês
+    :bas:
+      :default: basa
+    :bax:
+      :default: bamun
+    :bbj:
+      :default: ghomala
+    :be:
+      :default: bielorrusso
+    :bej:
+      :default: beja
+    :bem:
+      :default: bemba
+    :bez:
+      :default: bena
+    :bfd:
+      :default: bafut
+    :bg:
+      :default: búlgaro
+    :bgc:
+      :default: hariani
+    :bgn:
+      :default: balúchi ocidental
+    :bho:
+      :default: bhojpuri
+    :bi:
+      :default: bislamá
+    :bik:
+      :default: bikol
+    :bin:
+      :default: bini
+    :bkm:
+      :default: kom
+    :bla:
+      :default: siksika
+    :blo:
+      :default: anii
+    :bm:
+      :default: bambara
+    :bn:
+      :default: bengalês
+    :bo:
+      :default: tibetano
+    :br:
+      :default: bretão
+    :bra:
+      :default: braj
+    :brx:
+      :default: bodo
+    :bs:
+      :default: bósnio
+    :bss:
+      :default: akoose
+    :bua:
+      :default: buriat
+    :bug:
+      :default: buginês
+    :bum:
+      :default: bulu
+    :byn:
+      :default: blin
+    :byv:
+      :default: medumba
+    :ca:
+      :default: catalão
+    :cad:
+      :default: caddo
+    :car:
+      :default: caribe
+    :cay:
+      :default: cayuga
+    :cch:
+      :default: atsam
+    :ccp:
+      :default: changma
+    :ce:
+      :default: checheno
+    :ceb:
+      :default: cebuano
+    :cgg:
+      :default: chiga
+    :ch:
+      :default: chamorro
+    :chb:
+      :default: chibcha
+    :chg:
+      :default: chagatai
+    :chk:
+      :default: chuquês
+    :chm:
+      :default: mari
+    :chn:
+      :default: jargão chinook
+    :cho:
+      :default: choctaw
+    :chp:
+      :default: chipewyan
+    :chr:
+      :default: cherokee
+    :chy:
+      :default: cheyenne
+    :ckb:
+      :default: curdo central
+      :menu: curdo sorani
+      :variant: sorani (curdo)
+    :clc:
+      :default: chilcotin
+    :co:
+      :default: córsico
+    :cop:
+      :default: copta
+    :cr:
+      :default: cree
+    :crg:
+      :default: michif
+    :crh:
+      :default: tártara da Crimeia
+    :crj:
+      :default: cree do sudeste
+    :crk:
+      :default: cree das planícies
+    :crl:
+      :default: cree do nordeste
+    :crm:
+      :default: moose cree
+    :crr:
+      :default: algonquiano de Carolina
+    :crs:
+      :default: francês crioulo seselwa
+    :cs:
+      :default: checo
+    :csb:
+      :default: kashubian
+    :csw:
+      :default: cree swampy
+    :cu:
+      :default: eslavo eclesiástico
+    :cv:
+      :default: chuvash
+    :cy:
+      :default: galês
+    :da:
+      :default: dinamarquês
+    :dak:
+      :default: dacota
+    :dar:
+      :default: dargwa
+    :dav:
+      :default: taita
+    :de:
+      :default: alemão
+    :de-CH:
+      :default: alto alemão suíço
+    :del:
+      :default: delaware
+    :den:
+      :default: slave
+    :dgr:
+      :default: dogrib
+    :din:
+      :default: dinka
+    :dje:
+      :default: zarma
+    :doi:
+      :default: dogri
+    :dsb:
+      :default: baixo sorábio
+    :dua:
+      :default: duala
+    :dum:
+      :default: holandês médio
+    :dv:
+      :default: divehi
+    :dyo:
+      :default: jola-fonyi
+    :dyu:
+      :default: diúla
+    :dz:
+      :default: dzonga
+    :dzg:
+      :default: dazaga
+    :ebu:
+      :default: embu
+    :ee:
+      :default: ewe
+    :efi:
+      :default: efik
+    :egy:
+      :default: egípcio clássico
+    :eka:
+      :default: ekajuk
+    :el:
+      :default: grego
+    :elx:
+      :default: elamite
+    :en:
+      :default: inglês
+    :enm:
+      :default: inglês médio
+    :eo:
+      :default: esperanto
+    :es:
+      :default: espanhol
+    :et:
+      :default: estónio
+    :eu:
+      :default: basco
+    :ewo:
+      :default: ewondo
+    :fa:
+      :default: persa
+    :fa-AF:
+      :default: dari
+    :fan:
+      :default: fangue
+    :fat:
+      :default: fanti
+    :ff:
+      :default: fula
+    :fi:
+      :default: finlandês
+    :fil:
+      :default: filipino
+    :fj:
+      :default: fijiano
+    :fo:
+      :default: feroês
+    :fon:
+      :default: fon
+    :fr:
+      :default: francês
+    :frc:
+      :default: francês cajun
+    :frm:
+      :default: francês médio
+    :fro:
+      :default: francês antigo
+    :frr:
+      :default: frísio setentrional
+    :frs:
+      :default: frísio oriental
+    :fur:
+      :default: friulano
+    :fy:
+      :default: frísico ocidental
+    :ga:
+      :default: irlandês
+    :gaa:
+      :default: ga
+    :gag:
+      :default: gagauz
+    :gan:
+      :default: gan
+    :gay:
+      :default: gayo
+    :gba:
+      :default: gbaia
+    :gd:
+      :default: gaélico escocês
+    :gez:
+      :default: geʼez
+    :gil:
+      :default: gilbertês
+    :gl:
+      :default: galego
+    :gmh:
+      :default: alto alemão médio
+    :gn:
+      :default: guarani
+    :goh:
+      :default: alemão alto antigo
+    :gon:
+      :default: gondi
+    :gor:
+      :default: gorontalo
+    :got:
+      :default: gótico
+    :grb:
+      :default: grebo
+    :grc:
+      :default: grego clássico
+    :gsw:
+      :default: alemão suíço
+    :gu:
+      :default: guzerate
+    :guz:
+      :default: gusii
+    :gv:
+      :default: manx
+    :gwi:
+      :default: gwichʼin
+    :ha:
+      :default: haúça
+    :hai:
+      :default: haida
+    :hak:
+      :default: hacá
+    :haw:
+      :default: havaiano
+    :hax:
+      :default: haida do sul
+    :he:
+      :default: hebraico
+    :hi:
+      :default: hindi
+    :hi-Latn:
+      :variant: hinglish
+    :hil:
+      :default: hiligaynon
+    :hit:
+      :default: hitita
+    :hmn:
+      :default: hmong
+    :ho:
+      :default: hiri motu
+    :hr:
+      :default: croata
+    :hsb:
+      :default: alto sorábio
+    :hsn:
+      :default: xiang
+    :ht:
+      :default: haitiano
+    :hu:
+      :default: húngaro
+    :hup:
+      :default: hupa
+    :hur:
+      :default: halkomelem
+    :hy:
+      :default: arménio
+    :hz:
+      :default: herero
+    :ia:
+      :default: interlíngua
+    :iba:
+      :default: iban
+    :ibb:
+      :default: ibibio
+    :id:
+      :default: indonésio
+    :ie:
+      :default: interlingue
+    :ig:
+      :default: igbo
+    :ii:
+      :default: sichuan yi
+    :ik:
+      :default: inupiaque
+    :ikt:
+      :default: inuktitut canadiano ocidental
+    :ilo:
+      :default: ilocano
+    :inh:
+      :default: inguche
+    :io:
+      :default: ido
+    :is:
+      :default: islandês
+    :it:
+      :default: italiano
+    :iu:
+      :default: inuktitut
+    :ja:
+      :default: japonês
+    :jbo:
+      :default: lojban
+    :jgo:
+      :default: nguemba
+    :jmc:
+      :default: machame
+    :jpr:
+      :default: judaico-persa
+    :jrb:
+      :default: judaico-arábico
+    :jv:
+      :default: javanês
+    :ka:
+      :default: georgiano
+    :kaa:
+      :default: kara-kalpak
+    :kab:
+      :default: kabyle
+    :kac:
+      :default: kachin
+    :kaj:
+      :default: jju
+    :kam:
+      :default: kamba
+    :kaw:
+      :default: kawi
+    :kbd:
+      :default: cabardiano
+    :kbl:
+      :default: kanembu
+    :kcg:
+      :default: tyap
+    :kde:
+      :default: maconde
+    :kea:
+      :default: crioulo cabo-verdiano
+    :kfo:
+      :default: koro
+    :kg:
+      :default: congolês
+    :kgp:
+      :default: caingangue
+    :kha:
+      :default: khasi
+    :kho:
+      :default: khotanês
+    :khq:
+      :default: koyra chiini
+    :ki:
+      :default: quicuio
+    :kj:
+      :default: cuanhama
+    :kk:
+      :default: cazaque
+    :kkj:
+      :default: kako
+    :kl:
+      :default: gronelandês
+    :kln:
+      :default: kalenjin
+    :km:
+      :default: khmer
+    :kmb:
+      :default: quimbundo
+    :kn:
+      :default: canarim
+    :ko:
+      :default: coreano
+    :koi:
+      :default: komi-permyak
+    :kok:
+      :default: concani
+    :kos:
+      :default: kosraean
+    :kpe:
+      :default: kpelle
+    :kr:
+      :default: canúri
+    :krc:
+      :default: carachaio-bálcaro
+    :krl:
+      :default: carélio
+    :kru:
+      :default: kurukh
+    :ks:
+      :default: caxemira
+    :ksb:
+      :default: shambala
+    :ksf:
+      :default: bafia
+    :ksh:
+      :default: kölsch
+    :ku:
+      :default: curmânji
+    :kum:
+      :default: kumyk
+    :kut:
+      :default: kutenai
+    :kv:
+      :default: komi
+    :kw:
+      :default: córnico
+    :kwk:
+      :default: kwakʼwala
+    :kxv:
+      :default: kuvi
+    :ky:
+      :default: quirguiz
+    :la:
+      :default: latim
+    :lad:
+      :default: ladino
+    :lag:
+      :default: langi
+    :lah:
+      :default: lahnda
+    :lam:
+      :default: lamba
+    :lb:
+      :default: luxemburguês
+    :lez:
+      :default: lezghiano
+    :lg:
+      :default: ganda
+    :li:
+      :default: limburguês
+    :lij:
+      :default: ligure
+    :lil:
+      :default: lillooet
+    :lkt:
+      :default: lacota
+    :lmo:
+      :default: lombardo
+    :ln:
+      :default: lingala
+    :lo:
+      :default: laosiano
+    :lol:
+      :default: mongo
+    :lou:
+      :default: crioulo de Louisiana
+    :loz:
+      :default: lozi
+    :lrc:
+      :default: luri do norte
+    :lsm:
+      :default: saamia
+    :lt:
+      :default: lituano
+    :lu:
+      :default: luba-catanga
+    :lua:
+      :default: luba-lulua
+    :lui:
+      :default: luiseno
+    :lun:
+      :default: lunda
+    :lus:
+      :default: mizo
+    :luy:
+      :default: luyia
+    :lv:
+      :default: letão
+    :mad:
+      :default: madurês
+    :maf:
+      :default: mafa
+    :mag:
+      :default: magahi
+    :mai:
+      :default: maithili
+    :mak:
+      :default: makassarês
+    :man:
+      :default: mandinga
+    :mas:
+      :default: massai
+    :mde:
+      :default: maba
+    :mdf:
+      :default: mocsa
+    :mdr:
+      :default: mandar
+    :men:
+      :default: mende
+    :mer:
+      :default: meru
+    :mfe:
+      :default: crioulo mauriciano
+    :mg:
+      :default: malgaxe
+    :mga:
+      :default: irlandês médio
+    :mgh:
+      :default: macua-mêto
+    :mgo:
+      :default: meta’
+    :mh:
+      :default: marshalês
+    :mi:
+      :default: maori
+    :mic:
+      :default: miquemaque
+    :min:
+      :default: minangkabau
+    :mk:
+      :default: macedónio
+    :ml:
+      :default: malaiala
+    :mn:
+      :default: mongol
+    :mnc:
+      :default: manchu
+    :mni:
+      :default: manipuri
+    :moe:
+      :default: innu-aimun
+    :moh:
+      :default: mohawk
+    :mos:
+      :default: mossi
+    :mr:
+      :default: marata
+    :ms:
+      :default: malaio
+    :mt:
+      :default: maltês
+    :mua:
+      :default: mundang
+    :mul:
+      :default: vários idiomas
+    :mus:
+      :default: creek
+    :mwl:
+      :default: mirandês
+    :mwr:
+      :default: marwari
+    :my:
+      :default: birmanês
+    :mye:
+      :default: myene
+    :myv:
+      :default: erzya
+    :mzn:
+      :default: mazandarani
+    :na:
+      :default: nauruano
+    :nan:
+      :default: min nan
+    :nap:
+      :default: napolitano
+    :naq:
+      :default: nama
+    :nb:
+      :default: norueguês bokmål
+    :nd:
+      :default: ndebele do norte
+    :nds:
+      :default: baixo-alemão
+    :nds-NL:
+      :default: baixo-saxão
+    :ne:
+      :default: nepalês
+    :new:
+      :default: newari
+    :ng:
+      :default: dongo
+    :nia:
+      :default: nias
+    :niu:
+      :default: niueano
+    :nl:
+      :default: neerlandês
+    :nl-BE:
+      :default: flamengo
+    :nmg:
+      :default: kwasio
+    :nn:
+      :default: norueguês nynorsk
+    :nnh:
+      :default: ngiemboon
+    :no:
+      :default: norueguês
+    :nog:
+      :default: nogai
+    :non:
+      :default: nórdico antigo
+    :nqo:
+      :default: n’ko
+    :nr:
+      :default: ndebele do sul
+    :nso:
+      :default: soto setentrional
+    :nus:
+      :default: nuer
+    :nv:
+      :default: navajo
+    :nwc:
+      :default: newari clássico
+    :ny:
+      :default: nianja
+    :nym:
+      :default: nyamwezi
+    :nyn:
+      :default: nyankole
+    :nyo:
+      :default: nyoro
+    :nzi:
+      :default: nzima
+    :oc:
+      :default: occitano
+    :oj:
+      :default: ojibwa
+    :ojb:
+      :default: ojibwa do noroeste
+    :ojc:
+      :default: ojibwa central
+    :ojs:
+      :default: oji-cree
+    :ojw:
+      :default: ojibwa ocidental
+    :oka:
+      :default: okanagan
+    :om:
+      :default: oromo
+    :or:
+      :default: oriá
+    :os:
+      :default: ossético
+    :osa:
+      :default: osage
+    :ota:
+      :default: turco otomano
+    :pa:
+      :default: panjabi
+    :pag:
+      :default: língua pangasinesa
+    :pal:
+      :default: pálavi
+    :pam:
+      :default: pampango
+    :pap:
+      :default: papiamento
+    :pau:
+      :default: palauano
+    :pcm:
+      :default: pidgin nigeriano
+    :peo:
+      :default: persa antigo
+    :phn:
+      :default: fenício
+    :pi:
+      :default: páli
+    :pis:
+      :default: pijin
+    :pl:
+      :default: polaco
+    :pms:
+      :default: piemontês
+    :pon:
+      :default: língua pohnpeica
+    :pqm:
+      :default: malecite–passamaquoddy
+    :prg:
+      :default: prussiano
+    :pro:
+      :default: provençal antigo
+    :ps:
+      :default: pastó
+      :variant: pushto
+    :pt:
+      :default: português
+    :qu:
+      :default: quíchua
+    :quc:
+      :default: quiché
+    :raj:
+      :default: rajastanês
+    :rap:
+      :default: rapanui
+    :rar:
+      :default: rarotongano
+    :rhg:
+      :default: rohingya
+    :rm:
+      :default: romanche
+    :rn:
+      :default: rundi
+    :ro:
+      :default: romeno
+    :ro-MD:
+      :default: moldávio
+    :rof:
+      :default: rombo
+    :rom:
+      :default: romani
+    :ru:
+      :default: russo
+    :rup:
+      :default: aromeno
+    :rw:
+      :default: quiniaruanda
+    :rwk:
+      :default: rwa
+    :sa:
+      :default: sânscrito
+    :sad:
+      :default: sandawe
+    :sah:
+      :default: sakha
+    :sam:
+      :default: aramaico samaritano
+    :saq:
+      :default: samburu
+    :sas:
+      :default: sasak
+    :sat:
+      :default: santali
+    :sba:
+      :default: ngambay
+    :sbp:
+      :default: sangu
+    :sc:
+      :default: sardo
+    :scn:
+      :default: siciliano
+    :sco:
+      :default: scots
+    :sd:
+      :default: sindi
+    :sdh:
+      :default: curdo meridional
+    :se:
+      :default: sami do norte
+    :see:
+      :default: seneca
+    :seh:
+      :default: sena
+    :sel:
+      :default: selkup
+    :ses:
+      :default: koyraboro senni
+    :sg:
+      :default: sango
+    :sga:
+      :default: irlandês antigo
+    :sh:
+      :default: servo-croata
+    :shi:
+      :default: tachelhit
+    :shn:
+      :default: shan
+    :shu:
+      :default: árabe do Chade
+    :si:
+      :default: cingalês
+    :sid:
+      :default: sidamo
+    :sk:
+      :default: eslovaco
+    :sl:
+      :default: esloveno
+    :slh:
+      :default: lushootseed do sul
+    :sm:
+      :default: samoano
+    :sma:
+      :default: sami do sul
+    :smj:
+      :default: sami de Lule
+    :smn:
+      :default: inari sami
+    :sms:
+      :default: sami de Skolt
+    :sn:
+      :default: shona
+    :snk:
+      :default: soninquê
+    :so:
+      :default: somali
+    :sog:
+      :default: sogdiano
+    :sq:
+      :default: albanês
+    :sr:
+      :default: sérvio
+    :srn:
+      :default: surinamês
+    :srr:
+      :default: serere
+    :ss:
+      :default: suázi
+    :ssy:
+      :default: saho
+    :st:
+      :default: sesoto
+    :str:
+      :default: salish dos estreitos
+    :su:
+      :default: sundanês
+    :suk:
+      :default: sukuma
+    :sus:
+      :default: susu
+    :sux:
+      :default: sumério
+    :sv:
+      :default: sueco
+    :sw:
+      :default: suaíli
+    :sw-CD:
+      :default: suaíli do Congo
+    :swb:
+      :default: comoriano
+    :syc:
+      :default: siríaco clássico
+    :syr:
+      :default: siríaco
+    :szl:
+      :default: silesiano
+    :ta:
+      :default: tâmil
+    :tce:
+      :default: tutchone do sul
+    :te:
+      :default: telugu
+    :tem:
+      :default: temne
+    :teo:
+      :default: teso
+    :ter:
+      :default: tereno
+    :tet:
+      :default: tétum
+    :tg:
+      :default: tajique
+    :tgx:
+      :default: tagish
+    :th:
+      :default: tailandês
+    :tht:
+      :default: tahltan
+    :ti:
+      :default: tigrínia
+    :tig:
+      :default: tigré
+    :tiv:
+      :default: tiv
+    :tk:
+      :default: turcomano
+    :tkl:
+      :default: toquelauano
+    :tl:
+      :default: tagalo
+    :tlh:
+      :default: klingon
+    :tli:
+      :default: tlinguite
+    :tmh:
+      :default: tamaxeque
+    :tn:
+      :default: tswana
+    :to:
+      :default: tonga
+    :tog:
+      :default: tonganês de Nyasa
+    :tok:
+      :default: toki pona
+    :tpi:
+      :default: tok pisin
+    :tr:
+      :default: turco
+    :trv:
+      :default: taroko
+    :ts:
+      :default: tsonga
+    :tsi:
+      :default: tsimshiano
+    :tt:
+      :default: tatar
+    :ttm:
+      :default: tutchone do norte
+    :tum:
+      :default: tumbuka
+    :tvl:
+      :default: tuvaluano
+    :tw:
+      :default: twi
+    :twq:
+      :default: tasawaq
+    :ty:
+      :default: taitiano
+    :tyv:
+      :default: tuviniano
+    :tzm:
+      :default: tamazigue do Atlas Central
+    :udm:
+      :default: udmurte
+    :ug:
+      :default: uigur
+    :uga:
+      :default: ugarítico
+    :uk:
+      :default: ucraniano
+    :umb:
+      :default: umbundu
+    :und:
+      :default: idioma desconhecido
+    :ur:
+      :default: urdu
+    :uz:
+      :default: usbeque
+    :ve:
+      :default: venda
+    :vec:
+      :default: véneto
+    :vi:
+      :default: vietnamita
+    :vmw:
+      :default: macua
+    :vo:
+      :default: volapuque
+    :vot:
+      :default: vótico
+    :vun:
+      :default: vunjo
+    :wa:
+      :default: valão
+    :wae:
+      :default: walser
+    :wal:
+      :default: wolaytta
+    :war:
+      :default: waray
+    :was:
+      :default: washo
+    :wbp:
+      :default: warlpiri
+    :wo:
+      :default: uólofe
+    :wuu:
+      :default: wu
+    :xal:
+      :default: kalmyk
+    :xh:
+      :default: xosa
+    :xnr:
+      :default: kangri
+    :xog:
+      :default: soga
+    :yao:
+      :default: yao
+    :yap:
+      :default: yapese
+    :yav:
+      :default: yangben
+    :ybb:
+      :default: yemba
+    :yi:
+      :default: iídiche
+    :yo:
+      :default: ioruba
+    :yrl:
+      :default: nheengatu
+    :yue:
+      :default: cantonês
+      :menu: cantonês (tradicional)
+    :za:
+      :default: zhuang
+    :zap:
+      :default: zapoteco
+    :zbl:
+      :default: símbolos blis
+    :zen:
+      :default: zenaga
+    :zgh:
+      :default: tamazight marroquino padrão
+    :zh:
+      :default: chinês
+      :menu: chinês mandarim
+    :zh-Hans:
+      :default: chinês simplificado
+      :long: chinês mandarim simplificado
+    :zh-Hant:
+      :default: chinês tradicional
+      :long: chinês mandarim tradicional
+    :zu:
+      :default: zulu
+    :zun:
+      :default: zuni
+    :zxx:
+      :default: sem conteúdo linguístico
+    :zza:
+      :default: zaza
+    :de-AT:
+      :default: alemão austríaco
+    :en-AU:
+      :default: inglês australiano
+    :en-CA:
+      :default: inglês canadiano
+    :en-GB:
+      :default: inglês britânico
+      :short: inglês (RU)
+    :en-US:
+      :default: inglês americano
+      :short: inglês (EUA)
+    :es-419:
+      :default: espanhol latino-americano
+    :es-ES:
+      :default: espanhol europeu
+    :es-MX:
+      :default: espanhol mexicano
+    :fr-CA:
+      :default: francês canadiano
+    :fr-CH:
+      :default: francês suíço
+    :pt-BR:
+      :default: português do Brasil
+    :pt-PT:
+      :default: português europeu

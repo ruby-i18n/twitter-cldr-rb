@@ -1,267 +1,606 @@
 ---
 :bs:
   :territories:
-    :ac: Ostrvo Ascension
-    :ad: Andora
-    :ae: Ujedinjeni Arapski Emirati
-    :af: Afganistan
-    :ag: Antigva i Barbuda
-    :ai: Angvila
-    :al: Albanija
-    :am: Armenija
-    :ao: Angola
-    :aq: Antarktika
-    :ar: Argentina
-    :as: Američka Samoa
-    :at: Austrija
-    :au: Australija
-    :aw: Aruba
-    :ax: Olandska ostrva
-    :az: Azerbejdžan
-    :ba: Bosna i Hercegovina
-    :bb: Barbados
-    :bd: Bangladeš
-    :be: Belgija
-    :bf: Burkina Faso
-    :bg: Bugarska
-    :bh: Bahrein
-    :bi: Burundi
-    :bj: Benin
-    :bl: Sveti Bartolomej
-    :bm: Bermuda
-    :bn: Brunej
-    :bo: Bolivija
-    :bq: Karipska Holandija
-    :br: Brazil
-    :bs: Bahami
-    :bt: Butan
-    :bv: Ostrvo Buve
-    :bw: Bocvana
-    :by: Bjelorusija
-    :bz: Belize
-    :ca: Kanada
-    :cc: Kokosova (Keelingova) ostrva
-    :cd: Demokratska Republika Kongo
-    :cf: Centralnoafrička Republika
-    :cg: Kongo
-    :ch: Švicarska
-    :ci: Obala Slonovače
-    :ck: Kukova ostrva
-    :cl: Čile
-    :cm: Kamerun
-    :cn: Kina
-    :co: Kolumbija
-    :cp: Ostrvo Clipperton
-    :cq: Sark
-    :cr: Kostarika
-    :cu: Kuba
-    :cv: Zelenortska Ostrva
-    :cw: Kurasao
-    :cx: Božićno ostrvo
-    :cy: Kipar
-    :cz: Češka
-    :de: Njemačka
-    :dg: Dijego Garsija
-    :dj: Džibuti
-    :dk: Danska
-    :dm: Dominika
-    :do: Dominikanska Republika
-    :dz: Alžir
-    :ea: Seuta i Melilja
-    :ec: Ekvador
-    :ee: Estonija
-    :eg: Egipat
-    :eh: Zapadna Sahara
-    :er: Eritreja
-    :es: Španija
-    :et: Etiopija
-    :eu: Evropska unija
-    :ez: Eurozona
-    :fi: Finska
-    :fj: Fidži
-    :fk: Folklandska ostrva
-    :fm: Mikronezija
-    :fo: Farska ostrva
-    :fr: Francuska
-    :ga: Gabon
-    :gb: Ujedinjeno Kraljevstvo
-    :gd: Grenada
-    :ge: Gruzija
-    :gf: Francuska Gvajana
-    :gg: Guernsey
-    :gh: Gana
-    :gi: Gibraltar
-    :gl: Grenland
-    :gm: Gambija
-    :gn: Gvineja
-    :gp: Gvadalupe
-    :gq: Ekvatorijalna Gvineja
-    :gr: Grčka
-    :gs: Južna Džordžija i Južna Sendvič ostrva
-    :gt: Gvatemala
-    :gu: Guam
-    :gw: Gvineja-Bisao
-    :gy: Gvajana
-    :hk: Hong Kong (SAR Kina)
-    :hm: Ostrvo Heard i arhipelag McDonald
-    :hn: Honduras
-    :hr: Hrvatska
-    :ht: Haiti
-    :hu: Mađarska
-    :ic: Kanarska ostrva
-    :id: Indonezija
-    :ie: Irska
-    :il: Izrael
-    :im: Ostrvo Man
-    :in: Indija
-    :io: Britanska Teritorija u Indijskom Okeanu
-    :iq: Irak
-    :ir: Iran
-    :is: Island
-    :it: Italija
-    :je: Jersey
-    :jm: Jamajka
-    :jo: Jordan
-    :jp: Japan
-    :ke: Kenija
-    :kg: Kirgistan
-    :kh: Kambodža
-    :ki: Kiribati
-    :km: Komori
-    :kn: Sveti Kits i Nevis
-    :kp: Sjeverna Koreja
-    :kr: Južna Koreja
-    :kw: Kuvajt
-    :ky: Kajmanska ostrva
-    :kz: Kazahstan
-    :la: Laos
-    :lb: Liban
-    :lc: Sveta Lucija
-    :li: Lihtenštajn
-    :lk: Šri Lanka
-    :lr: Liberija
-    :ls: Lesoto
-    :lt: Litvanija
-    :lu: Luksemburg
-    :lv: Latvija
-    :ly: Libija
-    :ma: Maroko
-    :mc: Monako
-    :md: Moldavija
-    :me: Crna Gora
-    :mf: Sveti Martin
-    :mg: Madagaskar
-    :mh: Maršalova ostrva
-    :mk: Sjeverna Makedonija
-    :ml: Mali
-    :mm: Mijanmar
-    :mn: Mongolija
-    :mo: Makao (SAR Kina)
-    :mp: Sjeverna Marijanska ostrva
-    :mq: Martinik
-    :mr: Mauritanija
-    :ms: Monserat
-    :mt: Malta
-    :mu: Mauricijus
-    :mv: Maldivi
-    :mw: Malavi
-    :mx: Meksiko
-    :my: Malezija
-    :mz: Mozambik
-    :na: Namibija
-    :nc: Nova Kaledonija
-    :ne: Niger
-    :nf: Ostrvo Norfolk
-    :ng: Nigerija
-    :ni: Nikaragva
-    :nl: Nizozemska
-    :no: Norveška
-    :np: Nepal
-    :nr: Nauru
-    :nu: Niue
-    :nz: Novi Zeland
-    :om: Oman
-    :pa: Panama
-    :pe: Peru
-    :pf: Francuska Polinezija
-    :pg: Papua Nova Gvineja
-    :ph: Filipini
-    :pk: Pakistan
-    :pl: Poljska
-    :pm: Sveti Petar i Mikelon
-    :pn: Pitkernska Ostrva
-    :pr: Porto Riko
-    :ps: Palestinska Teritorija
-    :pt: Portugal
-    :pw: Palau
-    :py: Paragvaj
-    :qa: Katar
-    :qo: Vanjska Okeanija
-    :re: Reunion
-    :ro: Rumunija
-    :rs: Srbija
-    :ru: Rusija
-    :rw: Ruanda
-    :sa: Saudijska Arabija
-    :sb: Solomonska Ostrva
-    :sc: Sejšeli
-    :sd: Sudan
-    :se: Švedska
-    :sg: Singapur
-    :sh: Sveta Helena
-    :si: Slovenija
-    :sj: Svalbard i Jan Mayen
-    :sk: Slovačka
-    :sl: Sijera Leone
-    :sm: San Marino
-    :sn: Senegal
-    :so: Somalija
-    :sr: Surinam
-    :ss: Južni Sudan
-    :st: Sao Tome i Principe
-    :sv: Salvador
-    :sx: Sint Marten
-    :sy: Sirija
-    :sz: Esvatini
-    :ta: Tristan da Cunha
-    :tc: Ostrva Turks i Kaikos
-    :td: Čad
-    :tf: Francuske Južne Teritorije
-    :tg: Togo
-    :th: Tajland
-    :tj: Tadžikistan
-    :tk: Tokelau
-    :tl: Istočni Timor
-    :tm: Turkmenistan
-    :tn: Tunis
-    :to: Tonga
-    :tr: Turska
-    :tt: Trinidad i Tobago
-    :tv: Tuvalu
-    :tw: Tajvan
-    :tz: Tanzanija
-    :ua: Ukrajina
-    :ug: Uganda
-    :um: Američka Vanjska Ostrva
-    :un: Ujedinjene Nacije
-    :us: Sjedinjene Države
-    :uy: Urugvaj
-    :uz: Uzbekistan
-    :va: Vatikan
-    :vc: Sveti Vinsent i Grenadin
-    :ve: Venecuela
-    :vg: Britanska Djevičanska ostrva
-    :vi: Američka Djevičanska ostrva
-    :vn: Vijetnam
-    :vu: Vanuatu
-    :wf: Ostrva Valis i Futuna
-    :ws: Samoa
-    :xa: Pseudo naglasci
-    :xb: Pseudo bidi
-    :xk: Kosovo
-    :ye: Jemen
-    :yt: Majote
-    :za: Južnoafrička Republika
-    :zm: Zambija
-    :zw: Zimbabve
-    :zz: Nepoznata oblast
+    :001:
+      :default: Svijet
+    :002:
+      :default: Afrika
+    :003:
+      :default: Sjeverna Amerika
+    :005:
+      :default: Južna Amerika
+    :009:
+      :default: Okeanija
+    :011:
+      :default: Zapadna Afrika
+    :013:
+      :default: Srednja Amerika
+    :014:
+      :default: Istočna Afrika
+    :015:
+      :default: Sjeverna Afrika
+    :017:
+      :default: Srednja Afrika
+    :018:
+      :default: Južna Afrika
+    :019:
+      :default: Amerika
+    :021:
+      :default: Sjeverni dio Amerike
+    :029:
+      :default: Karibi
+    :030:
+      :default: Istočna Azija
+    :034:
+      :default: Južna Azija
+    :035:
+      :default: Jugoistočna Azija
+    :039:
+      :default: Južna Evropa
+    :053:
+      :default: Australazija
+    :054:
+      :default: Melanezija
+    :057:
+      :default: Mikronezijska regija
+    :061:
+      :default: Polinezija
+    :142:
+      :default: Azija
+    :143:
+      :default: Srednja Azija
+    :145:
+      :default: Zapadna Azija
+    :150:
+      :default: Evropa
+    :151:
+      :default: Istočna Evropa
+    :154:
+      :default: Sjeverna Evropa
+    :155:
+      :default: Zapadna Evropa
+    :202:
+      :default: Subsaharska Afrika
+    :419:
+      :default: Latinska Amerika
+    :ac:
+      :default: Ostrvo Ascension
+    :ad:
+      :default: Andora
+    :ae:
+      :default: Ujedinjeni Arapski Emirati
+    :af:
+      :default: Afganistan
+    :ag:
+      :default: Antigva i Barbuda
+    :ai:
+      :default: Angvila
+    :al:
+      :default: Albanija
+    :am:
+      :default: Armenija
+    :ao:
+      :default: Angola
+    :aq:
+      :default: Antarktika
+    :ar:
+      :default: Argentina
+    :as:
+      :default: Američka Samoa
+    :at:
+      :default: Austrija
+    :au:
+      :default: Australija
+    :aw:
+      :default: Aruba
+    :ax:
+      :default: Olandska ostrva
+    :az:
+      :default: Azerbejdžan
+    :ba:
+      :default: Bosna i Hercegovina
+    :bb:
+      :default: Barbados
+    :bd:
+      :default: Bangladeš
+    :be:
+      :default: Belgija
+    :bf:
+      :default: Burkina Faso
+    :bg:
+      :default: Bugarska
+    :bh:
+      :default: Bahrein
+    :bi:
+      :default: Burundi
+    :bj:
+      :default: Benin
+    :bl:
+      :default: Sveti Bartolomej
+    :bm:
+      :default: Bermuda
+    :bn:
+      :default: Brunej
+    :bo:
+      :default: Bolivija
+    :bq:
+      :default: Karipska Holandija
+    :br:
+      :default: Brazil
+    :bs:
+      :default: Bahami
+    :bt:
+      :default: Butan
+    :bv:
+      :default: Ostrvo Buve
+    :bw:
+      :default: Bocvana
+    :by:
+      :default: Bjelorusija
+    :bz:
+      :default: Belize
+    :ca:
+      :default: Kanada
+    :cc:
+      :default: Kokosova (Keelingova) ostrva
+    :cd:
+      :default: Demokratska Republika Kongo
+      :variant: DR Kongo
+    :cf:
+      :default: Centralnoafrička Republika
+    :cg:
+      :default: Kongo
+      :variant: Republika Kongo
+    :ch:
+      :default: Švicarska
+    :ci:
+      :default: Obala Slonovače
+    :ck:
+      :default: Kukova ostrva
+    :cl:
+      :default: Čile
+    :cm:
+      :default: Kamerun
+    :cn:
+      :default: Kina
+    :co:
+      :default: Kolumbija
+    :cp:
+      :default: Ostrvo Clipperton
+    :cq:
+      :default: Sark
+    :cr:
+      :default: Kostarika
+    :cu:
+      :default: Kuba
+    :cv:
+      :default: Zelenortska Ostrva
+    :cw:
+      :default: Kurasao
+    :cx:
+      :default: Božićno ostrvo
+    :cy:
+      :default: Kipar
+    :cz:
+      :default: Češka
+      :variant: Češka Republika
+    :de:
+      :default: Njemačka
+    :dg:
+      :default: Dijego Garsija
+    :dj:
+      :default: Džibuti
+    :dk:
+      :default: Danska
+    :dm:
+      :default: Dominika
+    :do:
+      :default: Dominikanska Republika
+    :dz:
+      :default: Alžir
+    :ea:
+      :default: Seuta i Melilja
+    :ec:
+      :default: Ekvador
+    :ee:
+      :default: Estonija
+    :eg:
+      :default: Egipat
+    :eh:
+      :default: Zapadna Sahara
+    :er:
+      :default: Eritreja
+    :es:
+      :default: Španija
+    :et:
+      :default: Etiopija
+    :eu:
+      :default: Evropska unija
+    :ez:
+      :default: Eurozona
+    :fi:
+      :default: Finska
+    :fj:
+      :default: Fidži
+    :fk:
+      :default: Folklandska ostrva
+      :variant: Folklandska (Malvinska) ostrva
+    :fm:
+      :default: Mikronezija
+    :fo:
+      :default: Farska ostrva
+    :fr:
+      :default: Francuska
+    :ga:
+      :default: Gabon
+    :gb:
+      :default: Ujedinjeno Kraljevstvo
+      :short: UK
+    :gd:
+      :default: Grenada
+    :ge:
+      :default: Gruzija
+    :gf:
+      :default: Francuska Gvajana
+    :gg:
+      :default: Guernsey
+    :gh:
+      :default: Gana
+    :gi:
+      :default: Gibraltar
+    :gl:
+      :default: Grenland
+    :gm:
+      :default: Gambija
+    :gn:
+      :default: Gvineja
+    :gp:
+      :default: Gvadalupe
+    :gq:
+      :default: Ekvatorijalna Gvineja
+    :gr:
+      :default: Grčka
+    :gs:
+      :default: Južna Džordžija i Južna Sendvič ostrva
+    :gt:
+      :default: Gvatemala
+    :gu:
+      :default: Guam
+    :gw:
+      :default: Gvineja-Bisao
+    :gy:
+      :default: Gvajana
+    :hk:
+      :default: Hong Kong (SAR Kina)
+      :short: Hong Kong
+    :hm:
+      :default: Ostrvo Heard i arhipelag McDonald
+    :hn:
+      :default: Honduras
+    :hr:
+      :default: Hrvatska
+    :ht:
+      :default: Haiti
+    :hu:
+      :default: Mađarska
+    :ic:
+      :default: Kanarska ostrva
+    :id:
+      :default: Indonezija
+    :ie:
+      :default: Irska
+    :il:
+      :default: Izrael
+    :im:
+      :default: Ostrvo Man
+    :in:
+      :default: Indija
+    :io:
+      :default: Britanska Teritorija u Indijskom Okeanu
+      :chagos: Arhipelag Chagos
+    :iq:
+      :default: Irak
+    :ir:
+      :default: Iran
+    :is:
+      :default: Island
+    :it:
+      :default: Italija
+    :je:
+      :default: Jersey
+    :jm:
+      :default: Jamajka
+    :jo:
+      :default: Jordan
+    :jp:
+      :default: Japan
+    :ke:
+      :default: Kenija
+    :kg:
+      :default: Kirgistan
+    :kh:
+      :default: Kambodža
+    :ki:
+      :default: Kiribati
+    :km:
+      :default: Komori
+    :kn:
+      :default: Sveti Kits i Nevis
+    :kp:
+      :default: Sjeverna Koreja
+    :kr:
+      :default: Južna Koreja
+    :kw:
+      :default: Kuvajt
+    :ky:
+      :default: Kajmanska ostrva
+    :kz:
+      :default: Kazahstan
+    :la:
+      :default: Laos
+    :lb:
+      :default: Liban
+    :lc:
+      :default: Sveta Lucija
+    :li:
+      :default: Lihtenštajn
+    :lk:
+      :default: Šri Lanka
+    :lr:
+      :default: Liberija
+    :ls:
+      :default: Lesoto
+    :lt:
+      :default: Litvanija
+    :lu:
+      :default: Luksemburg
+    :lv:
+      :default: Latvija
+    :ly:
+      :default: Libija
+    :ma:
+      :default: Maroko
+    :mc:
+      :default: Monako
+    :md:
+      :default: Moldavija
+    :me:
+      :default: Crna Gora
+    :mf:
+      :default: Sveti Martin
+    :mg:
+      :default: Madagaskar
+    :mh:
+      :default: Maršalova ostrva
+    :mk:
+      :default: Sjeverna Makedonija
+    :ml:
+      :default: Mali
+    :mm:
+      :default: Mijanmar
+    :mn:
+      :default: Mongolija
+    :mo:
+      :default: Makao (SAR Kina)
+      :short: Makao
+    :mp:
+      :default: Sjeverna Marijanska ostrva
+    :mq:
+      :default: Martinik
+    :mr:
+      :default: Mauritanija
+    :ms:
+      :default: Monserat
+    :mt:
+      :default: Malta
+    :mu:
+      :default: Mauricijus
+    :mv:
+      :default: Maldivi
+    :mw:
+      :default: Malavi
+    :mx:
+      :default: Meksiko
+    :my:
+      :default: Malezija
+    :mz:
+      :default: Mozambik
+    :na:
+      :default: Namibija
+    :nc:
+      :default: Nova Kaledonija
+    :ne:
+      :default: Niger
+    :nf:
+      :default: Ostrvo Norfolk
+    :ng:
+      :default: Nigerija
+    :ni:
+      :default: Nikaragva
+    :nl:
+      :default: Nizozemska
+    :no:
+      :default: Norveška
+    :np:
+      :default: Nepal
+    :nr:
+      :default: Nauru
+    :nu:
+      :default: Niue
+    :nz:
+      :default: Novi Zeland
+      :variant: Novi Zeland Aotearoa
+    :om:
+      :default: Oman
+    :pa:
+      :default: Panama
+    :pe:
+      :default: Peru
+    :pf:
+      :default: Francuska Polinezija
+    :pg:
+      :default: Papua Nova Gvineja
+    :ph:
+      :default: Filipini
+    :pk:
+      :default: Pakistan
+    :pl:
+      :default: Poljska
+    :pm:
+      :default: Sveti Petar i Mikelon
+    :pn:
+      :default: Pitkernska Ostrva
+    :pr:
+      :default: Porto Riko
+    :ps:
+      :default: Palestinska Teritorija
+      :short: Palestina
+    :pt:
+      :default: Portugal
+    :pw:
+      :default: Palau
+    :py:
+      :default: Paragvaj
+    :qa:
+      :default: Katar
+    :qo:
+      :default: Vanjska Okeanija
+    :re:
+      :default: Reunion
+    :ro:
+      :default: Rumunija
+    :rs:
+      :default: Srbija
+    :ru:
+      :default: Rusija
+    :rw:
+      :default: Ruanda
+    :sa:
+      :default: Saudijska Arabija
+    :sb:
+      :default: Solomonska Ostrva
+    :sc:
+      :default: Sejšeli
+    :sd:
+      :default: Sudan
+    :se:
+      :default: Švedska
+    :sg:
+      :default: Singapur
+    :sh:
+      :default: Sveta Helena
+    :si:
+      :default: Slovenija
+    :sj:
+      :default: Svalbard i Jan Mayen
+    :sk:
+      :default: Slovačka
+    :sl:
+      :default: Sijera Leone
+    :sm:
+      :default: San Marino
+    :sn:
+      :default: Senegal
+    :so:
+      :default: Somalija
+    :sr:
+      :default: Surinam
+    :ss:
+      :default: Južni Sudan
+    :st:
+      :default: Sao Tome i Principe
+    :sv:
+      :default: Salvador
+    :sx:
+      :default: Sint Marten
+    :sy:
+      :default: Sirija
+    :sz:
+      :default: Esvatini
+      :variant: Svazilend
+    :ta:
+      :default: Tristan da Cunha
+    :tc:
+      :default: Ostrva Turks i Kaikos
+    :td:
+      :default: Čad
+    :tf:
+      :default: Francuske Južne Teritorije
+    :tg:
+      :default: Togo
+    :th:
+      :default: Tajland
+    :tj:
+      :default: Tadžikistan
+    :tk:
+      :default: Tokelau
+    :tl:
+      :default: Istočni Timor
+    :tm:
+      :default: Turkmenistan
+    :tn:
+      :default: Tunis
+    :to:
+      :default: Tonga
+    :tr:
+      :default: Turska
+    :tt:
+      :default: Trinidad i Tobago
+    :tv:
+      :default: Tuvalu
+    :tw:
+      :default: Tajvan
+    :tz:
+      :default: Tanzanija
+    :ua:
+      :default: Ukrajina
+    :ug:
+      :default: Uganda
+    :um:
+      :default: Američka Vanjska Ostrva
+    :un:
+      :default: Ujedinjene Nacije
+      :short: UN
+    :us:
+      :default: Sjedinjene Države
+      :short: SAD
+    :uy:
+      :default: Urugvaj
+    :uz:
+      :default: Uzbekistan
+    :va:
+      :default: Vatikan
+    :vc:
+      :default: Sveti Vinsent i Grenadin
+    :ve:
+      :default: Venecuela
+    :vg:
+      :default: Britanska Djevičanska ostrva
+    :vi:
+      :default: Američka Djevičanska ostrva
+    :vn:
+      :default: Vijetnam
+    :vu:
+      :default: Vanuatu
+    :wf:
+      :default: Ostrva Valis i Futuna
+    :ws:
+      :default: Samoa
+    :xa:
+      :default: Pseudo naglasci
+    :xb:
+      :default: Pseudo bidi
+    :xk:
+      :default: Kosovo
+    :ye:
+      :default: Jemen
+    :yt:
+      :default: Majote
+    :za:
+      :default: Južnoafrička Republika
+    :zm:
+      :default: Zambija
+    :zw:
+      :default: Zimbabve
+    :zz:
+      :default: Nepoznata oblast

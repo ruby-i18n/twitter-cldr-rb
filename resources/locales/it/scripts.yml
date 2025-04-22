@@ -1,0 +1,338 @@
+---
+:it:
+  :scripts:
+    :Adlm:
+      :default: adlam
+    :Afak:
+      :default: afaka
+    :Aghb:
+      :default: albanese caucasico
+    :Arab:
+      :default: arabo
+      :variant: arabo-persiano
+    :Aran:
+      :default: nastaliq
+    :Armi:
+      :default: aramaico imperiale
+    :Armn:
+      :default: armeno
+    :Avst:
+      :default: avestico
+    :Bali:
+      :default: balinese
+    :Bamu:
+      :default: bamum
+    :Bass:
+      :default: Bassa Vah
+    :Batk:
+      :default: batak
+    :Beng:
+      :default: bengalese
+    :Blis:
+      :default: simboli bliss
+    :Bopo:
+      :default: bopomofo
+    :Brah:
+      :default: brahmi
+    :Brai:
+      :default: braille
+    :Bugi:
+      :default: buginese
+    :Buhd:
+      :default: buhid
+    :Cakm:
+      :default: chakma
+    :Cans:
+      :default: sillabario aborigeno canadese unificato
+    :Cari:
+      :default: carian
+    :Cham:
+      :default: cham
+    :Cher:
+      :default: cherokee
+    :Cirt:
+      :default: cirth
+    :Copt:
+      :default: copto
+    :Cprt:
+      :default: cipriota
+    :Cyrl:
+      :default: cirillico
+    :Cyrs:
+      :default: cirillico antica chiesa slavonica
+    :Deva:
+      :default: devanagari
+    :Dsrt:
+      :default: deseret
+    :Dupl:
+      :default: stenografia duployan
+    :Egyd:
+      :default: egiziano demotico
+    :Egyh:
+      :default: ieratico egiziano
+    :Egyp:
+      :default: geroglifici egiziani
+    :Ethi:
+      :default: etiope
+    :Geok:
+      :default: kutsuri
+    :Geor:
+      :default: georgiano
+    :Glag:
+      :default: glagolitico
+    :Goth:
+      :default: gotico
+    :Gran:
+      :default: grantha
+    :Grek:
+      :default: greco
+    :Gujr:
+      :default: gujarati
+    :Guru:
+      :default: gurmukhi
+    :Hanb:
+      :default: han, bopomofo
+    :Hang:
+      :default: hangul
+    :Hani:
+      :default: han
+    :Hano:
+      :default: hanunoo
+    :Hans:
+      :default: semplificato
+      :stand-alone: han semplificato
+    :Hant:
+      :default: tradizionale
+      :stand-alone: han tradizionale
+    :Hebr:
+      :default: ebraico
+    :Hira:
+      :default: hiragana
+    :Hluw:
+      :default: geroglifici anatolici
+    :Hmng:
+      :default: pahawn hmong
+    :Hrkt:
+      :default: katakana o hiragana
+    :Hung:
+      :default: antico ungherese
+    :Inds:
+      :default: indu
+    :Ital:
+      :default: italico antico
+    :Jamo:
+      :default: jamo
+    :Java:
+      :default: javanese
+    :Jpan:
+      :default: giapponese
+    :Jurc:
+      :default: jurchen
+    :Kali:
+      :default: kayah li
+    :Kana:
+      :default: katakana
+    :Khar:
+      :default: kharoshthi
+    :Khmr:
+      :default: khmer
+    :Khoj:
+      :default: khojki
+    :Knda:
+      :default: kannada
+    :Kore:
+      :default: coreano
+    :Kpel:
+      :default: Kpelle
+    :Kthi:
+      :default: kaithi
+    :Lana:
+      :default: lanna
+    :Laoo:
+      :default: lao
+    :Latf:
+      :default: variante fraktur del latino
+    :Latg:
+      :default: variante gaelica del latino
+    :Latn:
+      :default: latino
+    :Lepc:
+      :default: lepcha
+    :Limb:
+      :default: limbu
+    :Lina:
+      :default: lineare A
+    :Linb:
+      :default: lineare B
+    :Lisu:
+      :default: lisu
+    :Loma:
+      :default: loma
+    :Lyci:
+      :default: lyci
+    :Lydi:
+      :default: lydi
+    :Mand:
+      :default: mandaico
+    :Mani:
+      :default: manicheo
+    :Maya:
+      :default: geroglifici maya
+    :Mend:
+      :default: mende
+    :Merc:
+      :default: corsivo meroitico
+    :Mero:
+      :default: meroitico
+    :Mlym:
+      :default: malayalam
+    :Mong:
+      :default: mongolo
+    :Moon:
+      :default: moon
+    :Mroo:
+      :default: mro
+    :Mtei:
+      :default: meetei mayek
+    :Mymr:
+      :default: birmano
+    :Narb:
+      :default: arabo settentrionale antico
+    :Nbat:
+      :default: nabateo
+    :Nkgb:
+      :default: geba naxi
+    :Nkoo:
+      :default: n’ko
+    :Nshu:
+      :default: nushu
+    :Ogam:
+      :default: ogham
+    :Olck:
+      :default: ol chiki
+    :Orkh:
+      :default: orkhon
+    :Orya:
+      :default: oriya
+    :Osma:
+      :default: osmanya
+    :Palm:
+      :default: palmireno
+    :Perm:
+      :default: permico antico
+    :Phag:
+      :default: phags-pa
+    :Phli:
+      :default: pahlavi delle iscrizioni
+    :Phlp:
+      :default: pahlavi psalter
+    :Phlv:
+      :default: pahlavi book
+    :Phnx:
+      :default: fenicio
+    :Plrd:
+      :default: fonetica di pollard
+    :Prti:
+      :default: partico delle iscrizioni
+    :Qaag:
+      :default: zawgyi
+    :Rjng:
+      :default: rejang
+    :Rohg:
+      :default: hanifi
+    :Roro:
+      :default: rongorongo
+    :Runr:
+      :default: runico
+    :Samr:
+      :default: samaritano
+    :Sara:
+      :default: sarati
+    :Sarb:
+      :default: arabo meridionale antico
+    :Saur:
+      :default: saurashtra
+    :Sgnw:
+      :default: linguaggio dei segni
+    :Shaw:
+      :default: shaviano
+    :Shrd:
+      :default: sharada
+    :Sind:
+      :default: khudawadi
+    :Sinh:
+      :default: singalese
+    :Sora:
+      :default: sora sompeng
+    :Sund:
+      :default: sundanese
+    :Sylo:
+      :default: syloti nagri
+    :Syrc:
+      :default: siriaco
+    :Syre:
+      :default: siriaco estrangelo
+    :Syrj:
+      :default: siriaco occidentale
+    :Syrn:
+      :default: siriaco orientale
+    :Tagb:
+      :default: tagbanwa
+    :Takr:
+      :default: takri
+    :Tale:
+      :default: tai le
+    :Talu:
+      :default: tai lue
+    :Taml:
+      :default: tamil
+    :Tang:
+      :default: tangut
+    :Tavt:
+      :default: tai viet
+    :Telu:
+      :default: telugu
+    :Teng:
+      :default: tengwar
+    :Tfng:
+      :default: tifinagh
+    :Tglg:
+      :default: tagalog
+    :Thaa:
+      :default: thaana
+    :Thai:
+      :default: thailandese
+    :Tibt:
+      :default: tibetano
+    :Tirh:
+      :default: tirhuta
+    :Ugar:
+      :default: ugarita
+    :Vaii:
+      :default: vai
+    :Visp:
+      :default: alfabeto visivo
+    :Wara:
+      :default: varang kshiti
+    :Wole:
+      :default: woleai
+    :Xpeo:
+      :default: persiano antico
+    :Xsux:
+      :default: sumero-accadiano cuneiforme
+    :Yiii:
+      :default: yi
+    :Zinh:
+      :default: ereditato
+    :Zmth:
+      :default: notazione matematica
+    :Zsye:
+      :default: emoji
+    :Zsym:
+      :default: simboli
+    :Zxxx:
+      :default: non scritto
+    :Zyyy:
+      :default: comune
+    :Zzzz:
+      :default: scrittura sconosciuta

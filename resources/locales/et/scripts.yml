@@ -1,0 +1,434 @@
+---
+:et:
+  :scripts:
+    :Adlm:
+      :default: adlami
+    :Afak:
+      :default: afaka
+    :Aghb:
+      :default: albaani
+    :Ahom:
+      :default: ahomi
+    :Arab:
+      :default: araabia
+      :variant: pärsia-araabia
+    :Aran:
+      :default: nastaliik
+    :Armi:
+      :default: vanaaramea
+    :Armn:
+      :default: armeenia
+    :Avst:
+      :default: avesta
+    :Bali:
+      :default: bali
+    :Bamu:
+      :default: bamumi
+    :Bass:
+      :default: bassa
+    :Batk:
+      :default: bataki
+    :Beng:
+      :default: bengali
+    :Berf:
+      :default: zaghava
+    :Bhks:
+      :default: bhaiksuki
+    :Blis:
+      :default: Blissi sümbolid
+    :Bopo:
+      :default: bopomofo
+    :Brah:
+      :default: braahmi
+    :Brai:
+      :default: Braille
+    :Bugi:
+      :default: bugi
+    :Buhd:
+      :default: buhidi
+    :Cakm:
+      :default: tšaakma
+    :Cans:
+      :default: Kanada põlisrahvaste ühtlustatud silpkiri
+    :Cari:
+      :default: kaaria
+    :Cham:
+      :default: tšaami
+    :Cher:
+      :default: tšerokii
+    :Chrs:
+      :default: horezmi
+    :Cirt:
+      :default: Cirthi
+    :Copt:
+      :default: kopti
+    :Cpmn:
+      :default: Küprose minose
+    :Cprt:
+      :default: Küprose silpkiri
+    :Cyrl:
+      :default: kirillitsa
+    :Cyrs:
+      :default: kürilliline kirikuslaavi
+    :Deva:
+      :default: devanaagari
+    :Diak:
+      :default: divehi
+    :Dogr:
+      :default: dogri
+    :Dsrt:
+      :default: desereti
+    :Dupl:
+      :default: Duployé kiirkiri
+    :Egyd:
+      :default: egiptuse demootiline
+    :Egyh:
+      :default: egiptuse hieraatiline
+    :Egyp:
+      :default: egiptuse hieroglüüfkiri
+    :Elba:
+      :default: Elbasani
+    :Elym:
+      :default: elümi
+    :Ethi:
+      :default: etioopia
+    :Gara:
+      :default: garai
+    :Geok:
+      :default: hutsuri
+    :Geor:
+      :default: gruusia
+    :Glag:
+      :default: glagoolitsa
+    :Gong:
+      :default: Gūnjāla gondi
+    :Gonm:
+      :default: Masarami gondi
+    :Goth:
+      :default: gooti
+    :Gran:
+      :default: grantha
+    :Grek:
+      :default: kreeka
+    :Gujr:
+      :default: gudžarati
+    :Gukh:
+      :default: gurungi
+    :Guru:
+      :default: gurmukhi
+    :Hanb:
+      :default: hani ja bopomofo
+    :Hang:
+      :default: korea
+    :Hani:
+      :default: hani
+    :Hano:
+      :default: hanunoo
+    :Hans:
+      :default: lihtsustatud
+      :stand-alone: lihtsustatud hani
+    :Hant:
+      :default: traditsiooniline
+      :stand-alone: traditsiooniline hani
+    :Hatr:
+      :default: Hatra
+    :Hebr:
+      :default: heebrea
+    :Hira:
+      :default: hiragana
+    :Hluw:
+      :default: Anatoolia hieroglüüfkiri
+    :Hmng:
+      :default: phahau-hmongi kiri
+    :Hmnp:
+      :default: Chervangi kiri
+    :Hrkt:
+      :default: jaapani silpkirjad
+    :Hung:
+      :default: vanaungari
+    :Inds:
+      :default: Induse
+    :Ital:
+      :default: vanaitali
+    :Jamo:
+      :default: jamo
+    :Java:
+      :default: jaava
+    :Jpan:
+      :default: jaapani
+    :Jurc:
+      :default: tšurtšeni
+    :Kali:
+      :default: kaja-lii
+    :Kana:
+      :default: katakana
+    :Kawi:
+      :default: kaavi
+    :Khar:
+      :default: kharoshthi
+    :Khmr:
+      :default: khmeeri
+    :Khoj:
+      :default: hodžki
+    :Kits:
+      :default: kitani väike kiri
+    :Knda:
+      :default: kannada
+    :Kore:
+      :default: korea segakiri
+    :Kpel:
+      :default: kpelle
+    :Krai:
+      :default: kirat-rai
+    :Kthi:
+      :default: kaithi
+    :Lana:
+      :default: tai-thami
+    :Laoo:
+      :default: lao
+    :Latf:
+      :default: ladina fraktuurkiri
+    :Latg:
+      :default: ladina gaeli
+    :Latn:
+      :default: ladina
+    :Lepc:
+      :default: leptša
+    :Limb:
+      :default: limbu
+    :Lina:
+      :default: lineaarkiri A
+    :Linb:
+      :default: lineaarkiri B
+    :Lisu:
+      :default: lisu
+    :Loma:
+      :default: loma
+    :Lyci:
+      :default: lüükia
+    :Lydi:
+      :default: lüüdia
+    :Mahj:
+      :default: mahaadžani
+    :Maka:
+      :default: makassari
+    :Mand:
+      :default: mandea
+    :Mani:
+      :default: mani
+    :Marc:
+      :default: martšeni
+    :Maya:
+      :default: maaja hieroglüüfkiri
+    :Medf:
+      :default: medefaidrini
+    :Mend:
+      :default: mende
+    :Merc:
+      :default: meroe kursiivkiri
+    :Mero:
+      :default: meroe
+    :Mlym:
+      :default: malajalami
+    :Modi:
+      :default: modi
+    :Mong:
+      :default: mongoli
+    :Moon:
+      :default: Mooni
+    :Mroo:
+      :default: mruu
+    :Mtei:
+      :default: meitei
+    :Mult:
+      :default: Multani
+    :Mymr:
+      :default: birma
+    :Nagm:
+      :default: Nagi mundari
+    :Nand:
+      :default: nandinaagari
+    :Narb:
+      :default: Põhja-Araabia
+    :Nbat:
+      :default: Nabatea
+    :Newa:
+      :default: nevari
+    :Nkgb:
+      :default: nasi
+    :Nkoo:
+      :default: nkoo
+    :Nshu:
+      :default: nüšu
+    :Ogam:
+      :default: ogam
+    :Olck:
+      :default: santali
+    :Onao:
+      :default: bhumidži
+    :Orkh:
+      :default: Orhoni
+    :Orya:
+      :default: oria
+    :Osge:
+      :default: oseidži
+    :Osma:
+      :default: osmani
+    :Ougr:
+      :default: vanauiguuri
+    :Palm:
+      :default: Palmyra
+    :Pauc:
+      :default: Pau Cin Hau
+    :Pcun:
+      :default: protokiilkiri
+    :Perm:
+      :default: vanapermi
+    :Phag:
+      :default: phakpa
+    :Phli:
+      :default: pahlavi raidkiri
+    :Phlp:
+      :default: pahlavi psalmikiri
+    :Phlv:
+      :default: pahlavi raamatukiri
+    :Phnx:
+      :default: foiniikia
+    :Plrd:
+      :default: Pollardi miao
+    :Prti:
+      :default: partia raidkiri
+    :Rjng:
+      :default: redžangi
+    :Rohg:
+      :default: rohingja
+    :Roro:
+      :default: rongorongo
+    :Runr:
+      :default: ruunikiri
+    :Samr:
+      :default: Samaaria
+    :Sara:
+      :default: sarati
+    :Sarb:
+      :default: Lõuna-Araabia
+    :Saur:
+      :default: sauraštra
+    :Seal:
+      :default: pitserikiri
+    :Sgnw:
+      :default: viipekiri
+    :Shaw:
+      :default: Shaw’ kiri
+    :Shrd:
+      :default: šaarada
+    :Sidd:
+      :default: siddhami
+    :Sidt:
+      :default: side
+    :Sind:
+      :default: hudavadi
+    :Sinh:
+      :default: singali
+    :Sogd:
+      :default: sogdi
+    :Sogo:
+      :default: vanasogdi
+    :Sora:
+      :default: sora
+    :Soyo:
+      :default: sojombo
+    :Sund:
+      :default: sunda
+    :Sunu:
+      :default: sunvari
+    :Sylo:
+      :default: siloti
+    :Syrc:
+      :default: süüria
+    :Syre:
+      :default: süüria estrangelo
+    :Syrj:
+      :default: läänesüüria
+    :Syrn:
+      :default: idasüüria
+    :Tagb:
+      :default: tagbanva
+    :Takr:
+      :default: taakri
+    :Tale:
+      :default: tai-löö
+    :Talu:
+      :default: uus tai-lõõ
+    :Taml:
+      :default: tamili
+    :Tang:
+      :default: tanguudi
+    :Tavt:
+      :default: tai-vieti
+    :Tayo:
+      :default: njoo
+    :Telu:
+      :default: telugu
+    :Teng:
+      :default: Tengwari
+    :Tfng:
+      :default: tifinagi
+    :Tglg:
+      :default: tagalogi
+    :Thaa:
+      :default: taana
+    :Thai:
+      :default: tai
+    :Tibt:
+      :default: tiibeti
+    :Tirh:
+      :default: tirhuta
+    :Tnsa:
+      :default: tase
+    :Todr:
+      :default: Todhri
+    :Tols:
+      :default: tolong-siki
+    :Toto:
+      :default: toto
+    :Tutg:
+      :default: tulu
+    :Ugar:
+      :default: ugariti
+    :Vaii:
+      :default: vai
+    :Visp:
+      :default: nähtava kõne
+    :Vith:
+      :default: Vithkuqi
+    :Wara:
+      :default: hoo
+    :Wcho:
+      :default: vantšo
+    :Wole:
+      :default: voleai
+    :Xpeo:
+      :default: vanapärsia
+    :Xsux:
+      :default: sumeri-akadi kiilkiri
+    :Yezi:
+      :default: jeziidi
+    :Yiii:
+      :default: jii
+    :Zanb:
+      :default: Dzanabadzari ruutkiri
+    :Zinh:
+      :default: päritud
+    :Zmth:
+      :default: matemaatiline tähistus
+    :Zsye:
+      :default: emodži
+    :Zsym:
+      :default: sümbolid
+    :Zxxx:
+      :default: kirjakeeleta
+    :Zyyy:
+      :default: üldine
+    :Zzzz:
+      :default: määramata kiri

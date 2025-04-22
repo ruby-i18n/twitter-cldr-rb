@@ -1,267 +1,618 @@
 ---
 :en-NZ:
   :territories:
-    :ac: Ascension Island
-    :ad: Andorra
-    :ae: United Arab Emirates
-    :af: Afghanistan
-    :ag: Antigua & Barbuda
-    :ai: Anguilla
-    :al: Albania
-    :am: Armenia
-    :ao: Angola
-    :aq: Antarctica
-    :ar: Argentina
-    :as: American Samoa
-    :at: Austria
-    :au: Australia
-    :aw: Aruba
-    :ax: Åland Islands
-    :az: Azerbaijan
-    :ba: Bosnia & Herzegovina
-    :bb: Barbados
-    :bd: Bangladesh
-    :be: Belgium
-    :bf: Burkina Faso
-    :bg: Bulgaria
-    :bh: Bahrain
-    :bi: Burundi
-    :bj: Benin
-    :bl: St Barthélemy
-    :bm: Bermuda
-    :bn: Brunei
-    :bo: Bolivia
-    :bq: Caribbean Netherlands
-    :br: Brazil
-    :bs: Bahamas
-    :bt: Bhutan
-    :bv: Bouvet Island
-    :bw: Botswana
-    :by: Belarus
-    :bz: Belize
-    :ca: Canada
-    :cc: Cocos (Keeling) Islands
-    :cd: Congo - Kinshasa
-    :cf: Central African Republic
-    :cg: Congo - Brazzaville
-    :ch: Switzerland
-    :ci: Côte d’Ivoire
-    :ck: Cook Islands
-    :cl: Chile
-    :cm: Cameroon
-    :cn: China
-    :co: Colombia
-    :cp: Clipperton Island
-    :cq: Sark
-    :cr: Costa Rica
-    :cu: Cuba
-    :cv: Cape Verde
-    :cw: Curaçao
-    :cx: Christmas Island
-    :cy: Cyprus
-    :cz: Czechia
-    :de: Germany
-    :dg: Diego Garcia
-    :dj: Djibouti
-    :dk: Denmark
-    :dm: Dominica
-    :do: Dominican Republic
-    :dz: Algeria
-    :ea: Ceuta & Melilla
-    :ec: Ecuador
-    :ee: Estonia
-    :eg: Egypt
-    :eh: Western Sahara
-    :er: Eritrea
-    :es: Spain
-    :et: Ethiopia
-    :eu: European Union
-    :ez: Eurozone
-    :fi: Finland
-    :fj: Fiji
-    :fk: Falkland Islands
-    :fm: Micronesia
-    :fo: Faroe Islands
-    :fr: France
-    :ga: Gabon
-    :gb: United Kingdom
-    :gd: Grenada
-    :ge: Georgia
-    :gf: French Guiana
-    :gg: Guernsey
-    :gh: Ghana
-    :gi: Gibraltar
-    :gl: Greenland
-    :gm: Gambia
-    :gn: Guinea
-    :gp: Guadeloupe
-    :gq: Equatorial Guinea
-    :gr: Greece
-    :gs: South Georgia & South Sandwich Islands
-    :gt: Guatemala
-    :gu: Guam
-    :gw: Guinea-Bissau
-    :gy: Guyana
-    :hk: Hong Kong SAR China
-    :hm: Heard Island & McDonald Islands
-    :hn: Honduras
-    :hr: Croatia
-    :ht: Haiti
-    :hu: Hungary
-    :ic: Canary Islands
-    :id: Indonesia
-    :ie: Ireland
-    :il: Israel
-    :im: Isle of Man
-    :in: India
-    :io: British Indian Ocean Territory
-    :iq: Iraq
-    :ir: Iran
-    :is: Iceland
-    :it: Italy
-    :je: Jersey
-    :jm: Jamaica
-    :jo: Jordan
-    :jp: Japan
-    :ke: Kenya
-    :kg: Kyrgyzstan
-    :kh: Cambodia
-    :ki: Kiribati
-    :km: Comoros
-    :kn: St Kitts & Nevis
-    :kp: North Korea
-    :kr: South Korea
-    :kw: Kuwait
-    :ky: Cayman Islands
-    :kz: Kazakhstan
-    :la: Laos
-    :lb: Lebanon
-    :lc: St Lucia
-    :li: Liechtenstein
-    :lk: Sri Lanka
-    :lr: Liberia
-    :ls: Lesotho
-    :lt: Lithuania
-    :lu: Luxembourg
-    :lv: Latvia
-    :ly: Libya
-    :ma: Morocco
-    :mc: Monaco
-    :md: Moldova
-    :me: Montenegro
-    :mf: St Martin
-    :mg: Madagascar
-    :mh: Marshall Islands
-    :mk: North Macedonia
-    :ml: Mali
-    :mm: Myanmar (Burma)
-    :mn: Mongolia
-    :mo: Macao SAR China
-    :mp: Northern Mariana Islands
-    :mq: Martinique
-    :mr: Mauritania
-    :ms: Montserrat
-    :mt: Malta
-    :mu: Mauritius
-    :mv: Maldives
-    :mw: Malawi
-    :mx: Mexico
-    :my: Malaysia
-    :mz: Mozambique
-    :na: Namibia
-    :nc: New Caledonia
-    :ne: Niger
-    :nf: Norfolk Island
-    :ng: Nigeria
-    :ni: Nicaragua
-    :nl: Netherlands
-    :no: Norway
-    :np: Nepal
-    :nr: Nauru
-    :nu: Niue
-    :nz: New Zealand
-    :om: Oman
-    :pa: Panama
-    :pe: Peru
-    :pf: French Polynesia
-    :pg: Papua New Guinea
-    :ph: Philippines
-    :pk: Pakistan
-    :pl: Poland
-    :pm: St Pierre & Miquelon
-    :pn: Pitcairn Islands
-    :pr: Puerto Rico
-    :ps: Palestinian Territories
-    :pt: Portugal
-    :pw: Palau
-    :py: Paraguay
-    :qa: Qatar
-    :qo: Outlying Oceania
-    :re: Réunion
-    :ro: Romania
-    :rs: Serbia
-    :ru: Russia
-    :rw: Rwanda
-    :sa: Saudi Arabia
-    :sb: Solomon Islands
-    :sc: Seychelles
-    :sd: Sudan
-    :se: Sweden
-    :sg: Singapore
-    :sh: St Helena, Ascension & Tristan da Cunha
-    :si: Slovenia
-    :sj: Svalbard & Jan Mayen
-    :sk: Slovakia
-    :sl: Sierra Leone
-    :sm: San Marino
-    :sn: Senegal
-    :so: Somalia
-    :sr: Suriname
-    :ss: South Sudan
-    :st: São Tomé & Príncipe
-    :sv: El Salvador
-    :sx: Sint Maarten
-    :sy: Syria
-    :sz: Eswatini
-    :ta: Tristan da Cunha
-    :tc: Turks & Caicos Islands
-    :td: Chad
-    :tf: French Southern and Antarctic Lands
-    :tg: Togo
-    :th: Thailand
-    :tj: Tajikistan
-    :tk: Tokelau
-    :tl: Timor-Leste
-    :tm: Turkmenistan
-    :tn: Tunisia
-    :to: Tonga
-    :tr: Türkiye
-    :tt: Trinidad & Tobago
-    :tv: Tuvalu
-    :tw: Taiwan
-    :tz: Tanzania
-    :ua: Ukraine
-    :ug: Uganda
-    :um: US Outlying Islands
-    :un: United Nations
-    :us: United States
-    :uy: Uruguay
-    :uz: Uzbekistan
-    :va: Vatican City
-    :vc: St Vincent & the Grenadines
-    :ve: Venezuela
-    :vg: British Virgin Islands
-    :vi: US Virgin Islands
-    :vn: Vietnam
-    :vu: Vanuatu
-    :wf: Wallis & Futuna
-    :ws: Samoa
-    :xa: Pseudo-Accents
-    :xb: Pseudo-Bidi
-    :xk: Kosovo
-    :ye: Yemen
-    :yt: Mayotte
-    :za: South Africa
-    :zm: Zambia
-    :zw: Zimbabwe
-    :zz: Unknown Region
+    :001:
+      :default: world
+    :002:
+      :default: Africa
+    :003:
+      :default: North America
+    :005:
+      :default: South America
+    :009:
+      :default: Oceania
+    :011:
+      :default: Western Africa
+    :013:
+      :default: Central America
+    :014:
+      :default: Eastern Africa
+    :015:
+      :default: Northern Africa
+    :017:
+      :default: Middle Africa
+    :018:
+      :default: Southern Africa
+    :019:
+      :default: Americas
+    :021:
+      :default: Northern America
+    :029:
+      :default: Caribbean
+    :030:
+      :default: Eastern Asia
+    :034:
+      :default: Southern Asia
+    :035:
+      :default: Southeast Asia
+    :039:
+      :default: Southern Europe
+    :053:
+      :default: Australasia
+    :054:
+      :default: Melanesia
+    :057:
+      :default: Micronesian Region
+    :061:
+      :default: Polynesia
+    :142:
+      :default: Asia
+    :143:
+      :default: Central Asia
+    :145:
+      :default: Western Asia
+    :150:
+      :default: Europe
+    :151:
+      :default: Eastern Europe
+    :154:
+      :default: Northern Europe
+    :155:
+      :default: Western Europe
+    :202:
+      :default: Sub-Saharan Africa
+    :419:
+      :default: Latin America
+    :ac:
+      :default: Ascension Island
+    :ad:
+      :default: Andorra
+    :ae:
+      :default: United Arab Emirates
+    :af:
+      :default: Afghanistan
+    :ag:
+      :default: Antigua & Barbuda
+    :ai:
+      :default: Anguilla
+    :al:
+      :default: Albania
+    :am:
+      :default: Armenia
+    :ao:
+      :default: Angola
+    :aq:
+      :default: Antarctica
+    :ar:
+      :default: Argentina
+    :as:
+      :default: American Samoa
+    :at:
+      :default: Austria
+    :au:
+      :default: Australia
+    :aw:
+      :default: Aruba
+    :ax:
+      :default: Åland Islands
+    :az:
+      :default: Azerbaijan
+    :ba:
+      :default: Bosnia & Herzegovina
+      :short: Bosnia
+    :bb:
+      :default: Barbados
+    :bd:
+      :default: Bangladesh
+    :be:
+      :default: Belgium
+    :bf:
+      :default: Burkina Faso
+    :bg:
+      :default: Bulgaria
+    :bh:
+      :default: Bahrain
+    :bi:
+      :default: Burundi
+    :bj:
+      :default: Benin
+    :bl:
+      :default: St Barthélemy
+    :bm:
+      :default: Bermuda
+    :bn:
+      :default: Brunei
+    :bo:
+      :default: Bolivia
+    :bq:
+      :default: Caribbean Netherlands
+    :br:
+      :default: Brazil
+    :bs:
+      :default: Bahamas
+    :bt:
+      :default: Bhutan
+    :bv:
+      :default: Bouvet Island
+    :bw:
+      :default: Botswana
+    :by:
+      :default: Belarus
+    :bz:
+      :default: Belize
+    :ca:
+      :default: Canada
+    :cc:
+      :default: Cocos (Keeling) Islands
+      :short: Cocos Islands
+    :cd:
+      :default: Congo - Kinshasa
+      :variant: Congo (DRC)
+    :cf:
+      :default: Central African Republic
+    :cg:
+      :default: Congo - Brazzaville
+      :variant: Congo (Republic)
+    :ch:
+      :default: Switzerland
+    :ci:
+      :default: Côte d’Ivoire
+      :variant: Ivory Coast
+    :ck:
+      :default: Cook Islands
+    :cl:
+      :default: Chile
+    :cm:
+      :default: Cameroon
+    :cn:
+      :default: China
+    :co:
+      :default: Colombia
+    :cp:
+      :default: Clipperton Island
+    :cq:
+      :default: Sark
+    :cr:
+      :default: Costa Rica
+    :cu:
+      :default: Cuba
+    :cv:
+      :default: Cape Verde
+      :variant: Cabo Verde
+    :cw:
+      :default: Curaçao
+    :cx:
+      :default: Christmas Island
+    :cy:
+      :default: Cyprus
+    :cz:
+      :default: Czechia
+      :variant: Czech Republic
+    :de:
+      :default: Germany
+    :dg:
+      :default: Diego Garcia
+    :dj:
+      :default: Djibouti
+    :dk:
+      :default: Denmark
+    :dm:
+      :default: Dominica
+    :do:
+      :default: Dominican Republic
+    :dz:
+      :default: Algeria
+    :ea:
+      :default: Ceuta & Melilla
+    :ec:
+      :default: Ecuador
+    :ee:
+      :default: Estonia
+    :eg:
+      :default: Egypt
+    :eh:
+      :default: Western Sahara
+    :er:
+      :default: Eritrea
+    :es:
+      :default: Spain
+    :et:
+      :default: Ethiopia
+    :eu:
+      :default: European Union
+    :ez:
+      :default: Eurozone
+    :fi:
+      :default: Finland
+    :fj:
+      :default: Fiji
+    :fk:
+      :default: Falkland Islands
+      :variant: Falkland Islands (Islas Malvinas)
+    :fm:
+      :default: Micronesia
+    :fo:
+      :default: Faroe Islands
+    :fr:
+      :default: France
+    :ga:
+      :default: Gabon
+    :gb:
+      :default: United Kingdom
+      :short: UK
+    :gd:
+      :default: Grenada
+    :ge:
+      :default: Georgia
+    :gf:
+      :default: French Guiana
+    :gg:
+      :default: Guernsey
+    :gh:
+      :default: Ghana
+    :gi:
+      :default: Gibraltar
+    :gl:
+      :default: Greenland
+    :gm:
+      :default: Gambia
+    :gn:
+      :default: Guinea
+    :gp:
+      :default: Guadeloupe
+    :gq:
+      :default: Equatorial Guinea
+    :gr:
+      :default: Greece
+    :gs:
+      :default: South Georgia & South Sandwich Islands
+    :gt:
+      :default: Guatemala
+    :gu:
+      :default: Guam
+    :gw:
+      :default: Guinea-Bissau
+    :gy:
+      :default: Guyana
+    :hk:
+      :default: Hong Kong SAR China
+      :short: Hong Kong
+    :hm:
+      :default: Heard Island & McDonald Islands
+      :short: Heard & McDonald Islands
+    :hn:
+      :default: Honduras
+    :hr:
+      :default: Croatia
+    :ht:
+      :default: Haiti
+    :hu:
+      :default: Hungary
+    :ic:
+      :default: Canary Islands
+    :id:
+      :default: Indonesia
+    :ie:
+      :default: Ireland
+    :il:
+      :default: Israel
+    :im:
+      :default: Isle of Man
+    :in:
+      :default: India
+    :io:
+      :default: British Indian Ocean Territory
+      :chagos: Chagos Archipelago
+    :iq:
+      :default: Iraq
+    :ir:
+      :default: Iran
+    :is:
+      :default: Iceland
+    :it:
+      :default: Italy
+    :je:
+      :default: Jersey
+    :jm:
+      :default: Jamaica
+    :jo:
+      :default: Jordan
+    :jp:
+      :default: Japan
+    :ke:
+      :default: Kenya
+    :kg:
+      :default: Kyrgyzstan
+    :kh:
+      :default: Cambodia
+    :ki:
+      :default: Kiribati
+    :km:
+      :default: Comoros
+    :kn:
+      :default: St Kitts & Nevis
+    :kp:
+      :default: North Korea
+    :kr:
+      :default: South Korea
+    :kw:
+      :default: Kuwait
+    :ky:
+      :default: Cayman Islands
+    :kz:
+      :default: Kazakhstan
+    :la:
+      :default: Laos
+    :lb:
+      :default: Lebanon
+    :lc:
+      :default: St Lucia
+    :li:
+      :default: Liechtenstein
+    :lk:
+      :default: Sri Lanka
+    :lr:
+      :default: Liberia
+    :ls:
+      :default: Lesotho
+    :lt:
+      :default: Lithuania
+    :lu:
+      :default: Luxembourg
+    :lv:
+      :default: Latvia
+    :ly:
+      :default: Libya
+    :ma:
+      :default: Morocco
+    :mc:
+      :default: Monaco
+    :md:
+      :default: Moldova
+    :me:
+      :default: Montenegro
+    :mf:
+      :default: St Martin
+    :mg:
+      :default: Madagascar
+    :mh:
+      :default: Marshall Islands
+    :mk:
+      :default: North Macedonia
+    :ml:
+      :default: Mali
+    :mm:
+      :default: Myanmar (Burma)
+      :short: Myanmar
+    :mn:
+      :default: Mongolia
+    :mo:
+      :default: Macao SAR China
+      :short: Macao
+    :mp:
+      :default: Northern Mariana Islands
+    :mq:
+      :default: Martinique
+    :mr:
+      :default: Mauritania
+    :ms:
+      :default: Montserrat
+    :mt:
+      :default: Malta
+    :mu:
+      :default: Mauritius
+    :mv:
+      :default: Maldives
+    :mw:
+      :default: Malawi
+    :mx:
+      :default: Mexico
+    :my:
+      :default: Malaysia
+    :mz:
+      :default: Mozambique
+    :na:
+      :default: Namibia
+    :nc:
+      :default: New Caledonia
+    :ne:
+      :default: Niger
+    :nf:
+      :default: Norfolk Island
+    :ng:
+      :default: Nigeria
+    :ni:
+      :default: Nicaragua
+    :nl:
+      :default: Netherlands
+    :no:
+      :default: Norway
+    :np:
+      :default: Nepal
+    :nr:
+      :default: Nauru
+      :variant: Naoero
+    :nu:
+      :default: Niue
+    :nz:
+      :default: New Zealand
+      :variant: Aotearoa New Zealand
+    :om:
+      :default: Oman
+    :pa:
+      :default: Panama
+    :pe:
+      :default: Peru
+    :pf:
+      :default: French Polynesia
+    :pg:
+      :default: Papua New Guinea
+    :ph:
+      :default: Philippines
+    :pk:
+      :default: Pakistan
+    :pl:
+      :default: Poland
+    :pm:
+      :default: St Pierre & Miquelon
+    :pn:
+      :default: Pitcairn Islands
+      :short: Pitcairn
+    :pr:
+      :default: Puerto Rico
+    :ps:
+      :default: Palestinian Territories
+      :short: Palestine
+    :pt:
+      :default: Portugal
+    :pw:
+      :default: Palau
+    :py:
+      :default: Paraguay
+    :qa:
+      :default: Qatar
+    :qo:
+      :default: Outlying Oceania
+    :re:
+      :default: Réunion
+    :ro:
+      :default: Romania
+    :rs:
+      :default: Serbia
+    :ru:
+      :default: Russia
+    :rw:
+      :default: Rwanda
+    :sa:
+      :default: Saudi Arabia
+    :sb:
+      :default: Solomon Islands
+    :sc:
+      :default: Seychelles
+    :sd:
+      :default: Sudan
+    :se:
+      :default: Sweden
+    :sg:
+      :default: Singapore
+    :sh:
+      :default: St Helena, Ascension & Tristan da Cunha
+      :short: St Helena
+    :si:
+      :default: Slovenia
+    :sj:
+      :default: Svalbard & Jan Mayen
+    :sk:
+      :default: Slovakia
+    :sl:
+      :default: Sierra Leone
+    :sm:
+      :default: San Marino
+    :sn:
+      :default: Senegal
+    :so:
+      :default: Somalia
+    :sr:
+      :default: Suriname
+    :ss:
+      :default: South Sudan
+    :st:
+      :default: São Tomé & Príncipe
+    :sv:
+      :default: El Salvador
+    :sx:
+      :default: Sint Maarten
+    :sy:
+      :default: Syria
+    :sz:
+      :default: Eswatini
+      :variant: Swaziland
+    :ta:
+      :default: Tristan da Cunha
+    :tc:
+      :default: Turks & Caicos Islands
+    :td:
+      :default: Chad
+    :tf:
+      :default: French Southern and Antarctic Lands
+      :short: French Southern Territories
+    :tg:
+      :default: Togo
+    :th:
+      :default: Thailand
+    :tj:
+      :default: Tajikistan
+    :tk:
+      :default: Tokelau
+    :tl:
+      :default: Timor-Leste
+      :variant: East Timor
+    :tm:
+      :default: Turkmenistan
+    :tn:
+      :default: Tunisia
+    :to:
+      :default: Tonga
+    :tr:
+      :default: Türkiye
+      :variant: Turkey
+    :tt:
+      :default: Trinidad & Tobago
+    :tv:
+      :default: Tuvalu
+    :tw:
+      :default: Taiwan
+    :tz:
+      :default: Tanzania
+    :ua:
+      :default: Ukraine
+    :ug:
+      :default: Uganda
+    :um:
+      :default: US Outlying Islands
+    :un:
+      :default: United Nations
+      :short: UN
+    :us:
+      :default: United States
+      :short: US
+    :uy:
+      :default: Uruguay
+    :uz:
+      :default: Uzbekistan
+    :va:
+      :default: Vatican City
+    :vc:
+      :default: St Vincent & the Grenadines
+    :ve:
+      :default: Venezuela
+    :vg:
+      :default: British Virgin Islands
+    :vi:
+      :default: US Virgin Islands
+    :vn:
+      :default: Vietnam
+    :vu:
+      :default: Vanuatu
+    :wf:
+      :default: Wallis & Futuna
+    :ws:
+      :default: Samoa
+    :xa:
+      :default: Pseudo-Accents
+    :xb:
+      :default: Pseudo-Bidi
+    :xk:
+      :default: Kosovo
+    :ye:
+      :default: Yemen
+    :yt:
+      :default: Mayotte
+    :za:
+      :default: South Africa
+    :zm:
+      :default: Zambia
+    :zw:
+      :default: Zimbabwe
+    :zz:
+      :default: Unknown Region

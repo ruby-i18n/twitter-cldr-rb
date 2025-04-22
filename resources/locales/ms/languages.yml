@@ -1,499 +1,1008 @@
 ---
 :ms:
   :languages:
-    :aa: Afar
-    :ab: Abkhazia
-    :ace: Aceh
-    :ach: Akoli
-    :ada: Adangme
-    :ady: Adyghe
-    :ae: Avestan
-    :aeb: Arab Tunisia
-    :af: Afrikaans
-    :agq: Aghem
-    :ain: Ainu
-    :ak: Akan
-    :ale: Aleut
-    :alt: Altai Selatan
-    :am: Amharic
-    :an: Aragon
-    :ann: Obolo
-    :anp: Angika
-    :ar: Arab
-    :ar-001: Arab Standard Moden
-    :arn: Mapuche
-    :arp: Arapaho
-    :arq: Arab Algeria
-    :ars: Arab Najdi
-    :ary: Arab Maghribi
-    :arz: Arab Mesir
-    :as: Assam
-    :asa: Asu
-    :ast: Asturia
-    :atj: Atikamekw
-    :av: Avaric
-    :awa: Awadhi
-    :ay: Aymara
-    :az: Azerbaijan
-    :ba: Bashkir
-    :bal: Baluchi
-    :ban: Bali
-    :bas: Basaa
-    :bax: Bamun
-    :bbj: Ghomala
-    :be: Belarus
-    :bej: Beja
-    :bem: Bemba
-    :bez: Bena
-    :bfd: Bafut
-    :bg: Bulgaria
-    :bgc: Haryanvi
-    :bgn: Balochi Barat
-    :bho: Bhojpuri
-    :bi: Bislama
-    :bin: Bini
-    :bkm: Kom
-    :bla: Siksika
-    :blo: Anii
-    :bm: Bambara
-    :bn: Benggali
-    :bo: Tibet
-    :bpy: Bishnupriya
-    :br: Breton
-    :brh: Brahui
-    :brx: Bodo
-    :bs: Bosnia
-    :bss: Akoose
-    :bua: Buriat
-    :bug: Bugis
-    :bum: Bulu
-    :byn: Blin
-    :byv: Medumba
-    :ca: Catalonia
-    :cay: Cayuga
-    :ccp: Chakma
-    :ce: Chechen
-    :ceb: Cebuano
-    :cgg: Chiga
-    :ch: Chamorro
-    :chk: Chukese
-    :chm: Mari
-    :cho: Choctaw
-    :chp: Chipewyan
-    :chr: Cherokee
-    :chy: Cheyenne
-    :ckb: Kurdi Tengah
-    :clc: Chilcotin
-    :co: Corsica
-    :cop: Coptic
-    :crg: Michif
-    :crh: Turki Krimea
-    :crj: Cree Tenggara
-    :crk: Plains Cree
-    :crl: Timur Laut Cree
-    :crm: Moose Cree
-    :crr: Carolina Algonquian
-    :crs: Perancis Seselwa Creole
-    :cs: Czech
-    :csw: Swampy Cree
-    :cu: Slavik Gereja
-    :cv: Chuvash
-    :cy: Wales
-    :da: Denmark
-    :dak: Dakota
-    :dar: Dargwa
-    :dav: Taita
-    :de: Jerman
-    :de-AT: Jerman Austria
-    :de-CH: Jerman Halus Switzerland
-    :dgr: Dogrib
-    :dje: Zarma
-    :doi: Dogri
-    :dsb: Sorbian Rendah
-    :dua: Duala
-    :dv: Divehi
-    :dyo: Jola-Fonyi
-    :dz: Dzongkha
-    :dzg: Dazaga
-    :ebu: Embu
-    :ee: Ewe
-    :efi: Efik
-    :eka: Ekajuk
-    :el: Greek
-    :en: Inggeris
-    :en-AU: Inggeris Australia
-    :en-CA: Inggeris Kanada
-    :en-GB: Inggeris British
-    :en-US: Inggeris AS
-    :eo: Esperanto
-    :es: Sepanyol
-    :es-419: Sepanyol Amerika Latin
-    :es-ES: Sepanyol Eropah
-    :es-MX: Sepanyol Mexico
-    :et: Estonia
-    :eu: Basque
-    :ewo: Ewondo
-    :fa: Parsi
-    :fa-AF: Dari
-    :ff: Fulah
-    :fi: Finland
-    :fil: Filipina
-    :fj: Fiji
-    :fo: Faroe
-    :fon: Fon
-    :fr: Perancis
-    :fr-CA: Perancis Kanada
-    :fr-CH: Perancis Switzerland
-    :frc: Perancis Cajun
-    :frr: Frisian Utara
-    :fur: Friulian
-    :fy: Frisian Barat
-    :ga: Ireland
-    :gaa: Ga
-    :gag: Gagauz
-    :gan: Cina Gan
-    :gba: Gbaya
-    :gbz: Zoroastrian Dari
-    :gd: Scots Gaelic
-    :gez: Geez
-    :gil: Kiribati
-    :gl: Galicia
-    :glk: Gilaki
-    :gn: Guarani
-    :gor: Gorontalo
-    :grc: Greek Purba
-    :gsw: Jerman Switzerland
-    :gu: Gujarat
-    :guz: Gusii
-    :gv: Manx
-    :gwi: Gwichʼin
-    :ha: Hausa
-    :hai: Haida
-    :hak: Cina Hakka
-    :haw: Hawaii
-    :hax: Haida Selatan
-    :he: Ibrani
-    :hi: Hindi
-    :hil: Hiligaynon
-    :hmn: Hmong
-    :hr: Croatia
-    :hsb: Sorbian Atas
-    :hsn: Cina Xiang
-    :ht: Kreol Haiti
-    :hu: Hungary
-    :hup: Hupa
-    :hur: Halkomelem
-    :hy: Armenia
-    :hz: Herero
-    :ia: Interlingua
-    :iba: Iban
-    :ibb: Ibibio
-    :id: Indonesia
-    :ie: Interlingue
-    :ig: Igbo
-    :ii: Sichuan Yi
-    :ikt: Inuktitut Kanada Barat
-    :ilo: Iloko
-    :inh: Ingush
-    :io: Ido
-    :is: Iceland
-    :it: Itali
-    :iu: Inuktitut
-    :ja: Jepun
-    :jbo: Lojban
-    :jgo: Ngomba
-    :jmc: Machame
-    :jv: Jawa
-    :ka: Georgia
-    :kab: Kabyle
-    :kac: Kachin
-    :kaj: Jju
-    :kam: Kamba
-    :kbd: Kabardia
-    :kbl: Kanembu
-    :kcg: Tyap
-    :kde: Makonde
-    :kea: Kabuverdianu
-    :kfo: Koro
-    :kg: Kongo
-    :kgp: Kaingang
-    :kha: Khasi
-    :khq: Koyra Chiini
-    :khw: Khowar
-    :ki: Kikuya
-    :kj: Kuanyama
-    :kk: Kazakhstan
-    :kkj: Kako
-    :kl: Kalaallisut
-    :kln: Kalenjin
-    :km: Khmer
-    :kmb: Kimbundu
-    :kn: Kannada
-    :ko: Korea
-    :koi: Komi-Permyak
-    :kok: Konkani
-    :kpe: Kpelle
-    :kr: Kanuri
-    :krc: Karachay-Balkar
-    :krl: Karelian
-    :kru: Kurukh
-    :ks: Kashmir
-    :ksb: Shambala
-    :ksf: Bafia
-    :ksh: Colognian
-    :ku: Kurmanji
-    :kum: Kumyk
-    :kv: Komi
-    :kw: Cornish
-    :kwk: Kwak’wala
-    :kxv: Kuvi
-    :ky: Kirghiz
-    :la: Latin
-    :lad: Ladino
-    :lag: Langi
-    :lah: Lahnda
-    :lb: Luxembourg
-    :lez: Lezghian
-    :lg: Ganda
-    :li: Limburgish
-    :lij: Liguria
-    :lil: Lillooet
-    :lkt: Lakota
-    :lmo: Lombard
-    :ln: Lingala
-    :lo: Laos
-    :lou: Kreol Louisiana
-    :loz: Lozi
-    :lrc: Luri Utara
-    :lsm: Saamia
-    :lt: Lithuania
-    :lu: Luba-Katanga
-    :lua: Luba-Lulua
-    :lun: Lunda
-    :luo: Luo
-    :lus: Mizo
-    :luy: Luyia
-    :lv: Latvia
-    :mad: Madura
-    :maf: Mafa
-    :mag: Magahi
-    :mai: Maithili
-    :mak: Makasar
-    :mas: Masai
-    :mde: Maba
-    :mdf: Moksha
-    :men: Mende
-    :mer: Meru
-    :mfe: Morisyen
-    :mg: Malagasy
-    :mgh: Makhuwa-Meetto
-    :mgo: Meta’
-    :mh: Marshall
-    :mi: Maori
-    :mic: Micmac
-    :min: Minangkabau
-    :mk: Macedonia
-    :ml: Malayalam
-    :mn: Mongolia
-    :mni: Manipuri
-    :moe: Innu-aimun
-    :moh: Mohawk
-    :mos: Mossi
-    :mr: Marathi
-    :ms: Melayu
-    :mt: Malta
-    :mua: Mundang
-    :mul: Pelbagai Bahasa
-    :mus: Creek
-    :mwl: Mirandese
-    :my: Burma
-    :mye: Myene
-    :myv: Erzya
-    :mzn: Mazanderani
-    :na: Nauru
-    :nan: Cina Min Nan
-    :nap: Neapolitan
-    :naq: Nama
-    :nb: Bokmal Norway
-    :nd: Ndebele Utara
-    :nds: Jerman Rendah
-    :nds-NL: Saxon Rendah
-    :ne: Nepal
-    :new: Newari
-    :ng: Ndonga
-    :nia: Nias
-    :niu: Niu
-    :nl: Belanda
-    :nl-BE: Flemish
-    :nmg: Kwasio
-    :nn: Nynorsk Norway
-    :nnh: Ngiemboon
-    :no: Norway
-    :nog: Nogai
-    :nqo: N’ko
-    :nr: Ndebele Selatan
-    :nso: Sotho Utara
-    :nus: Nuer
-    :nv: Navajo
-    :ny: Nyanja
-    :nyn: Nyankole
-    :oc: Occitania
-    :ojb: Ojibwa Barat Laut
-    :ojc: Ojibwa Tengah
-    :ojs: Oji-Cree
-    :ojw: Ojibwa Barat
-    :oka: Okanagan
-    :om: Oromo
-    :or: Odia
-    :os: Ossete
-    :osa: Osage
-    :pa: Punjabi
-    :pag: Pangasinan
-    :pam: Pampanga
-    :pap: Papiamento
-    :pau: Palauan
-    :pcm: Nigerian Pidgin
-    :pis: Pijin
-    :pl: Poland
-    :pms: Piedmont
-    :pqm: Maliseet-Passamaquoddy
-    :prg: Prusia
-    :ps: Pashto
-    :pt: Portugis
-    :pt-BR: Portugis Brazil
-    :pt-PT: Portugis Eropah
-    :qu: Quechua
-    :quc: Kʼicheʼ
-    :raj: Rajasthani
-    :rap: Rapanui
-    :rar: Rarotonga
-    :rhg: Rohingya
-    :rm: Romansh
-    :rn: Rundi
-    :ro: Romania
-    :ro-MD: Moldavia
-    :rof: Rombo
-    :ru: Rusia
-    :rup: Aromanian
-    :rw: Kinyarwanda
-    :rwk: Rwa
-    :sa: Sanskrit
-    :sad: Sandawe
-    :sah: Sakha
-    :saq: Samburu
-    :sat: Santali
-    :sba: Ngambay
-    :sbp: Sangu
-    :sc: Sardinia
-    :scn: Sicili
-    :sco: Scots
-    :sd: Sindhi
-    :sdh: Kurdish Selatan
-    :se: Sami Utara
-    :see: Seneca
-    :seh: Sena
-    :ses: Koyraboro Senni
-    :sg: Sango
-    :sh: SerboCroatia
-    :shi: Tachelhit
-    :shn: Shan
-    :shu: Arab Chadian
-    :si: Sinhala
-    :sk: Slovak
-    :sl: Slovenia
-    :slh: Lushootseed Selatan
-    :sm: Samoa
-    :sma: Sami Selatan
-    :smj: Lule Sami
-    :smn: Inari Sami
-    :sms: Skolt Sami
-    :sn: Shona
-    :snk: Soninke
-    :so: Somali
-    :sq: Albania
-    :sr: Serbia
-    :srn: Sranan Tongo
-    :ss: Swati
-    :ssy: Saho
-    :st: Sotho Selatan
-    :str: Straits Salish
-    :su: Sunda
-    :suk: Sukuma
-    :sv: Sweden
-    :sw: Swahili
-    :sw-CD: Congo Swahili
-    :swb: Comoria
-    :syr: Syriac
-    :szl: Silesia
-    :ta: Tamil
-    :tce: Tutchone Selatan
-    :te: Telugu
-    :tem: Timne
-    :teo: Teso
-    :tet: Tetum
-    :tg: Tajik
-    :tgx: Tagish
-    :th: Thai
-    :tht: Tahltan
-    :ti: Tigrinya
-    :tig: Tigre
-    :tk: Turkmen
-    :tlh: Klingon
-    :tli: Tlingit
-    :tly: Talysh
-    :tn: Tswana
-    :to: Tonga
-    :tok: Toki Pona
-    :tpi: Tok Pisin
-    :tr: Turki
-    :trv: Taroko
-    :ts: Tsonga
-    :tt: Tatar
-    :ttm: Tutchone Utara
-    :tum: Tumbuka
-    :tvl: Tuvalu
-    :tw: Twi
-    :twq: Tasawaq
-    :ty: Tahiti
-    :tyv: Tuvinian
-    :tzm: Tamazight Atlas Tengah
-    :udm: Udmurt
-    :ug: Uyghur
-    :uk: Ukraine
-    :umb: Umbundu
-    :und: Bahasa Tidak Diketahui
-    :ur: Urdu
-    :uz: Uzbekistan
-    :vai: Vai
-    :ve: Venda
-    :vec: Venetia
-    :vi: Vietnam
-    :vmw: Makhuwa
-    :vo: Volapük
-    :vun: Vunjo
-    :wa: Walloon
-    :wae: Walser
-    :wal: Wolaytta
-    :war: Waray
-    :wbp: Warlpiri
-    :wo: Wolof
-    :wuu: Cina Wu
-    :xal: Kalmyk
-    :xh: Xhosa
-    :xnr: Kangri
-    :xog: Soga
-    :yav: Yangben
-    :ybb: Yemba
-    :yi: Yiddish
-    :yo: Yoruba
-    :yrl: Nheengatu
-    :yue: Kantonis
-    :za: Zhuang
-    :zgh: Tamazight Maghribi Standard
-    :zh: Cina
-    :zh-Hans: Cina Ringkas
-    :zh-Hant: Cina Tradisional
-    :zu: Zulu
-    :zun: Zuni
-    :zxx: Tiada kandungan linguistik
-    :zza: Zaza
+    :aa:
+      :default: Afar
+    :ab:
+      :default: Abkhazia
+    :ace:
+      :default: Aceh
+    :ach:
+      :default: Akoli
+    :ada:
+      :default: Adangme
+    :ady:
+      :default: Adyghe
+    :ae:
+      :default: Avestan
+    :aeb:
+      :default: Arab Tunisia
+    :af:
+      :default: Afrikaans
+    :agq:
+      :default: Aghem
+    :ain:
+      :default: Ainu
+    :ak:
+      :default: Akan
+    :ale:
+      :default: Aleut
+    :alt:
+      :default: Altai Selatan
+    :am:
+      :default: Amharic
+    :an:
+      :default: Aragon
+    :ann:
+      :default: Obolo
+    :anp:
+      :default: Angika
+    :ar:
+      :default: Arab
+    :ar-001:
+      :default: Arab Standard Moden
+    :arn:
+      :default: Mapuche
+    :arp:
+      :default: Arapaho
+    :arq:
+      :default: Arab Algeria
+    :ars:
+      :default: Arab Najdi
+    :ary:
+      :default: Arab Maghribi
+    :arz:
+      :default: Arab Mesir
+    :as:
+      :default: Assam
+    :asa:
+      :default: Asu
+    :ast:
+      :default: Asturia
+    :atj:
+      :default: Atikamekw
+    :av:
+      :default: Avaric
+    :awa:
+      :default: Awadhi
+    :ay:
+      :default: Aymara
+    :az:
+      :default: Azerbaijan
+      :short: Azeri
+    :ba:
+      :default: Bashkir
+    :bal:
+      :default: Baluchi
+    :ban:
+      :default: Bali
+    :bas:
+      :default: Basaa
+    :bax:
+      :default: Bamun
+    :bbj:
+      :default: Ghomala
+    :be:
+      :default: Belarus
+    :bej:
+      :default: Beja
+    :bem:
+      :default: Bemba
+    :bez:
+      :default: Bena
+    :bfd:
+      :default: Bafut
+    :bg:
+      :default: Bulgaria
+    :bgc:
+      :default: Haryanvi
+    :bgn:
+      :default: Balochi Barat
+    :bho:
+      :default: Bhojpuri
+    :bi:
+      :default: Bislama
+    :bin:
+      :default: Bini
+    :bkm:
+      :default: Kom
+    :bla:
+      :default: Siksika
+    :blo:
+      :default: Anii
+    :bm:
+      :default: Bambara
+    :bn:
+      :default: Benggali
+    :bo:
+      :default: Tibet
+    :bpy:
+      :default: Bishnupriya
+    :br:
+      :default: Breton
+    :brh:
+      :default: Brahui
+    :brx:
+      :default: Bodo
+    :bs:
+      :default: Bosnia
+    :bss:
+      :default: Akoose
+    :bua:
+      :default: Buriat
+    :bug:
+      :default: Bugis
+    :bum:
+      :default: Bulu
+    :byn:
+      :default: Blin
+    :byv:
+      :default: Medumba
+    :ca:
+      :default: Catalonia
+    :cay:
+      :default: Cayuga
+    :ccp:
+      :default: Chakma
+    :ce:
+      :default: Chechen
+    :ceb:
+      :default: Cebuano
+    :cgg:
+      :default: Chiga
+    :ch:
+      :default: Chamorro
+    :chk:
+      :default: Chukese
+    :chm:
+      :default: Mari
+    :cho:
+      :default: Choctaw
+    :chp:
+      :default: Chipewyan
+    :chr:
+      :default: Cherokee
+    :chy:
+      :default: Cheyenne
+    :ckb:
+      :default: Kurdi Tengah
+      :menu: Kurdi, Tengah
+      :variant: Kurdi, Sorani
+    :clc:
+      :default: Chilcotin
+    :co:
+      :default: Corsica
+    :cop:
+      :default: Coptic
+    :crg:
+      :default: Michif
+    :crh:
+      :default: Turki Krimea
+    :crj:
+      :default: Cree Tenggara
+    :crk:
+      :default: Plains Cree
+    :crl:
+      :default: Timur Laut Cree
+    :crm:
+      :default: Moose Cree
+    :crr:
+      :default: Carolina Algonquian
+    :crs:
+      :default: Perancis Seselwa Creole
+    :cs:
+      :default: Czech
+    :csw:
+      :default: Swampy Cree
+    :cu:
+      :default: Slavik Gereja
+    :cv:
+      :default: Chuvash
+    :cy:
+      :default: Wales
+    :da:
+      :default: Denmark
+    :dak:
+      :default: Dakota
+    :dar:
+      :default: Dargwa
+    :dav:
+      :default: Taita
+    :de:
+      :default: Jerman
+    :de-AT:
+      :default: Jerman Austria
+    :de-CH:
+      :default: Jerman Halus Switzerland
+    :dgr:
+      :default: Dogrib
+    :dje:
+      :default: Zarma
+    :doi:
+      :default: Dogri
+    :dsb:
+      :default: Sorbian Rendah
+    :dua:
+      :default: Duala
+    :dv:
+      :default: Divehi
+    :dyo:
+      :default: Jola-Fonyi
+    :dz:
+      :default: Dzongkha
+    :dzg:
+      :default: Dazaga
+    :ebu:
+      :default: Embu
+    :ee:
+      :default: Ewe
+    :efi:
+      :default: Efik
+    :eka:
+      :default: Ekajuk
+    :el:
+      :default: Greek
+    :en:
+      :default: Inggeris
+    :en-AU:
+      :default: Inggeris Australia
+    :en-CA:
+      :default: Inggeris Kanada
+    :en-GB:
+      :default: Inggeris British
+      :short: Inggeris U.K.
+    :en-US:
+      :default: Inggeris AS
+      :short: Inggeris A.S.
+    :eo:
+      :default: Esperanto
+    :es:
+      :default: Sepanyol
+    :es-419:
+      :default: Sepanyol Amerika Latin
+    :es-ES:
+      :default: Sepanyol Eropah
+    :es-MX:
+      :default: Sepanyol Mexico
+    :et:
+      :default: Estonia
+    :eu:
+      :default: Basque
+    :ewo:
+      :default: Ewondo
+    :fa:
+      :default: Parsi
+    :fa-AF:
+      :default: Dari
+    :ff:
+      :default: Fulah
+    :fi:
+      :default: Finland
+    :fil:
+      :default: Filipina
+    :fj:
+      :default: Fiji
+    :fo:
+      :default: Faroe
+    :fon:
+      :default: Fon
+    :fr:
+      :default: Perancis
+    :fr-CA:
+      :default: Perancis Kanada
+    :fr-CH:
+      :default: Perancis Switzerland
+    :frc:
+      :default: Perancis Cajun
+    :frr:
+      :default: Frisian Utara
+    :fur:
+      :default: Friulian
+    :fy:
+      :default: Frisian Barat
+    :ga:
+      :default: Ireland
+    :gaa:
+      :default: Ga
+    :gag:
+      :default: Gagauz
+    :gan:
+      :default: Cina Gan
+    :gba:
+      :default: Gbaya
+    :gbz:
+      :default: Zoroastrian Dari
+    :gd:
+      :default: Scots Gaelic
+    :gez:
+      :default: Geez
+    :gil:
+      :default: Kiribati
+    :gl:
+      :default: Galicia
+    :glk:
+      :default: Gilaki
+    :gn:
+      :default: Guarani
+    :gor:
+      :default: Gorontalo
+    :grc:
+      :default: Greek Purba
+    :gsw:
+      :default: Jerman Switzerland
+    :gu:
+      :default: Gujarat
+    :guz:
+      :default: Gusii
+    :gv:
+      :default: Manx
+    :gwi:
+      :default: Gwichʼin
+    :ha:
+      :default: Hausa
+    :hai:
+      :default: Haida
+    :hak:
+      :default: Cina Hakka
+    :haw:
+      :default: Hawaii
+    :hax:
+      :default: Haida Selatan
+    :he:
+      :default: Ibrani
+    :hi:
+      :default: Hindi
+    :hi-Latn:
+      :variant: Hinglish
+    :hil:
+      :default: Hiligaynon
+    :hmn:
+      :default: Hmong
+    :hr:
+      :default: Croatia
+    :hsb:
+      :default: Sorbian Atas
+    :hsn:
+      :default: Cina Xiang
+    :ht:
+      :default: Kreol Haiti
+    :hu:
+      :default: Hungary
+    :hup:
+      :default: Hupa
+    :hur:
+      :default: Halkomelem
+    :hy:
+      :default: Armenia
+    :hz:
+      :default: Herero
+    :ia:
+      :default: Interlingua
+    :iba:
+      :default: Iban
+    :ibb:
+      :default: Ibibio
+    :id:
+      :default: Indonesia
+    :ie:
+      :default: Interlingue
+    :ig:
+      :default: Igbo
+    :ii:
+      :default: Sichuan Yi
+    :ikt:
+      :default: Inuktitut Kanada Barat
+    :ilo:
+      :default: Iloko
+    :inh:
+      :default: Ingush
+    :io:
+      :default: Ido
+    :is:
+      :default: Iceland
+    :it:
+      :default: Itali
+    :iu:
+      :default: Inuktitut
+    :ja:
+      :default: Jepun
+    :jbo:
+      :default: Lojban
+    :jgo:
+      :default: Ngomba
+    :jmc:
+      :default: Machame
+    :jv:
+      :default: Jawa
+    :ka:
+      :default: Georgia
+    :kab:
+      :default: Kabyle
+    :kac:
+      :default: Kachin
+    :kaj:
+      :default: Jju
+    :kam:
+      :default: Kamba
+    :kbd:
+      :default: Kabardia
+    :kbl:
+      :default: Kanembu
+    :kcg:
+      :default: Tyap
+    :kde:
+      :default: Makonde
+    :kea:
+      :default: Kabuverdianu
+    :kfo:
+      :default: Koro
+    :kg:
+      :default: Kongo
+    :kgp:
+      :default: Kaingang
+    :kha:
+      :default: Khasi
+    :khq:
+      :default: Koyra Chiini
+    :khw:
+      :default: Khowar
+    :ki:
+      :default: Kikuya
+    :kj:
+      :default: Kuanyama
+    :kk:
+      :default: Kazakhstan
+    :kkj:
+      :default: Kako
+    :kl:
+      :default: Kalaallisut
+    :kln:
+      :default: Kalenjin
+    :km:
+      :default: Khmer
+    :kmb:
+      :default: Kimbundu
+    :kn:
+      :default: Kannada
+    :ko:
+      :default: Korea
+    :koi:
+      :default: Komi-Permyak
+    :kok:
+      :default: Konkani
+    :kpe:
+      :default: Kpelle
+    :kr:
+      :default: Kanuri
+    :krc:
+      :default: Karachay-Balkar
+    :krl:
+      :default: Karelian
+    :kru:
+      :default: Kurukh
+    :ks:
+      :default: Kashmir
+    :ksb:
+      :default: Shambala
+    :ksf:
+      :default: Bafia
+    :ksh:
+      :default: Colognian
+    :ku:
+      :default: Kurmanji
+    :kum:
+      :default: Kumyk
+    :kv:
+      :default: Komi
+    :kw:
+      :default: Cornish
+    :kwk:
+      :default: Kwak’wala
+    :kxv:
+      :default: Kuvi
+    :ky:
+      :default: Kirghiz
+    :la:
+      :default: Latin
+    :lad:
+      :default: Ladino
+    :lag:
+      :default: Langi
+    :lah:
+      :default: Lahnda
+    :lb:
+      :default: Luxembourg
+    :lez:
+      :default: Lezghian
+    :lg:
+      :default: Ganda
+    :li:
+      :default: Limburgish
+    :lij:
+      :default: Liguria
+    :lil:
+      :default: Lillooet
+    :lkt:
+      :default: Lakota
+    :lmo:
+      :default: Lombard
+    :ln:
+      :default: Lingala
+    :lo:
+      :default: Laos
+    :lou:
+      :default: Kreol Louisiana
+    :loz:
+      :default: Lozi
+    :lrc:
+      :default: Luri Utara
+    :lsm:
+      :default: Saamia
+    :lt:
+      :default: Lithuania
+    :lu:
+      :default: Luba-Katanga
+    :lua:
+      :default: Luba-Lulua
+    :lun:
+      :default: Lunda
+    :luo:
+      :default: Luo
+    :lus:
+      :default: Mizo
+    :luy:
+      :default: Luyia
+    :lv:
+      :default: Latvia
+    :mad:
+      :default: Madura
+    :maf:
+      :default: Mafa
+    :mag:
+      :default: Magahi
+    :mai:
+      :default: Maithili
+    :mak:
+      :default: Makasar
+    :mas:
+      :default: Masai
+    :mde:
+      :default: Maba
+    :mdf:
+      :default: Moksha
+    :men:
+      :default: Mende
+    :mer:
+      :default: Meru
+    :mfe:
+      :default: Morisyen
+    :mg:
+      :default: Malagasy
+    :mgh:
+      :default: Makhuwa-Meetto
+    :mgo:
+      :default: Meta’
+    :mh:
+      :default: Marshall
+    :mi:
+      :default: Maori
+    :mic:
+      :default: Micmac
+    :min:
+      :default: Minangkabau
+    :mk:
+      :default: Macedonia
+    :ml:
+      :default: Malayalam
+    :mn:
+      :default: Mongolia
+    :mni:
+      :default: Manipuri
+    :moe:
+      :default: Innu-aimun
+    :moh:
+      :default: Mohawk
+    :mos:
+      :default: Mossi
+    :mr:
+      :default: Marathi
+    :ms:
+      :default: Melayu
+    :mt:
+      :default: Malta
+    :mua:
+      :default: Mundang
+    :mul:
+      :default: Pelbagai Bahasa
+    :mus:
+      :default: Creek
+    :mwl:
+      :default: Mirandese
+    :my:
+      :default: Burma
+    :mye:
+      :default: Myene
+    :myv:
+      :default: Erzya
+    :mzn:
+      :default: Mazanderani
+    :na:
+      :default: Nauru
+    :nan:
+      :default: Cina Min Nan
+    :nap:
+      :default: Neapolitan
+    :naq:
+      :default: Nama
+    :nb:
+      :default: Bokmal Norway
+    :nd:
+      :default: Ndebele Utara
+    :nds:
+      :default: Jerman Rendah
+    :nds-NL:
+      :default: Saxon Rendah
+    :ne:
+      :default: Nepal
+    :new:
+      :default: Newari
+    :ng:
+      :default: Ndonga
+    :nia:
+      :default: Nias
+    :niu:
+      :default: Niu
+    :nl:
+      :default: Belanda
+    :nl-BE:
+      :default: Flemish
+    :nmg:
+      :default: Kwasio
+    :nn:
+      :default: Nynorsk Norway
+    :nnh:
+      :default: Ngiemboon
+    :no:
+      :default: Norway
+    :nog:
+      :default: Nogai
+    :nqo:
+      :default: N’ko
+    :nr:
+      :default: Ndebele Selatan
+    :nso:
+      :default: Sotho Utara
+    :nus:
+      :default: Nuer
+    :nv:
+      :default: Navajo
+    :ny:
+      :default: Nyanja
+    :nyn:
+      :default: Nyankole
+    :oc:
+      :default: Occitania
+    :ojb:
+      :default: Ojibwa Barat Laut
+    :ojc:
+      :default: Ojibwa Tengah
+    :ojs:
+      :default: Oji-Cree
+    :ojw:
+      :default: Ojibwa Barat
+    :oka:
+      :default: Okanagan
+    :om:
+      :default: Oromo
+    :or:
+      :default: Odia
+    :os:
+      :default: Ossete
+    :osa:
+      :default: Osage
+    :pa:
+      :default: Punjabi
+    :pag:
+      :default: Pangasinan
+    :pam:
+      :default: Pampanga
+    :pap:
+      :default: Papiamento
+    :pau:
+      :default: Palauan
+    :pcm:
+      :default: Nigerian Pidgin
+    :pis:
+      :default: Pijin
+    :pl:
+      :default: Poland
+    :pms:
+      :default: Piedmont
+    :pqm:
+      :default: Maliseet-Passamaquoddy
+    :prg:
+      :default: Prusia
+    :ps:
+      :default: Pashto
+      :variant: Pushto
+    :pt:
+      :default: Portugis
+    :pt-BR:
+      :default: Portugis Brazil
+    :pt-PT:
+      :default: Portugis Eropah
+    :qu:
+      :default: Quechua
+    :quc:
+      :default: Kʼicheʼ
+    :raj:
+      :default: Rajasthani
+    :rap:
+      :default: Rapanui
+    :rar:
+      :default: Rarotonga
+    :rhg:
+      :default: Rohingya
+    :rm:
+      :default: Romansh
+    :rn:
+      :default: Rundi
+    :ro:
+      :default: Romania
+    :ro-MD:
+      :default: Moldavia
+    :rof:
+      :default: Rombo
+    :ru:
+      :default: Rusia
+    :rup:
+      :default: Aromanian
+    :rw:
+      :default: Kinyarwanda
+    :rwk:
+      :default: Rwa
+    :sa:
+      :default: Sanskrit
+    :sad:
+      :default: Sandawe
+    :sah:
+      :default: Sakha
+    :saq:
+      :default: Samburu
+    :sat:
+      :default: Santali
+    :sba:
+      :default: Ngambay
+    :sbp:
+      :default: Sangu
+    :sc:
+      :default: Sardinia
+    :scn:
+      :default: Sicili
+    :sco:
+      :default: Scots
+    :sd:
+      :default: Sindhi
+    :sdh:
+      :default: Kurdish Selatan
+    :se:
+      :default: Sami Utara
+    :see:
+      :default: Seneca
+    :seh:
+      :default: Sena
+    :ses:
+      :default: Koyraboro Senni
+    :sg:
+      :default: Sango
+    :sh:
+      :default: SerboCroatia
+    :shi:
+      :default: Tachelhit
+    :shn:
+      :default: Shan
+    :shu:
+      :default: Arab Chadian
+    :si:
+      :default: Sinhala
+    :sk:
+      :default: Slovak
+    :sl:
+      :default: Slovenia
+    :slh:
+      :default: Lushootseed Selatan
+    :sm:
+      :default: Samoa
+    :sma:
+      :default: Sami Selatan
+    :smj:
+      :default: Lule Sami
+    :smn:
+      :default: Inari Sami
+    :sms:
+      :default: Skolt Sami
+    :sn:
+      :default: Shona
+    :snk:
+      :default: Soninke
+    :so:
+      :default: Somali
+    :sq:
+      :default: Albania
+    :sr:
+      :default: Serbia
+    :srn:
+      :default: Sranan Tongo
+    :ss:
+      :default: Swati
+    :ssy:
+      :default: Saho
+    :st:
+      :default: Sotho Selatan
+    :str:
+      :default: Straits Salish
+    :su:
+      :default: Sunda
+    :suk:
+      :default: Sukuma
+    :sv:
+      :default: Sweden
+    :sw:
+      :default: Swahili
+    :sw-CD:
+      :default: Congo Swahili
+    :swb:
+      :default: Comoria
+    :syr:
+      :default: Syriac
+    :szl:
+      :default: Silesia
+    :ta:
+      :default: Tamil
+    :tce:
+      :default: Tutchone Selatan
+    :te:
+      :default: Telugu
+    :tem:
+      :default: Timne
+    :teo:
+      :default: Teso
+    :tet:
+      :default: Tetum
+    :tg:
+      :default: Tajik
+    :tgx:
+      :default: Tagish
+    :th:
+      :default: Thai
+    :tht:
+      :default: Tahltan
+    :ti:
+      :default: Tigrinya
+    :tig:
+      :default: Tigre
+    :tk:
+      :default: Turkmen
+    :tlh:
+      :default: Klingon
+    :tli:
+      :default: Tlingit
+    :tly:
+      :default: Talysh
+    :tn:
+      :default: Tswana
+    :to:
+      :default: Tonga
+    :tok:
+      :default: Toki Pona
+    :tpi:
+      :default: Tok Pisin
+    :tr:
+      :default: Turki
+    :trv:
+      :default: Taroko
+    :ts:
+      :default: Tsonga
+    :tt:
+      :default: Tatar
+    :ttm:
+      :default: Tutchone Utara
+    :tum:
+      :default: Tumbuka
+    :tvl:
+      :default: Tuvalu
+    :tw:
+      :default: Twi
+    :twq:
+      :default: Tasawaq
+    :ty:
+      :default: Tahiti
+    :tyv:
+      :default: Tuvinian
+    :tzm:
+      :default: Tamazight Atlas Tengah
+    :udm:
+      :default: Udmurt
+    :ug:
+      :default: Uyghur
+      :variant: Uighur
+    :uk:
+      :default: Ukraine
+    :umb:
+      :default: Umbundu
+    :und:
+      :default: Bahasa Tidak Diketahui
+    :ur:
+      :default: Urdu
+    :uz:
+      :default: Uzbekistan
+    :vai:
+      :default: Vai
+    :ve:
+      :default: Venda
+    :vec:
+      :default: Venetia
+    :vi:
+      :default: Vietnam
+    :vmw:
+      :default: Makhuwa
+    :vo:
+      :default: Volapük
+    :vun:
+      :default: Vunjo
+    :wa:
+      :default: Walloon
+    :wae:
+      :default: Walser
+    :wal:
+      :default: Wolaytta
+    :war:
+      :default: Waray
+    :wbp:
+      :default: Warlpiri
+    :wo:
+      :default: Wolof
+    :wuu:
+      :default: Cina Wu
+    :xal:
+      :default: Kalmyk
+    :xh:
+      :default: Xhosa
+    :xnr:
+      :default: Kangri
+    :xog:
+      :default: Soga
+    :yav:
+      :default: Yangben
+    :ybb:
+      :default: Yemba
+    :yi:
+      :default: Yiddish
+    :yo:
+      :default: Yoruba
+    :yrl:
+      :default: Nheengatu
+    :yue:
+      :default: Kantonis
+      :menu: Cina, Kantonis
+    :za:
+      :default: Zhuang
+    :zgh:
+      :default: Tamazight Maghribi Standard
+    :zh:
+      :default: Cina
+      :menu: Cina, Mandarin
+    :zh-Hans:
+      :default: Cina Ringkas
+      :long: Cina Mandarin Ringkas
+    :zh-Hant:
+      :default: Cina Tradisional
+      :long: Cina Mandarin Tradisional
+    :zu:
+      :default: Zulu
+    :zun:
+      :default: Zuni
+    :zxx:
+      :default: Tiada kandungan linguistik
+    :zza:
+      :default: Zaza

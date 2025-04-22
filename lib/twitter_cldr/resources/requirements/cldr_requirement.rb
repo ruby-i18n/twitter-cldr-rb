@@ -46,6 +46,10 @@ module TwitterCldr
           !node.attribute('alt').nil?
         end
 
+        def alt(node)
+          node.attribute('alt')&.value
+        end
+
         def draft?(node)
           draft = node.attribute('draft')
           draft && (

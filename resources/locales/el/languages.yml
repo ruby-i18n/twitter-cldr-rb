@@ -1,577 +1,1163 @@
 ---
 :el:
   :languages:
-    :aa: Αφάρ
-    :ab: Αμπχαζικά
-    :ace: Ατσινιζικά
-    :ach: Ακολί
-    :ada: Αντάνγκμε
-    :ady: Αντιγκέα
-    :ae: Αβεστάν
-    :af: Αφρικάανς
-    :afh: Αφριχίλι
-    :agq: Αγκέμ
-    :ain: Αϊνού
-    :ak: Ακάν
-    :akk: Ακάντιαν
-    :ale: Αλεούτ
-    :alt: Νότια Αλτάι
-    :am: Αμχαρικά
-    :an: Αραγονικά
-    :ang: Παλαιά Αγγλικά
-    :ann: Ομπόλο
-    :anp: Ανγκικά
-    :ar: Αραβικά
-    :ar-001: Σύγχρονα Τυπικά Αραβικά
-    :arc: Αραμαϊκά
-    :arn: Αραουκανικά
-    :arp: Αραπάχο
-    :ars: Αραβικά Νάτζντι
-    :arw: Αραγουάκ
-    :as: Ασαμικά
-    :asa: Άσου
-    :ast: Αστουριανά
-    :atj: Ατικαμέκ
-    :av: Αβαρικά
-    :awa: Αγουαντί
-    :ay: Αϊμάρα
-    :az: Αζερμπαϊτζανικά
-    :ba: Μπασκίρ
-    :bal: Μπαλούτσι
-    :ban: Μπαλινίζ
-    :bas: Μπάσα
-    :bax: Μπαμούν
-    :bbj: Γκομάλα
-    :be: Λευκορωσικά
-    :bej: Μπέζα
-    :bem: Μπέμπα
-    :bez: Μπένα
-    :bfd: Μπαφούτ
-    :bg: Βουλγαρικά
-    :bgc: Χαργιάνβι
-    :bgn: Δυτικά Μπαλοχικά
-    :bho: Μπότζπουρι
-    :bi: Μπισλάμα
-    :bik: Μπικόλ
-    :bin: Μπίνι
-    :bkm: Κομ
-    :bla: Σικσίκα
-    :blo: Ανίι
-    :bm: Μπαμπάρα
-    :bn: Βεγγαλικά
-    :bo: Θιβετιανά
-    :br: Βρετονικά
-    :bra: Μπρατζ
-    :brx: Μπόντο
-    :bs: Βοσνιακά
-    :bss: Ακόσι
-    :bua: Μπουριάτ
-    :bug: Μπουγκίζ
-    :bum: Μπουλού
-    :byn: Μπλιν
-    :byv: Μεντούμπα
-    :ca: Καταλανικά
-    :cad: Κάντο
-    :car: Καρίμπ
-    :cay: Καγιούγκα
-    :cch: Ατσάμ
-    :ccp: Τσάκμα
-    :ce: Τσετσενικά
-    :ceb: Σεμπουάνο
-    :cgg: Τσίγκα
-    :ch: Τσαμόρο
-    :chb: Τσίμπτσα
-    :chg: Τσαγκατάι
-    :chk: Τσουκίζι
-    :chm: Μάρι
-    :chn: Ιδιωματικά Σινούκ
-    :cho: Τσόκτο
-    :chp: Τσίπιουαν
-    :chr: Τσερόκι
-    :chy: Τσεγιέν
-    :ckb: Κεντρικά Κουρδικά
-    :clc: Τσιλκότιν
-    :co: Κορσικανικά
-    :cop: Κοπτικά
-    :cr: Κρι
-    :crg: Μίτσιφ
-    :crh: Τουρκικά Κριμαίας
-    :crj: Νοτιοανατολικά Κρι
-    :crk: Κρι πεδιάδας
-    :crl: Βορειοανατολικά Κρι
-    :crm: Μους Κρι
-    :crr: Καρολίνα Αλγκονκιάν
-    :crs: Κρεολικά Γαλλικά Σεϋχελλών
-    :cs: Τσεχικά
-    :csb: Κασούμπιαν
-    :csw: Κρι Βάλτου
-    :cu: Εκκλησιαστικά Σλαβικά
-    :cv: Τσουβασικά
-    :cy: Ουαλικά
-    :da: Δανικά
-    :dak: Ντακότα
-    :dar: Ντάργκουα
-    :dav: Τάιτα
-    :de: Γερμανικά
-    :de-AT: Γερμανικά Αυστρίας
-    :de-CH: Υψηλά Γερμανικά Ελβετίας
-    :del: Ντέλαγουερ
-    :den: Σλαβικά
-    :dgr: Ντόγκριμπ
-    :din: Ντίνκα
-    :dje: Ζάρμα
-    :doi: Ντόγκρι
-    :dsb: Κάτω Σορβικά
-    :dua: Ντουάλα
-    :dum: Μέσα Ολλανδικά
-    :dv: Ντιβέχι
-    :dyo: Τζόλα-Φόνι
-    :dyu: Ντογιούλα
-    :dz: Ντζόνγκχα
-    :dzg: Νταζάγκα
-    :ebu: Έμπου
-    :ee: Έουε
-    :efi: Εφίκ
-    :egy: Αρχαία Αιγυπτιακά
-    :eka: Εκατζούκ
-    :el: Ελληνικά
-    :elx: Ελαμάιτ
-    :en: Αγγλικά
-    :en-AU: Αγγλικά Αυστραλίας
-    :en-CA: Αγγλικά Καναδά
-    :en-GB: Αγγλικά Βρετανίας
-    :en-US: Αγγλικά Αμερικής
-    :enm: Μέσα Αγγλικά
-    :eo: Εσπεράντο
-    :es: Ισπανικά
-    :es-419: Ισπανικά Λατινικής Αμερικής
-    :es-ES: Ισπανικά Ευρώπης
-    :es-MX: Ισπανικά Μεξικού
-    :et: Εσθονικά
-    :eu: Βασκικά
-    :ewo: Εγουόντο
-    :fa: Περσικά
-    :fa-AF: Νταρί
-    :fan: Φανγκ
-    :fat: Φάντι
-    :ff: Φουλά
-    :fi: Φινλανδικά
-    :fil: Φιλιππινικά
-    :fj: Φίτζι
-    :fo: Φεροϊκά
-    :fon: Φον
-    :fr: Γαλλικά
-    :fr-CA: Γαλλικά Καναδά
-    :fr-CH: Γαλλικά Ελβετίας
-    :frc: Γαλλικά (Λουιζιάνα)
-    :frm: Μέσα Γαλλικά
-    :fro: Παλαιά Γαλλικά
-    :frr: Βόρεια Φριζιανά
-    :frs: Ανατολικά Φριζιανά
-    :fur: Φριουλανικά
-    :fy: Δυτικά Φριζικά
-    :ga: Ιρλανδικά
-    :gaa: Γκα
-    :gag: Γκαγκάουζ
-    :gay: Γκάγιο
-    :gba: Γκμπάγια
-    :gd: Σκωτικά Κελτικά
-    :gez: Γκιζ
-    :gil: Γκιλμπερτίζ
-    :gl: Γαλικιανά
-    :gmh: Μέσα Άνω Γερμανικά
-    :gn: Γκουαρανί
-    :goh: Παλαιά Άνω Γερμανικά
-    :gon: Γκόντι
-    :gor: Γκοροντάλο
-    :got: Γοτθικά
-    :grb: Γκρίμπο
-    :grc: Αρχαία Ελληνικά
-    :gsw: Γερμανικά Ελβετίας
-    :gu: Γκουτζαρατικά
-    :guz: Γκούσι
-    :gv: Μανξ
-    :gwi: Γκουίτσιν
-    :ha: Χάουσα
-    :hai: Χάιντα
-    :haw: Χαβαϊκά
-    :hax: Βόρεια Χάιντα
-    :he: Εβραϊκά
-    :hi: Χίντι
-    :hil: Χιλιγκαϊνόν
-    :hit: Χιτίτε
-    :hmn: Χμονγκ
-    :ho: Χίρι Μότου
-    :hr: Κροατικά
-    :hsb: Άνω Σορβικά
-    :ht: Αϊτιανά
-    :hu: Ουγγρικά
-    :hup: Χούπα
-    :hur: Χαλκομελέμ
-    :hy: Αρμενικά
-    :hz: Χερέρο
-    :ia: Ιντερλίνγκουα
-    :iba: Ιμπάν
-    :ibb: Ιμπίμπιο
-    :id: Ινδονησιακά
-    :ie: Ιντερλίνγκουε
-    :ig: Ίγκμπο
-    :ii: Σίτσουαν Γι
-    :ik: Ινουπιάκ
-    :ikt: Ινουκτιτούτ Δυτικού Καναδά
-    :ilo: Ιλόκο
-    :inh: Ινγκούς
-    :io: Ίντο
-    :is: Ισλανδικά
-    :it: Ιταλικά
-    :iu: Ινούκτιτουτ
-    :ja: Ιαπωνικά
-    :jbo: Λόζμπαν
-    :jgo: Νγκόμπα
-    :jmc: Ματσάμε
-    :jpr: Ιουδαϊκά-Περσικά
-    :jrb: Ιουδαϊκά-Αραβικά
-    :jv: Ιαβανικά
-    :ka: Γεωργιανά
-    :kaa: Κάρα-Καλπάκ
-    :kab: Καμπίλε
-    :kac: Κατσίν
-    :kaj: Τζου
-    :kam: Κάμπα
-    :kaw: Κάουι
-    :kbd: Καμπαρντιανά
-    :kbl: Κανέμπου
-    :kcg: Τιάπ
-    :kde: Μακόντε
-    :kea: Γλώσσα του Πράσινου Ακρωτηρίου
-    :kfo: Κόρο
-    :kg: Κονγκό
-    :kgp: Κάινγκανγκ
-    :kha: Κάσι
-    :kho: Κοτανικά
-    :khq: Κόιρα Τσίνι
-    :ki: Κικούγιου
-    :kj: Κουανιάμα
-    :kk: Καζακικά
-    :kkj: Κάκο
-    :kl: Καλαάλισουτ
-    :kln: Καλεντζίν
-    :km: Χμερ
-    :kmb: Κιμπούντου
-    :kn: Κανάντα
-    :ko: Κορεατικά
-    :koi: Κόμι-Περμιάκ
-    :kok: Κονκανικά
-    :kos: Κοσραενικά
-    :kpe: Κπέλε
-    :kr: Κανούρι
-    :krc: Καρατσάι-Μπαλκάρ
-    :krl: Καρελικά
-    :kru: Κουρούχ
-    :ks: Κασμιρικά
-    :ksb: Σαμπάλα
-    :ksf: Μπάφια
-    :ksh: Κολωνικά
-    :ku: Κουρμάντζι
-    :kum: Κουμγιούκ
-    :kut: Κουτενάι
-    :kv: Κόμι
-    :kw: Κορνουαλικά
-    :kwk: Κουακουάλα
-    :kxv: Κούβι
-    :ky: Κιργιζικά
-    :la: Λατινικά
-    :lad: Λαδίνο
-    :lag: Λάνγκι
-    :lah: Λάχδα
-    :lam: Λάμπα
-    :lb: Λουξεμβουργιανά
-    :lez: Λεζγκικά
-    :lg: Γκάντα
-    :li: Λιμβουργιανά
-    :lij: Λιγουριανά
-    :lil: Λιλουέτ
-    :lkt: Λακότα
-    :lmo: Λομβαρδικά
-    :ln: Λινγκάλα
-    :lo: Λαοτινά
-    :lol: Μόνγκο
-    :lou: Κρεολικά (Λουιζιάνα)
-    :loz: Λόζι
-    :lrc: Βόρεια Λούρι
-    :lsm: Σαάμια
-    :lt: Λιθουανικά
-    :lu: Λούμπα-Κατάνγκα
-    :lua: Λούμπα-Λουλούα
-    :lui: Λουισένο
-    :lun: Λούντα
-    :luo: Λούο
-    :lus: Μίζο
-    :luy: Λούχια
-    :lv: Λετονικά
-    :mad: Μαντουρίζ
-    :maf: Μάφα
-    :mag: Μαγκάχι
-    :mai: Μαϊτχίλι
-    :mak: Μακασάρ
-    :man: Μαντίνγκο
-    :mas: Μασάι
-    :mde: Μάμπα
-    :mdf: Μόκσα
-    :mdr: Μανδάρ
-    :men: Μέντε
-    :mer: Μέρου
-    :mfe: Μορισιέν
-    :mg: Μαλγασικά
-    :mga: Μέσα Ιρλανδικά
-    :mgh: Μακούβα-Μέτο
-    :mgo: Μέτα
-    :mh: Μαρσαλέζικα
-    :mi: Μαορί
-    :mic: Μικμάκ
-    :min: Μινανγκαμπάου
-    :mk: Σλαβομακεδονικά
-    :ml: Μαλαγιαλαμικά
-    :mn: Μογγολικά
-    :mnc: Μαντσού
-    :mni: Μανιπούρι
-    :moe: Ινου-αϊμούν
-    :moh: Μοχόκ
-    :mos: Μόσι
-    :mr: Μαραθικά
-    :ms: Μαλαισιανά
-    :mt: Μαλτεζικά
-    :mua: Μουντάνγκ
-    :mul: Πολλαπλές γλώσσες
-    :mus: Κρικ
-    :mwl: Μιραντεζικά
-    :mwr: Μαργουάρι
-    :my: Βιρμανικά
-    :mye: Μιένε
-    :myv: Έρζια
-    :mzn: Μαζαντεράνι
-    :na: Ναούρου
-    :nan: Μιν Ναν
-    :nap: Ναπολιτανικά
-    :naq: Νάμα
-    :nb: Νορβηγικά Μποκμάλ
-    :nd: Βόρεια Ντεμπέλε
-    :nds: Κάτω Γερμανικά
-    :nds-NL: Κάτω Γερμανικά Ολλανδίας
-    :ne: Νεπαλικά
-    :new: Νεγουάρι
-    :ng: Ντόνγκα
-    :nia: Νίας
-    :niu: Νιούε
-    :nl: Ολλανδικά
-    :nl-BE: Φλαμανδικά
-    :nmg: Κβάσιο
-    :nn: Νορβηγικά Νινόρσκ
-    :nnh: Νγκιεμπούν
-    :no: Νορβηγικά
-    :nog: Νογκάι
-    :non: Παλαιά Νορβηγικά
-    :nqo: Ν’Κο
-    :nr: Νότια Ντεμπέλε
-    :nso: Βόρεια Σόθο
-    :nus: Νούερ
-    :nv: Νάβαχο
-    :nwc: Κλασικά Νεουάρι
-    :ny: Νιάντζα
-    :nym: Νιαμγουέζι
-    :nyn: Νιανκόλε
-    :nyo: Νιόρο
-    :nzi: Νζίμα
-    :oc: Οξιτανικά
-    :oj: Οζιβίγουα
-    :ojb: Βορειοδυτικά Οζιβίγουα
-    :ojc: Κεντρικά Οτζίμπουα
-    :ojs: Ότζι-Κρι
-    :ojw: Δυτικά Οζιβίγουα
-    :oka: Οκανάγκαν
-    :om: Ορόμο
-    :or: Όντια
-    :os: Οσετικά
-    :osa: Οσάζ
-    :ota: Οθωμανικά Τουρκικά
-    :pa: Παντζαπικά
-    :pag: Πανγκασινάν
-    :pal: Παχλάβι
-    :pam: Παμπάνγκα
-    :pap: Παπιαμέντο
-    :pau: Παλάουαν
-    :pcm: Πίτζιν Νιγηρίας
-    :peo: Αρχαία Περσικά
-    :phn: Φοινικικά
-    :pi: Πάλι
-    :pis: Πιτζίν
-    :pl: Πολωνικά
-    :pms: Πιεμοντέζικα
-    :pon: Πομπηικά
-    :pqm: Μαλισιτ-Πασσαμακουόντ
-    :prg: Πρωσικά
-    :pro: Παλαιά Προβανσάλ
-    :ps: Πάστο
-    :pt: Πορτογαλικά
-    :pt-BR: Πορτογαλικά Βραζιλίας
-    :pt-PT: Πορτογαλικά Ευρώπης
-    :qu: Κέτσουα
-    :quc: Κιτσέ
-    :raj: Ραζασθάνι
-    :rap: Ραπανούι
-    :rar: Ραροτονγκάν
-    :rhg: Ροχίνγκια
-    :rm: Ρομανικά
-    :rn: Ρούντι
-    :ro: Ρουμανικά
-    :ro-MD: Μολδαβικά
-    :rof: Ρόμπο
-    :rom: Ρομανί
-    :ru: Ρωσικά
-    :rup: Αρομανικά
-    :rw: Κινιαρουάντα
-    :rwk: Ρουά
-    :sa: Σανσκριτικά
-    :sad: Σαντάγουε
-    :sah: Σαχά
-    :sam: Σαμαρίτικα Αραμαϊκά
-    :saq: Σαμπούρου
-    :sas: Σασάκ
-    :sat: Σαντάλι
-    :sba: Νγκαμπέι
-    :sbp: Σάνγκου
-    :sc: Σαρδηνιακά
-    :scn: Σικελικά
-    :sco: Σκωτικά
-    :sd: Σίντι
-    :sdh: Νότια Κουρδικά
-    :se: Βόρεια Σάμι
-    :see: Σένεκα
-    :seh: Σένα
-    :sel: Σελκούπ
-    :ses: Κοϊραμπόρο Σένι
-    :sg: Σάνγκο
-    :sga: Παλαιά Ιρλανδικά
-    :sh: Σερβοκροατικά
-    :shi: Τασελχίτ
-    :shn: Σαν
-    :shu: Αραβικά του Τσαντ
-    :si: Σινχαλεζικά
-    :sid: Σιντάμο
-    :sk: Σλοβακικά
-    :sl: Σλοβενικά
-    :slh: Νότια Λάσουτσιντ
-    :sm: Σαμοανά
-    :sma: Νότια Σάμι
-    :smj: Λούλε Σάμι
-    :smn: Ινάρι Σάμι
-    :sms: Σκολτ Σάμι
-    :sn: Σόνα
-    :snk: Σονίνκε
-    :so: Σομαλικά
-    :sog: Σογκντιέν
-    :sq: Αλβανικά
-    :sr: Σερβικά
-    :srn: Σρανάν Τόνγκο
-    :srr: Σερέρ
-    :ss: Σουάτι
-    :ssy: Σάχο
-    :st: Νότια Σόθο
-    :str: Στρέιτς Σαλίς
-    :su: Σουνδανικά
-    :suk: Σουκούμα
-    :sus: Σούσου
-    :sux: Σουμερικά
-    :sv: Σουηδικά
-    :sw: Σουαχίλι
-    :sw-CD: Κονγκό Σουαχίλι
-    :swb: Κομοριανά
-    :syc: Κλασικά Συριακά
-    :syr: Συριακά
-    :szl: Σιλεσικά
-    :ta: Ταμιλικά
-    :tce: Νότια Τουτσόνε
-    :te: Τελούγκου
-    :tem: Τίμνε
-    :teo: Τέσο
-    :ter: Τερένο
-    :tet: Τέτουμ
-    :tg: Τατζικικά
-    :tgx: Τατζίς
-    :th: Ταϊλανδικά
-    :tht: Ταλτάν
-    :ti: Τιγκρινικά
-    :tig: Τίγκρε
-    :tiv: Τιβ
-    :tk: Τουρκμενικά
-    :tkl: Τοκελάου
-    :tl: Τάγκαλογκ
-    :tlh: Κλίνγκον
-    :tli: Τλίνγκιτ
-    :tmh: Ταμασέκ
-    :tn: Τσουάνα
-    :to: Τονγκανικά
-    :tog: Νιάσα Τόνγκα
-    :tok: Τόκι Πόνα
-    :tpi: Τοκ Πισίν
-    :tr: Τουρκικά
-    :trv: Ταρόκο
-    :ts: Τσόνγκα
-    :tsi: Τσίμσιαν
-    :tt: Ταταρικά
-    :ttm: Βόρεια Τουτσόνε
-    :tum: Τουμπούκα
-    :tvl: Τουβαλού
-    :tw: Τούι
-    :twq: Τασαβάκ
-    :ty: Ταϊτιανά
-    :tyv: Τουβινικά
-    :tzm: Ταμαζίτ Κεντρικού Μαρόκο
-    :udm: Ουντμούρτ
-    :ug: Ουιγουρικά
-    :uga: Ουγκαριτικά
-    :uk: Ουκρανικά
-    :umb: Ουμπούντου
-    :und: Άγνωστη γλώσσα
-    :ur: Ούρντου
-    :uz: Ουζμπεκικά
-    :vai: Βάι
-    :ve: Βέντα
-    :vec: Βενετικά
-    :vi: Βιετναμικά
-    :vmw: Μακούα
-    :vo: Βολαπιούκ
-    :vot: Βότικ
-    :vun: Βούντζο
-    :wa: Βαλλωνικά
-    :wae: Βάλσερ
-    :wal: Γουολάιτα
-    :war: Γουάραϊ
-    :was: Γουασό
-    :wbp: Γουαρλπίρι
-    :wo: Γουόλοφ
-    :wuu: Κινεζικά Γου
-    :xal: Καλμίκ
-    :xh: Κόσα
-    :xnr: Κάνγκρι
-    :xog: Σόγκα
-    :yao: Γιάο
-    :yap: Γιαπίζ
-    :yav: Γιανγκμπέν
-    :ybb: Γιέμπα
-    :yi: Γίντις
-    :yo: Γιορούμπα
-    :yrl: Νινγκατού
-    :yue: Καντονέζικα
-    :za: Ζουάνγκ
-    :zap: Ζάποτεκ
-    :zbl: Σύμβολα Bliss
-    :zen: Ζενάγκα
-    :zgh: Τυπικά Ταμαζίτ Μαρόκου
-    :zh: Κινεζικά
-    :zh-Hans: Απλοποιημένα Κινεζικά
-    :zh-Hant: Παραδοσιακά Κινεζικά
-    :zu: Ζουλού
-    :zun: Ζούνι
-    :zxx: Χωρίς γλωσσολογικό περιεχόμενο
-    :zza: Ζάζα
+    :aa:
+      :default: Αφάρ
+    :ab:
+      :default: Αμπχαζικά
+    :ace:
+      :default: Ατσινιζικά
+    :ach:
+      :default: Ακολί
+    :ada:
+      :default: Αντάνγκμε
+    :ady:
+      :default: Αντιγκέα
+    :ae:
+      :default: Αβεστάν
+    :af:
+      :default: Αφρικάανς
+    :afh:
+      :default: Αφριχίλι
+    :agq:
+      :default: Αγκέμ
+    :ain:
+      :default: Αϊνού
+    :ak:
+      :default: Ακάν
+    :akk:
+      :default: Ακάντιαν
+    :ale:
+      :default: Αλεούτ
+    :alt:
+      :default: Νότια Αλτάι
+    :am:
+      :default: Αμχαρικά
+    :an:
+      :default: Αραγονικά
+    :ang:
+      :default: Παλαιά Αγγλικά
+    :ann:
+      :default: Ομπόλο
+    :anp:
+      :default: Ανγκικά
+    :ar:
+      :default: Αραβικά
+    :ar-001:
+      :default: Σύγχρονα Τυπικά Αραβικά
+    :arc:
+      :default: Αραμαϊκά
+    :arn:
+      :default: Αραουκανικά
+    :arp:
+      :default: Αραπάχο
+    :ars:
+      :default: Αραβικά Νάτζντι
+    :arw:
+      :default: Αραγουάκ
+    :as:
+      :default: Ασαμικά
+    :asa:
+      :default: Άσου
+    :ast:
+      :default: Αστουριανά
+    :atj:
+      :default: Ατικαμέκ
+    :av:
+      :default: Αβαρικά
+    :awa:
+      :default: Αγουαντί
+    :ay:
+      :default: Αϊμάρα
+    :az:
+      :default: Αζερμπαϊτζανικά
+      :short: Αζερικά
+    :ba:
+      :default: Μπασκίρ
+    :bal:
+      :default: Μπαλούτσι
+    :ban:
+      :default: Μπαλινίζ
+    :bas:
+      :default: Μπάσα
+    :bax:
+      :default: Μπαμούν
+    :bbj:
+      :default: Γκομάλα
+    :be:
+      :default: Λευκορωσικά
+    :bej:
+      :default: Μπέζα
+    :bem:
+      :default: Μπέμπα
+    :bez:
+      :default: Μπένα
+    :bfd:
+      :default: Μπαφούτ
+    :bg:
+      :default: Βουλγαρικά
+    :bgc:
+      :default: Χαργιάνβι
+    :bgn:
+      :default: Δυτικά Μπαλοχικά
+    :bho:
+      :default: Μπότζπουρι
+    :bi:
+      :default: Μπισλάμα
+    :bik:
+      :default: Μπικόλ
+    :bin:
+      :default: Μπίνι
+    :bkm:
+      :default: Κομ
+    :bla:
+      :default: Σικσίκα
+    :blo:
+      :default: Ανίι
+    :bm:
+      :default: Μπαμπάρα
+    :bn:
+      :default: Βεγγαλικά
+    :bo:
+      :default: Θιβετιανά
+    :br:
+      :default: Βρετονικά
+    :bra:
+      :default: Μπρατζ
+    :brx:
+      :default: Μπόντο
+    :bs:
+      :default: Βοσνιακά
+    :bss:
+      :default: Ακόσι
+    :bua:
+      :default: Μπουριάτ
+    :bug:
+      :default: Μπουγκίζ
+    :bum:
+      :default: Μπουλού
+    :byn:
+      :default: Μπλιν
+    :byv:
+      :default: Μεντούμπα
+    :ca:
+      :default: Καταλανικά
+    :cad:
+      :default: Κάντο
+    :car:
+      :default: Καρίμπ
+    :cay:
+      :default: Καγιούγκα
+    :cch:
+      :default: Ατσάμ
+    :ccp:
+      :default: Τσάκμα
+    :ce:
+      :default: Τσετσενικά
+    :ceb:
+      :default: Σεμπουάνο
+    :cgg:
+      :default: Τσίγκα
+    :ch:
+      :default: Τσαμόρο
+    :chb:
+      :default: Τσίμπτσα
+    :chg:
+      :default: Τσαγκατάι
+    :chk:
+      :default: Τσουκίζι
+    :chm:
+      :default: Μάρι
+    :chn:
+      :default: Ιδιωματικά Σινούκ
+    :cho:
+      :default: Τσόκτο
+    :chp:
+      :default: Τσίπιουαν
+    :chr:
+      :default: Τσερόκι
+    :chy:
+      :default: Τσεγιέν
+    :ckb:
+      :default: Κεντρικά Κουρδικά
+      :menu: Κουρδικά, Κεντρικά
+      :variant: Κουρδικά, Σοράνι
+    :clc:
+      :default: Τσιλκότιν
+    :co:
+      :default: Κορσικανικά
+    :cop:
+      :default: Κοπτικά
+    :cr:
+      :default: Κρι
+    :crg:
+      :default: Μίτσιφ
+    :crh:
+      :default: Τουρκικά Κριμαίας
+    :crj:
+      :default: Νοτιοανατολικά Κρι
+    :crk:
+      :default: Κρι πεδιάδας
+    :crl:
+      :default: Βορειοανατολικά Κρι
+    :crm:
+      :default: Μους Κρι
+    :crr:
+      :default: Καρολίνα Αλγκονκιάν
+    :crs:
+      :default: Κρεολικά Γαλλικά Σεϋχελλών
+    :cs:
+      :default: Τσεχικά
+    :csb:
+      :default: Κασούμπιαν
+    :csw:
+      :default: Κρι Βάλτου
+    :cu:
+      :default: Εκκλησιαστικά Σλαβικά
+    :cv:
+      :default: Τσουβασικά
+    :cy:
+      :default: Ουαλικά
+    :da:
+      :default: Δανικά
+    :dak:
+      :default: Ντακότα
+    :dar:
+      :default: Ντάργκουα
+    :dav:
+      :default: Τάιτα
+    :de:
+      :default: Γερμανικά
+    :de-AT:
+      :default: Γερμανικά Αυστρίας
+    :de-CH:
+      :default: Υψηλά Γερμανικά Ελβετίας
+    :del:
+      :default: Ντέλαγουερ
+    :den:
+      :default: Σλαβικά
+    :dgr:
+      :default: Ντόγκριμπ
+    :din:
+      :default: Ντίνκα
+    :dje:
+      :default: Ζάρμα
+    :doi:
+      :default: Ντόγκρι
+    :dsb:
+      :default: Κάτω Σορβικά
+    :dua:
+      :default: Ντουάλα
+    :dum:
+      :default: Μέσα Ολλανδικά
+    :dv:
+      :default: Ντιβέχι
+    :dyo:
+      :default: Τζόλα-Φόνι
+    :dyu:
+      :default: Ντογιούλα
+    :dz:
+      :default: Ντζόνγκχα
+    :dzg:
+      :default: Νταζάγκα
+    :ebu:
+      :default: Έμπου
+    :ee:
+      :default: Έουε
+    :efi:
+      :default: Εφίκ
+    :egy:
+      :default: Αρχαία Αιγυπτιακά
+    :eka:
+      :default: Εκατζούκ
+    :el:
+      :default: Ελληνικά
+    :elx:
+      :default: Ελαμάιτ
+    :en:
+      :default: Αγγλικά
+    :en-AU:
+      :default: Αγγλικά Αυστραλίας
+    :en-CA:
+      :default: Αγγλικά Καναδά
+    :en-GB:
+      :default: Αγγλικά Βρετανίας
+      :short: Αγγλικά ΗΒ
+    :en-US:
+      :default: Αγγλικά Αμερικής
+      :short: Αγγλικά ΗΠΑ
+    :enm:
+      :default: Μέσα Αγγλικά
+    :eo:
+      :default: Εσπεράντο
+    :es:
+      :default: Ισπανικά
+    :es-419:
+      :default: Ισπανικά Λατινικής Αμερικής
+    :es-ES:
+      :default: Ισπανικά Ευρώπης
+    :es-MX:
+      :default: Ισπανικά Μεξικού
+    :et:
+      :default: Εσθονικά
+    :eu:
+      :default: Βασκικά
+    :ewo:
+      :default: Εγουόντο
+    :fa:
+      :default: Περσικά
+    :fa-AF:
+      :default: Νταρί
+    :fan:
+      :default: Φανγκ
+    :fat:
+      :default: Φάντι
+    :ff:
+      :default: Φουλά
+    :fi:
+      :default: Φινλανδικά
+    :fil:
+      :default: Φιλιππινικά
+    :fj:
+      :default: Φίτζι
+    :fo:
+      :default: Φεροϊκά
+    :fon:
+      :default: Φον
+    :fr:
+      :default: Γαλλικά
+    :fr-CA:
+      :default: Γαλλικά Καναδά
+    :fr-CH:
+      :default: Γαλλικά Ελβετίας
+    :frc:
+      :default: Γαλλικά (Λουιζιάνα)
+    :frm:
+      :default: Μέσα Γαλλικά
+    :fro:
+      :default: Παλαιά Γαλλικά
+    :frr:
+      :default: Βόρεια Φριζιανά
+    :frs:
+      :default: Ανατολικά Φριζιανά
+    :fur:
+      :default: Φριουλανικά
+    :fy:
+      :default: Δυτικά Φριζικά
+    :ga:
+      :default: Ιρλανδικά
+    :gaa:
+      :default: Γκα
+    :gag:
+      :default: Γκαγκάουζ
+    :gay:
+      :default: Γκάγιο
+    :gba:
+      :default: Γκμπάγια
+    :gd:
+      :default: Σκωτικά Κελτικά
+    :gez:
+      :default: Γκιζ
+    :gil:
+      :default: Γκιλμπερτίζ
+    :gl:
+      :default: Γαλικιανά
+    :gmh:
+      :default: Μέσα Άνω Γερμανικά
+    :gn:
+      :default: Γκουαρανί
+    :goh:
+      :default: Παλαιά Άνω Γερμανικά
+    :gon:
+      :default: Γκόντι
+    :gor:
+      :default: Γκοροντάλο
+    :got:
+      :default: Γοτθικά
+    :grb:
+      :default: Γκρίμπο
+    :grc:
+      :default: Αρχαία Ελληνικά
+    :gsw:
+      :default: Γερμανικά Ελβετίας
+    :gu:
+      :default: Γκουτζαρατικά
+    :guz:
+      :default: Γκούσι
+    :gv:
+      :default: Μανξ
+    :gwi:
+      :default: Γκουίτσιν
+    :ha:
+      :default: Χάουσα
+    :hai:
+      :default: Χάιντα
+    :haw:
+      :default: Χαβαϊκά
+    :hax:
+      :default: Βόρεια Χάιντα
+    :he:
+      :default: Εβραϊκά
+    :hi:
+      :default: Χίντι
+    :hi-Latn:
+      :variant: Hinglish
+    :hil:
+      :default: Χιλιγκαϊνόν
+    :hit:
+      :default: Χιτίτε
+    :hmn:
+      :default: Χμονγκ
+    :ho:
+      :default: Χίρι Μότου
+    :hr:
+      :default: Κροατικά
+    :hsb:
+      :default: Άνω Σορβικά
+    :ht:
+      :default: Αϊτιανά
+    :hu:
+      :default: Ουγγρικά
+    :hup:
+      :default: Χούπα
+    :hur:
+      :default: Χαλκομελέμ
+    :hy:
+      :default: Αρμενικά
+    :hz:
+      :default: Χερέρο
+    :ia:
+      :default: Ιντερλίνγκουα
+    :iba:
+      :default: Ιμπάν
+    :ibb:
+      :default: Ιμπίμπιο
+    :id:
+      :default: Ινδονησιακά
+    :ie:
+      :default: Ιντερλίνγκουε
+    :ig:
+      :default: Ίγκμπο
+    :ii:
+      :default: Σίτσουαν Γι
+    :ik:
+      :default: Ινουπιάκ
+    :ikt:
+      :default: Ινουκτιτούτ Δυτικού Καναδά
+    :ilo:
+      :default: Ιλόκο
+    :inh:
+      :default: Ινγκούς
+    :io:
+      :default: Ίντο
+    :is:
+      :default: Ισλανδικά
+    :it:
+      :default: Ιταλικά
+    :iu:
+      :default: Ινούκτιτουτ
+    :ja:
+      :default: Ιαπωνικά
+    :jbo:
+      :default: Λόζμπαν
+    :jgo:
+      :default: Νγκόμπα
+    :jmc:
+      :default: Ματσάμε
+    :jpr:
+      :default: Ιουδαϊκά-Περσικά
+    :jrb:
+      :default: Ιουδαϊκά-Αραβικά
+    :jv:
+      :default: Ιαβανικά
+    :ka:
+      :default: Γεωργιανά
+    :kaa:
+      :default: Κάρα-Καλπάκ
+    :kab:
+      :default: Καμπίλε
+    :kac:
+      :default: Κατσίν
+    :kaj:
+      :default: Τζου
+    :kam:
+      :default: Κάμπα
+    :kaw:
+      :default: Κάουι
+    :kbd:
+      :default: Καμπαρντιανά
+    :kbl:
+      :default: Κανέμπου
+    :kcg:
+      :default: Τιάπ
+    :kde:
+      :default: Μακόντε
+    :kea:
+      :default: Γλώσσα του Πράσινου Ακρωτηρίου
+    :kfo:
+      :default: Κόρο
+    :kg:
+      :default: Κονγκό
+    :kgp:
+      :default: Κάινγκανγκ
+    :kha:
+      :default: Κάσι
+    :kho:
+      :default: Κοτανικά
+    :khq:
+      :default: Κόιρα Τσίνι
+    :ki:
+      :default: Κικούγιου
+    :kj:
+      :default: Κουανιάμα
+    :kk:
+      :default: Καζακικά
+    :kkj:
+      :default: Κάκο
+    :kl:
+      :default: Καλαάλισουτ
+    :kln:
+      :default: Καλεντζίν
+    :km:
+      :default: Χμερ
+    :kmb:
+      :default: Κιμπούντου
+    :kn:
+      :default: Κανάντα
+    :ko:
+      :default: Κορεατικά
+    :koi:
+      :default: Κόμι-Περμιάκ
+    :kok:
+      :default: Κονκανικά
+    :kos:
+      :default: Κοσραενικά
+    :kpe:
+      :default: Κπέλε
+    :kr:
+      :default: Κανούρι
+    :krc:
+      :default: Καρατσάι-Μπαλκάρ
+    :krl:
+      :default: Καρελικά
+    :kru:
+      :default: Κουρούχ
+    :ks:
+      :default: Κασμιρικά
+    :ksb:
+      :default: Σαμπάλα
+    :ksf:
+      :default: Μπάφια
+    :ksh:
+      :default: Κολωνικά
+    :ku:
+      :default: Κουρμάντζι
+    :kum:
+      :default: Κουμγιούκ
+    :kut:
+      :default: Κουτενάι
+    :kv:
+      :default: Κόμι
+    :kw:
+      :default: Κορνουαλικά
+    :kwk:
+      :default: Κουακουάλα
+    :kxv:
+      :default: Κούβι
+    :ky:
+      :default: Κιργιζικά
+    :la:
+      :default: Λατινικά
+    :lad:
+      :default: Λαδίνο
+    :lag:
+      :default: Λάνγκι
+    :lah:
+      :default: Λάχδα
+    :lam:
+      :default: Λάμπα
+    :lb:
+      :default: Λουξεμβουργιανά
+    :lez:
+      :default: Λεζγκικά
+    :lg:
+      :default: Γκάντα
+    :li:
+      :default: Λιμβουργιανά
+    :lij:
+      :default: Λιγουριανά
+    :lil:
+      :default: Λιλουέτ
+    :lkt:
+      :default: Λακότα
+    :lmo:
+      :default: Λομβαρδικά
+    :ln:
+      :default: Λινγκάλα
+    :lo:
+      :default: Λαοτινά
+    :lol:
+      :default: Μόνγκο
+    :lou:
+      :default: Κρεολικά (Λουιζιάνα)
+    :loz:
+      :default: Λόζι
+    :lrc:
+      :default: Βόρεια Λούρι
+    :lsm:
+      :default: Σαάμια
+    :lt:
+      :default: Λιθουανικά
+    :lu:
+      :default: Λούμπα-Κατάνγκα
+    :lua:
+      :default: Λούμπα-Λουλούα
+    :lui:
+      :default: Λουισένο
+    :lun:
+      :default: Λούντα
+    :luo:
+      :default: Λούο
+    :lus:
+      :default: Μίζο
+    :luy:
+      :default: Λούχια
+    :lv:
+      :default: Λετονικά
+    :mad:
+      :default: Μαντουρίζ
+    :maf:
+      :default: Μάφα
+    :mag:
+      :default: Μαγκάχι
+    :mai:
+      :default: Μαϊτχίλι
+    :mak:
+      :default: Μακασάρ
+    :man:
+      :default: Μαντίνγκο
+    :mas:
+      :default: Μασάι
+    :mde:
+      :default: Μάμπα
+    :mdf:
+      :default: Μόκσα
+    :mdr:
+      :default: Μανδάρ
+    :men:
+      :default: Μέντε
+    :mer:
+      :default: Μέρου
+    :mfe:
+      :default: Μορισιέν
+    :mg:
+      :default: Μαλγασικά
+    :mga:
+      :default: Μέσα Ιρλανδικά
+    :mgh:
+      :default: Μακούβα-Μέτο
+    :mgo:
+      :default: Μέτα
+    :mh:
+      :default: Μαρσαλέζικα
+    :mi:
+      :default: Μαορί
+    :mic:
+      :default: Μικμάκ
+    :min:
+      :default: Μινανγκαμπάου
+    :mk:
+      :default: Σλαβομακεδονικά
+    :ml:
+      :default: Μαλαγιαλαμικά
+    :mn:
+      :default: Μογγολικά
+    :mnc:
+      :default: Μαντσού
+    :mni:
+      :default: Μανιπούρι
+    :moe:
+      :default: Ινου-αϊμούν
+    :moh:
+      :default: Μοχόκ
+    :mos:
+      :default: Μόσι
+    :mr:
+      :default: Μαραθικά
+    :ms:
+      :default: Μαλαισιανά
+    :mt:
+      :default: Μαλτεζικά
+    :mua:
+      :default: Μουντάνγκ
+    :mul:
+      :default: Πολλαπλές γλώσσες
+    :mus:
+      :default: Κρικ
+    :mwl:
+      :default: Μιραντεζικά
+    :mwr:
+      :default: Μαργουάρι
+    :my:
+      :default: Βιρμανικά
+    :mye:
+      :default: Μιένε
+    :myv:
+      :default: Έρζια
+    :mzn:
+      :default: Μαζαντεράνι
+    :na:
+      :default: Ναούρου
+    :nan:
+      :default: Μιν Ναν
+    :nap:
+      :default: Ναπολιτανικά
+    :naq:
+      :default: Νάμα
+    :nb:
+      :default: Νορβηγικά Μποκμάλ
+    :nd:
+      :default: Βόρεια Ντεμπέλε
+    :nds:
+      :default: Κάτω Γερμανικά
+    :nds-NL:
+      :default: Κάτω Γερμανικά Ολλανδίας
+    :ne:
+      :default: Νεπαλικά
+    :new:
+      :default: Νεγουάρι
+    :ng:
+      :default: Ντόνγκα
+    :nia:
+      :default: Νίας
+    :niu:
+      :default: Νιούε
+    :nl:
+      :default: Ολλανδικά
+    :nl-BE:
+      :default: Φλαμανδικά
+    :nmg:
+      :default: Κβάσιο
+    :nn:
+      :default: Νορβηγικά Νινόρσκ
+    :nnh:
+      :default: Νγκιεμπούν
+    :no:
+      :default: Νορβηγικά
+    :nog:
+      :default: Νογκάι
+    :non:
+      :default: Παλαιά Νορβηγικά
+    :nqo:
+      :default: Ν’Κο
+    :nr:
+      :default: Νότια Ντεμπέλε
+    :nso:
+      :default: Βόρεια Σόθο
+    :nus:
+      :default: Νούερ
+    :nv:
+      :default: Νάβαχο
+    :nwc:
+      :default: Κλασικά Νεουάρι
+    :ny:
+      :default: Νιάντζα
+    :nym:
+      :default: Νιαμγουέζι
+    :nyn:
+      :default: Νιανκόλε
+    :nyo:
+      :default: Νιόρο
+    :nzi:
+      :default: Νζίμα
+    :oc:
+      :default: Οξιτανικά
+    :oj:
+      :default: Οζιβίγουα
+    :ojb:
+      :default: Βορειοδυτικά Οζιβίγουα
+    :ojc:
+      :default: Κεντρικά Οτζίμπουα
+    :ojs:
+      :default: Ότζι-Κρι
+    :ojw:
+      :default: Δυτικά Οζιβίγουα
+    :oka:
+      :default: Οκανάγκαν
+    :om:
+      :default: Ορόμο
+    :or:
+      :default: Όντια
+    :os:
+      :default: Οσετικά
+    :osa:
+      :default: Οσάζ
+    :ota:
+      :default: Οθωμανικά Τουρκικά
+    :pa:
+      :default: Παντζαπικά
+    :pag:
+      :default: Πανγκασινάν
+    :pal:
+      :default: Παχλάβι
+    :pam:
+      :default: Παμπάνγκα
+    :pap:
+      :default: Παπιαμέντο
+    :pau:
+      :default: Παλάουαν
+    :pcm:
+      :default: Πίτζιν Νιγηρίας
+    :peo:
+      :default: Αρχαία Περσικά
+    :phn:
+      :default: Φοινικικά
+    :pi:
+      :default: Πάλι
+    :pis:
+      :default: Πιτζίν
+    :pl:
+      :default: Πολωνικά
+    :pms:
+      :default: Πιεμοντέζικα
+    :pon:
+      :default: Πομπηικά
+    :pqm:
+      :default: Μαλισιτ-Πασσαμακουόντ
+    :prg:
+      :default: Πρωσικά
+    :pro:
+      :default: Παλαιά Προβανσάλ
+    :ps:
+      :default: Πάστο
+    :pt:
+      :default: Πορτογαλικά
+    :pt-BR:
+      :default: Πορτογαλικά Βραζιλίας
+    :pt-PT:
+      :default: Πορτογαλικά Ευρώπης
+    :qu:
+      :default: Κέτσουα
+    :quc:
+      :default: Κιτσέ
+    :raj:
+      :default: Ραζασθάνι
+    :rap:
+      :default: Ραπανούι
+    :rar:
+      :default: Ραροτονγκάν
+    :rhg:
+      :default: Ροχίνγκια
+    :rm:
+      :default: Ρομανικά
+    :rn:
+      :default: Ρούντι
+    :ro:
+      :default: Ρουμανικά
+    :ro-MD:
+      :default: Μολδαβικά
+    :rof:
+      :default: Ρόμπο
+    :rom:
+      :default: Ρομανί
+    :ru:
+      :default: Ρωσικά
+    :rup:
+      :default: Αρομανικά
+    :rw:
+      :default: Κινιαρουάντα
+    :rwk:
+      :default: Ρουά
+    :sa:
+      :default: Σανσκριτικά
+    :sad:
+      :default: Σαντάγουε
+    :sah:
+      :default: Σαχά
+    :sam:
+      :default: Σαμαρίτικα Αραμαϊκά
+    :saq:
+      :default: Σαμπούρου
+    :sas:
+      :default: Σασάκ
+    :sat:
+      :default: Σαντάλι
+    :sba:
+      :default: Νγκαμπέι
+    :sbp:
+      :default: Σάνγκου
+    :sc:
+      :default: Σαρδηνιακά
+    :scn:
+      :default: Σικελικά
+    :sco:
+      :default: Σκωτικά
+    :sd:
+      :default: Σίντι
+    :sdh:
+      :default: Νότια Κουρδικά
+    :se:
+      :default: Βόρεια Σάμι
+    :see:
+      :default: Σένεκα
+    :seh:
+      :default: Σένα
+    :sel:
+      :default: Σελκούπ
+    :ses:
+      :default: Κοϊραμπόρο Σένι
+    :sg:
+      :default: Σάνγκο
+    :sga:
+      :default: Παλαιά Ιρλανδικά
+    :sh:
+      :default: Σερβοκροατικά
+    :shi:
+      :default: Τασελχίτ
+    :shn:
+      :default: Σαν
+    :shu:
+      :default: Αραβικά του Τσαντ
+    :si:
+      :default: Σινχαλεζικά
+    :sid:
+      :default: Σιντάμο
+    :sk:
+      :default: Σλοβακικά
+    :sl:
+      :default: Σλοβενικά
+    :slh:
+      :default: Νότια Λάσουτσιντ
+    :sm:
+      :default: Σαμοανά
+    :sma:
+      :default: Νότια Σάμι
+    :smj:
+      :default: Λούλε Σάμι
+    :smn:
+      :default: Ινάρι Σάμι
+    :sms:
+      :default: Σκολτ Σάμι
+    :sn:
+      :default: Σόνα
+    :snk:
+      :default: Σονίνκε
+    :so:
+      :default: Σομαλικά
+    :sog:
+      :default: Σογκντιέν
+    :sq:
+      :default: Αλβανικά
+    :sr:
+      :default: Σερβικά
+    :srn:
+      :default: Σρανάν Τόνγκο
+    :srr:
+      :default: Σερέρ
+    :ss:
+      :default: Σουάτι
+    :ssy:
+      :default: Σάχο
+    :st:
+      :default: Νότια Σόθο
+    :str:
+      :default: Στρέιτς Σαλίς
+    :su:
+      :default: Σουνδανικά
+    :suk:
+      :default: Σουκούμα
+    :sus:
+      :default: Σούσου
+    :sux:
+      :default: Σουμερικά
+    :sv:
+      :default: Σουηδικά
+    :sw:
+      :default: Σουαχίλι
+    :sw-CD:
+      :default: Κονγκό Σουαχίλι
+    :swb:
+      :default: Κομοριανά
+    :syc:
+      :default: Κλασικά Συριακά
+    :syr:
+      :default: Συριακά
+    :szl:
+      :default: Σιλεσικά
+    :ta:
+      :default: Ταμιλικά
+    :tce:
+      :default: Νότια Τουτσόνε
+    :te:
+      :default: Τελούγκου
+    :tem:
+      :default: Τίμνε
+    :teo:
+      :default: Τέσο
+    :ter:
+      :default: Τερένο
+    :tet:
+      :default: Τέτουμ
+    :tg:
+      :default: Τατζικικά
+    :tgx:
+      :default: Τατζίς
+    :th:
+      :default: Ταϊλανδικά
+    :tht:
+      :default: Ταλτάν
+    :ti:
+      :default: Τιγκρινικά
+    :tig:
+      :default: Τίγκρε
+    :tiv:
+      :default: Τιβ
+    :tk:
+      :default: Τουρκμενικά
+    :tkl:
+      :default: Τοκελάου
+    :tl:
+      :default: Τάγκαλογκ
+    :tlh:
+      :default: Κλίνγκον
+    :tli:
+      :default: Τλίνγκιτ
+    :tmh:
+      :default: Ταμασέκ
+    :tn:
+      :default: Τσουάνα
+    :to:
+      :default: Τονγκανικά
+    :tog:
+      :default: Νιάσα Τόνγκα
+    :tok:
+      :default: Τόκι Πόνα
+    :tpi:
+      :default: Τοκ Πισίν
+    :tr:
+      :default: Τουρκικά
+    :trv:
+      :default: Ταρόκο
+    :ts:
+      :default: Τσόνγκα
+    :tsi:
+      :default: Τσίμσιαν
+    :tt:
+      :default: Ταταρικά
+    :ttm:
+      :default: Βόρεια Τουτσόνε
+    :tum:
+      :default: Τουμπούκα
+    :tvl:
+      :default: Τουβαλού
+    :tw:
+      :default: Τούι
+    :twq:
+      :default: Τασαβάκ
+    :ty:
+      :default: Ταϊτιανά
+    :tyv:
+      :default: Τουβινικά
+    :tzm:
+      :default: Ταμαζίτ Κεντρικού Μαρόκο
+    :udm:
+      :default: Ουντμούρτ
+    :ug:
+      :default: Ουιγουρικά
+      :variant: Ουιγούρ
+    :uga:
+      :default: Ουγκαριτικά
+    :uk:
+      :default: Ουκρανικά
+    :umb:
+      :default: Ουμπούντου
+    :und:
+      :default: Άγνωστη γλώσσα
+    :ur:
+      :default: Ούρντου
+    :uz:
+      :default: Ουζμπεκικά
+    :vai:
+      :default: Βάι
+    :ve:
+      :default: Βέντα
+    :vec:
+      :default: Βενετικά
+    :vi:
+      :default: Βιετναμικά
+    :vmw:
+      :default: Μακούα
+    :vo:
+      :default: Βολαπιούκ
+    :vot:
+      :default: Βότικ
+    :vun:
+      :default: Βούντζο
+    :wa:
+      :default: Βαλλωνικά
+    :wae:
+      :default: Βάλσερ
+    :wal:
+      :default: Γουολάιτα
+    :war:
+      :default: Γουάραϊ
+    :was:
+      :default: Γουασό
+    :wbp:
+      :default: Γουαρλπίρι
+    :wo:
+      :default: Γουόλοφ
+    :wuu:
+      :default: Κινεζικά Γου
+    :xal:
+      :default: Καλμίκ
+    :xh:
+      :default: Κόσα
+    :xnr:
+      :default: Κάνγκρι
+    :xog:
+      :default: Σόγκα
+    :yao:
+      :default: Γιάο
+    :yap:
+      :default: Γιαπίζ
+    :yav:
+      :default: Γιανγκμπέν
+    :ybb:
+      :default: Γιέμπα
+    :yi:
+      :default: Γίντις
+    :yo:
+      :default: Γιορούμπα
+    :yrl:
+      :default: Νινγκατού
+    :yue:
+      :default: Καντονέζικα
+      :menu: Κινεζικά, Καντονέζικα
+    :za:
+      :default: Ζουάνγκ
+    :zap:
+      :default: Ζάποτεκ
+    :zbl:
+      :default: Σύμβολα Bliss
+    :zen:
+      :default: Ζενάγκα
+    :zgh:
+      :default: Τυπικά Ταμαζίτ Μαρόκου
+    :zh:
+      :default: Κινεζικά
+      :menu: Κινεζικά, Μανδαρινικά
+    :zh-Hans:
+      :default: Απλοποιημένα Κινεζικά
+      :long: Απλοποιημένα Μανδαρινικά Κινεζικά
+    :zh-Hant:
+      :default: Παραδοσιακά Κινεζικά
+      :long: Παραδοσιακά Μανδαρινικά Κινεζικά
+    :zu:
+      :default: Ζουλού
+    :zun:
+      :default: Ζούνι
+    :zxx:
+      :default: Χωρίς γλωσσολογικό περιεχόμενο
+    :zza:
+      :default: Ζάζα

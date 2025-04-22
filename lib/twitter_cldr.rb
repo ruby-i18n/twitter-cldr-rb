@@ -87,8 +87,8 @@ module TwitterCldr
       end
     end
 
-    def normalize_locale(obj)
-      normalized_locale_map[obj] ||= begin
+    def normalize_locale(obj, allow_ancestors: true)
+      normalized_locale_map[[obj, allow_ancestors]] ||= begin
         # allow setting locale to nil
         return obj if obj.nil?
 
@@ -101,7 +101,7 @@ module TwitterCldr
             obj
         end
 
-        supported = locale&.supported
+        supported = locale&.supported(allow_ancestors: allow_ancestors)
 
         if locale&.dasherized == 'und' || !supported
           raise UnsupportedLocaleError, "'#{obj.inspect}' is not a supported locale"
@@ -117,11 +117,11 @@ module TwitterCldr
       TwitterCldr::SUPPORTED_LOCALES
     end
 
-    def supported_locale?(locale)
+    def supported_locale?(locale, allow_ancestors: true)
       return false unless locale
 
       begin
-        locale = normalize_locale(locale)
+        locale = normalize_locale(locale, allow_ancestors: allow_ancestors)
       rescue UnsupportedLocaleError, TwitterCldr::Shared::UnrecognizedSubtagsError
         return false
       end

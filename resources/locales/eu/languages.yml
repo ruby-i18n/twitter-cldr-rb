@@ -1,462 +1,928 @@
 ---
 :eu:
   :languages:
-    :aa: afarera
-    :ab: abkhaziera
-    :ace: acehnera
-    :ach: acholiera
-    :ada: adangmera
-    :ady: adigera
-    :af: afrikaansa
-    :agq: aghemera
-    :ain: ainuera
-    :ak: akanera
-    :ale: aleutera
-    :alt: hegoaldeko altaiera
-    :am: amharera
-    :an: aragoiera
-    :ann: oboloera
-    :anp: angikera
-    :ar: arabiera
-    :ar-001: arabiera moderno estandarra
-    :arn: mapudunguna
-    :arp: arapahoera
-    :ars: Najdeko arabiera
-    :as: assamera
-    :asa: asua
-    :ast: asturiera
-    :atj: atikamekwera
-    :av: avarera
-    :awa: awadhiera
-    :ay: aimara
-    :az: azerbaijanera
-    :ba: baxkirera
-    :bal: balutxera
-    :ban: baliera
-    :bas: basaa
-    :be: bielorrusiera
-    :bem: bembera
-    :bez: benera
-    :bg: bulgariera
-    :bgc: haryanera
-    :bho: bhojpurera
-    :bi: bislama
-    :bin: edoera
-    :bla: siksikera
-    :blo: aniiera
-    :bm: bambarera
-    :bn: bengalera
-    :bo: tibetera
-    :br: bretoiera
-    :brx: bodoera
-    :bs: bosniera
-    :bug: buginera
-    :byn: bilenera
-    :ca: katalana
-    :cay: cayugera
-    :ccp: chakmera
-    :ce: txetxenera
-    :ceb: cebuanoera
-    :cgg: chiga
-    :ch: txamorroera
-    :chk: chuukera
-    :chm: mariera
-    :cho: txoktawera
-    :chp: chipewyera
-    :chr: txerokiera
-    :chy: txeieneera
-    :ckb: erdialdeko kurduera
-    :clc: chilcotinera
-    :co: korsikera
-    :crg: metisera
-    :crj: hego-ekialdeko creera
-    :crk: lautadetako creera
-    :crl: ipar-ekialdeko creera
-    :crm: Mooseko creera
-    :crr: Carolinako algonkinera
-    :crs: Seychelleetako kreolera
-    :cs: txekiera
-    :csw: zingiretako creera
-    :cu: elizako eslaviera
-    :cv: txuvaxera
-    :cy: galesa
-    :da: daniera
-    :dak: dakotera
-    :dar: darginera
-    :dav: taitera
-    :de: alemana
-    :de-AT: Austriako alemana
-    :de-CH: Suitzako aleman garaia
-    :dgr: dogribera
-    :dje: zarma
-    :doi: dogria
-    :dsb: behe-sorabiera
-    :dua: dualera
-    :dv: dhivehia
-    :dyo: fonyi jolera
-    :dz: dzongkha
-    :dzg: dazaera
-    :ebu: embuera
-    :ee: eweera
-    :efi: efikera
-    :eka: ekajuka
-    :el: greziera
-    :en: ingelesa
-    :en-AU: Australiako ingelesa
-    :en-CA: Kanadako ingelesa
-    :en-GB: Britainia Handiko ingelesa
-    :en-US: ingeles amerikarra
-    :eo: esperantoa
-    :es: gaztelania
-    :es-419: Latinoamerikako gaztelania
-    :es-ES: Europako gaztelania
-    :es-MX: Mexikoko gaztelania
-    :et: estoniera
-    :eu: euskara
-    :ewo: ewondoa
-    :fa: persiera
-    :fa-AF: daria
-    :ff: fula
-    :fi: finlandiera
-    :fil: filipinera
-    :fj: fijiera
-    :fo: faroera
-    :fon: fonera
-    :fr: frantsesa
-    :fr-CA: Kanadako frantsesa
-    :fr-CH: Suitzako frantsesa
-    :frc: cajun frantsesa
-    :frr: iparraldeko frisiera
-    :fur: friulera
-    :fy: mendebaldeko frisiera
-    :ga: irlandera
-    :gaa: gaera
-    :gag: gagauzera
-    :gd: Eskoziako gaelikoa
-    :gez: ge’eza
-    :gil: kiribatiera
-    :gl: galiziera
-    :gn: guaraniera
-    :gor: gorontaloera
-    :gsw: Suitzako alemana
-    :gu: gujaratera
-    :guz: gusiiera
-    :gv: manxera
-    :gwi: gwich’inera
-    :ha: hausa
-    :hai: haidera
-    :haw: hawaiiera
-    :hax: hegoaldeko haidera
-    :he: hebreera
-    :hi: hindia
-    :hi-Latn: hindia (latindarra)
-    :hil: hiligaynonera
-    :hmn: hmonga
-    :hr: kroaziera
-    :hsb: goi-sorabiera
-    :ht: Haitiko kreolera
-    :hu: hungariera
-    :hup: hupera
-    :hur: halkomelema
-    :hy: armeniera
-    :hz: hereroera
-    :ia: interlingua
-    :iba: ibanera
-    :ibb: ibibioera
-    :id: indonesiera
-    :ie: interlinguea
-    :ig: igboera
-    :ii: Sichuango yiera
-    :ikt: Kanada mendebaldeko inuitera
-    :ilo: ilocanoera
-    :inh: ingushera
-    :io: idoa
-    :is: islandiera
-    :it: italiera
-    :iu: inuitera
-    :ja: japoniera
-    :jbo: lojbana
-    :jgo: ngomba
-    :jmc: machamea
-    :jv: javera
-    :ka: georgiera
-    :kab: kabiliera
-    :kac: jingphoera
-    :kaj: jjua
-    :kam: kambera
-    :kbd: kabardiera
-    :kcg: tyapa
-    :kde: makondeera
-    :kea: Cabo Verdeko kreolera
-    :kfo: koroa
-    :kg: kikongoa
-    :kgp: kaingangera
-    :kha: khasiera
-    :khq: koyra chiinia
-    :ki: kikuyuera
-    :kj: kuanyama
-    :kk: kazakhera
-    :kkj: kakoa
-    :kl: groenlandiera
-    :kln: kalenjinera
-    :km: khemerera
-    :kmb: kimbundua
-    :kn: kannada
-    :ko: koreera
-    :koi: komi-permyakera
-    :kok: konkanera
-    :kpe: kpelleera
-    :kr: kanuriera
-    :krc: karachayera-balkarera
-    :krl: kareliera
-    :kru: kurukhera
-    :ks: kaxmirera
-    :ksb: shambalera
-    :ksf: bafiera
-    :ksh: koloniera
-    :ku: kurmanjia
-    :kum: kumykera
-    :kv: komiera
-    :kw: kornubiera
-    :kwk: kwakwala
-    :kxv: kuvia
-    :ky: kirgizera
-    :la: latina
-    :lad: ladinoa
-    :lag: langiera
-    :lb: luxenburgera
-    :lez: lezginera
-    :lg: luganda
-    :li: limburgera
-    :lij: liguriera
-    :lil: lillooetera
-    :lkt: lakotera
-    :lmo: lombardiera
-    :ln: lingala
-    :lo: laosera
-    :lou: Louisianako kreolera
-    :loz: loziera
-    :lrc: iparraldeko lurera
-    :lsm: saamia
-    :lt: lituaniera
-    :lu: Katangako lubera
-    :lua: Kasai mendebaldeko lubera
-    :lun: lundera
-    :luo: luoera
-    :lus: mizoera
-    :luy: luhyera
-    :lv: letoniera
-    :mad: madurera
-    :mag: magadhera
-    :mai: maithilia
-    :mak: makassarera
-    :mas: masaiera
-    :mdf: mokxera
-    :men: mendeera
-    :mer: meruera
-    :mfe: Mauritaniako kreolera
-    :mg: malgaxea
-    :mgh: makhuwa-meettoera
-    :mgo: metaʼera
-    :mh: marshallera
-    :mi: maoriera
-    :mic: mikmakera
-    :min: minangkabauera
-    :mk: mazedoniera
-    :ml: malabarera
-    :mn: mongoliera
-    :mni: manipurera
-    :moe: innuera
-    :moh: mohawkera
-    :mos: mossiera
-    :mr: marathera
-    :ms: malaysiera
-    :mt: maltera
-    :mua: mudangera
-    :mul: zenbait hizkuntza
-    :mus: muscogeera
-    :mwl: mirandesa
-    :my: birmaniera
-    :myv: erziera
-    :mzn: mazandarandera
-    :na: nauruera
-    :nap: napoliera
-    :naq: namera
-    :nb: bokmål (norvegiera)
-    :nd: iparraldeko ndebeleera
-    :nds: behe-alemana
-    :nds-NL: behe-saxoiera
-    :ne: nepalera
-    :new: newarera
-    :ng: ndonga
-    :nia: niasera
-    :niu: niueera
-    :nl: nederlandera
-    :nl-BE: flandriera
-    :nmg: kwasiera
-    :nn: nynorsk (norvegiera)
-    :nnh: ngiemboonera
-    :no: norvegiera
-    :nog: nogaiera
-    :nqo: n’koera
-    :nr: hegoaldeko ndebeleera
-    :nso: pediera
-    :nus: nuerera
-    :nv: navajoera
-    :ny: chewera
-    :nyn: nkoreera
-    :oc: okzitaniera
-    :ojb: ipar-mendebaldeko ojibwa
-    :ojc: erdialdeko ojibwa
-    :ojs: oji-creera
-    :ojw: mendebaldeko ojibwa
-    :oka: okanaganera
-    :om: oromoera
-    :or: oriya
-    :os: osetiera
-    :pa: punjabera
-    :pag: pangasinanera
-    :pam: pampangera
-    :pap: papiamentoa
-    :pau: palauera
-    :pcm: Nigeriako pidgina
-    :pis: pijina
-    :pl: poloniera
-    :pms: piemontera
-    :pqm: maliseet-passamaquoddyera
-    :prg: prusiera
-    :ps: paxtunera
-    :pt: portugesa
-    :pt-BR: Brasilgo portugesa
-    :pt-PT: Europako portugesa
-    :qu: kitxua
-    :quc: quicheera
-    :raj: rajastanera
-    :rap: rapanuia
-    :rar: rarotongera
-    :rhg: rohingyera
-    :rm: erretorromaniera
-    :rn: rundiera
-    :ro: errumaniera
-    :ro-MD: moldaviera
-    :rof: romboa
-    :ru: errusiera
-    :rup: aromaniera
-    :rw: kinyaruanda
-    :rwk: rwera
-    :sa: sanskritoa
-    :sad: sandaweera
-    :sah: sakhera
-    :saq: samburuera
-    :sat: santalera
-    :sba: ngambayera
-    :sbp: sanguera
-    :sc: sardiniera
-    :scn: siziliera
-    :sco: eskoziera
-    :sd: sindhia
-    :se: iparraldeko samiera
-    :seh: senera
-    :ses: koyraboro sennia
-    :sg: sangoa
-    :sh: serbokroaziera
-    :shi: tachelhita
-    :shn: shanera
-    :si: sinhala
-    :sk: eslovakiera
-    :sl: esloveniera
-    :slh: lushootseeda
-    :sm: samoera
-    :sma: hegoaldeko samiera
-    :smj: Luleko samiera
-    :smn: Inariko samiera
-    :sms: skolten samiera
-    :sn: shonera
-    :snk: soninkeera
-    :so: somaliera
-    :sq: albaniera
-    :sr: serbiera
-    :srn: sranan tongoa
-    :ss: swatiera
-    :ssy: sahoa
-    :st: hegoaldeko sothoera
-    :str: itsasarteetako salishera
-    :su: sundanera
-    :suk: sukumera
-    :sv: suediera
-    :sw: swahilia
-    :sw-CD: Kongoko swahilia
-    :swb: komoreera
-    :syr: asiriera
-    :szl: silesiera
-    :ta: tamilera
-    :tce: hegoaldeko tutchoneera
-    :te: telugua
-    :tem: temneera
-    :teo: tesoera
-    :tet: tetuma
-    :tg: tajikera
-    :tgx: tagishera
-    :th: thailandiera
-    :tht: tahltanera
-    :ti: tigrinyera
-    :tig: tigreera
-    :tk: turkmenera
-    :tl: tagaloa
-    :tlh: klingonera
-    :tli: tlingitera
-    :tn: tswanera
-    :to: tongera
-    :tok: toki pona
-    :tpi: tok pisin
-    :tr: turkiera
-    :trv: tarokoera
-    :ts: tsongera
-    :tt: tatarera
-    :ttm: iparraldeko tutchoneera
-    :tum: tumbukera
-    :tvl: tuvaluera
-    :tw: twia
-    :twq: tasawaqa
-    :ty: tahitiera
-    :tyv: tuvera
-    :tzm: Erdialdeko Atlaseko amazigera
-    :udm: udmurtera
-    :ug: uigurrera
-    :uk: ukrainera
-    :umb: umbundua
-    :und: hizkuntza ezezaguna
-    :ur: urdua
-    :uz: uzbekera
-    :vai: vaiera
-    :ve: vendera
-    :vec: veneziera
-    :vi: vietnamera
-    :vmw: makhuwera
-    :vo: volapük
-    :vun: vunjoa
-    :wa: valoniera
-    :wae: walserera
-    :wal: wolayttera
-    :war: warayera
-    :wo: wolofera
-    :wuu: wu txinera
-    :xal: kalmykera
-    :xh: xhosera
-    :xnr: kangrera
-    :xog: sogera
-    :yav: yangbenera
-    :ybb: yemba
-    :yi: yiddisha
-    :yo: jorubera
-    :yrl: nheengatua
-    :yue: kantonera
-    :za: zhuangera
-    :zgh: amazigera estandarra
-    :zh: txinera
-    :zh-Hans: txinera sinplifikatua
-    :zh-Hant: txinera tradizionala
-    :zu: zuluera
-    :zun: zuñiera
-    :zxx: ez dago eduki linguistikorik
-    :zza: zazera
+    :aa:
+      :default: afarera
+    :ab:
+      :default: abkhaziera
+    :ace:
+      :default: acehnera
+    :ach:
+      :default: acholiera
+    :ada:
+      :default: adangmera
+    :ady:
+      :default: adigera
+    :af:
+      :default: afrikaansa
+    :agq:
+      :default: aghemera
+    :ain:
+      :default: ainuera
+    :ak:
+      :default: akanera
+    :ale:
+      :default: aleutera
+    :alt:
+      :default: hegoaldeko altaiera
+    :am:
+      :default: amharera
+    :an:
+      :default: aragoiera
+    :ann:
+      :default: oboloera
+    :anp:
+      :default: angikera
+    :ar:
+      :default: arabiera
+    :ar-001:
+      :default: arabiera moderno estandarra
+    :arn:
+      :default: mapudunguna
+    :arp:
+      :default: arapahoera
+    :ars:
+      :default: Najdeko arabiera
+    :as:
+      :default: assamera
+    :asa:
+      :default: asua
+    :ast:
+      :default: asturiera
+    :atj:
+      :default: atikamekwera
+    :av:
+      :default: avarera
+    :awa:
+      :default: awadhiera
+    :ay:
+      :default: aimara
+    :az:
+      :default: azerbaijanera
+    :ba:
+      :default: baxkirera
+    :bal:
+      :default: balutxera
+    :ban:
+      :default: baliera
+    :bas:
+      :default: basaa
+    :be:
+      :default: bielorrusiera
+    :bem:
+      :default: bembera
+    :bez:
+      :default: benera
+    :bg:
+      :default: bulgariera
+    :bgc:
+      :default: haryanera
+    :bho:
+      :default: bhojpurera
+    :bi:
+      :default: bislama
+    :bin:
+      :default: edoera
+    :bla:
+      :default: siksikera
+    :blo:
+      :default: aniiera
+    :bm:
+      :default: bambarera
+    :bn:
+      :default: bengalera
+    :bo:
+      :default: tibetera
+    :br:
+      :default: bretoiera
+    :brx:
+      :default: bodoera
+    :bs:
+      :default: bosniera
+    :bug:
+      :default: buginera
+    :byn:
+      :default: bilenera
+    :ca:
+      :default: katalana
+    :cay:
+      :default: cayugera
+    :ccp:
+      :default: chakmera
+    :ce:
+      :default: txetxenera
+    :ceb:
+      :default: cebuanoera
+    :cgg:
+      :default: chiga
+    :ch:
+      :default: txamorroera
+    :chk:
+      :default: chuukera
+    :chm:
+      :default: mariera
+    :cho:
+      :default: txoktawera
+    :chp:
+      :default: chipewyera
+    :chr:
+      :default: txerokiera
+    :chy:
+      :default: txeieneera
+    :ckb:
+      :default: erdialdeko kurduera
+    :clc:
+      :default: chilcotinera
+    :co:
+      :default: korsikera
+    :crg:
+      :default: metisera
+    :crj:
+      :default: hego-ekialdeko creera
+    :crk:
+      :default: lautadetako creera
+    :crl:
+      :default: ipar-ekialdeko creera
+    :crm:
+      :default: Mooseko creera
+    :crr:
+      :default: Carolinako algonkinera
+    :crs:
+      :default: Seychelleetako kreolera
+    :cs:
+      :default: txekiera
+    :csw:
+      :default: zingiretako creera
+    :cu:
+      :default: elizako eslaviera
+    :cv:
+      :default: txuvaxera
+    :cy:
+      :default: galesa
+    :da:
+      :default: daniera
+    :dak:
+      :default: dakotera
+    :dar:
+      :default: darginera
+    :dav:
+      :default: taitera
+    :de:
+      :default: alemana
+    :de-AT:
+      :default: Austriako alemana
+    :de-CH:
+      :default: Suitzako aleman garaia
+    :dgr:
+      :default: dogribera
+    :dje:
+      :default: zarma
+    :doi:
+      :default: dogria
+    :dsb:
+      :default: behe-sorabiera
+    :dua:
+      :default: dualera
+    :dv:
+      :default: dhivehia
+    :dyo:
+      :default: fonyi jolera
+    :dz:
+      :default: dzongkha
+    :dzg:
+      :default: dazaera
+    :ebu:
+      :default: embuera
+    :ee:
+      :default: eweera
+    :efi:
+      :default: efikera
+    :eka:
+      :default: ekajuka
+    :el:
+      :default: greziera
+    :en:
+      :default: ingelesa
+    :en-AU:
+      :default: Australiako ingelesa
+    :en-CA:
+      :default: Kanadako ingelesa
+    :en-GB:
+      :default: Britainia Handiko ingelesa
+      :short: Erresuma Batuko ingelesa
+    :en-US:
+      :default: ingeles amerikarra
+      :short: AEBko ingelesa
+    :eo:
+      :default: esperantoa
+    :es:
+      :default: gaztelania
+    :es-419:
+      :default: Latinoamerikako gaztelania
+    :es-ES:
+      :default: Europako gaztelania
+    :es-MX:
+      :default: Mexikoko gaztelania
+    :et:
+      :default: estoniera
+    :eu:
+      :default: euskara
+    :ewo:
+      :default: ewondoa
+    :fa:
+      :default: persiera
+    :fa-AF:
+      :default: daria
+    :ff:
+      :default: fula
+    :fi:
+      :default: finlandiera
+    :fil:
+      :default: filipinera
+    :fj:
+      :default: fijiera
+    :fo:
+      :default: faroera
+    :fon:
+      :default: fonera
+    :fr:
+      :default: frantsesa
+    :fr-CA:
+      :default: Kanadako frantsesa
+    :fr-CH:
+      :default: Suitzako frantsesa
+    :frc:
+      :default: cajun frantsesa
+    :frr:
+      :default: iparraldeko frisiera
+    :fur:
+      :default: friulera
+    :fy:
+      :default: mendebaldeko frisiera
+    :ga:
+      :default: irlandera
+    :gaa:
+      :default: gaera
+    :gag:
+      :default: gagauzera
+    :gd:
+      :default: Eskoziako gaelikoa
+    :gez:
+      :default: ge’eza
+    :gil:
+      :default: kiribatiera
+    :gl:
+      :default: galiziera
+    :gn:
+      :default: guaraniera
+    :gor:
+      :default: gorontaloera
+    :gsw:
+      :default: Suitzako alemana
+    :gu:
+      :default: gujaratera
+    :guz:
+      :default: gusiiera
+    :gv:
+      :default: manxera
+    :gwi:
+      :default: gwich’inera
+    :ha:
+      :default: hausa
+    :hai:
+      :default: haidera
+    :haw:
+      :default: hawaiiera
+    :hax:
+      :default: hegoaldeko haidera
+    :he:
+      :default: hebreera
+    :hi:
+      :default: hindia
+    :hi-Latn:
+      :default: hindia (latindarra)
+      :variant: hinglisha
+    :hil:
+      :default: hiligaynonera
+    :hmn:
+      :default: hmonga
+    :hr:
+      :default: kroaziera
+    :hsb:
+      :default: goi-sorabiera
+    :ht:
+      :default: Haitiko kreolera
+    :hu:
+      :default: hungariera
+    :hup:
+      :default: hupera
+    :hur:
+      :default: halkomelema
+    :hy:
+      :default: armeniera
+    :hz:
+      :default: hereroera
+    :ia:
+      :default: interlingua
+    :iba:
+      :default: ibanera
+    :ibb:
+      :default: ibibioera
+    :id:
+      :default: indonesiera
+    :ie:
+      :default: interlinguea
+    :ig:
+      :default: igboera
+    :ii:
+      :default: Sichuango yiera
+    :ikt:
+      :default: Kanada mendebaldeko inuitera
+    :ilo:
+      :default: ilocanoera
+    :inh:
+      :default: ingushera
+    :io:
+      :default: idoa
+    :is:
+      :default: islandiera
+    :it:
+      :default: italiera
+    :iu:
+      :default: inuitera
+    :ja:
+      :default: japoniera
+    :jbo:
+      :default: lojbana
+    :jgo:
+      :default: ngomba
+    :jmc:
+      :default: machamea
+    :jv:
+      :default: javera
+    :ka:
+      :default: georgiera
+    :kab:
+      :default: kabiliera
+    :kac:
+      :default: jingphoera
+    :kaj:
+      :default: jjua
+    :kam:
+      :default: kambera
+    :kbd:
+      :default: kabardiera
+    :kcg:
+      :default: tyapa
+    :kde:
+      :default: makondeera
+    :kea:
+      :default: Cabo Verdeko kreolera
+    :kfo:
+      :default: koroa
+    :kg:
+      :default: kikongoa
+    :kgp:
+      :default: kaingangera
+    :kha:
+      :default: khasiera
+    :khq:
+      :default: koyra chiinia
+    :ki:
+      :default: kikuyuera
+    :kj:
+      :default: kuanyama
+    :kk:
+      :default: kazakhera
+    :kkj:
+      :default: kakoa
+    :kl:
+      :default: groenlandiera
+    :kln:
+      :default: kalenjinera
+    :km:
+      :default: khemerera
+    :kmb:
+      :default: kimbundua
+    :kn:
+      :default: kannada
+    :ko:
+      :default: koreera
+    :koi:
+      :default: komi-permyakera
+    :kok:
+      :default: konkanera
+    :kpe:
+      :default: kpelleera
+    :kr:
+      :default: kanuriera
+    :krc:
+      :default: karachayera-balkarera
+    :krl:
+      :default: kareliera
+    :kru:
+      :default: kurukhera
+    :ks:
+      :default: kaxmirera
+    :ksb:
+      :default: shambalera
+    :ksf:
+      :default: bafiera
+    :ksh:
+      :default: koloniera
+    :ku:
+      :default: kurmanjia
+    :kum:
+      :default: kumykera
+    :kv:
+      :default: komiera
+    :kw:
+      :default: kornubiera
+    :kwk:
+      :default: kwakwala
+    :kxv:
+      :default: kuvia
+    :ky:
+      :default: kirgizera
+    :la:
+      :default: latina
+    :lad:
+      :default: ladinoa
+    :lag:
+      :default: langiera
+    :lb:
+      :default: luxenburgera
+    :lez:
+      :default: lezginera
+    :lg:
+      :default: luganda
+    :li:
+      :default: limburgera
+    :lij:
+      :default: liguriera
+    :lil:
+      :default: lillooetera
+    :lkt:
+      :default: lakotera
+    :lmo:
+      :default: lombardiera
+    :ln:
+      :default: lingala
+    :lo:
+      :default: laosera
+    :lou:
+      :default: Louisianako kreolera
+    :loz:
+      :default: loziera
+    :lrc:
+      :default: iparraldeko lurera
+    :lsm:
+      :default: saamia
+    :lt:
+      :default: lituaniera
+    :lu:
+      :default: Katangako lubera
+    :lua:
+      :default: Kasai mendebaldeko lubera
+    :lun:
+      :default: lundera
+    :luo:
+      :default: luoera
+    :lus:
+      :default: mizoera
+    :luy:
+      :default: luhyera
+    :lv:
+      :default: letoniera
+    :mad:
+      :default: madurera
+    :mag:
+      :default: magadhera
+    :mai:
+      :default: maithilia
+    :mak:
+      :default: makassarera
+    :mas:
+      :default: masaiera
+    :mdf:
+      :default: mokxera
+    :men:
+      :default: mendeera
+    :mer:
+      :default: meruera
+    :mfe:
+      :default: Mauritaniako kreolera
+    :mg:
+      :default: malgaxea
+    :mgh:
+      :default: makhuwa-meettoera
+    :mgo:
+      :default: metaʼera
+    :mh:
+      :default: marshallera
+    :mi:
+      :default: maoriera
+    :mic:
+      :default: mikmakera
+    :min:
+      :default: minangkabauera
+    :mk:
+      :default: mazedoniera
+    :ml:
+      :default: malabarera
+    :mn:
+      :default: mongoliera
+    :mni:
+      :default: manipurera
+    :moe:
+      :default: innuera
+    :moh:
+      :default: mohawkera
+    :mos:
+      :default: mossiera
+    :mr:
+      :default: marathera
+    :ms:
+      :default: malaysiera
+    :mt:
+      :default: maltera
+    :mua:
+      :default: mudangera
+    :mul:
+      :default: zenbait hizkuntza
+    :mus:
+      :default: muscogeera
+    :mwl:
+      :default: mirandesa
+    :my:
+      :default: birmaniera
+    :myv:
+      :default: erziera
+    :mzn:
+      :default: mazandarandera
+    :na:
+      :default: nauruera
+    :nap:
+      :default: napoliera
+    :naq:
+      :default: namera
+    :nb:
+      :default: bokmål (norvegiera)
+    :nd:
+      :default: iparraldeko ndebeleera
+    :nds:
+      :default: behe-alemana
+    :nds-NL:
+      :default: behe-saxoiera
+    :ne:
+      :default: nepalera
+    :new:
+      :default: newarera
+    :ng:
+      :default: ndonga
+    :nia:
+      :default: niasera
+    :niu:
+      :default: niueera
+    :nl:
+      :default: nederlandera
+    :nl-BE:
+      :default: flandriera
+    :nmg:
+      :default: kwasiera
+    :nn:
+      :default: nynorsk (norvegiera)
+    :nnh:
+      :default: ngiemboonera
+    :no:
+      :default: norvegiera
+    :nog:
+      :default: nogaiera
+    :nqo:
+      :default: n’koera
+    :nr:
+      :default: hegoaldeko ndebeleera
+    :nso:
+      :default: pediera
+    :nus:
+      :default: nuerera
+    :nv:
+      :default: navajoera
+    :ny:
+      :default: chewera
+    :nyn:
+      :default: nkoreera
+    :oc:
+      :default: okzitaniera
+    :ojb:
+      :default: ipar-mendebaldeko ojibwa
+    :ojc:
+      :default: erdialdeko ojibwa
+    :ojs:
+      :default: oji-creera
+    :ojw:
+      :default: mendebaldeko ojibwa
+    :oka:
+      :default: okanaganera
+    :om:
+      :default: oromoera
+    :or:
+      :default: oriya
+    :os:
+      :default: osetiera
+    :pa:
+      :default: punjabera
+    :pag:
+      :default: pangasinanera
+    :pam:
+      :default: pampangera
+    :pap:
+      :default: papiamentoa
+    :pau:
+      :default: palauera
+    :pcm:
+      :default: Nigeriako pidgina
+    :pis:
+      :default: pijina
+    :pl:
+      :default: poloniera
+    :pms:
+      :default: piemontera
+    :pqm:
+      :default: maliseet-passamaquoddyera
+    :prg:
+      :default: prusiera
+    :ps:
+      :default: paxtunera
+    :pt:
+      :default: portugesa
+    :pt-BR:
+      :default: Brasilgo portugesa
+    :pt-PT:
+      :default: Europako portugesa
+    :qu:
+      :default: kitxua
+    :quc:
+      :default: quicheera
+    :raj:
+      :default: rajastanera
+    :rap:
+      :default: rapanuia
+    :rar:
+      :default: rarotongera
+    :rhg:
+      :default: rohingyera
+    :rm:
+      :default: erretorromaniera
+    :rn:
+      :default: rundiera
+    :ro:
+      :default: errumaniera
+    :ro-MD:
+      :default: moldaviera
+    :rof:
+      :default: romboa
+    :ru:
+      :default: errusiera
+    :rup:
+      :default: aromaniera
+    :rw:
+      :default: kinyaruanda
+    :rwk:
+      :default: rwera
+    :sa:
+      :default: sanskritoa
+    :sad:
+      :default: sandaweera
+    :sah:
+      :default: sakhera
+    :saq:
+      :default: samburuera
+    :sat:
+      :default: santalera
+    :sba:
+      :default: ngambayera
+    :sbp:
+      :default: sanguera
+    :sc:
+      :default: sardiniera
+    :scn:
+      :default: siziliera
+    :sco:
+      :default: eskoziera
+    :sd:
+      :default: sindhia
+    :se:
+      :default: iparraldeko samiera
+    :seh:
+      :default: senera
+    :ses:
+      :default: koyraboro sennia
+    :sg:
+      :default: sangoa
+    :sh:
+      :default: serbokroaziera
+    :shi:
+      :default: tachelhita
+    :shn:
+      :default: shanera
+    :si:
+      :default: sinhala
+    :sk:
+      :default: eslovakiera
+    :sl:
+      :default: esloveniera
+    :slh:
+      :default: lushootseeda
+    :sm:
+      :default: samoera
+    :sma:
+      :default: hegoaldeko samiera
+    :smj:
+      :default: Luleko samiera
+    :smn:
+      :default: Inariko samiera
+    :sms:
+      :default: skolten samiera
+    :sn:
+      :default: shonera
+    :snk:
+      :default: soninkeera
+    :so:
+      :default: somaliera
+    :sq:
+      :default: albaniera
+    :sr:
+      :default: serbiera
+    :srn:
+      :default: sranan tongoa
+    :ss:
+      :default: swatiera
+    :ssy:
+      :default: sahoa
+    :st:
+      :default: hegoaldeko sothoera
+    :str:
+      :default: itsasarteetako salishera
+    :su:
+      :default: sundanera
+    :suk:
+      :default: sukumera
+    :sv:
+      :default: suediera
+    :sw:
+      :default: swahilia
+    :sw-CD:
+      :default: Kongoko swahilia
+    :swb:
+      :default: komoreera
+    :syr:
+      :default: asiriera
+    :szl:
+      :default: silesiera
+    :ta:
+      :default: tamilera
+    :tce:
+      :default: hegoaldeko tutchoneera
+    :te:
+      :default: telugua
+    :tem:
+      :default: temneera
+    :teo:
+      :default: tesoera
+    :tet:
+      :default: tetuma
+    :tg:
+      :default: tajikera
+    :tgx:
+      :default: tagishera
+    :th:
+      :default: thailandiera
+    :tht:
+      :default: tahltanera
+    :ti:
+      :default: tigrinyera
+    :tig:
+      :default: tigreera
+    :tk:
+      :default: turkmenera
+    :tl:
+      :default: tagaloa
+    :tlh:
+      :default: klingonera
+    :tli:
+      :default: tlingitera
+    :tn:
+      :default: tswanera
+    :to:
+      :default: tongera
+    :tok:
+      :default: toki pona
+    :tpi:
+      :default: tok pisin
+    :tr:
+      :default: turkiera
+    :trv:
+      :default: tarokoera
+    :ts:
+      :default: tsongera
+    :tt:
+      :default: tatarera
+    :ttm:
+      :default: iparraldeko tutchoneera
+    :tum:
+      :default: tumbukera
+    :tvl:
+      :default: tuvaluera
+    :tw:
+      :default: twia
+    :twq:
+      :default: tasawaqa
+    :ty:
+      :default: tahitiera
+    :tyv:
+      :default: tuvera
+    :tzm:
+      :default: Erdialdeko Atlaseko amazigera
+    :udm:
+      :default: udmurtera
+    :ug:
+      :default: uigurrera
+    :uk:
+      :default: ukrainera
+    :umb:
+      :default: umbundua
+    :und:
+      :default: hizkuntza ezezaguna
+    :ur:
+      :default: urdua
+    :uz:
+      :default: uzbekera
+    :vai:
+      :default: vaiera
+    :ve:
+      :default: vendera
+    :vec:
+      :default: veneziera
+    :vi:
+      :default: vietnamera
+    :vmw:
+      :default: makhuwera
+    :vo:
+      :default: volapük
+    :vun:
+      :default: vunjoa
+    :wa:
+      :default: valoniera
+    :wae:
+      :default: walserera
+    :wal:
+      :default: wolayttera
+    :war:
+      :default: warayera
+    :wo:
+      :default: wolofera
+    :wuu:
+      :default: wu txinera
+    :xal:
+      :default: kalmykera
+    :xh:
+      :default: xhosera
+    :xnr:
+      :default: kangrera
+    :xog:
+      :default: sogera
+    :yav:
+      :default: yangbenera
+    :ybb:
+      :default: yemba
+    :yi:
+      :default: yiddisha
+    :yo:
+      :default: jorubera
+    :yrl:
+      :default: nheengatua
+    :yue:
+      :default: kantonera
+      :menu: Kantongo txinera
+    :za:
+      :default: zhuangera
+    :zgh:
+      :default: amazigera estandarra
+    :zh:
+      :default: txinera
+      :menu: mandarina
+    :zh-Hans:
+      :default: txinera sinplifikatua
+      :long: mandarin sinplifikatua
+    :zh-Hant:
+      :default: txinera tradizionala
+      :long: mandarin tradizionala
+    :zu:
+      :default: zuluera
+    :zun:
+      :default: zuñiera
+    :zxx:
+      :default: ez dago eduki linguistikorik
+    :zza:
+      :default: zazera

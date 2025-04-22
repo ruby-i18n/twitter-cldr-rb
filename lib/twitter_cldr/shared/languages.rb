@@ -14,24 +14,36 @@ module TwitterCldr
         end
 
         def all_for(code)
-          get_resource(code)[:languages]
+          get_resource(code)[:languages].each_with_object({}) do |(code, alts), memo|
+            memo[code] = alts[:default]
+          end
         rescue
           {}
         end
 
-        def from_code(code)
-          from_code_for_locale(code, TwitterCldr.locale)
+        def from_code(code, alt: :default)
+          from_code_for_locale(code, TwitterCldr.locale, alt: alt)
         end
 
-        def from_code_for_locale(code, locale = TwitterCldr.locale)
-          get_resource(locale)[:languages][TwitterCldr.normalize_locale(code)]
+        def from_code_for_locale(code, locale = TwitterCldr.locale, alt: :default)
+          languages = get_resource(locale)[:languages]
+          languages.dig(TwitterCldr.normalize_locale(code), alt) ||
+            languages.dig(TwitterCldr.normalize_locale(code), :default)
         rescue
           nil
         end
 
-        def translate_language(language, source_locale = :en, dest_locale = TwitterCldr.locale)
-          lang_code = get_resource(source_locale)[:languages].detect { |_, val| val.downcase == language.downcase }.first
-          get_resource(dest_locale)[:languages][lang_code] if lang_code
+        def translate_language(language, source_locale = :en, dest_locale = TwitterCldr.locale, alt: :default)
+          lang_code, _ = get_resource(source_locale)[:languages].find do |_, other_language_names|
+            other_language_names.any? do |_, other_language_name|
+              other_language_name.downcase == language.downcase
+            end
+          end
+
+          if lang_code
+            get_resource(dest_locale)[:languages].dig(lang_code, alt) ||
+              get_resource(dest_locale)[:languages].dig(lang_code, :default)
+          end
         rescue
           nil
         end

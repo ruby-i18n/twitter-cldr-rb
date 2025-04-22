@@ -9,6 +9,8 @@ module TwitterCldr
   module Shared
     class Locale
 
+      include Comparable
+
       attr_accessor :language, :script, :region, :variants
 
       class << self
@@ -53,8 +55,10 @@ module TwitterCldr
         @max_supported ||= maximize.supported
       end
 
-      def supported
+      def supported(allow_ancestors: true)
         @supported ||= ancestor_chain.sort.find do |loc|
+          next if loc.language != language && !allow_ancestors
+
           TwitterCldr.supported_locales.include?(loc.dasherized.to_sym)
         end
       end
@@ -76,6 +80,7 @@ module TwitterCldr
 
       def permutations(delimiter = '_')
         perms = [
+          [language, script, region, *variants].compact.join(delimiter),
           [language, script, region].compact.join(delimiter),
           [language, script].compact.join(delimiter),
           [language, region].compact.join(delimiter),
@@ -133,6 +138,10 @@ module TwitterCldr
 
       def parent_locales
         @@parent_locales ||= TwitterCldr.get_resource('shared', 'parent_locales')
+      end
+
+      def display_name(in_locale: TwitterCldr.locale, **options)
+        TwitterCldr::Shared::LocaleDisplayNameFormatter.for(in_locale).format(self, **options)
       end
 
     end

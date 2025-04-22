@@ -1,568 +1,1140 @@
 ---
 :he:
   :languages:
-    :aa: אפארית
-    :ab: אבחזית
-    :ace: אכינזית
-    :ach: אקצ׳ולי
-    :ada: אדנמה
-    :ady: אדיגית
-    :ae: אבסטן
-    :af: אפריקאנס
-    :afh: אפריהילי
-    :agq: אע׳ם
-    :ain: אינו
-    :ak: אקאן
-    :akk: אכדית
-    :ale: אלאוט
-    :alt: אלטאי דרומית
-    :am: אמהרית
-    :an: אראגונית
-    :ang: אנגלית עתיקה
-    :ann: אובולו
-    :anp: אנג׳יקה
-    :ar: ערבית
-    :ar-001: ערבית ספרותית
-    :arc: ארמית
-    :arn: אראוקנית
-    :arp: אראפהו
-    :ars: ערבית - נג׳ד
-    :arw: ארוואק
-    :as: אסאמית
-    :asa: אסו
-    :ast: אסטורית
-    :atj: אטיקמק
-    :av: אווארית
-    :awa: אוואדית
-    :ay: איימארית
-    :az: אזרית
-    :ba: בשקירית
-    :bal: באלוצ׳י
-    :ban: באלינזית
-    :bar: בווארית
-    :bas: בסאא
-    :bax: במום
-    :bbj: גומאלה
-    :be: בלארוסית
-    :bej: בז׳ה
-    :bem: במבה
-    :bez: בנה
-    :bfd: באפוט
-    :bg: בולגרית
-    :bgc: הריאנבי
-    :bgn: באלוצ׳י מערבית
-    :bho: בוג׳פורי
-    :bi: ביסלמה
-    :bik: ביקול
-    :bin: ביני
-    :bkm: קום
-    :bla: סיקסיקה
-    :blo: אני
-    :bm: במבארה
-    :bn: בנגלית
-    :bo: טיבטית
-    :br: ברטונית
-    :bra: בראג׳
-    :brx: בודו
-    :bs: בוסנית
-    :bss: אקוסה
-    :bua: בוריאט
-    :bug: בוגינזית
-    :bum: בולו
-    :byn: בלין
-    :byv: מדומבה
-    :ca: קטלאנית
-    :cad: קאדו
-    :car: קאריב
-    :cay: קאיוגה
-    :cch: אטסם
-    :ccp: צ׳אקמה
-    :ce: צ׳צ׳נית
-    :ceb: סבואנו
-    :cgg: צ׳יגה
-    :ch: צ׳מורו
-    :chb: צ׳יבצ׳ה
-    :chg: צ׳אגאטאי
-    :chk: צ׳וקסה
-    :chm: מארי
-    :chn: ניב צ׳ינוק
-    :cho: צ׳וקטאו
-    :chp: צ׳יפוויאן
-    :chr: צ׳רוקי
-    :chy: שאיין
-    :ckb: כורדית סוראנית
-    :clc: צ׳ילקוטין
-    :co: קורסיקנית
-    :cop: קופטית
-    :cr: קרי
-    :crg: מצ׳יף
-    :crh: טטרית של קרים
-    :crj: קרי דרום מזרחי
-    :crk: קרי מישורים
-    :crl: קרי צפון מזרחי
-    :crm: מוס קרי
-    :crr: אלגונקוויאן בקרוליינה
-    :crs: קריאולית (סיישל)
-    :cs: צ׳כית
-    :csb: קשובית
-    :csw: קרי של אזור הביצות
-    :cu: סלאבית כנסייתית עתיקה
-    :cv: צ׳ובאש
-    :cy: וולשית
-    :da: דנית
-    :dak: דקוטה
-    :dar: דרגווה
-    :dav: טאיטה
-    :de: גרמנית
-    :del: דלאוור
-    :den: סלאבית
-    :dgr: דוגריב
-    :din: דינקה
-    :dje: זארמה
-    :doi: דוגרי
-    :dsb: סורבית תחתית
-    :dua: דואלה
-    :dum: הולנדית תיכונה
-    :dv: דיבהי
-    :dyo: ג׳ולה פונית
-    :dyu: דיולה
-    :dz: דזונקה
-    :dzg: דזאנגה
-    :ebu: אמבו
-    :ee: אווה
-    :efi: אפיק
-    :egy: מצרית עתיקה
-    :eka: אקיוק
-    :el: יוונית
-    :elx: עילמית
-    :en: אנגלית
-    :enm: אנגלית תיכונה
-    :eo: אספרנטו
-    :es: ספרדית
-    :et: אסטונית
-    :eu: בסקית
-    :ewo: אוונדו
-    :fa: פרסית
-    :fa-AF: דארי
-    :fan: פנג
-    :fat: פאנטי
-    :ff: פולה
-    :fi: פינית
-    :fil: פיליפינית
-    :fj: פיג׳ית
-    :fo: פארואזית
-    :fon: פון
-    :fr: צרפתית
-    :frc: צרפתית קייג׳ונית
-    :frm: צרפתית תיכונה
-    :fro: צרפתית עתיקה
-    :frr: פריזית צפונית
-    :frs: פריזית מזרחית
-    :fur: פריולית
-    :fy: פריזית מערבית
-    :ga: אירית
-    :gaa: גא
-    :gag: גגאוזית
-    :gan: סינית גאן
-    :gay: גאיו
-    :gba: גבאיה
-    :gd: גאלית סקוטית
-    :gez: געז
-    :gil: קיריבטית
-    :gl: גליציאנית
-    :gmh: גרמנית בינונית-גבוהה
-    :gn: גוארני
-    :goh: גרמנית עתיקה גבוהה
-    :gon: גונדי
-    :gor: גורונטאלו
-    :got: גותית
-    :grb: גרבו
-    :grc: יוונית עתיקה
-    :gsw: גרמנית שוויצרית
-    :gu: גוג׳ארטי
-    :guz: גוסי
-    :gv: מאנית
-    :gwi: גוויצ׳ן
-    :ha: האוסה
-    :hai: האידה
-    :hak: סינית האקה
-    :haw: הוואית
-    :hax: האידה דרומית
-    :he: עברית
-    :hi: הינדי
-    :hil: היליגאינון
-    :hit: חתית
-    :hmn: המונג
-    :ho: הירי מוטו
-    :hr: קרואטית
-    :hsb: סורבית עילית
-    :hsn: סינית שיאנג
-    :ht: קריאולית (האיטי)
-    :hu: הונגרית
-    :hup: הופה
-    :hur: הלקומלם
-    :hy: ארמנית
-    :hz: הררו
-    :ia: "‏אינטרלינגואה"
-    :iba: איבאן
-    :ibb: איביביו
-    :id: אינדונזית
-    :ie: אינטרלינגה
-    :ig: איגבו
-    :ii: סצ׳ואן יי
-    :ik: אינופיאק
-    :ikt: אינוקטיטוט במערב קנדה
-    :ilo: אילוקו
-    :inh: אינגושית
-    :io: אידו
-    :is: איסלנדית
-    :it: איטלקית
-    :iu: אינוקטיטוט
-    :ja: יפנית
-    :jbo: לוז׳באן
-    :jgo: נגומבה
-    :jmc: מאקאמה
-    :jpr: פרסית יהודית
-    :jrb: ערבית יהודית
-    :jv: יאוואית
-    :ka: גאורגית
-    :kaa: קארא-קלפאק
-    :kab: קבילה
-    :kac: קצ׳ין
-    :kaj: ג׳ו
-    :kam: קמבה
-    :kaw: קאווי
-    :kbd: קברדית
-    :kbl: קנמבו
-    :kcg: טיאפ
-    :kde: מקונדה
-    :kea: קאבוורדיאנו
-    :kfo: קורו
-    :kg: קונגו
-    :kgp: קיינגאנג
-    :kha: קהאסי
-    :kho: קוטאנזית
-    :khq: קוירה צ׳יני
-    :ki: קיקויו
-    :kj: קואניאמה
-    :kk: קזחית
-    :kkj: קאקו
-    :kl: גרינלנדית
-    :kln: קלנג׳ין
-    :km: חמרית
-    :kmb: קימבונדו
-    :kn: קנאדה
-    :ko: קוריאנית
-    :koi: קומי-פרמיאקית
-    :kok: קונקאני
-    :kos: קוסראיאן
-    :kpe: קפלה
-    :kr: קאנורי
-    :krc: קראצ׳י-בלקר
-    :krl: קארלית
-    :kru: קורוק
-    :ks: קשמירית
-    :ksb: שמבאלה
-    :ksf: באפיה
-    :ksh: קולוניאן
-    :ku: כורמנג׳י
-    :kum: קומיקית
-    :kut: קוטנאי
-    :kv: קומי
-    :kw: קורנית
-    :kwk: קוואקוואלה
-    :kxv: קווי
-    :ky: קירגיזית
-    :la: לטינית
-    :lad: לדינו
-    :lag: לאנגי
-    :lah: לנדה
-    :lam: למבה
-    :lb: לוקסמבורגית
-    :lez: לזגית
-    :lg: גאנדה
-    :li: לימבורגית
-    :lij: ליגורית
-    :lil: לילואט
-    :lkt: לקוטה
-    :lmo: לומברדית
-    :ln: לינגלה
-    :lo: לאו
-    :lol: מונגו
-    :lou: קריאולית לואיזיאנית
-    :loz: לוזית
-    :lrc: לורית צפונית
-    :lsm: סמיה
-    :lt: ליטאית
-    :lu: לובה-קטנגה
-    :lua: לובה-לולואה
-    :lui: לויסנו
-    :lun: לונדה
-    :luo: לואו
-    :lus: מיזו
-    :luy: לויה
-    :lv: לטבית
-    :mad: מדורזית
-    :maf: מאפאה
-    :mag: מאגאהית
-    :mai: מאיטילית
-    :mak: מקסאר
-    :man: מנדינגו
-    :mas: מסאית
-    :mde: מאבא
-    :mdf: מוקשה
-    :mdr: מנדאר
-    :men: מנדה
-    :mer: מרו
-    :mfe: קריאולית מאוריציאנית
-    :mg: מלגשית
-    :mga: אירית תיכונה
-    :mgh: מאקוואה מטו
-    :mgo: מטא
-    :mh: מרשלית
-    :mi: מאורית
-    :mic: מיקמק
-    :min: מיננגקבאו
-    :mk: מקדונית
-    :ml: מליאלאם
-    :mn: מונגולית
-    :mnc: מנצ׳ו
-    :mni: מניפורית
-    :moe: אינו-אמון
-    :moh: מוהוק
-    :mos: מוסי
-    :mr: מראטהית
-    :ms: מלאית
-    :mt: מלטית
-    :mua: מונדאנג
-    :mul: מספר שפות
-    :mus: קריק
-    :mwl: מירנדזית
-    :mwr: מרווארי
-    :my: בורמזית
-    :mye: מאיין
-    :myv: ארזיה
-    :mzn: מאזאנדראני
-    :na: נאורית
-    :nan: סינית מין נאן
-    :nap: נפוליטנית
-    :naq: נאמה
-    :nb: נורווגית ספרותית
-    :nd: נדבלה צפונית
-    :nds: גרמנית תחתית
-    :nds-NL: סקסונית תחתית
-    :ne: נפאלית
-    :new: נווארי
-    :ng: נדונגה
-    :nia: ניאס
-    :niu: ניואן
-    :nl: הולנדית
-    :nl-BE: הולנדית (פלמית)
-    :nmg: קוואסיו
-    :nn: נורווגית חדשה
-    :nnh: נגיאמבון
-    :no: נורווגית
-    :nog: נוגאי
-    :non: "‏נורדית עתיקה"
-    :nqo: נ׳קו
-    :nr: נדבלה דרומית
-    :nso: סותו צפונית
-    :nus: נואר
-    :nv: נאוואחו
-    :nwc: נווארית קלאסית
-    :ny: ניאנג׳ה
-    :nym: ניאמווזי
-    :nyn: ניאנקולה
-    :nyo: ניורו
-    :nzi: נזימה
-    :oc: אוקסיטנית
-    :oj: אוג׳יבווה
-    :ojb: אוג׳יבווה צפון מערבית
-    :ojc: אוג׳יבווה (מרכז)
-    :ojs: אוג׳י-קרי
-    :ojw: אוביג׳ווה מערבית
-    :oka: אוקאנגן
-    :om: אורומו
-    :or: אורייה
-    :os: אוסטית
-    :osa: אוסג׳
-    :ota: טורקית עות׳מנית
-    :pa: פנג׳אבי
-    :pag: פנגסינאן
-    :pal: פלאבי
-    :pam: פמפאניה
-    :pap: פפיאמנטו
-    :pau: פלוואן
-    :pcm: פידגין ניגרי
-    :peo: פרסית עתיקה
-    :phn: פיניקית
-    :pi: פאלי
-    :pis: פייג׳ין
-    :pl: פולנית
-    :pms: פיימונטית
-    :pon: פונפיאן
-    :pqm: מליסיט-פאסמקוודי
-    :prg: פרוסית
-    :pro: פרובנסאל עתיקה
-    :ps: פאשטו
-    :pt: פורטוגזית
-    :qu: קצ׳ואה
-    :quc: קיצ׳ה
-    :raj: ראג׳סטאני
-    :rap: רפאנוי
-    :rar: ררוטונגאן
-    :rhg: רוהינגיה
-    :rm: רומאנש
-    :rn: קירונדי
-    :ro: רומנית
-    :ro-MD: מולדבית
-    :rof: רומבו
-    :rom: רומאני
-    :ru: רוסית
-    :rup: ארומנית
-    :rw: קנירואנדית
-    :rwk: ראווה
-    :sa: סנסקריט
-    :sad: סנדאווה
-    :sah: סאחה
-    :sam: ארמית שומרונית
-    :saq: סמבורו
-    :sas: סאסק
-    :sat: סאנטאלי
-    :sba: נגמבאי
-    :sbp: סאנגו
-    :sc: סרדינית
-    :scn: סיציליאנית
-    :sco: סקוטית
-    :sd: סינדהית
-    :sdh: כורדית דרומית
-    :se: סמי צפונית
-    :see: סנקה
-    :seh: סנה
-    :sel: סלקופ
-    :ses: קויראבורו סני
-    :sg: סנגו
-    :sga: אירית עתיקה
-    :sh: סרבו-קרואטית
-    :shi: שילה
-    :shn: שאן
-    :shu: ערבית צ׳אדית
-    :si: סינהלה
-    :sid: סידאמו
-    :sk: סלובקית
-    :sl: סלובנית
-    :slh: לשוטסיד
-    :sm: סמואית
-    :sma: סאמי דרומית
-    :smj: לולה סאמי
-    :smn: אינארי סאמי
-    :sms: סקולט סאמי
-    :sn: שונה
-    :snk: סונינקה
-    :so: סומלית
-    :sog: סוגדיאן
-    :sq: אלבנית
-    :sr: סרבית
-    :srn: סרנאן טונגו
-    :srr: סרר
-    :ss: סאווזי
-    :ssy: סאהו
-    :st: סותו דרומית
-    :str: סאליש מיצרי חואן דה פוקה
-    :su: סונדנזית
-    :suk: סוקומה
-    :sus: סוסו
-    :sux: שומרית
-    :sv: שוודית
-    :sw: סווהילי
-    :sw-CD: סווהילי קונגו
-    :swb: קומורית
-    :syc: סירית קלאסית
-    :syr: סורית
-    :szl: שלזית
-    :ta: טמילית
-    :tce: טצ׳ון דרומית
-    :te: טלוגו
-    :tem: טימנה
-    :teo: טסו
-    :ter: טרנו
-    :tet: טטום
-    :tg: טג׳יקית
-    :tgx: טגישית
-    :th: תאית
-    :tht: טלתנית
-    :ti: תיגרינית
-    :tig: טיגרית
-    :tiv: טיב
-    :tk: טורקמנית
-    :tkl: טוקלאו
-    :tl: טאגאלוג
-    :tlh: קלינגונית
-    :tli: טלינגיט
-    :tmh: טמאשק
-    :tn: סוואנה
-    :to: טונגאית
-    :tog: ניאסה טונגה
-    :tok: טוקי פונה
-    :tpi: טוק פיסין
-    :tr: טורקית
-    :trv: טרוקו
-    :ts: טסונגה
-    :tsi: טסימשיאן
-    :tt: טטרית
-    :ttm: טצ׳ון צפונית
-    :tum: טומבוקה
-    :tvl: טובאלו
-    :tw: טווי
-    :twq: טסוואק
-    :ty: טהיטית
-    :tyv: טובינית
-    :tzm: תמאזיגת של מרכז מרוקו
-    :udm: אודמורט
-    :ug: אויגורית
-    :uga: אוגריתית
-    :uk: אוקראינית
-    :umb: אומבונדו
-    :und: שפה לא ידועה
-    :ur: אורדו
-    :uz: אוזבקית
-    :vai: וואי
-    :ve: וונדה
-    :vec: ונציאנית
-    :vi: וייטנאמית
-    :vmw: מאקואה
-    :vo: "‏וולאפיק"
-    :vot: ווטיק
-    :vun: וונג׳ו
-    :wa: ולונית
-    :wae: וואלסר
-    :wal: ווליאטה
-    :war: ווראי
-    :was: וואשו
-    :wbp: וורלפירי
-    :wo: וולוף
-    :wuu: סינית וו
-    :xal: קלמיקית
-    :xh: קוסה
-    :xnr: קאנגרי
-    :xog: סוגה
-    :yao: יאו
-    :yap: יאפזית
-    :yav: יאנגבן
-    :ybb: ימבה
-    :yi: יידיש
-    :yo: יורובה
-    :yrl: נינגטו
-    :yue: קנטונזית
-    :za: זואנג
-    :zap: זאפוטק
-    :zbl: בליסימבולס
-    :zen: זנאגה
-    :zgh: תמזיע׳ת מרוקאית תקנית
-    :zh: סינית
-    :zh-Hans: סינית פשוטה
-    :zh-Hant: סינית מסורתית
-    :zu: זולו
-    :zun: זוני
-    :zxx: ללא תוכן לשוני
-    :zza: זאזא
+    :aa:
+      :default: אפארית
+    :ab:
+      :default: אבחזית
+    :ace:
+      :default: אכינזית
+    :ach:
+      :default: אקצ׳ולי
+    :ada:
+      :default: אדנמה
+    :ady:
+      :default: אדיגית
+    :ae:
+      :default: אבסטן
+    :af:
+      :default: אפריקאנס
+    :afh:
+      :default: אפריהילי
+    :agq:
+      :default: אע׳ם
+    :ain:
+      :default: אינו
+    :ak:
+      :default: אקאן
+    :akk:
+      :default: אכדית
+    :ale:
+      :default: אלאוט
+    :alt:
+      :default: אלטאי דרומית
+    :am:
+      :default: אמהרית
+    :an:
+      :default: אראגונית
+    :ang:
+      :default: אנגלית עתיקה
+    :ann:
+      :default: אובולו
+    :anp:
+      :default: אנג׳יקה
+    :ar:
+      :default: ערבית
+    :ar-001:
+      :default: ערבית ספרותית
+    :arc:
+      :default: ארמית
+    :arn:
+      :default: אראוקנית
+    :arp:
+      :default: אראפהו
+    :ars:
+      :default: ערבית - נג׳ד
+    :arw:
+      :default: ארוואק
+    :as:
+      :default: אסאמית
+    :asa:
+      :default: אסו
+    :ast:
+      :default: אסטורית
+    :atj:
+      :default: אטיקמק
+    :av:
+      :default: אווארית
+    :awa:
+      :default: אוואדית
+    :ay:
+      :default: איימארית
+    :az:
+      :default: אזרית
+    :ba:
+      :default: בשקירית
+    :bal:
+      :default: באלוצ׳י
+    :ban:
+      :default: באלינזית
+    :bar:
+      :default: בווארית
+    :bas:
+      :default: בסאא
+    :bax:
+      :default: במום
+    :bbj:
+      :default: גומאלה
+    :be:
+      :default: בלארוסית
+    :bej:
+      :default: בז׳ה
+    :bem:
+      :default: במבה
+    :bez:
+      :default: בנה
+    :bfd:
+      :default: באפוט
+    :bg:
+      :default: בולגרית
+    :bgc:
+      :default: הריאנבי
+    :bgn:
+      :default: באלוצ׳י מערבית
+    :bho:
+      :default: בוג׳פורי
+    :bi:
+      :default: ביסלמה
+    :bik:
+      :default: ביקול
+    :bin:
+      :default: ביני
+    :bkm:
+      :default: קום
+    :bla:
+      :default: סיקסיקה
+    :blo:
+      :default: אני
+    :bm:
+      :default: במבארה
+    :bn:
+      :default: בנגלית
+    :bo:
+      :default: טיבטית
+    :br:
+      :default: ברטונית
+    :bra:
+      :default: בראג׳
+    :brx:
+      :default: בודו
+    :bs:
+      :default: בוסנית
+    :bss:
+      :default: אקוסה
+    :bua:
+      :default: בוריאט
+    :bug:
+      :default: בוגינזית
+    :bum:
+      :default: בולו
+    :byn:
+      :default: בלין
+    :byv:
+      :default: מדומבה
+    :ca:
+      :default: קטלאנית
+    :cad:
+      :default: קאדו
+    :car:
+      :default: קאריב
+    :cay:
+      :default: קאיוגה
+    :cch:
+      :default: אטסם
+    :ccp:
+      :default: צ׳אקמה
+    :ce:
+      :default: צ׳צ׳נית
+    :ceb:
+      :default: סבואנו
+    :cgg:
+      :default: צ׳יגה
+    :ch:
+      :default: צ׳מורו
+    :chb:
+      :default: צ׳יבצ׳ה
+    :chg:
+      :default: צ׳אגאטאי
+    :chk:
+      :default: צ׳וקסה
+    :chm:
+      :default: מארי
+    :chn:
+      :default: ניב צ׳ינוק
+    :cho:
+      :default: צ׳וקטאו
+    :chp:
+      :default: צ׳יפוויאן
+    :chr:
+      :default: צ׳רוקי
+    :chy:
+      :default: שאיין
+    :ckb:
+      :default: כורדית סוראנית
+    :clc:
+      :default: צ׳ילקוטין
+    :co:
+      :default: קורסיקנית
+    :cop:
+      :default: קופטית
+    :cr:
+      :default: קרי
+    :crg:
+      :default: מצ׳יף
+    :crh:
+      :default: טטרית של קרים
+    :crj:
+      :default: קרי דרום מזרחי
+    :crk:
+      :default: קרי מישורים
+    :crl:
+      :default: קרי צפון מזרחי
+    :crm:
+      :default: מוס קרי
+    :crr:
+      :default: אלגונקוויאן בקרוליינה
+    :crs:
+      :default: קריאולית (סיישל)
+    :cs:
+      :default: צ׳כית
+    :csb:
+      :default: קשובית
+    :csw:
+      :default: קרי של אזור הביצות
+    :cu:
+      :default: סלאבית כנסייתית עתיקה
+    :cv:
+      :default: צ׳ובאש
+    :cy:
+      :default: וולשית
+    :da:
+      :default: דנית
+    :dak:
+      :default: דקוטה
+    :dar:
+      :default: דרגווה
+    :dav:
+      :default: טאיטה
+    :de:
+      :default: גרמנית
+    :del:
+      :default: דלאוור
+    :den:
+      :default: סלאבית
+    :dgr:
+      :default: דוגריב
+    :din:
+      :default: דינקה
+    :dje:
+      :default: זארמה
+    :doi:
+      :default: דוגרי
+    :dsb:
+      :default: סורבית תחתית
+    :dua:
+      :default: דואלה
+    :dum:
+      :default: הולנדית תיכונה
+    :dv:
+      :default: דיבהי
+    :dyo:
+      :default: ג׳ולה פונית
+    :dyu:
+      :default: דיולה
+    :dz:
+      :default: דזונקה
+    :dzg:
+      :default: דזאנגה
+    :ebu:
+      :default: אמבו
+    :ee:
+      :default: אווה
+    :efi:
+      :default: אפיק
+    :egy:
+      :default: מצרית עתיקה
+    :eka:
+      :default: אקיוק
+    :el:
+      :default: יוונית
+    :elx:
+      :default: עילמית
+    :en:
+      :default: אנגלית
+    :enm:
+      :default: אנגלית תיכונה
+    :eo:
+      :default: אספרנטו
+    :es:
+      :default: ספרדית
+    :et:
+      :default: אסטונית
+    :eu:
+      :default: בסקית
+    :ewo:
+      :default: אוונדו
+    :fa:
+      :default: פרסית
+    :fa-AF:
+      :default: דארי
+    :fan:
+      :default: פנג
+    :fat:
+      :default: פאנטי
+    :ff:
+      :default: פולה
+    :fi:
+      :default: פינית
+    :fil:
+      :default: פיליפינית
+    :fj:
+      :default: פיג׳ית
+    :fo:
+      :default: פארואזית
+    :fon:
+      :default: פון
+    :fr:
+      :default: צרפתית
+    :frc:
+      :default: צרפתית קייג׳ונית
+    :frm:
+      :default: צרפתית תיכונה
+    :fro:
+      :default: צרפתית עתיקה
+    :frr:
+      :default: פריזית צפונית
+    :frs:
+      :default: פריזית מזרחית
+    :fur:
+      :default: פריולית
+    :fy:
+      :default: פריזית מערבית
+    :ga:
+      :default: אירית
+    :gaa:
+      :default: גא
+    :gag:
+      :default: גגאוזית
+    :gan:
+      :default: סינית גאן
+    :gay:
+      :default: גאיו
+    :gba:
+      :default: גבאיה
+    :gd:
+      :default: גאלית סקוטית
+    :gez:
+      :default: געז
+    :gil:
+      :default: קיריבטית
+    :gl:
+      :default: גליציאנית
+    :gmh:
+      :default: גרמנית בינונית-גבוהה
+    :gn:
+      :default: גוארני
+    :goh:
+      :default: גרמנית עתיקה גבוהה
+    :gon:
+      :default: גונדי
+    :gor:
+      :default: גורונטאלו
+    :got:
+      :default: גותית
+    :grb:
+      :default: גרבו
+    :grc:
+      :default: יוונית עתיקה
+    :gsw:
+      :default: גרמנית שוויצרית
+    :gu:
+      :default: גוג׳ארטי
+    :guz:
+      :default: גוסי
+    :gv:
+      :default: מאנית
+    :gwi:
+      :default: גוויצ׳ן
+    :ha:
+      :default: האוסה
+    :hai:
+      :default: האידה
+    :hak:
+      :default: סינית האקה
+    :haw:
+      :default: הוואית
+    :hax:
+      :default: האידה דרומית
+    :he:
+      :default: עברית
+    :hi:
+      :default: הינדי
+    :hi-Latn:
+      :variant: הינגליש
+    :hil:
+      :default: היליגאינון
+    :hit:
+      :default: חתית
+    :hmn:
+      :default: המונג
+    :ho:
+      :default: הירי מוטו
+    :hr:
+      :default: קרואטית
+    :hsb:
+      :default: סורבית עילית
+    :hsn:
+      :default: סינית שיאנג
+    :ht:
+      :default: קריאולית (האיטי)
+    :hu:
+      :default: הונגרית
+    :hup:
+      :default: הופה
+    :hur:
+      :default: הלקומלם
+    :hy:
+      :default: ארמנית
+    :hz:
+      :default: הררו
+    :ia:
+      :default: "‏אינטרלינגואה"
+    :iba:
+      :default: איבאן
+    :ibb:
+      :default: איביביו
+    :id:
+      :default: אינדונזית
+    :ie:
+      :default: אינטרלינגה
+    :ig:
+      :default: איגבו
+    :ii:
+      :default: סצ׳ואן יי
+    :ik:
+      :default: אינופיאק
+    :ikt:
+      :default: אינוקטיטוט במערב קנדה
+    :ilo:
+      :default: אילוקו
+    :inh:
+      :default: אינגושית
+    :io:
+      :default: אידו
+    :is:
+      :default: איסלנדית
+    :it:
+      :default: איטלקית
+    :iu:
+      :default: אינוקטיטוט
+    :ja:
+      :default: יפנית
+    :jbo:
+      :default: לוז׳באן
+    :jgo:
+      :default: נגומבה
+    :jmc:
+      :default: מאקאמה
+    :jpr:
+      :default: פרסית יהודית
+    :jrb:
+      :default: ערבית יהודית
+    :jv:
+      :default: יאוואית
+    :ka:
+      :default: גאורגית
+    :kaa:
+      :default: קארא-קלפאק
+    :kab:
+      :default: קבילה
+    :kac:
+      :default: קצ׳ין
+    :kaj:
+      :default: ג׳ו
+    :kam:
+      :default: קמבה
+    :kaw:
+      :default: קאווי
+    :kbd:
+      :default: קברדית
+    :kbl:
+      :default: קנמבו
+    :kcg:
+      :default: טיאפ
+    :kde:
+      :default: מקונדה
+    :kea:
+      :default: קאבוורדיאנו
+    :kfo:
+      :default: קורו
+    :kg:
+      :default: קונגו
+    :kgp:
+      :default: קיינגאנג
+    :kha:
+      :default: קהאסי
+    :kho:
+      :default: קוטאנזית
+    :khq:
+      :default: קוירה צ׳יני
+    :ki:
+      :default: קיקויו
+    :kj:
+      :default: קואניאמה
+    :kk:
+      :default: קזחית
+    :kkj:
+      :default: קאקו
+    :kl:
+      :default: גרינלנדית
+    :kln:
+      :default: קלנג׳ין
+    :km:
+      :default: חמרית
+    :kmb:
+      :default: קימבונדו
+    :kn:
+      :default: קנאדה
+    :ko:
+      :default: קוריאנית
+    :koi:
+      :default: קומי-פרמיאקית
+    :kok:
+      :default: קונקאני
+    :kos:
+      :default: קוסראיאן
+    :kpe:
+      :default: קפלה
+    :kr:
+      :default: קאנורי
+    :krc:
+      :default: קראצ׳י-בלקר
+    :krl:
+      :default: קארלית
+    :kru:
+      :default: קורוק
+    :ks:
+      :default: קשמירית
+    :ksb:
+      :default: שמבאלה
+    :ksf:
+      :default: באפיה
+    :ksh:
+      :default: קולוניאן
+    :ku:
+      :default: כורמנג׳י
+    :kum:
+      :default: קומיקית
+    :kut:
+      :default: קוטנאי
+    :kv:
+      :default: קומי
+    :kw:
+      :default: קורנית
+    :kwk:
+      :default: קוואקוואלה
+    :kxv:
+      :default: קווי
+    :ky:
+      :default: קירגיזית
+    :la:
+      :default: לטינית
+    :lad:
+      :default: לדינו
+    :lag:
+      :default: לאנגי
+    :lah:
+      :default: לנדה
+    :lam:
+      :default: למבה
+    :lb:
+      :default: לוקסמבורגית
+    :lez:
+      :default: לזגית
+    :lg:
+      :default: גאנדה
+    :li:
+      :default: לימבורגית
+    :lij:
+      :default: ליגורית
+    :lil:
+      :default: לילואט
+    :lkt:
+      :default: לקוטה
+    :lmo:
+      :default: לומברדית
+    :ln:
+      :default: לינגלה
+    :lo:
+      :default: לאו
+    :lol:
+      :default: מונגו
+    :lou:
+      :default: קריאולית לואיזיאנית
+    :loz:
+      :default: לוזית
+    :lrc:
+      :default: לורית צפונית
+    :lsm:
+      :default: סמיה
+    :lt:
+      :default: ליטאית
+    :lu:
+      :default: לובה-קטנגה
+    :lua:
+      :default: לובה-לולואה
+    :lui:
+      :default: לויסנו
+    :lun:
+      :default: לונדה
+    :luo:
+      :default: לואו
+    :lus:
+      :default: מיזו
+    :luy:
+      :default: לויה
+    :lv:
+      :default: לטבית
+    :mad:
+      :default: מדורזית
+    :maf:
+      :default: מאפאה
+    :mag:
+      :default: מאגאהית
+    :mai:
+      :default: מאיטילית
+    :mak:
+      :default: מקסאר
+    :man:
+      :default: מנדינגו
+    :mas:
+      :default: מסאית
+    :mde:
+      :default: מאבא
+    :mdf:
+      :default: מוקשה
+    :mdr:
+      :default: מנדאר
+    :men:
+      :default: מנדה
+    :mer:
+      :default: מרו
+    :mfe:
+      :default: קריאולית מאוריציאנית
+    :mg:
+      :default: מלגשית
+    :mga:
+      :default: אירית תיכונה
+    :mgh:
+      :default: מאקוואה מטו
+    :mgo:
+      :default: מטא
+    :mh:
+      :default: מרשלית
+    :mi:
+      :default: מאורית
+    :mic:
+      :default: מיקמק
+    :min:
+      :default: מיננגקבאו
+    :mk:
+      :default: מקדונית
+    :ml:
+      :default: מליאלאם
+    :mn:
+      :default: מונגולית
+    :mnc:
+      :default: מנצ׳ו
+    :mni:
+      :default: מניפורית
+    :moe:
+      :default: אינו-אמון
+    :moh:
+      :default: מוהוק
+    :mos:
+      :default: מוסי
+    :mr:
+      :default: מראטהית
+    :ms:
+      :default: מלאית
+    :mt:
+      :default: מלטית
+    :mua:
+      :default: מונדאנג
+    :mul:
+      :default: מספר שפות
+    :mus:
+      :default: קריק
+    :mwl:
+      :default: מירנדזית
+    :mwr:
+      :default: מרווארי
+    :my:
+      :default: בורמזית
+    :mye:
+      :default: מאיין
+    :myv:
+      :default: ארזיה
+    :mzn:
+      :default: מאזאנדראני
+    :na:
+      :default: נאורית
+    :nan:
+      :default: סינית מין נאן
+    :nap:
+      :default: נפוליטנית
+    :naq:
+      :default: נאמה
+    :nb:
+      :default: נורווגית ספרותית
+    :nd:
+      :default: נדבלה צפונית
+    :nds:
+      :default: גרמנית תחתית
+    :nds-NL:
+      :default: סקסונית תחתית
+    :ne:
+      :default: נפאלית
+    :new:
+      :default: נווארי
+    :ng:
+      :default: נדונגה
+    :nia:
+      :default: ניאס
+    :niu:
+      :default: ניואן
+    :nl:
+      :default: הולנדית
+    :nl-BE:
+      :default: הולנדית (פלמית)
+    :nmg:
+      :default: קוואסיו
+    :nn:
+      :default: נורווגית חדשה
+    :nnh:
+      :default: נגיאמבון
+    :no:
+      :default: נורווגית
+    :nog:
+      :default: נוגאי
+    :non:
+      :default: "‏נורדית עתיקה"
+    :nqo:
+      :default: נ׳קו
+    :nr:
+      :default: נדבלה דרומית
+    :nso:
+      :default: סותו צפונית
+    :nus:
+      :default: נואר
+    :nv:
+      :default: נאוואחו
+    :nwc:
+      :default: נווארית קלאסית
+    :ny:
+      :default: ניאנג׳ה
+    :nym:
+      :default: ניאמווזי
+    :nyn:
+      :default: ניאנקולה
+    :nyo:
+      :default: ניורו
+    :nzi:
+      :default: נזימה
+    :oc:
+      :default: אוקסיטנית
+    :oj:
+      :default: אוג׳יבווה
+    :ojb:
+      :default: אוג׳יבווה צפון מערבית
+    :ojc:
+      :default: אוג׳יבווה (מרכז)
+    :ojs:
+      :default: אוג׳י-קרי
+    :ojw:
+      :default: אוביג׳ווה מערבית
+    :oka:
+      :default: אוקאנגן
+    :om:
+      :default: אורומו
+    :or:
+      :default: אורייה
+    :os:
+      :default: אוסטית
+    :osa:
+      :default: אוסג׳
+    :ota:
+      :default: טורקית עות׳מנית
+    :pa:
+      :default: פנג׳אבי
+    :pag:
+      :default: פנגסינאן
+    :pal:
+      :default: פלאבי
+    :pam:
+      :default: פמפאניה
+    :pap:
+      :default: פפיאמנטו
+    :pau:
+      :default: פלוואן
+    :pcm:
+      :default: פידגין ניגרי
+    :peo:
+      :default: פרסית עתיקה
+    :phn:
+      :default: פיניקית
+    :pi:
+      :default: פאלי
+    :pis:
+      :default: פייג׳ין
+    :pl:
+      :default: פולנית
+    :pms:
+      :default: פיימונטית
+    :pon:
+      :default: פונפיאן
+    :pqm:
+      :default: מליסיט-פאסמקוודי
+    :prg:
+      :default: פרוסית
+    :pro:
+      :default: פרובנסאל עתיקה
+    :ps:
+      :default: פאשטו
+      :variant: פושטו
+    :pt:
+      :default: פורטוגזית
+    :qu:
+      :default: קצ׳ואה
+    :quc:
+      :default: קיצ׳ה
+    :raj:
+      :default: ראג׳סטאני
+    :rap:
+      :default: רפאנוי
+    :rar:
+      :default: ררוטונגאן
+    :rhg:
+      :default: רוהינגיה
+    :rm:
+      :default: רומאנש
+    :rn:
+      :default: קירונדי
+    :ro:
+      :default: רומנית
+    :ro-MD:
+      :default: מולדבית
+    :rof:
+      :default: רומבו
+    :rom:
+      :default: רומאני
+    :ru:
+      :default: רוסית
+    :rup:
+      :default: ארומנית
+    :rw:
+      :default: קנירואנדית
+    :rwk:
+      :default: ראווה
+    :sa:
+      :default: סנסקריט
+    :sad:
+      :default: סנדאווה
+    :sah:
+      :default: סאחה
+    :sam:
+      :default: ארמית שומרונית
+    :saq:
+      :default: סמבורו
+    :sas:
+      :default: סאסק
+    :sat:
+      :default: סאנטאלי
+    :sba:
+      :default: נגמבאי
+    :sbp:
+      :default: סאנגו
+    :sc:
+      :default: סרדינית
+    :scn:
+      :default: סיציליאנית
+    :sco:
+      :default: סקוטית
+    :sd:
+      :default: סינדהית
+    :sdh:
+      :default: כורדית דרומית
+    :se:
+      :default: סמי צפונית
+    :see:
+      :default: סנקה
+    :seh:
+      :default: סנה
+    :sel:
+      :default: סלקופ
+    :ses:
+      :default: קויראבורו סני
+    :sg:
+      :default: סנגו
+    :sga:
+      :default: אירית עתיקה
+    :sh:
+      :default: סרבו-קרואטית
+    :shi:
+      :default: שילה
+    :shn:
+      :default: שאן
+    :shu:
+      :default: ערבית צ׳אדית
+    :si:
+      :default: סינהלה
+    :sid:
+      :default: סידאמו
+    :sk:
+      :default: סלובקית
+    :sl:
+      :default: סלובנית
+    :slh:
+      :default: לשוטסיד
+    :sm:
+      :default: סמואית
+    :sma:
+      :default: סאמי דרומית
+    :smj:
+      :default: לולה סאמי
+    :smn:
+      :default: אינארי סאמי
+    :sms:
+      :default: סקולט סאמי
+    :sn:
+      :default: שונה
+    :snk:
+      :default: סונינקה
+    :so:
+      :default: סומלית
+    :sog:
+      :default: סוגדיאן
+    :sq:
+      :default: אלבנית
+    :sr:
+      :default: סרבית
+    :srn:
+      :default: סרנאן טונגו
+    :srr:
+      :default: סרר
+    :ss:
+      :default: סאווזי
+    :ssy:
+      :default: סאהו
+    :st:
+      :default: סותו דרומית
+    :str:
+      :default: סאליש מיצרי חואן דה פוקה
+    :su:
+      :default: סונדנזית
+    :suk:
+      :default: סוקומה
+    :sus:
+      :default: סוסו
+    :sux:
+      :default: שומרית
+    :sv:
+      :default: שוודית
+    :sw:
+      :default: סווהילי
+    :sw-CD:
+      :default: סווהילי קונגו
+    :swb:
+      :default: קומורית
+    :syc:
+      :default: סירית קלאסית
+    :syr:
+      :default: סורית
+    :szl:
+      :default: שלזית
+    :ta:
+      :default: טמילית
+    :tce:
+      :default: טצ׳ון דרומית
+    :te:
+      :default: טלוגו
+    :tem:
+      :default: טימנה
+    :teo:
+      :default: טסו
+    :ter:
+      :default: טרנו
+    :tet:
+      :default: טטום
+    :tg:
+      :default: טג׳יקית
+    :tgx:
+      :default: טגישית
+    :th:
+      :default: תאית
+    :tht:
+      :default: טלתנית
+    :ti:
+      :default: תיגרינית
+    :tig:
+      :default: טיגרית
+    :tiv:
+      :default: טיב
+    :tk:
+      :default: טורקמנית
+    :tkl:
+      :default: טוקלאו
+    :tl:
+      :default: טאגאלוג
+    :tlh:
+      :default: קלינגונית
+    :tli:
+      :default: טלינגיט
+    :tmh:
+      :default: טמאשק
+    :tn:
+      :default: סוואנה
+    :to:
+      :default: טונגאית
+    :tog:
+      :default: ניאסה טונגה
+    :tok:
+      :default: טוקי פונה
+    :tpi:
+      :default: טוק פיסין
+    :tr:
+      :default: טורקית
+    :trv:
+      :default: טרוקו
+    :ts:
+      :default: טסונגה
+    :tsi:
+      :default: טסימשיאן
+    :tt:
+      :default: טטרית
+    :ttm:
+      :default: טצ׳ון צפונית
+    :tum:
+      :default: טומבוקה
+    :tvl:
+      :default: טובאלו
+    :tw:
+      :default: טווי
+    :twq:
+      :default: טסוואק
+    :ty:
+      :default: טהיטית
+    :tyv:
+      :default: טובינית
+    :tzm:
+      :default: תמאזיגת של מרכז מרוקו
+    :udm:
+      :default: אודמורט
+    :ug:
+      :default: אויגורית
+    :uga:
+      :default: אוגריתית
+    :uk:
+      :default: אוקראינית
+    :umb:
+      :default: אומבונדו
+    :und:
+      :default: שפה לא ידועה
+    :ur:
+      :default: אורדו
+    :uz:
+      :default: אוזבקית
+    :vai:
+      :default: וואי
+    :ve:
+      :default: וונדה
+    :vec:
+      :default: ונציאנית
+    :vi:
+      :default: וייטנאמית
+    :vmw:
+      :default: מאקואה
+    :vo:
+      :default: "‏וולאפיק"
+    :vot:
+      :default: ווטיק
+    :vun:
+      :default: וונג׳ו
+    :wa:
+      :default: ולונית
+    :wae:
+      :default: וואלסר
+    :wal:
+      :default: ווליאטה
+    :war:
+      :default: ווראי
+    :was:
+      :default: וואשו
+    :wbp:
+      :default: וורלפירי
+    :wo:
+      :default: וולוף
+    :wuu:
+      :default: סינית וו
+    :xal:
+      :default: קלמיקית
+    :xh:
+      :default: קוסה
+    :xnr:
+      :default: קאנגרי
+    :xog:
+      :default: סוגה
+    :yao:
+      :default: יאו
+    :yap:
+      :default: יאפזית
+    :yav:
+      :default: יאנגבן
+    :ybb:
+      :default: ימבה
+    :yi:
+      :default: יידיש
+    :yo:
+      :default: יורובה
+    :yrl:
+      :default: נינגטו
+    :yue:
+      :default: קנטונזית
+      :menu: סינית, קנטונזית
+    :za:
+      :default: זואנג
+    :zap:
+      :default: זאפוטק
+    :zbl:
+      :default: בליסימבולס
+    :zen:
+      :default: זנאגה
+    :zgh:
+      :default: תמזיע׳ת מרוקאית תקנית
+    :zh:
+      :default: סינית
+      :menu: סינית, מנדרינית
+    :zh-Hans:
+      :default: סינית פשוטה
+      :long: סינית מנדרינית פשוטה
+    :zh-Hant:
+      :default: סינית מסורתית
+      :long: סינית מנדרינית מסורתית
+    :zu:
+      :default: זולו
+    :zun:
+      :default: זוני
+    :zxx:
+      :default: ללא תוכן לשוני
+    :zza:
+      :default: זאזא

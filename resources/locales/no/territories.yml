@@ -1,267 +1,604 @@
 ---
 :no:
   :territories:
-    :ac: Ascension
-    :ad: Andorra
-    :ae: De forente arabiske emirater
-    :af: Afghanistan
-    :ag: Antigua og Barbuda
-    :ai: Anguilla
-    :al: Albania
-    :am: Armenia
-    :ao: Angola
-    :aq: Antarktis
-    :ar: Argentina
-    :as: Amerikansk Samoa
-    :at: Østerrike
-    :au: Australia
-    :aw: Aruba
-    :ax: Åland
-    :az: Aserbajdsjan
-    :ba: Bosnia-Hercegovina
-    :bb: Barbados
-    :bd: Bangladesh
-    :be: Belgia
-    :bf: Burkina Faso
-    :bg: Bulgaria
-    :bh: Bahrain
-    :bi: Burundi
-    :bj: Benin
-    :bl: Saint-Barthélemy
-    :bm: Bermuda
-    :bn: Brunei
-    :bo: Bolivia
-    :bq: Karibisk Nederland
-    :br: Brasil
-    :bs: Bahamas
-    :bt: Bhutan
-    :bv: Bouvetøya
-    :bw: Botswana
-    :by: Belarus
-    :bz: Belize
-    :ca: Canada
-    :cc: Kokosøyene
-    :cd: Kongo
-    :cf: Den sentralafrikanske republikk
-    :cg: Kongo-Brazzaville
-    :ch: Sveits
-    :ci: Elfenbenskysten
-    :ck: Cookøyene
-    :cl: Chile
-    :cm: Kamerun
-    :cn: Kina
-    :co: Colombia
-    :cp: Clippertonøya
-    :cq: Sark
-    :cr: Costa Rica
-    :cu: Cuba
-    :cv: Kapp Verde
-    :cw: Curaçao
-    :cx: Christmasøya
-    :cy: Kypros
-    :cz: Tsjekkia
-    :de: Tyskland
-    :dg: Diego Garcia
-    :dj: Djibouti
-    :dk: Danmark
-    :dm: Dominica
-    :do: Den dominikanske republikk
-    :dz: Algerie
-    :ea: Ceuta og Melilla
-    :ec: Ecuador
-    :ee: Estland
-    :eg: Egypt
-    :eh: Vest-Sahara
-    :er: Eritrea
-    :es: Spania
-    :et: Etiopia
-    :eu: Den europeiske union
-    :ez: eurosonen
-    :fi: Finland
-    :fj: Fiji
-    :fk: Falklandsøyene
-    :fm: Mikronesiaføderasjonen
-    :fo: Færøyene
-    :fr: Frankrike
-    :ga: Gabon
-    :gb: Storbritannia
-    :gd: Grenada
-    :ge: Georgia
-    :gf: Fransk Guyana
-    :gg: Guernsey
-    :gh: Ghana
-    :gi: Gibraltar
-    :gl: Grønland
-    :gm: Gambia
-    :gn: Guinea
-    :gp: Guadeloupe
-    :gq: Ekvatorial-Guinea
-    :gr: Hellas
-    :gs: Sør-Georgia og Sør-Sandwichøyene
-    :gt: Guatemala
-    :gu: Guam
-    :gw: Guinea-Bissau
-    :gy: Guyana
-    :hk: Hongkong SAR Kina
-    :hm: Heard- og McDonaldøyene
-    :hn: Honduras
-    :hr: Kroatia
-    :ht: Haiti
-    :hu: Ungarn
-    :ic: Kanariøyene
-    :id: Indonesia
-    :ie: Irland
-    :il: Israel
-    :im: Man
-    :in: India
-    :io: Det britiske territoriet i Indiahavet
-    :iq: Irak
-    :ir: Iran
-    :is: Island
-    :it: Italia
-    :je: Jersey
-    :jm: Jamaica
-    :jo: Jordan
-    :jp: Japan
-    :ke: Kenya
-    :kg: Kirgisistan
-    :kh: Kambodsja
-    :ki: Kiribati
-    :km: Komorene
-    :kn: Saint Kitts og Nevis
-    :kp: Nord-Korea
-    :kr: Sør-Korea
-    :kw: Kuwait
-    :ky: Caymanøyene
-    :kz: Kasakhstan
-    :la: Laos
-    :lb: Libanon
-    :lc: St. Lucia
-    :li: Liechtenstein
-    :lk: Sri Lanka
-    :lr: Liberia
-    :ls: Lesotho
-    :lt: Litauen
-    :lu: Luxemburg
-    :lv: Latvia
-    :ly: Libya
-    :ma: Marokko
-    :mc: Monaco
-    :md: Moldova
-    :me: Montenegro
-    :mf: Saint-Martin
-    :mg: Madagaskar
-    :mh: Marshalløyene
-    :mk: Nord-Makedonia
-    :ml: Mali
-    :mm: Myanmar (Burma)
-    :mn: Mongolia
-    :mo: Macao SAR Kina
-    :mp: Nord-Marianene
-    :mq: Martinique
-    :mr: Mauritania
-    :ms: Montserrat
-    :mt: Malta
-    :mu: Mauritius
-    :mv: Maldivene
-    :mw: Malawi
-    :mx: Mexico
-    :my: Malaysia
-    :mz: Mosambik
-    :na: Namibia
-    :nc: Ny-Caledonia
-    :ne: Niger
-    :nf: Norfolkøya
-    :ng: Nigeria
-    :ni: Nicaragua
-    :nl: Nederland
-    :no: Norge
-    :np: Nepal
-    :nr: Nauru
-    :nu: Niue
-    :nz: New Zealand
-    :om: Oman
-    :pa: Panama
-    :pe: Peru
-    :pf: Fransk Polynesia
-    :pg: Papua Ny-Guinea
-    :ph: Filippinene
-    :pk: Pakistan
-    :pl: Polen
-    :pm: Saint-Pierre-et-Miquelon
-    :pn: Pitcairnøyene
-    :pr: Puerto Rico
-    :ps: Det palestinske området
-    :pt: Portugal
-    :pw: Palau
-    :py: Paraguay
-    :qa: Qatar
-    :qo: Ytre Oseania
-    :re: Réunion
-    :ro: Romania
-    :rs: Serbia
-    :ru: Russland
-    :rw: Rwanda
-    :sa: Saudi-Arabia
-    :sb: Salomonøyene
-    :sc: Seychellene
-    :sd: Sudan
-    :se: Sverige
-    :sg: Singapore
-    :sh: St. Helena
-    :si: Slovenia
-    :sj: Svalbard og Jan Mayen
-    :sk: Slovakia
-    :sl: Sierra Leone
-    :sm: San Marino
-    :sn: Senegal
-    :so: Somalia
-    :sr: Surinam
-    :ss: Sør-Sudan
-    :st: São Tomé og Príncipe
-    :sv: El Salvador
-    :sx: Sint Maarten
-    :sy: Syria
-    :sz: Eswatini
-    :ta: Tristan da Cunha
-    :tc: Turks- og Caicosøyene
-    :td: Tsjad
-    :tf: De franske sørterritorier
-    :tg: Togo
-    :th: Thailand
-    :tj: Tadsjikistan
-    :tk: Tokelau
-    :tl: Øst-Timor
-    :tm: Turkmenistan
-    :tn: Tunisia
-    :to: Tonga
-    :tr: Tyrkia
-    :tt: Trinidad og Tobago
-    :tv: Tuvalu
-    :tw: Taiwan
-    :tz: Tanzania
-    :ua: Ukraina
-    :ug: Uganda
-    :um: USAs ytre øyer
-    :un: FN
-    :us: USA
-    :uy: Uruguay
-    :uz: Usbekistan
-    :va: Vatikanstaten
-    :vc: St. Vincent og Grenadinene
-    :ve: Venezuela
-    :vg: De britiske jomfruøyene
-    :vi: De amerikanske jomfruøyene
-    :vn: Vietnam
-    :vu: Vanuatu
-    :wf: Wallis og Futuna
-    :ws: Samoa
-    :xa: pseudospråk – aksenter
-    :xb: pseudospråk – tekst begge veier
-    :xk: Kosovo
-    :ye: Jemen
-    :yt: Mayotte
-    :za: Sør-Afrika
-    :zm: Zambia
-    :zw: Zimbabwe
-    :zz: ukjent område
+    :001:
+      :default: verden
+    :002:
+      :default: Afrika
+    :003:
+      :default: Nord-Amerika
+    :005:
+      :default: Sør-Amerika
+    :009:
+      :default: Oseania
+    :011:
+      :default: Vest-Afrika
+    :013:
+      :default: Mellom-Amerika
+    :014:
+      :default: Øst-Afrika
+    :015:
+      :default: Nord-Afrika
+    :017:
+      :default: Sentral-Afrika
+    :018:
+      :default: Sørlige Afrika
+    :019:
+      :default: Amerika
+    :021:
+      :default: Nordlige Amerika
+    :029:
+      :default: Karibia
+    :030:
+      :default: Øst-Asia
+    :034:
+      :default: Sør-Asia
+    :035:
+      :default: Sørøst-Asia
+    :039:
+      :default: Sør-Europa
+    :053:
+      :default: Australasia
+    :054:
+      :default: Melanesia
+    :057:
+      :default: Mikronesia
+    :061:
+      :default: Polynesia
+    :142:
+      :default: Asia
+    :143:
+      :default: Sentral-Asia
+    :145:
+      :default: Vest-Asia
+    :150:
+      :default: Europa
+    :151:
+      :default: Øst-Europa
+    :154:
+      :default: Nord-Europa
+    :155:
+      :default: Vest-Europa
+    :202:
+      :default: Afrika sør for Sahara
+    :419:
+      :default: Latin-Amerika
+    :ac:
+      :default: Ascension
+    :ad:
+      :default: Andorra
+    :ae:
+      :default: De forente arabiske emirater
+    :af:
+      :default: Afghanistan
+    :ag:
+      :default: Antigua og Barbuda
+    :ai:
+      :default: Anguilla
+    :al:
+      :default: Albania
+    :am:
+      :default: Armenia
+    :ao:
+      :default: Angola
+    :aq:
+      :default: Antarktis
+    :ar:
+      :default: Argentina
+    :as:
+      :default: Amerikansk Samoa
+    :at:
+      :default: Østerrike
+    :au:
+      :default: Australia
+    :aw:
+      :default: Aruba
+    :ax:
+      :default: Åland
+    :az:
+      :default: Aserbajdsjan
+    :ba:
+      :default: Bosnia-Hercegovina
+    :bb:
+      :default: Barbados
+    :bd:
+      :default: Bangladesh
+    :be:
+      :default: Belgia
+    :bf:
+      :default: Burkina Faso
+    :bg:
+      :default: Bulgaria
+    :bh:
+      :default: Bahrain
+    :bi:
+      :default: Burundi
+    :bj:
+      :default: Benin
+    :bl:
+      :default: Saint-Barthélemy
+    :bm:
+      :default: Bermuda
+    :bn:
+      :default: Brunei
+    :bo:
+      :default: Bolivia
+    :bq:
+      :default: Karibisk Nederland
+    :br:
+      :default: Brasil
+    :bs:
+      :default: Bahamas
+    :bt:
+      :default: Bhutan
+    :bv:
+      :default: Bouvetøya
+    :bw:
+      :default: Botswana
+    :by:
+      :default: Belarus
+    :bz:
+      :default: Belize
+    :ca:
+      :default: Canada
+    :cc:
+      :default: Kokosøyene
+    :cd:
+      :default: Kongo
+      :variant: Den demokratiske republikken Kongo
+    :cf:
+      :default: Den sentralafrikanske republikk
+    :cg:
+      :default: Kongo-Brazzaville
+      :variant: Republikken Kongo
+    :ch:
+      :default: Sveits
+    :ci:
+      :default: Elfenbenskysten
+    :ck:
+      :default: Cookøyene
+    :cl:
+      :default: Chile
+    :cm:
+      :default: Kamerun
+    :cn:
+      :default: Kina
+    :co:
+      :default: Colombia
+    :cp:
+      :default: Clippertonøya
+    :cq:
+      :default: Sark
+    :cr:
+      :default: Costa Rica
+    :cu:
+      :default: Cuba
+    :cv:
+      :default: Kapp Verde
+    :cw:
+      :default: Curaçao
+    :cx:
+      :default: Christmasøya
+    :cy:
+      :default: Kypros
+    :cz:
+      :default: Tsjekkia
+      :variant: Den tsjekkiske republikk
+    :de:
+      :default: Tyskland
+    :dg:
+      :default: Diego Garcia
+    :dj:
+      :default: Djibouti
+    :dk:
+      :default: Danmark
+    :dm:
+      :default: Dominica
+    :do:
+      :default: Den dominikanske republikk
+    :dz:
+      :default: Algerie
+    :ea:
+      :default: Ceuta og Melilla
+    :ec:
+      :default: Ecuador
+    :ee:
+      :default: Estland
+    :eg:
+      :default: Egypt
+    :eh:
+      :default: Vest-Sahara
+    :er:
+      :default: Eritrea
+    :es:
+      :default: Spania
+    :et:
+      :default: Etiopia
+    :eu:
+      :default: Den europeiske union
+    :ez:
+      :default: eurosonen
+    :fi:
+      :default: Finland
+    :fj:
+      :default: Fiji
+    :fk:
+      :default: Falklandsøyene
+      :variant: Falklandsøyene (Islas Malvinas)
+    :fm:
+      :default: Mikronesiaføderasjonen
+    :fo:
+      :default: Færøyene
+    :fr:
+      :default: Frankrike
+    :ga:
+      :default: Gabon
+    :gb:
+      :default: Storbritannia
+    :gd:
+      :default: Grenada
+    :ge:
+      :default: Georgia
+    :gf:
+      :default: Fransk Guyana
+    :gg:
+      :default: Guernsey
+    :gh:
+      :default: Ghana
+    :gi:
+      :default: Gibraltar
+    :gl:
+      :default: Grønland
+    :gm:
+      :default: Gambia
+    :gn:
+      :default: Guinea
+    :gp:
+      :default: Guadeloupe
+    :gq:
+      :default: Ekvatorial-Guinea
+    :gr:
+      :default: Hellas
+    :gs:
+      :default: Sør-Georgia og Sør-Sandwichøyene
+    :gt:
+      :default: Guatemala
+    :gu:
+      :default: Guam
+    :gw:
+      :default: Guinea-Bissau
+    :gy:
+      :default: Guyana
+    :hk:
+      :default: Hongkong SAR Kina
+      :short: Hongkong
+    :hm:
+      :default: Heard- og McDonaldøyene
+    :hn:
+      :default: Honduras
+    :hr:
+      :default: Kroatia
+    :ht:
+      :default: Haiti
+    :hu:
+      :default: Ungarn
+    :ic:
+      :default: Kanariøyene
+    :id:
+      :default: Indonesia
+    :ie:
+      :default: Irland
+    :il:
+      :default: Israel
+    :im:
+      :default: Man
+    :in:
+      :default: India
+    :io:
+      :default: Det britiske territoriet i Indiahavet
+      :chagos: Chagosøyene
+    :iq:
+      :default: Irak
+    :ir:
+      :default: Iran
+    :is:
+      :default: Island
+    :it:
+      :default: Italia
+    :je:
+      :default: Jersey
+    :jm:
+      :default: Jamaica
+    :jo:
+      :default: Jordan
+    :jp:
+      :default: Japan
+    :ke:
+      :default: Kenya
+    :kg:
+      :default: Kirgisistan
+    :kh:
+      :default: Kambodsja
+    :ki:
+      :default: Kiribati
+    :km:
+      :default: Komorene
+    :kn:
+      :default: Saint Kitts og Nevis
+    :kp:
+      :default: Nord-Korea
+    :kr:
+      :default: Sør-Korea
+    :kw:
+      :default: Kuwait
+    :ky:
+      :default: Caymanøyene
+    :kz:
+      :default: Kasakhstan
+    :la:
+      :default: Laos
+    :lb:
+      :default: Libanon
+    :lc:
+      :default: St. Lucia
+    :li:
+      :default: Liechtenstein
+    :lk:
+      :default: Sri Lanka
+    :lr:
+      :default: Liberia
+    :ls:
+      :default: Lesotho
+    :lt:
+      :default: Litauen
+    :lu:
+      :default: Luxemburg
+    :lv:
+      :default: Latvia
+    :ly:
+      :default: Libya
+    :ma:
+      :default: Marokko
+    :mc:
+      :default: Monaco
+    :md:
+      :default: Moldova
+    :me:
+      :default: Montenegro
+    :mf:
+      :default: Saint-Martin
+    :mg:
+      :default: Madagaskar
+    :mh:
+      :default: Marshalløyene
+    :mk:
+      :default: Nord-Makedonia
+    :ml:
+      :default: Mali
+    :mm:
+      :default: Myanmar (Burma)
+    :mn:
+      :default: Mongolia
+    :mo:
+      :default: Macao SAR Kina
+      :short: Macao
+    :mp:
+      :default: Nord-Marianene
+    :mq:
+      :default: Martinique
+    :mr:
+      :default: Mauritania
+    :ms:
+      :default: Montserrat
+    :mt:
+      :default: Malta
+    :mu:
+      :default: Mauritius
+    :mv:
+      :default: Maldivene
+    :mw:
+      :default: Malawi
+    :mx:
+      :default: Mexico
+    :my:
+      :default: Malaysia
+    :mz:
+      :default: Mosambik
+    :na:
+      :default: Namibia
+    :nc:
+      :default: Ny-Caledonia
+    :ne:
+      :default: Niger
+    :nf:
+      :default: Norfolkøya
+    :ng:
+      :default: Nigeria
+    :ni:
+      :default: Nicaragua
+    :nl:
+      :default: Nederland
+    :no:
+      :default: Norge
+    :np:
+      :default: Nepal
+    :nr:
+      :default: Nauru
+    :nu:
+      :default: Niue
+    :nz:
+      :default: New Zealand
+      :variant: Aotearoa New Zealand
+    :om:
+      :default: Oman
+    :pa:
+      :default: Panama
+    :pe:
+      :default: Peru
+    :pf:
+      :default: Fransk Polynesia
+    :pg:
+      :default: Papua Ny-Guinea
+    :ph:
+      :default: Filippinene
+    :pk:
+      :default: Pakistan
+    :pl:
+      :default: Polen
+    :pm:
+      :default: Saint-Pierre-et-Miquelon
+    :pn:
+      :default: Pitcairnøyene
+    :pr:
+      :default: Puerto Rico
+    :ps:
+      :default: Det palestinske området
+      :short: Palestina
+    :pt:
+      :default: Portugal
+    :pw:
+      :default: Palau
+    :py:
+      :default: Paraguay
+    :qa:
+      :default: Qatar
+    :qo:
+      :default: Ytre Oseania
+    :re:
+      :default: Réunion
+    :ro:
+      :default: Romania
+    :rs:
+      :default: Serbia
+    :ru:
+      :default: Russland
+    :rw:
+      :default: Rwanda
+    :sa:
+      :default: Saudi-Arabia
+    :sb:
+      :default: Salomonøyene
+    :sc:
+      :default: Seychellene
+    :sd:
+      :default: Sudan
+    :se:
+      :default: Sverige
+    :sg:
+      :default: Singapore
+    :sh:
+      :default: St. Helena
+    :si:
+      :default: Slovenia
+    :sj:
+      :default: Svalbard og Jan Mayen
+    :sk:
+      :default: Slovakia
+    :sl:
+      :default: Sierra Leone
+    :sm:
+      :default: San Marino
+    :sn:
+      :default: Senegal
+    :so:
+      :default: Somalia
+    :sr:
+      :default: Surinam
+    :ss:
+      :default: Sør-Sudan
+    :st:
+      :default: São Tomé og Príncipe
+    :sv:
+      :default: El Salvador
+    :sx:
+      :default: Sint Maarten
+    :sy:
+      :default: Syria
+    :sz:
+      :default: Eswatini
+      :variant: Swaziland
+    :ta:
+      :default: Tristan da Cunha
+    :tc:
+      :default: Turks- og Caicosøyene
+    :td:
+      :default: Tsjad
+    :tf:
+      :default: De franske sørterritorier
+    :tg:
+      :default: Togo
+    :th:
+      :default: Thailand
+    :tj:
+      :default: Tadsjikistan
+    :tk:
+      :default: Tokelau
+    :tl:
+      :default: Øst-Timor
+      :variant: Timor-Leste
+    :tm:
+      :default: Turkmenistan
+    :tn:
+      :default: Tunisia
+    :to:
+      :default: Tonga
+    :tr:
+      :default: Tyrkia
+    :tt:
+      :default: Trinidad og Tobago
+    :tv:
+      :default: Tuvalu
+    :tw:
+      :default: Taiwan
+    :tz:
+      :default: Tanzania
+    :ua:
+      :default: Ukraina
+    :ug:
+      :default: Uganda
+    :um:
+      :default: USAs ytre øyer
+    :un:
+      :default: FN
+    :us:
+      :default: USA
+    :uy:
+      :default: Uruguay
+    :uz:
+      :default: Usbekistan
+    :va:
+      :default: Vatikanstaten
+    :vc:
+      :default: St. Vincent og Grenadinene
+    :ve:
+      :default: Venezuela
+    :vg:
+      :default: De britiske jomfruøyene
+    :vi:
+      :default: De amerikanske jomfruøyene
+    :vn:
+      :default: Vietnam
+    :vu:
+      :default: Vanuatu
+    :wf:
+      :default: Wallis og Futuna
+    :ws:
+      :default: Samoa
+    :xa:
+      :default: pseudospråk – aksenter
+    :xb:
+      :default: pseudospråk – tekst begge veier
+    :xk:
+      :default: Kosovo
+    :ye:
+      :default: Jemen
+    :yt:
+      :default: Mayotte
+    :za:
+      :default: Sør-Afrika
+    :zm:
+      :default: Zambia
+    :zw:
+      :default: Zimbabwe
+    :zz:
+      :default: ukjent område

@@ -1,0 +1,440 @@
+---
+:en-IN:
+  :scripts:
+    :Adlm:
+      :default: Adlam
+    :Afak:
+      :default: Afaka
+    :Aghb:
+      :default: Caucasian Albanian
+    :Ahom:
+      :default: Ahom
+    :Arab:
+      :default: Arabic
+      :variant: Perso-Arabic
+    :Aran:
+      :default: Nastaliq
+    :Armi:
+      :default: Imperial Aramaic
+    :Armn:
+      :default: Armenian
+    :Avst:
+      :default: Avestan
+    :Bali:
+      :default: Balinese
+    :Bamu:
+      :default: Bamum
+    :Bass:
+      :default: Bassa Vah
+    :Batk:
+      :default: Batak
+    :Beng:
+      :default: Bangla
+    :Berf:
+      :default: Beria Erfe
+    :Bhks:
+      :default: Bhaiksuki
+    :Blis:
+      :default: Blissymbols
+    :Bopo:
+      :default: Bopomofo
+    :Brah:
+      :default: Brahmi
+    :Brai:
+      :default: Braille
+    :Bugi:
+      :default: Buginese
+    :Buhd:
+      :default: Buhid
+    :Cakm:
+      :default: Chakma
+    :Cans:
+      :default: Unified Canadian Aboriginal Syllabics
+      :short: UCAS
+    :Cari:
+      :default: Carian
+    :Cham:
+      :default: Cham
+    :Cher:
+      :default: Cherokee
+    :Chrs:
+      :default: Chorasmian
+    :Cirt:
+      :default: Cirth
+    :Copt:
+      :default: Coptic
+    :Cpmn:
+      :default: Cypro-Minoan
+    :Cprt:
+      :default: Cypriot
+    :Cyrl:
+      :default: Cyrillic
+    :Cyrs:
+      :default: Old Church Slavonic Cyrillic
+    :Deva:
+      :default: Devanagari
+    :Diak:
+      :default: Dives Akuru
+    :Dogr:
+      :default: Dogra
+    :Dsrt:
+      :default: Deseret
+    :Dupl:
+      :default: Duployan shorthand
+    :Egyd:
+      :default: Egyptian demotic
+    :Egyh:
+      :default: Egyptian hieratic
+    :Egyp:
+      :default: Egyptian hieroglyphs
+    :Elba:
+      :default: Elbasan
+    :Elym:
+      :default: Elymaic
+    :Ethi:
+      :default: Ethiopic
+    :Gara:
+      :default: Garay
+    :Geok:
+      :default: Georgian Khutsuri
+    :Geor:
+      :default: Georgian
+    :Glag:
+      :default: Glagolitic
+    :Gong:
+      :default: Gunjala Gondi
+    :Gonm:
+      :default: Masaram Gondi
+    :Goth:
+      :default: Gothic
+    :Gran:
+      :default: Grantha
+    :Grek:
+      :default: Greek
+    :Gujr:
+      :default: Gujarati
+    :Gukh:
+      :default: Gurung Khema
+    :Guru:
+      :default: Gurmukhi
+    :Hanb:
+      :default: Han with Bopomofo
+    :Hang:
+      :default: Hangul
+    :Hani:
+      :default: Han
+    :Hano:
+      :default: Hanunoo
+    :Hans:
+      :default: Simplified
+      :stand-alone: Simplified Han
+    :Hant:
+      :default: Traditional
+      :stand-alone: Traditional Han
+    :Hatr:
+      :default: Hatran
+    :Hebr:
+      :default: Hebrew
+    :Hira:
+      :default: Hiragana
+    :Hluw:
+      :default: Anatolian Hieroglyphs
+    :Hmng:
+      :default: Pahawh Hmong
+    :Hmnp:
+      :default: Nyiakeng Puachue Hmong
+    :Hrkt:
+      :default: Japanese Syllabaries
+    :Hung:
+      :default: Old Hungarian
+    :Inds:
+      :default: Indus
+    :Ital:
+      :default: Old Italic
+    :Jamo:
+      :default: Jamo
+    :Java:
+      :default: Javanese
+    :Jpan:
+      :default: Japanese
+    :Jurc:
+      :default: Jurchen
+    :Kali:
+      :default: Kayah Li
+    :Kana:
+      :default: Katakana
+    :Kawi:
+      :default: Kawi
+    :Khar:
+      :default: Kharoshthi
+    :Khmr:
+      :default: Khmer
+    :Khoj:
+      :default: Khojki
+    :Kits:
+      :default: Khitan small script
+    :Knda:
+      :default: Kannada
+    :Kore:
+      :default: Korean
+    :Kpel:
+      :default: Kpelle
+    :Krai:
+      :default: Kirat Rai
+    :Kthi:
+      :default: Kaithi
+    :Lana:
+      :default: Lanna
+    :Laoo:
+      :default: Lao
+    :Latf:
+      :default: Fraktur Latin
+    :Latg:
+      :default: Gaelic Latin
+    :Latn:
+      :default: Latin
+    :Lepc:
+      :default: Lepcha
+    :Limb:
+      :default: Limbu
+    :Lina:
+      :default: Linear A
+    :Linb:
+      :default: Linear B
+    :Lisu:
+      :default: Fraser
+    :Loma:
+      :default: Loma
+    :Lyci:
+      :default: Lycian
+    :Lydi:
+      :default: Lydian
+    :Mahj:
+      :default: Mahajani
+    :Maka:
+      :default: Makasar
+    :Mand:
+      :default: Mandaean
+    :Mani:
+      :default: Manichaean
+    :Marc:
+      :default: Marchen
+    :Maya:
+      :default: Mayan hieroglyphs
+    :Medf:
+      :default: Medefaidrin
+    :Mend:
+      :default: Mende
+    :Merc:
+      :default: Meroitic Cursive
+    :Mero:
+      :default: Meroitic
+    :Mlym:
+      :default: Malayalam
+    :Modi:
+      :default: Modi
+    :Mong:
+      :default: Mongolian
+    :Moon:
+      :default: Moon
+    :Mroo:
+      :default: Mro
+    :Mtei:
+      :default: Meitei Mayek
+    :Mult:
+      :default: Multani
+    :Mymr:
+      :default: Myanmar
+    :Nagm:
+      :default: Nag Mundari
+    :Nand:
+      :default: Nandinagari
+    :Narb:
+      :default: Old North Arabian
+    :Nbat:
+      :default: Nabataean
+    :Newa:
+      :default: Newa
+    :Nkgb:
+      :default: Naxi Geba
+    :Nkoo:
+      :default: N’Ko
+    :Nshu:
+      :default: Nüshu
+    :Ogam:
+      :default: Ogham
+    :Olck:
+      :default: Ol Chiki
+    :Onao:
+      :default: Ol Onal
+    :Orkh:
+      :default: Orkhon
+    :Orya:
+      :default: Odia
+    :Osge:
+      :default: Osage
+    :Osma:
+      :default: Osmanya
+    :Ougr:
+      :default: Old Uyghur
+    :Palm:
+      :default: Palmyrene
+    :Pauc:
+      :default: Pau Cin Hau
+    :Pcun:
+      :default: Proto-Cuneiform
+    :Perm:
+      :default: Old Permic
+    :Phag:
+      :default: Phags-pa
+    :Phli:
+      :default: Inscriptional Pahlavi
+    :Phlp:
+      :default: Psalter Pahlavi
+    :Phlv:
+      :default: Book Pahlavi
+    :Phnx:
+      :default: Phoenician
+    :Plrd:
+      :default: Pollard Phonetic
+    :Prti:
+      :default: Inscriptional Parthian
+    :Qaag:
+      :default: Zawgyi
+    :Rjng:
+      :default: Rejang
+    :Rohg:
+      :default: Hanifi
+      :stand-alone: Hanifi Rohingya
+    :Roro:
+      :default: Rongorongo
+    :Runr:
+      :default: Runic
+    :Samr:
+      :default: Samaritan
+    :Sara:
+      :default: Sarati
+    :Sarb:
+      :default: Old South Arabian
+    :Saur:
+      :default: Sourashtra
+      :variant: Saurashtra
+    :Seal:
+      :default: Seal
+    :Sgnw:
+      :default: SignWriting
+    :Shaw:
+      :default: Shavian
+    :Shrd:
+      :default: Sharada
+    :Sidd:
+      :default: Siddham
+    :Sidt:
+      :default: Sidetic
+    :Sind:
+      :default: Khudawadi
+    :Sinh:
+      :default: Sinhala
+    :Sogd:
+      :default: Sogdian
+    :Sogo:
+      :default: Old Sogdian
+    :Sora:
+      :default: Sora Sompeng
+    :Soyo:
+      :default: Soyombo
+    :Sund:
+      :default: Sundanese
+    :Sunu:
+      :default: Sunuwar
+    :Sylo:
+      :default: Syloti Nagri
+    :Syrc:
+      :default: Syriac
+    :Syre:
+      :default: Estrangelo Syriac
+    :Syrj:
+      :default: Western Syriac
+    :Syrn:
+      :default: Eastern Syriac
+    :Tagb:
+      :default: Tagbanwa
+    :Takr:
+      :default: Takri
+    :Tale:
+      :default: Tai Le
+    :Talu:
+      :default: New Tai Lue
+    :Taml:
+      :default: Tamil
+    :Tang:
+      :default: Tangut
+    :Tavt:
+      :default: Tai Viet
+    :Tayo:
+      :default: Tai Yo
+    :Telu:
+      :default: Telugu
+    :Teng:
+      :default: Tengwar
+    :Tfng:
+      :default: Tifinagh
+    :Tglg:
+      :default: Tagalog
+    :Thaa:
+      :default: Thaana
+    :Thai:
+      :default: Thai
+    :Tibt:
+      :default: Tibetan
+    :Tirh:
+      :default: Tirhuta
+    :Tnsa:
+      :default: Tangsa
+    :Todr:
+      :default: Todhri
+    :Tols:
+      :default: Tolong Siki
+    :Toto:
+      :default: Toto
+    :Tutg:
+      :default: Tulu-Tigalari
+    :Ugar:
+      :default: Ugaritic
+    :Vaii:
+      :default: Vai
+    :Visp:
+      :default: Visible Speech
+    :Vith:
+      :default: Vithkuqi
+    :Wara:
+      :default: Varang Kshiti
+    :Wcho:
+      :default: Wancho
+    :Wole:
+      :default: Woleai
+    :Xpeo:
+      :default: Old Persian
+    :Xsux:
+      :default: Sumero-Akkadian Cuneiform
+      :short: S-A Cuneiform
+    :Yezi:
+      :default: Yezidi
+    :Yiii:
+      :default: Yi
+    :Zanb:
+      :default: Zanabazar Square
+    :Zinh:
+      :default: Inherited
+    :Zmth:
+      :default: Mathematical Notation
+    :Zsye:
+      :default: Emoji
+    :Zsym:
+      :default: Symbols
+    :Zxxx:
+      :default: Unwritten
+    :Zyyy:
+      :default: Common
+    :Zzzz:
+      :default: Unknown Script

@@ -1,0 +1,410 @@
+---
+:bs:
+  :scripts:
+    :Adlm:
+      :default: adlam pismo
+    :Afak:
+      :default: afaka pismo
+    :Aghb:
+      :default: kavkazijsko albansko pismo
+    :Ahom:
+      :default: ahom pismo
+    :Arab:
+      :default: arapsko pismo
+      :variant: perzijsko-arapsko pismo
+    :Aran:
+      :default: nastalik pismo
+    :Armi:
+      :default: imperijsko aramejsko pismo
+    :Armn:
+      :default: armensko pismo
+    :Avst:
+      :default: avestansko pismo
+    :Bali:
+      :default: balijsko pismo
+    :Bamu:
+      :default: bamum pismo
+    :Bass:
+      :default: bassa vah pismo
+    :Batk:
+      :default: batak pismo
+    :Beng:
+      :default: bengalsko pismo
+    :Bhks:
+      :default: baiksuki pismo
+    :Blis:
+      :default: blisimbolično pismo
+    :Bopo:
+      :default: pismo bopomofo
+    :Brah:
+      :default: bramansko pismo
+    :Brai:
+      :default: brajevo pismo
+    :Bugi:
+      :default: buginsko pismo
+    :Buhd:
+      :default: buhidsko pismo
+    :Cakm:
+      :default: čakmansko pismo
+    :Cans:
+      :default: ujedinjeni kanadski aboridžinski slogovi
+    :Cari:
+      :default: karijsko pismo
+    :Cham:
+      :default: čamsko pismo
+    :Cher:
+      :default: čeroki pismo
+    :Chrs:
+      :default: korasmijansko pismo
+    :Cirt:
+      :default: cirt pismo
+    :Copt:
+      :default: koptičko pismo
+    :Cpmn:
+      :default: ciprominojsko pismo
+    :Cprt:
+      :default: kiparsko pismo
+    :Cyrl:
+      :default: ćirilica
+    :Cyrs:
+      :default: staroslovenska crkvena ćirilica
+    :Deva:
+      :default: pismo devanagari
+    :Diak:
+      :default: dives akuru pismo
+    :Dogr:
+      :default: dogra pismo
+    :Dsrt:
+      :default: dezeret pismo
+    :Dupl:
+      :default: duploaje stenografija
+    :Egyd:
+      :default: egipatsko narodno pismo
+    :Egyh:
+      :default: egipatsko hijeratsko pismo
+    :Egyp:
+      :default: egipatski hijeroglifi
+    :Elba:
+      :default: elbasansko pismo
+    :Elym:
+      :default: elimaično pismo
+    :Ethi:
+      :default: etiopsko pismo
+    :Geok:
+      :default: gruzijsko khutsuri pismo
+    :Geor:
+      :default: gruzijsko pismo
+    :Glag:
+      :default: glagoljica
+    :Gong:
+      :default: gundžala gondi pismo
+    :Gonm:
+      :default: masaram gondi pismo
+    :Goth:
+      :default: gotika
+    :Gran:
+      :default: grantha pismo
+    :Grek:
+      :default: grčko pismo
+    :Gujr:
+      :default: pismo gudžarati
+    :Guru:
+      :default: pismo gurmuki
+    :Hanb:
+      :default: pismo hanb
+    :Hang:
+      :default: pismo hangul
+    :Hani:
+      :default: pismo han
+    :Hano:
+      :default: hanuno pismo
+    :Hans:
+      :default: pojednostavljeno
+      :stand-alone: pojednostavljeno pismo han
+    :Hant:
+      :default: tradicionalno
+      :stand-alone: tradicionalno pismo han
+    :Hatr:
+      :default: hatran pismo
+    :Hebr:
+      :default: hebrejsko pismo
+    :Hira:
+      :default: pismo hiragana
+    :Hluw:
+      :default: anatolijski hijeroglifi
+    :Hmng:
+      :default: pahawh hmong pismo
+    :Hmnp:
+      :default: nijakeng puaču hmong pismo
+    :Hrkt:
+      :default: katakana ili hiragana
+    :Hung:
+      :default: staromađarsko pismo
+    :Inds:
+      :default: induško pismo
+    :Ital:
+      :default: staro italsko pismo
+    :Jamo:
+      :default: pismo jamo
+    :Java:
+      :default: javansko pismo
+    :Jpan:
+      :default: japansko pismo
+    :Jurc:
+      :default: jurchen pismo
+    :Kali:
+      :default: kajah li pismo
+    :Kana:
+      :default: pismo katakana
+    :Kawi:
+      :default: kavi pismo
+    :Khar:
+      :default: karošti pismo
+    :Khmr:
+      :default: kmersko pismo
+    :Khoj:
+      :default: khojki pismo
+    :Kits:
+      :default: kitansko pismo malim slovima
+    :Knda:
+      :default: pismo kanada
+    :Kore:
+      :default: korejsko pismo
+    :Kpel:
+      :default: kpelle pismo
+    :Kthi:
+      :default: kaićansko pismo
+    :Lana:
+      :default: lanna pismo
+    :Laoo:
+      :default: laosko pismo
+    :Latf:
+      :default: latinica (fraktur varijanta)
+    :Latg:
+      :default: galska latinica
+    :Latn:
+      :default: latinica
+    :Lepc:
+      :default: lepča pismo
+    :Limb:
+      :default: limbu pismo
+    :Lina:
+      :default: linearno A pismo
+    :Linb:
+      :default: linearno B pismo
+    :Lisu:
+      :default: fraser pismo
+    :Loma:
+      :default: loma pismo
+    :Lyci:
+      :default: lisijsko pismo
+    :Lydi:
+      :default: lidijsko pismo
+    :Mahj:
+      :default: mahadžani pismo
+    :Maka:
+      :default: makasar pismo
+    :Mand:
+      :default: mandeansko pismo
+    :Mani:
+      :default: manihejsko pismo
+    :Marc:
+      :default: marčensko pismo
+    :Maya:
+      :default: majanski hijeroglifi
+    :Medf:
+      :default: medefaidrinsko pismo
+    :Mend:
+      :default: mende pismo
+    :Merc:
+      :default: meroitski kurziv
+    :Mero:
+      :default: meroitik pismo
+    :Mlym:
+      :default: malajalamsko pismo
+    :Modi:
+      :default: modi pismo
+    :Mong:
+      :default: mongolsko pismo
+    :Moon:
+      :default: munova azbuka
+    :Mroo:
+      :default: mro pismo
+    :Mtei:
+      :default: meitei majek pismo
+    :Mult:
+      :default: multani pismo
+    :Mymr:
+      :default: mijanmarsko pismo
+    :Nagm:
+      :default: nag mundari pismo
+    :Nand:
+      :default: nandinagari pismo
+    :Narb:
+      :default: staro sjevernoarapsko pismo
+    :Nbat:
+      :default: nabatejsko pismo
+    :Newa:
+      :default: neva pismo
+    :Nkgb:
+      :default: naxi geba pismo
+    :Nkoo:
+      :default: n’ko pismo
+    :Nshu:
+      :default: nushu pismo
+    :Ogam:
+      :default: ogham pismo
+    :Olck:
+      :default: ol čiki pismo
+    :Orkh:
+      :default: orkhon pismo
+    :Orya:
+      :default: pismo orija
+    :Osge:
+      :default: osage pismo
+    :Osma:
+      :default: osmanja pismo
+    :Ougr:
+      :default: starougursko pismo
+    :Palm:
+      :default: palmyrene pismo
+    :Pauc:
+      :default: pau cin hau pismo
+    :Perm:
+      :default: staro permiksko pismo
+    :Phag:
+      :default: phags-pa pismo
+    :Phli:
+      :default: pisani pahlavi
+    :Phlp:
+      :default: psalter pahlavi pismo
+    :Phlv:
+      :default: pahlavi pismo
+    :Phnx:
+      :default: feničansko pismo
+    :Plrd:
+      :default: polard fonetsko pismo
+    :Prti:
+      :default: pisani partian
+    :Qaag:
+      :default: zavgji pismo
+    :Rjng:
+      :default: rejang pismo
+    :Rohg:
+      :default: hanifi pismo
+    :Roro:
+      :default: rongorongo pismo
+    :Runr:
+      :default: runsko pismo
+    :Samr:
+      :default: samaritansko pismo
+    :Sara:
+      :default: sarati pismo
+    :Sarb:
+      :default: staro južnoarapsko pismo
+    :Saur:
+      :default: sauraštra pismo
+    :Sgnw:
+      :default: znakovno pismo
+    :Shaw:
+      :default: šavian pismo
+    :Shrd:
+      :default: sharada pismo
+    :Sidd:
+      :default: sidam pismo
+    :Sind:
+      :default: khudawadi pismo
+    :Sinh:
+      :default: pismo sinhala
+    :Sogd:
+      :default: sogdian psmo
+    :Sogo:
+      :default: staro sogdian pismo
+    :Sora:
+      :default: sora sompeng pismo
+    :Soyo:
+      :default: sojombo pismo
+    :Sund:
+      :default: sundansko pismo
+    :Sylo:
+      :default: siloti nagri pismo
+    :Syrc:
+      :default: sirijsko pismo
+    :Syre:
+      :default: sirijsko estrangelo pismo
+    :Syrj:
+      :default: zapadnosirijsko pismo
+    :Syrn:
+      :default: istočnosirijsko pismo
+    :Tagb:
+      :default: tagbanva pismo
+    :Takr:
+      :default: takri pismo
+    :Tale:
+      :default: tai le pismo
+    :Talu:
+      :default: novo tai lue pismo
+    :Taml:
+      :default: tamilsko pismo
+    :Tang:
+      :default: tangut pismo
+    :Tavt:
+      :default: tai viet pismo
+    :Telu:
+      :default: pismo telugu
+    :Teng:
+      :default: tengvar pismo
+    :Tfng:
+      :default: tifinag pismo
+    :Tglg:
+      :default: tagalog pismo
+    :Thaa:
+      :default: pismo tana
+    :Thai:
+      :default: tajlandsko pismo
+    :Tibt:
+      :default: tibetansko pismo
+    :Tirh:
+      :default: tirhuta pismo
+    :Tnsa:
+      :default: tangsa pismo
+    :Toto:
+      :default: toto pismo
+    :Ugar:
+      :default: ugaritsko pismo
+    :Vaii:
+      :default: vai pismo
+    :Visp:
+      :default: vidljivi govor
+    :Vith:
+      :default: vitkuki pismo
+    :Wara:
+      :default: varang kshiti pismo
+    :Wcho:
+      :default: vančo pismo
+    :Wole:
+      :default: woleai pismo
+    :Xpeo:
+      :default: staropersijsko pismo
+    :Xsux:
+      :default: sumersko-akadsko kuneiform pismo
+    :Yezi:
+      :default: jezidi pismo
+    :Yiii:
+      :default: ji pismo
+    :Zanb:
+      :default: zanabazar četvrtasto pismo
+    :Zinh:
+      :default: nasljedno pismo
+    :Zmth:
+      :default: matematička notacija
+    :Zsye:
+      :default: emoji sličice
+    :Zsym:
+      :default: simboli
+    :Zxxx:
+      :default: nepisani jezik
+    :Zyyy:
+      :default: zajedničko pismo
+    :Zzzz:
+      :default: nepoznato pismo

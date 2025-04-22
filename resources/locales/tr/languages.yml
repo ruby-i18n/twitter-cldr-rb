@@ -1,657 +1,1322 @@
 ---
 :tr:
   :languages:
-    :aa: Afar
-    :ab: Abhazca
-    :ace: Açece
-    :ach: Acoli
-    :ada: Adangme
-    :ady: Adigece
-    :ae: Avestçe
-    :aeb: Tunus Arapçası
-    :af: Afrikaanca
-    :afh: Afrihili
-    :agq: Aghem
-    :ain: Aynuca
-    :ak: Akan
-    :akk: Akad Dili
-    :akz: Alabamaca
-    :ale: Aleut dili
-    :aln: Gheg Arnavutçası
-    :alt: Güney Altayca
-    :am: Amharca
-    :an: Aragonca
-    :ang: Eski İngilizce
-    :ann: Obolo dili
-    :anp: Angika
-    :ar: Arapça
-    :ar-001: Modern Standart Arapça
-    :arc: Aramice
-    :arn: Mapuçe dili
-    :aro: Araona
-    :arp: Arapaho dili
-    :arq: Cezayir Arapçası
-    :ars: Necd Arapçası
-    :arw: Arawak Dili
-    :ary: Fas Arapçası
-    :arz: Mısır Arapçası
-    :as: Assamca
-    :asa: Asu
-    :ase: Amerikan İşaret Dili
-    :ast: Asturyasça
-    :atj: Atikamekçe
-    :av: Avar dili
-    :avk: Kotava
-    :awa: Awadhi
-    :ay: Aymara
-    :az: Azerbaycan dili
-    :az-Arab: Güney Azerice
-    :ba: Başkırtça
-    :bal: Beluçça
-    :ban: Bali dili
-    :bar: Bavyera dili
-    :bas: Basa Dili
-    :bax: Bamun
-    :bbc: Batak Toba
-    :bbj: Ghomala
-    :be: Belarusça
-    :bej: Beja dili
-    :bem: Bemba
-    :bew: Betawi
-    :bez: Bena
-    :bfd: Bafut
-    :bfq: Badaga
-    :bg: Bulgarca
-    :bgc: Haryanvi dili
-    :bgn: Batı Balochi
-    :bho: Arayanice
-    :bi: Bislama
-    :bik: Bikol
-    :bin: Bini
-    :bjn: Banjar Dili
-    :bkm: Kom
-    :bla: Karaayak dili
-    :blo: Aniice
-    :bm: Bambara
-    :bn: Bengalce
-    :bo: Tibetçe
-    :bpy: Bishnupriya
-    :bqi: Bahtiyari
-    :br: Bretonca
-    :bra: Braj
-    :brh: Brohice
-    :brx: Bodo
-    :bs: Boşnakça
-    :bss: Akoose
-    :bua: Buryatça
-    :bug: Bugis
-    :bum: Bulu
-    :byn: Blin
-    :byv: Medumba
-    :ca: Katalanca
-    :cad: Kado dili
-    :car: Carib
-    :cay: Kayuga dili
-    :cch: Atsam
-    :ccp: Chakma
-    :ce: Çeçence
-    :ceb: Sebuano dili
-    :cgg: Kiga
-    :ch: Çamorro dili
-    :chb: Çibça dili
-    :chg: Çağatayca
-    :chk: Chuukese
-    :chm: Mari dili
-    :chn: Çinuk dili
-    :cho: Çoktav dili
-    :chp: Çipevya dili
-    :chr: Çerokice
-    :chy: Şayence
-    :ckb: Orta Kürtçe
-    :clc: Çilkotince
-    :co: Korsikaca
-    :cop: Kıptice
-    :cps: Capiznon
-    :cr: Krice
-    :crg: Michif dili
-    :crh: Kırım Tatarcası
-    :crj: Güney Doğu Kricesi
-    :crk: Ova Kricesi
-    :crl: Kuzey Doğu Kricesi
-    :crm: Moose Kricesi
-    :crr: Carolina Algonkin dili
-    :crs: Seselwa Kreole Fransızcası
-    :cs: Çekçe
-    :csb: Kashubian
-    :csw: Bataklık Kricesi
-    :cu: Kilise Slavcası
-    :cv: Çuvaşça
-    :cy: Galce
-    :da: Danca
-    :dak: Dakotaca
-    :dar: Dargince
-    :dav: Taita
-    :de: Almanca
-    :de-AT: Avusturya Almancası
-    :de-CH: İsviçre Yüksek Almancası
-    :del: Delaware
-    :den: Slavey dili
-    :dgr: Dogrib
-    :din: Dinka dili
-    :dje: Zarma
-    :doi: Dogri
-    :dsb: Aşağı Sorbça
-    :dtp: Orta Kadazan
-    :dua: Duala
-    :dum: Ortaçağ Felemenkçesi
-    :dv: Divehi dili
-    :dyo: Jola-Fonyi
-    :dyu: Dyula
-    :dz: Dzongkha
-    :dzg: Dazaga
-    :ebu: Embu
-    :ee: Ewe
-    :efi: Efik
-    :egl: Emilia Dili
-    :egy: Eski Mısır Dili
-    :eka: Ekajuk
-    :el: Yunanca
-    :elx: Elam
-    :en: İngilizce
-    :en-AU: Avustralya İngilizcesi
-    :en-CA: Kanada İngilizcesi
-    :en-GB: İngiliz İngilizcesi
-    :en-US: Amerikan İngilizcesi
-    :enm: Ortaçağ İngilizcesi
-    :eo: Esperanto
-    :es: İspanyolca
-    :es-419: Latin Amerika İspanyolcası
-    :es-ES: Avrupa İspanyolcası
-    :es-MX: Meksika İspanyolcası
-    :esu: Merkezi Yupikçe
-    :et: Estonca
-    :eu: Baskça
-    :ewo: Ewondo
-    :ext: Ekstremadura Dili
-    :fa: Farsça
-    :fa-AF: Darice
-    :fan: Fang
-    :fat: Fanti
-    :ff: Fula dili
-    :fi: Fince
-    :fil: Filipince
-    :fit: Tornedalin Fincesi
-    :fj: Fiji dili
-    :fo: Faroe dili
-    :fon: Fon
-    :fr: Fransızca
-    :fr-CA: Kanada Fransızcası
-    :fr-CH: İsviçre Fransızcası
-    :frc: Cajun Fransızcası
-    :frm: Ortaçağ Fransızcası
-    :fro: Eski Fransızca
-    :frp: Arpitanca
-    :frr: Kuzey Frizce
-    :frs: Doğu Frizcesi
-    :fur: Friuli dili
-    :fy: Batı Frizcesi
-    :ga: İrlandaca
-    :gaa: Ga dili
-    :gag: Gagavuzca
-    :gan: Gan Çincesi
-    :gay: Gayo dili
-    :gba: Gbaya
-    :gbz: Zerdüşt Daricesi
-    :gd: İskoç Gaelcesi
-    :gez: Geez
-    :gil: Kiribatice
-    :gl: Galiçyaca
-    :glk: Gilanice
-    :gmh: Ortaçağ Yüksek Almancası
-    :gn: Guarani dili
-    :goh: Eski Yüksek Almanca
-    :gon: Gondi dili
-    :gor: Gorontalo dili
-    :got: Gotça
-    :grb: Grebo dili
-    :grc: Antik Yunanca
-    :gsw: İsviçre Almancası
-    :gu: Güceratça
-    :guc: Wayuu dili
-    :gur: Frafra
-    :guz: Gusii
-    :gv: Man dili
-    :gwi: Guçince
-    :ha: Hausa dili
-    :hai: Haydaca
-    :hak: Hakka Çincesi
-    :haw: Hawaii dili
-    :hax: Güney Haydaca
-    :he: İbranice
-    :hi: Hintçe
-    :hif: Fiji Hintçesi
-    :hil: Hiligaynon dili
-    :hit: Hititçe
-    :hmn: Hmong
-    :ho: Hiri Motu
-    :hr: Hırvatça
-    :hsb: Yukarı Sorbça
-    :hsn: Xiang Çincesi
-    :ht: Haiti Kreyolu
-    :hu: Macarca
-    :hup: Hupaca
-    :hur: Halkomelemce
-    :hy: Ermenice
-    :hz: Herero dili
-    :ia: İnterlingua
-    :iba: Iban
-    :ibb: İbibio dili
-    :id: Endonezce
-    :ie: Interlingue
-    :ig: İbo dili
-    :ii: Sichuan Yi
-    :ik: İnyupikçe
-    :ikt: Batı Kanada İnuktitut dili
-    :ilo: Iloko
-    :inh: İnguşça
-    :io: Ido
-    :is: İzlandaca
-    :it: İtalyanca
-    :iu: İnuktitut dili
-    :izh: İngriya Dili
-    :ja: Japonca
-    :jam: Jamaika Patois Dili
-    :jbo: Lojban
-    :jgo: Ngomba
-    :jmc: Machame
-    :jpr: Yahudi Farsçası
-    :jrb: Yahudi Arapçası
-    :jut: Yutland Dili
-    :jv: Cava dili
-    :ka: Gürcüce
-    :kaa: Karakalpakça
-    :kab: Kabiliyece
-    :kac: Kaçin dili
-    :kaj: Jju
-    :kam: Kamba
-    :kaw: Kawi
-    :kbd: Kabardeyce
-    :kbl: Kanembu
-    :kcg: Tyap
-    :kde: Makonde
-    :kea: Kabuverdianu
-    :ken: Kenyang
-    :kfo: Koro
-    :kg: Kongo dili
-    :kgp: Kaingang
-    :kha: Khasi dili
-    :kho: Hotanca
-    :khq: Koyra Chiini
-    :khw: Çitral Dili
-    :ki: Kikuyu
-    :kiu: Kırmançça
-    :kj: Kuanyama
-    :kk: Kazakça
-    :kkj: Kako
-    :kl: Grönland dili
-    :kln: Kalenjin
-    :km: Khmer dili
-    :kmb: Kimbundu
-    :kn: Kannada dili
-    :ko: Korece
-    :koi: Komi-Permyak
-    :kok: Konkani dili
-    :kos: Kosraean
-    :kpe: Kpelle dili
-    :kr: Kanuri dili
-    :krc: Karaçay-Balkarca
-    :kri: Krio
-    :krj: Kinaray-a
-    :krl: Karelyaca
-    :kru: Kurukh dili
-    :ks: Keşmir dili
-    :ksb: Şambala
-    :ksf: Bafia
-    :ksh: Köln lehçesi
-    :ku: Kurmanci
-    :kum: Kumukça
-    :kut: Kutenai dili
-    :kv: Komi
-    :kw: Kernevekçe
-    :kwk: Kwakʼwala dili
-    :kxv: Kuvi
-    :ky: Kırgızca
-    :la: Latince
-    :lad: Ladino
-    :lag: Langi
-    :lah: Lahnda
-    :lam: Lamba dili
-    :lb: Lüksemburgca
-    :lez: Lezgice
-    :lfn: Lingua Franca Nova
-    :lg: Ganda
-    :li: Limburgca
-    :lij: Ligurca
-    :lil: Lillooet dili
-    :liv: Livonca
-    :lkt: Lakotaca
-    :lmo: Lombardça
-    :ln: Lingala
-    :lo: Lao dili
-    :lol: Mongo
-    :lou: Louisiana Kreolcesi
-    :loz: Lozi
-    :lrc: Kuzey Luri
-    :lsm: Samia dili
-    :lt: Litvanca
-    :ltg: Latgalian
-    :lu: Luba-Katanga
-    :lua: Luba-Lulua
-    :lui: Luiseno
-    :lun: Lunda
-    :luo: Luo
-    :lus: Lushai
-    :luy: Luyia
-    :lv: Letonca
-    :lzh: Edebi Çince
-    :lzz: Lazca
-    :mad: Madura Dili
-    :maf: Mafa
-    :mag: Magahi
-    :mai: Maithili
-    :mak: Makasar
-    :man: Mandingo
-    :mas: Masai
-    :mde: Maba
-    :mdf: Mokşa dili
-    :mdr: Mandar
-    :men: Mende dili
-    :mer: Meru
-    :mfe: Morisyen
-    :mg: Malgaşça
-    :mga: Ortaçağ İrlandacası
-    :mgh: Makhuwa-Meetto
-    :mgo: Meta’
-    :mh: Marshall Adaları dili
-    :mi: Maori dili
-    :mic: Micmac
-    :min: Minangkabau
-    :mk: Makedonca
-    :ml: Malayalam dili
-    :mn: Moğolca
-    :mnc: Mançurya dili
-    :mni: Manipuri dili
-    :moe: Doğu İnnucası
-    :moh: Mohavk dili
-    :mos: Mossi
-    :mr: Marathi dili
-    :mrj: Ova Çirmişçesi
-    :ms: Malayca
-    :mt: Maltaca
-    :mua: Mundang
-    :mul: Birden Fazla Dil
-    :mus: Krikçe
-    :mwl: Miranda dili
-    :mwr: Marvari
-    :mwv: Mentawai
-    :my: Birman dili
-    :mye: Myene
-    :myv: Erzya
-    :mzn: Mazenderanca
-    :na: Nauru dili
-    :nan: Min Nan Çincesi
-    :nap: Napolice
-    :naq: Nama
-    :nb: Norveççe Bokmål
-    :nd: Kuzey Ndebele
-    :nds: Aşağı Almanca
-    :nds-NL: Aşağı Saksonca
-    :ne: Nepalce
-    :new: Nevari
-    :ng: Ndonga
-    :nia: Nias
-    :niu: Niue dili
-    :njo: Ao Naga
-    :nl: Felemenkçe
-    :nl-BE: Flamanca
-    :nmg: Kwasio
-    :nn: Norveççe Nynorsk
-    :nnh: Ngiemboon
-    :no: Norveççe
-    :nog: Nogayca
-    :non: Eski Nors dili
-    :nov: Novial
-    :nqo: N’Ko
-    :nr: Güney Ndebele
-    :nso: Kuzey Sotho dili
-    :nus: Nuer
-    :nv: Navaho dili
-    :nwc: Klasik Nevari
-    :ny: Nyanja
-    :nym: Nyamvezi
-    :nyn: Nyankole
-    :nyo: Nyoro
-    :nzi: Nzima dili
-    :oc: Oksitan dili
-    :oj: Ojibva dili
-    :ojb: Kuzeybatı Ojibwe dili
-    :ojc: Orta Ojibwe dili
-    :ojs: Anişininice
-    :ojw: Batı Ojibwe dili
-    :oka: Okanagan dili
-    :om: Oromo dili
-    :or: Oriya dili
-    :os: Osetçe
-    :osa: Osage
-    :ota: Osmanlı Türkçesi
-    :pa: Pencapça
-    :pag: Pangasinan dili
-    :pal: Pehlevi Dili
-    :pam: Pampanga
-    :pap: Papiamento
-    :pau: Palau dili
-    :pcd: Picard Dili
-    :pcm: Nijerya Pidgin dili
-    :pdc: Pensilvanya Almancası
-    :pdt: Plautdietsch
-    :peo: Eski Farsça
-    :pfl: Palatin Almancası
-    :phn: Fenike dili
-    :pi: Pali
-    :pis: Pijin dili
-    :pl: Lehçe
-    :pms: Piyemontece
-    :pnt: Kuzeybatı Kafkasya
-    :pon: Pohnpeian
-    :pqm: Malisetçe-Passamaquoddy
-    :prg: Prusyaca
-    :pro: Eski Provensal
-    :ps: Peştuca
-    :pt: Portekizce
-    :pt-BR: Brezilya Portekizcesi
-    :pt-PT: Avrupa Portekizcesi
-    :qu: Keçuva dili
-    :quc: Kiçece
-    :qug: Chimborazo Highland Quichua
-    :raj: Rajasthani
-    :rap: Rapanui dili
-    :rar: Rarotongan
-    :rgn: Romanyolca
-    :rhg: Rohingya dili
-    :rif: Rif Berbericesi
-    :rm: Romanşça
-    :rn: Kirundi
-    :ro: Rumence
-    :ro-MD: Moldovaca
-    :rof: Rombo
-    :rom: Romanca
-    :rtm: Rotuman
-    :ru: Rusça
-    :rue: Rusince
-    :rug: Roviana
-    :rup: Ulahça
-    :rw: Kinyarwanda
-    :rwk: Rwa
-    :sa: Sanskrit
-    :sad: Sandave
-    :sah: Yakutça
-    :sam: Samarit Aramcası
-    :saq: Samburu
-    :sas: Sasak
-    :sat: Santali
-    :saz: Saurashtra
-    :sba: Ngambay
-    :sbp: Sangu
-    :sc: Sardunya dili
-    :scn: Sicilyaca
-    :sco: İskoçça
-    :sd: Sindhi dili
-    :sdc: Sassari Sarduca
-    :sdh: Güney Kürtçesi
-    :se: Kuzey Laponcası
-    :see: Seneca dili
-    :seh: Sena
-    :sei: Seri
-    :sel: Selkup dili
-    :ses: Koyraboro Senni
-    :sg: Sango
-    :sga: Eski İrlandaca
-    :sgs: Samogitçe
-    :sh: Sırp-Hırvat Dili
-    :shi: Taşelit
-    :shn: Shan dili
-    :shu: Çad Arapçası
-    :si: Sinhali dili
-    :sid: Sidamo dili
-    :sk: Slovakça
-    :sl: Slovence
-    :slh: Güney Lushootseed
-    :sli: Aşağı Silezyaca
-    :sly: Selayar
-    :sm: Samoa dili
-    :sma: Güney Laponcası
-    :smj: Lule Laponcası
-    :smn: İnari Laponcası
-    :sms: Skolt Laponcası
-    :sn: Şona dili
-    :snk: Soninke
-    :so: Somalice
-    :sog: Sogdiana Dili
-    :sq: Arnavutça
-    :sr: Sırpça
-    :srn: Sranan Tongo
-    :srr: Serer dili
-    :ss: Sisvati
-    :ssy: Saho
-    :st: Güney Sotho dili
-    :stq: Saterland Frizcesi
-    :str: Boğazlar Saliş dili
-    :su: Sunda dili
-    :suk: Sukuma dili
-    :sus: Susu
-    :sux: Sümerce
-    :sv: İsveççe
-    :sw: Svahili dili
-    :sw-CD: Kongo Svahili
-    :swb: Komorca
-    :syc: Klasik Süryanice
-    :syr: Süryanice
-    :szl: Silezyaca
-    :ta: Tamilce
-    :tce: Güney Tuçoncası
-    :tcy: Tuluca
-    :te: Telugu dili
-    :tem: Timne
-    :teo: Teso
-    :ter: Tereno
-    :tet: Tetum
-    :tg: Tacikçe
-    :tgx: Tagişçe
-    :th: Tayca
-    :tht: Tahltanca
-    :ti: Tigrinya dili
-    :tig: Tigre
-    :tiv: Tiv
-    :tk: Türkmence
-    :tkl: Tokelau dili
-    :tkr: Sahurca
-    :tl: Tagalogca
-    :tlh: Klingonca
-    :tli: Tlingitçe
-    :tly: Talışça
-    :tmh: Tamaşek
-    :tn: Setsvana
-    :to: Tonga dili
-    :tog: Nyasa Tonga
-    :tok: Toki Pona
-    :tpi: Tok Pisin
-    :tr: Türkçe
-    :tru: Turoyo
-    :trv: Taroko
-    :ts: Tsonga
-    :tsd: Tsakonca
-    :tsi: Tsimshian
-    :tt: Tatarca
-    :ttm: Kuzey Tuçoncası
-    :ttt: Tatça
-    :tum: Tumbuka
-    :tvl: Tuvalyanca
-    :tw: Tvi
-    :twq: Tasawaq
-    :ty: Tahiti dili
-    :tyv: Tuvaca
-    :tzm: Orta Atlas Tamazigti
-    :udm: Udmurtça
-    :ug: Uygurca
-    :uga: Ugarit dili
-    :uk: Ukraynaca
-    :umb: Umbundu
-    :und: Bilinmeyen Dil
-    :ur: Urduca
-    :uz: Özbekçe
-    :vai: Vai
-    :ve: Venda dili
-    :vec: Venedikçe
-    :vep: Veps dili
-    :vi: Vietnamca
-    :vls: Batı Flamanca
-    :vmf: Main Frankonya Dili
-    :vmw: Makuaca
-    :vo: Volapük
-    :vot: Votça
-    :vro: Võro
-    :vun: Vunjo
-    :wa: Valonca
-    :wae: Walser
-    :wal: Valamo
-    :war: Varay
-    :was: Vaşo
-    :wbp: Warlpiri
-    :wo: Volofça
-    :wuu: Wu Çincesi
-    :xal: Kalmıkça
-    :xh: Zosa dili
-    :xmf: Megrelce
-    :xnr: Kangrice
-    :xog: Soga
-    :yao: Yao
-    :yap: Yapça
-    :yav: Yangben
-    :ybb: Yemba
-    :yi: Yidiş
-    :yo: Yorubaca
-    :yrl: Nheengatu
-    :yue: Kantonca
-    :za: Zhuangca
-    :zap: Zapotek dili
-    :zbl: Blis Sembolleri
-    :zea: Zelandaca
-    :zen: Zenaga dili
-    :zgh: Standart Fas Tamazigti
-    :zh: Çince
-    :zh-Hans: Basitleştirilmiş Çince
-    :zh-Hant: Geleneksel Çince
-    :zu: Zuluca
-    :zun: Zunice
-    :zxx: Dilbilim içeriği yok
-    :zza: Zazaca
+    :aa:
+      :default: Afar
+    :ab:
+      :default: Abhazca
+    :ace:
+      :default: Açece
+    :ach:
+      :default: Acoli
+    :ada:
+      :default: Adangme
+    :ady:
+      :default: Adigece
+    :ae:
+      :default: Avestçe
+    :aeb:
+      :default: Tunus Arapçası
+    :af:
+      :default: Afrikaanca
+    :afh:
+      :default: Afrihili
+    :agq:
+      :default: Aghem
+    :ain:
+      :default: Aynuca
+    :ak:
+      :default: Akan
+    :akk:
+      :default: Akad Dili
+    :akz:
+      :default: Alabamaca
+    :ale:
+      :default: Aleut dili
+    :aln:
+      :default: Gheg Arnavutçası
+    :alt:
+      :default: Güney Altayca
+    :am:
+      :default: Amharca
+    :an:
+      :default: Aragonca
+    :ang:
+      :default: Eski İngilizce
+    :ann:
+      :default: Obolo dili
+    :anp:
+      :default: Angika
+    :ar:
+      :default: Arapça
+    :ar-001:
+      :default: Modern Standart Arapça
+    :arc:
+      :default: Aramice
+    :arn:
+      :default: Mapuçe dili
+    :aro:
+      :default: Araona
+    :arp:
+      :default: Arapaho dili
+    :arq:
+      :default: Cezayir Arapçası
+    :ars:
+      :default: Necd Arapçası
+      :menu: Arapça, Necd
+    :arw:
+      :default: Arawak Dili
+    :ary:
+      :default: Fas Arapçası
+    :arz:
+      :default: Mısır Arapçası
+    :as:
+      :default: Assamca
+    :asa:
+      :default: Asu
+    :ase:
+      :default: Amerikan İşaret Dili
+    :ast:
+      :default: Asturyasça
+    :atj:
+      :default: Atikamekçe
+    :av:
+      :default: Avar dili
+    :avk:
+      :default: Kotava
+    :awa:
+      :default: Awadhi
+    :ay:
+      :default: Aymara
+    :az:
+      :default: Azerbaycan dili
+    :az-Arab:
+      :default: Güney Azerice
+    :ba:
+      :default: Başkırtça
+    :bal:
+      :default: Beluçça
+    :ban:
+      :default: Bali dili
+    :bar:
+      :default: Bavyera dili
+    :bas:
+      :default: Basa Dili
+    :bax:
+      :default: Bamun
+    :bbc:
+      :default: Batak Toba
+    :bbj:
+      :default: Ghomala
+    :be:
+      :default: Belarusça
+    :bej:
+      :default: Beja dili
+    :bem:
+      :default: Bemba
+    :bew:
+      :default: Betawi
+    :bez:
+      :default: Bena
+    :bfd:
+      :default: Bafut
+    :bfq:
+      :default: Badaga
+    :bg:
+      :default: Bulgarca
+    :bgc:
+      :default: Haryanvi dili
+    :bgn:
+      :default: Batı Balochi
+    :bho:
+      :default: Arayanice
+    :bi:
+      :default: Bislama
+    :bik:
+      :default: Bikol
+    :bin:
+      :default: Bini
+    :bjn:
+      :default: Banjar Dili
+    :bkm:
+      :default: Kom
+    :bla:
+      :default: Karaayak dili
+    :blo:
+      :default: Aniice
+    :bm:
+      :default: Bambara
+    :bn:
+      :default: Bengalce
+    :bo:
+      :default: Tibetçe
+    :bpy:
+      :default: Bishnupriya
+    :bqi:
+      :default: Bahtiyari
+    :br:
+      :default: Bretonca
+    :bra:
+      :default: Braj
+    :brh:
+      :default: Brohice
+    :brx:
+      :default: Bodo
+    :bs:
+      :default: Boşnakça
+    :bss:
+      :default: Akoose
+    :bua:
+      :default: Buryatça
+    :bug:
+      :default: Bugis
+    :bum:
+      :default: Bulu
+    :byn:
+      :default: Blin
+    :byv:
+      :default: Medumba
+    :ca:
+      :default: Katalanca
+    :cad:
+      :default: Kado dili
+    :car:
+      :default: Carib
+    :cay:
+      :default: Kayuga dili
+    :cch:
+      :default: Atsam
+    :ccp:
+      :default: Chakma
+    :ce:
+      :default: Çeçence
+    :ceb:
+      :default: Sebuano dili
+    :cgg:
+      :default: Kiga
+    :ch:
+      :default: Çamorro dili
+    :chb:
+      :default: Çibça dili
+    :chg:
+      :default: Çağatayca
+    :chk:
+      :default: Chuukese
+    :chm:
+      :default: Mari dili
+    :chn:
+      :default: Çinuk dili
+    :cho:
+      :default: Çoktav dili
+    :chp:
+      :default: Çipevya dili
+    :chr:
+      :default: Çerokice
+    :chy:
+      :default: Şayence
+    :ckb:
+      :default: Orta Kürtçe
+      :menu: Kürtçe, Orta
+      :variant: Kürtçe, Sorani
+    :clc:
+      :default: Çilkotince
+    :co:
+      :default: Korsikaca
+    :cop:
+      :default: Kıptice
+    :cps:
+      :default: Capiznon
+    :cr:
+      :default: Krice
+    :crg:
+      :default: Michif dili
+    :crh:
+      :default: Kırım Tatarcası
+    :crj:
+      :default: Güney Doğu Kricesi
+    :crk:
+      :default: Ova Kricesi
+    :crl:
+      :default: Kuzey Doğu Kricesi
+    :crm:
+      :default: Moose Kricesi
+    :crr:
+      :default: Carolina Algonkin dili
+    :crs:
+      :default: Seselwa Kreole Fransızcası
+    :cs:
+      :default: Çekçe
+    :csb:
+      :default: Kashubian
+    :csw:
+      :default: Bataklık Kricesi
+    :cu:
+      :default: Kilise Slavcası
+    :cv:
+      :default: Çuvaşça
+    :cy:
+      :default: Galce
+    :da:
+      :default: Danca
+    :dak:
+      :default: Dakotaca
+    :dar:
+      :default: Dargince
+    :dav:
+      :default: Taita
+    :de:
+      :default: Almanca
+    :de-AT:
+      :default: Avusturya Almancası
+    :de-CH:
+      :default: İsviçre Yüksek Almancası
+    :del:
+      :default: Delaware
+    :den:
+      :default: Slavey dili
+    :dgr:
+      :default: Dogrib
+    :din:
+      :default: Dinka dili
+    :dje:
+      :default: Zarma
+    :doi:
+      :default: Dogri
+    :dsb:
+      :default: Aşağı Sorbça
+    :dtp:
+      :default: Orta Kadazan
+    :dua:
+      :default: Duala
+    :dum:
+      :default: Ortaçağ Felemenkçesi
+    :dv:
+      :default: Divehi dili
+    :dyo:
+      :default: Jola-Fonyi
+    :dyu:
+      :default: Dyula
+    :dz:
+      :default: Dzongkha
+    :dzg:
+      :default: Dazaga
+    :ebu:
+      :default: Embu
+    :ee:
+      :default: Ewe
+    :efi:
+      :default: Efik
+    :egl:
+      :default: Emilia Dili
+    :egy:
+      :default: Eski Mısır Dili
+    :eka:
+      :default: Ekajuk
+    :el:
+      :default: Yunanca
+    :elx:
+      :default: Elam
+    :en:
+      :default: İngilizce
+    :en-AU:
+      :default: Avustralya İngilizcesi
+    :en-CA:
+      :default: Kanada İngilizcesi
+    :en-GB:
+      :default: İngiliz İngilizcesi
+      :short: Birleşik Krallık İngilizcesi
+    :en-US:
+      :default: Amerikan İngilizcesi
+      :short: ABD İngilizcesi
+    :enm:
+      :default: Ortaçağ İngilizcesi
+    :eo:
+      :default: Esperanto
+    :es:
+      :default: İspanyolca
+    :es-419:
+      :default: Latin Amerika İspanyolcası
+    :es-ES:
+      :default: Avrupa İspanyolcası
+    :es-MX:
+      :default: Meksika İspanyolcası
+    :esu:
+      :default: Merkezi Yupikçe
+    :et:
+      :default: Estonca
+    :eu:
+      :default: Baskça
+    :ewo:
+      :default: Ewondo
+    :ext:
+      :default: Ekstremadura Dili
+    :fa:
+      :default: Farsça
+    :fa-AF:
+      :default: Darice
+    :fan:
+      :default: Fang
+    :fat:
+      :default: Fanti
+    :ff:
+      :default: Fula dili
+    :fi:
+      :default: Fince
+    :fil:
+      :default: Filipince
+    :fit:
+      :default: Tornedalin Fincesi
+    :fj:
+      :default: Fiji dili
+    :fo:
+      :default: Faroe dili
+    :fon:
+      :default: Fon
+    :fr:
+      :default: Fransızca
+    :fr-CA:
+      :default: Kanada Fransızcası
+    :fr-CH:
+      :default: İsviçre Fransızcası
+    :frc:
+      :default: Cajun Fransızcası
+    :frm:
+      :default: Ortaçağ Fransızcası
+    :fro:
+      :default: Eski Fransızca
+    :frp:
+      :default: Arpitanca
+    :frr:
+      :default: Kuzey Frizce
+    :frs:
+      :default: Doğu Frizcesi
+    :fur:
+      :default: Friuli dili
+    :fy:
+      :default: Batı Frizcesi
+    :ga:
+      :default: İrlandaca
+    :gaa:
+      :default: Ga dili
+    :gag:
+      :default: Gagavuzca
+    :gan:
+      :default: Gan Çincesi
+    :gay:
+      :default: Gayo dili
+    :gba:
+      :default: Gbaya
+    :gbz:
+      :default: Zerdüşt Daricesi
+    :gd:
+      :default: İskoç Gaelcesi
+    :gez:
+      :default: Geez
+    :gil:
+      :default: Kiribatice
+    :gl:
+      :default: Galiçyaca
+    :glk:
+      :default: Gilanice
+    :gmh:
+      :default: Ortaçağ Yüksek Almancası
+    :gn:
+      :default: Guarani dili
+    :goh:
+      :default: Eski Yüksek Almanca
+    :gon:
+      :default: Gondi dili
+    :gor:
+      :default: Gorontalo dili
+    :got:
+      :default: Gotça
+    :grb:
+      :default: Grebo dili
+    :grc:
+      :default: Antik Yunanca
+    :gsw:
+      :default: İsviçre Almancası
+    :gu:
+      :default: Güceratça
+    :guc:
+      :default: Wayuu dili
+    :gur:
+      :default: Frafra
+    :guz:
+      :default: Gusii
+    :gv:
+      :default: Man dili
+    :gwi:
+      :default: Guçince
+    :ha:
+      :default: Hausa dili
+    :hai:
+      :default: Haydaca
+    :hak:
+      :default: Hakka Çincesi
+    :haw:
+      :default: Hawaii dili
+    :hax:
+      :default: Güney Haydaca
+    :he:
+      :default: İbranice
+    :hi:
+      :default: Hintçe
+    :hi-Latn:
+      :variant: Hindilizce
+    :hif:
+      :default: Fiji Hintçesi
+    :hil:
+      :default: Hiligaynon dili
+    :hit:
+      :default: Hititçe
+    :hmn:
+      :default: Hmong
+    :ho:
+      :default: Hiri Motu
+    :hr:
+      :default: Hırvatça
+    :hsb:
+      :default: Yukarı Sorbça
+    :hsn:
+      :default: Xiang Çincesi
+    :ht:
+      :default: Haiti Kreyolu
+    :hu:
+      :default: Macarca
+    :hup:
+      :default: Hupaca
+    :hur:
+      :default: Halkomelemce
+    :hy:
+      :default: Ermenice
+    :hz:
+      :default: Herero dili
+    :ia:
+      :default: İnterlingua
+    :iba:
+      :default: Iban
+    :ibb:
+      :default: İbibio dili
+    :id:
+      :default: Endonezce
+    :ie:
+      :default: Interlingue
+    :ig:
+      :default: İbo dili
+    :ii:
+      :default: Sichuan Yi
+    :ik:
+      :default: İnyupikçe
+    :ikt:
+      :default: Batı Kanada İnuktitut dili
+    :ilo:
+      :default: Iloko
+    :inh:
+      :default: İnguşça
+    :io:
+      :default: Ido
+    :is:
+      :default: İzlandaca
+    :it:
+      :default: İtalyanca
+    :iu:
+      :default: İnuktitut dili
+    :izh:
+      :default: İngriya Dili
+    :ja:
+      :default: Japonca
+    :jam:
+      :default: Jamaika Patois Dili
+    :jbo:
+      :default: Lojban
+    :jgo:
+      :default: Ngomba
+    :jmc:
+      :default: Machame
+    :jpr:
+      :default: Yahudi Farsçası
+    :jrb:
+      :default: Yahudi Arapçası
+    :jut:
+      :default: Yutland Dili
+    :jv:
+      :default: Cava dili
+    :ka:
+      :default: Gürcüce
+    :kaa:
+      :default: Karakalpakça
+    :kab:
+      :default: Kabiliyece
+    :kac:
+      :default: Kaçin dili
+    :kaj:
+      :default: Jju
+    :kam:
+      :default: Kamba
+    :kaw:
+      :default: Kawi
+    :kbd:
+      :default: Kabardeyce
+    :kbl:
+      :default: Kanembu
+    :kcg:
+      :default: Tyap
+    :kde:
+      :default: Makonde
+    :kea:
+      :default: Kabuverdianu
+    :ken:
+      :default: Kenyang
+    :kfo:
+      :default: Koro
+    :kg:
+      :default: Kongo dili
+    :kgp:
+      :default: Kaingang
+    :kha:
+      :default: Khasi dili
+    :kho:
+      :default: Hotanca
+    :khq:
+      :default: Koyra Chiini
+    :khw:
+      :default: Çitral Dili
+    :ki:
+      :default: Kikuyu
+    :kiu:
+      :default: Kırmançça
+    :kj:
+      :default: Kuanyama
+    :kk:
+      :default: Kazakça
+    :kkj:
+      :default: Kako
+    :kl:
+      :default: Grönland dili
+    :kln:
+      :default: Kalenjin
+    :km:
+      :default: Khmer dili
+    :kmb:
+      :default: Kimbundu
+    :kn:
+      :default: Kannada dili
+    :ko:
+      :default: Korece
+    :koi:
+      :default: Komi-Permyak
+    :kok:
+      :default: Konkani dili
+    :kos:
+      :default: Kosraean
+    :kpe:
+      :default: Kpelle dili
+    :kr:
+      :default: Kanuri dili
+    :krc:
+      :default: Karaçay-Balkarca
+    :kri:
+      :default: Krio
+    :krj:
+      :default: Kinaray-a
+    :krl:
+      :default: Karelyaca
+    :kru:
+      :default: Kurukh dili
+    :ks:
+      :default: Keşmir dili
+    :ksb:
+      :default: Şambala
+    :ksf:
+      :default: Bafia
+    :ksh:
+      :default: Köln lehçesi
+    :ku:
+      :default: Kurmanci
+    :kum:
+      :default: Kumukça
+    :kut:
+      :default: Kutenai dili
+    :kv:
+      :default: Komi
+    :kw:
+      :default: Kernevekçe
+    :kwk:
+      :default: Kwakʼwala dili
+    :kxv:
+      :default: Kuvi
+    :ky:
+      :default: Kırgızca
+    :la:
+      :default: Latince
+    :lad:
+      :default: Ladino
+    :lag:
+      :default: Langi
+    :lah:
+      :default: Lahnda
+    :lam:
+      :default: Lamba dili
+    :lb:
+      :default: Lüksemburgca
+    :lez:
+      :default: Lezgice
+    :lfn:
+      :default: Lingua Franca Nova
+    :lg:
+      :default: Ganda
+    :li:
+      :default: Limburgca
+    :lij:
+      :default: Ligurca
+    :lil:
+      :default: Lillooet dili
+    :liv:
+      :default: Livonca
+    :lkt:
+      :default: Lakotaca
+    :lmo:
+      :default: Lombardça
+    :ln:
+      :default: Lingala
+    :lo:
+      :default: Lao dili
+    :lol:
+      :default: Mongo
+    :lou:
+      :default: Louisiana Kreolcesi
+    :loz:
+      :default: Lozi
+    :lrc:
+      :default: Kuzey Luri
+    :lsm:
+      :default: Samia dili
+    :lt:
+      :default: Litvanca
+    :ltg:
+      :default: Latgalian
+    :lu:
+      :default: Luba-Katanga
+    :lua:
+      :default: Luba-Lulua
+    :lui:
+      :default: Luiseno
+    :lun:
+      :default: Lunda
+    :luo:
+      :default: Luo
+    :lus:
+      :default: Lushai
+    :luy:
+      :default: Luyia
+    :lv:
+      :default: Letonca
+    :lzh:
+      :default: Edebi Çince
+    :lzz:
+      :default: Lazca
+    :mad:
+      :default: Madura Dili
+    :maf:
+      :default: Mafa
+    :mag:
+      :default: Magahi
+    :mai:
+      :default: Maithili
+    :mak:
+      :default: Makasar
+    :man:
+      :default: Mandingo
+    :mas:
+      :default: Masai
+    :mde:
+      :default: Maba
+    :mdf:
+      :default: Mokşa dili
+    :mdr:
+      :default: Mandar
+    :men:
+      :default: Mende dili
+    :mer:
+      :default: Meru
+    :mfe:
+      :default: Morisyen
+    :mg:
+      :default: Malgaşça
+    :mga:
+      :default: Ortaçağ İrlandacası
+    :mgh:
+      :default: Makhuwa-Meetto
+    :mgo:
+      :default: Meta’
+    :mh:
+      :default: Marshall Adaları dili
+    :mi:
+      :default: Maori dili
+    :mic:
+      :default: Micmac
+    :min:
+      :default: Minangkabau
+    :mk:
+      :default: Makedonca
+    :ml:
+      :default: Malayalam dili
+    :mn:
+      :default: Moğolca
+    :mnc:
+      :default: Mançurya dili
+    :mni:
+      :default: Manipuri dili
+    :moe:
+      :default: Doğu İnnucası
+    :moh:
+      :default: Mohavk dili
+    :mos:
+      :default: Mossi
+    :mr:
+      :default: Marathi dili
+    :mrj:
+      :default: Ova Çirmişçesi
+    :ms:
+      :default: Malayca
+    :mt:
+      :default: Maltaca
+    :mua:
+      :default: Mundang
+    :mul:
+      :default: Birden Fazla Dil
+    :mus:
+      :default: Krikçe
+    :mwl:
+      :default: Miranda dili
+    :mwr:
+      :default: Marvari
+    :mwv:
+      :default: Mentawai
+    :my:
+      :default: Birman dili
+    :mye:
+      :default: Myene
+    :myv:
+      :default: Erzya
+    :mzn:
+      :default: Mazenderanca
+    :na:
+      :default: Nauru dili
+    :nan:
+      :default: Min Nan Çincesi
+    :nap:
+      :default: Napolice
+    :naq:
+      :default: Nama
+    :nb:
+      :default: Norveççe Bokmål
+    :nd:
+      :default: Kuzey Ndebele
+    :nds:
+      :default: Aşağı Almanca
+    :nds-NL:
+      :default: Aşağı Saksonca
+    :ne:
+      :default: Nepalce
+    :new:
+      :default: Nevari
+    :ng:
+      :default: Ndonga
+    :nia:
+      :default: Nias
+    :niu:
+      :default: Niue dili
+    :njo:
+      :default: Ao Naga
+    :nl:
+      :default: Felemenkçe
+    :nl-BE:
+      :default: Flamanca
+    :nmg:
+      :default: Kwasio
+    :nn:
+      :default: Norveççe Nynorsk
+    :nnh:
+      :default: Ngiemboon
+    :no:
+      :default: Norveççe
+    :nog:
+      :default: Nogayca
+    :non:
+      :default: Eski Nors dili
+    :nov:
+      :default: Novial
+    :nqo:
+      :default: N’Ko
+    :nr:
+      :default: Güney Ndebele
+    :nso:
+      :default: Kuzey Sotho dili
+    :nus:
+      :default: Nuer
+    :nv:
+      :default: Navaho dili
+    :nwc:
+      :default: Klasik Nevari
+    :ny:
+      :default: Nyanja
+    :nym:
+      :default: Nyamvezi
+    :nyn:
+      :default: Nyankole
+    :nyo:
+      :default: Nyoro
+    :nzi:
+      :default: Nzima dili
+    :oc:
+      :default: Oksitan dili
+    :oj:
+      :default: Ojibva dili
+    :ojb:
+      :default: Kuzeybatı Ojibwe dili
+    :ojc:
+      :default: Orta Ojibwe dili
+    :ojs:
+      :default: Anişininice
+    :ojw:
+      :default: Batı Ojibwe dili
+    :oka:
+      :default: Okanagan dili
+    :om:
+      :default: Oromo dili
+    :or:
+      :default: Oriya dili
+    :os:
+      :default: Osetçe
+    :osa:
+      :default: Osage
+    :ota:
+      :default: Osmanlı Türkçesi
+    :pa:
+      :default: Pencapça
+    :pag:
+      :default: Pangasinan dili
+    :pal:
+      :default: Pehlevi Dili
+    :pam:
+      :default: Pampanga
+    :pap:
+      :default: Papiamento
+    :pau:
+      :default: Palau dili
+    :pcd:
+      :default: Picard Dili
+    :pcm:
+      :default: Nijerya Pidgin dili
+    :pdc:
+      :default: Pensilvanya Almancası
+    :pdt:
+      :default: Plautdietsch
+    :peo:
+      :default: Eski Farsça
+    :pfl:
+      :default: Palatin Almancası
+    :phn:
+      :default: Fenike dili
+    :pi:
+      :default: Pali
+    :pis:
+      :default: Pijin dili
+    :pl:
+      :default: Lehçe
+    :pms:
+      :default: Piyemontece
+    :pnt:
+      :default: Kuzeybatı Kafkasya
+    :pon:
+      :default: Pohnpeian
+    :pqm:
+      :default: Malisetçe-Passamaquoddy
+    :prg:
+      :default: Prusyaca
+    :pro:
+      :default: Eski Provensal
+    :ps:
+      :default: Peştuca
+    :pt:
+      :default: Portekizce
+    :pt-BR:
+      :default: Brezilya Portekizcesi
+    :pt-PT:
+      :default: Avrupa Portekizcesi
+    :qu:
+      :default: Keçuva dili
+    :quc:
+      :default: Kiçece
+    :qug:
+      :default: Chimborazo Highland Quichua
+    :raj:
+      :default: Rajasthani
+    :rap:
+      :default: Rapanui dili
+    :rar:
+      :default: Rarotongan
+    :rgn:
+      :default: Romanyolca
+    :rhg:
+      :default: Rohingya dili
+    :rif:
+      :default: Rif Berbericesi
+    :rm:
+      :default: Romanşça
+    :rn:
+      :default: Kirundi
+    :ro:
+      :default: Rumence
+    :ro-MD:
+      :default: Moldovaca
+    :rof:
+      :default: Rombo
+    :rom:
+      :default: Romanca
+    :rtm:
+      :default: Rotuman
+    :ru:
+      :default: Rusça
+    :rue:
+      :default: Rusince
+    :rug:
+      :default: Roviana
+    :rup:
+      :default: Ulahça
+    :rw:
+      :default: Kinyarwanda
+    :rwk:
+      :default: Rwa
+    :sa:
+      :default: Sanskrit
+    :sad:
+      :default: Sandave
+    :sah:
+      :default: Yakutça
+    :sam:
+      :default: Samarit Aramcası
+    :saq:
+      :default: Samburu
+    :sas:
+      :default: Sasak
+    :sat:
+      :default: Santali
+    :saz:
+      :default: Saurashtra
+    :sba:
+      :default: Ngambay
+    :sbp:
+      :default: Sangu
+    :sc:
+      :default: Sardunya dili
+    :scn:
+      :default: Sicilyaca
+    :sco:
+      :default: İskoçça
+    :sd:
+      :default: Sindhi dili
+    :sdc:
+      :default: Sassari Sarduca
+    :sdh:
+      :default: Güney Kürtçesi
+    :se:
+      :default: Kuzey Laponcası
+    :see:
+      :default: Seneca dili
+    :seh:
+      :default: Sena
+    :sei:
+      :default: Seri
+    :sel:
+      :default: Selkup dili
+    :ses:
+      :default: Koyraboro Senni
+    :sg:
+      :default: Sango
+    :sga:
+      :default: Eski İrlandaca
+    :sgs:
+      :default: Samogitçe
+    :sh:
+      :default: Sırp-Hırvat Dili
+    :shi:
+      :default: Taşelit
+    :shn:
+      :default: Shan dili
+    :shu:
+      :default: Çad Arapçası
+    :si:
+      :default: Sinhali dili
+    :sid:
+      :default: Sidamo dili
+    :sk:
+      :default: Slovakça
+    :sl:
+      :default: Slovence
+    :slh:
+      :default: Güney Lushootseed
+    :sli:
+      :default: Aşağı Silezyaca
+    :sly:
+      :default: Selayar
+    :sm:
+      :default: Samoa dili
+    :sma:
+      :default: Güney Laponcası
+    :smj:
+      :default: Lule Laponcası
+    :smn:
+      :default: İnari Laponcası
+    :sms:
+      :default: Skolt Laponcası
+    :sn:
+      :default: Şona dili
+    :snk:
+      :default: Soninke
+    :so:
+      :default: Somalice
+    :sog:
+      :default: Sogdiana Dili
+    :sq:
+      :default: Arnavutça
+    :sr:
+      :default: Sırpça
+    :srn:
+      :default: Sranan Tongo
+    :srr:
+      :default: Serer dili
+    :ss:
+      :default: Sisvati
+    :ssy:
+      :default: Saho
+    :st:
+      :default: Güney Sotho dili
+    :stq:
+      :default: Saterland Frizcesi
+    :str:
+      :default: Boğazlar Saliş dili
+    :su:
+      :default: Sunda dili
+    :suk:
+      :default: Sukuma dili
+    :sus:
+      :default: Susu
+    :sux:
+      :default: Sümerce
+    :sv:
+      :default: İsveççe
+    :sw:
+      :default: Svahili dili
+    :sw-CD:
+      :default: Kongo Svahili
+    :swb:
+      :default: Komorca
+    :syc:
+      :default: Klasik Süryanice
+    :syr:
+      :default: Süryanice
+    :szl:
+      :default: Silezyaca
+    :ta:
+      :default: Tamilce
+    :tce:
+      :default: Güney Tuçoncası
+    :tcy:
+      :default: Tuluca
+    :te:
+      :default: Telugu dili
+    :tem:
+      :default: Timne
+    :teo:
+      :default: Teso
+    :ter:
+      :default: Tereno
+    :tet:
+      :default: Tetum
+    :tg:
+      :default: Tacikçe
+    :tgx:
+      :default: Tagişçe
+    :th:
+      :default: Tayca
+    :tht:
+      :default: Tahltanca
+    :ti:
+      :default: Tigrinya dili
+    :tig:
+      :default: Tigre
+    :tiv:
+      :default: Tiv
+    :tk:
+      :default: Türkmence
+    :tkl:
+      :default: Tokelau dili
+    :tkr:
+      :default: Sahurca
+    :tl:
+      :default: Tagalogca
+    :tlh:
+      :default: Klingonca
+    :tli:
+      :default: Tlingitçe
+    :tly:
+      :default: Talışça
+    :tmh:
+      :default: Tamaşek
+    :tn:
+      :default: Setsvana
+    :to:
+      :default: Tonga dili
+    :tog:
+      :default: Nyasa Tonga
+    :tok:
+      :default: Toki Pona
+    :tpi:
+      :default: Tok Pisin
+    :tr:
+      :default: Türkçe
+    :tru:
+      :default: Turoyo
+    :trv:
+      :default: Taroko
+    :ts:
+      :default: Tsonga
+    :tsd:
+      :default: Tsakonca
+    :tsi:
+      :default: Tsimshian
+    :tt:
+      :default: Tatarca
+    :ttm:
+      :default: Kuzey Tuçoncası
+    :ttt:
+      :default: Tatça
+    :tum:
+      :default: Tumbuka
+    :tvl:
+      :default: Tuvalyanca
+    :tw:
+      :default: Tvi
+    :twq:
+      :default: Tasawaq
+    :ty:
+      :default: Tahiti dili
+    :tyv:
+      :default: Tuvaca
+    :tzm:
+      :default: Orta Atlas Tamazigti
+    :udm:
+      :default: Udmurtça
+    :ug:
+      :default: Uygurca
+    :uga:
+      :default: Ugarit dili
+    :uk:
+      :default: Ukraynaca
+    :umb:
+      :default: Umbundu
+    :und:
+      :default: Bilinmeyen Dil
+    :ur:
+      :default: Urduca
+    :uz:
+      :default: Özbekçe
+    :vai:
+      :default: Vai
+    :ve:
+      :default: Venda dili
+    :vec:
+      :default: Venedikçe
+    :vep:
+      :default: Veps dili
+    :vi:
+      :default: Vietnamca
+    :vls:
+      :default: Batı Flamanca
+    :vmf:
+      :default: Main Frankonya Dili
+    :vmw:
+      :default: Makuaca
+    :vo:
+      :default: Volapük
+    :vot:
+      :default: Votça
+    :vro:
+      :default: Võro
+    :vun:
+      :default: Vunjo
+    :wa:
+      :default: Valonca
+    :wae:
+      :default: Walser
+    :wal:
+      :default: Valamo
+    :war:
+      :default: Varay
+    :was:
+      :default: Vaşo
+    :wbp:
+      :default: Warlpiri
+    :wo:
+      :default: Volofça
+    :wuu:
+      :default: Wu Çincesi
+    :xal:
+      :default: Kalmıkça
+    :xh:
+      :default: Zosa dili
+    :xmf:
+      :default: Megrelce
+    :xnr:
+      :default: Kangrice
+    :xog:
+      :default: Soga
+    :yao:
+      :default: Yao
+    :yap:
+      :default: Yapça
+    :yav:
+      :default: Yangben
+    :ybb:
+      :default: Yemba
+    :yi:
+      :default: Yidiş
+    :yo:
+      :default: Yorubaca
+    :yrl:
+      :default: Nheengatu
+    :yue:
+      :default: Kantonca
+      :menu: Çince, Kantonca
+    :za:
+      :default: Zhuangca
+    :zap:
+      :default: Zapotek dili
+    :zbl:
+      :default: Blis Sembolleri
+    :zea:
+      :default: Zelandaca
+    :zen:
+      :default: Zenaga dili
+    :zgh:
+      :default: Standart Fas Tamazigti
+    :zh:
+      :default: Çince
+      :menu: Çince, Mandarin
+    :zh-Hans:
+      :default: Basitleştirilmiş Çince
+      :long: Basitleştirilmiş Çince (Mandarin)
+    :zh-Hant:
+      :default: Geleneksel Çince
+      :long: Geleneksel Çince (Mandarin)
+    :zu:
+      :default: Zuluca
+    :zun:
+      :default: Zunice
+    :zxx:
+      :default: Dilbilim içeriği yok
+    :zza:
+      :default: Zazaca

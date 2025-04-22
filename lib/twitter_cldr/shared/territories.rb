@@ -14,13 +14,15 @@ module TwitterCldr
         end
 
         def all_for(code)
-          get_resource(code)[:territories]
+          get_resource(code)[:territories].each_with_object({}) do |(code, alts), memo|
+            memo[code] = alts[:default]
+          end
         rescue
           {}
         end
 
-        def from_territory_code(territory_code)
-          from_territory_code_for_locale(territory_code, TwitterCldr.locale)
+        def from_territory_code(territory_code, alt: :default)
+          from_territory_code_for_locale(territory_code, TwitterCldr.locale, alt: alt)
         end
 
         # Returns how to say a given territory in a given locale.
@@ -28,8 +30,10 @@ module TwitterCldr
         # This method does not work for three-digit United Nation "area
         # codes" (UN M.49; for example, 014 for Eastern Africa and 419 for Latin
         # America).
-        def from_territory_code_for_locale(territory_code, locale = TwitterCldr.locale)
-          get_resource(locale)[:territories][normalize_territory_code(territory_code)]
+        def from_territory_code_for_locale(territory_code, locale = TwitterCldr.locale, alt: :default)
+          territories = get_resource(locale)[:territories]
+          territories.dig(normalize_territory_code(territory_code), alt) ||
+            territories.dig(normalize_territory_code(territory_code), :default)
         rescue
           nil
         end
@@ -39,11 +43,17 @@ module TwitterCldr
         # This method does not work for three-digit United Nation "area
         # codes" (UN M.49; for example, 014 for Eastern Africa and 419 for Latin
         # America).
-        def translate_territory(territory_name, source_locale = :en, dest_locale = TwitterCldr.locale)
-          territory_code, _ = get_resource(source_locale)[:territories].find do |_, other_territory_name|
-            other_territory_name.downcase == territory_name.downcase
+        def translate_territory(territory_name, source_locale = :en, dest_locale = TwitterCldr.locale, alt: :default)
+          territory_code, _ = get_resource(source_locale)[:territories].find do |_, other_territory_names|
+            other_territory_names.any? do |_, other_territory_name|
+              other_territory_name.downcase == territory_name.downcase
+            end
           end
-          get_resource(dest_locale)[:territories][territory_code] if territory_code
+
+          if territory_code
+            get_resource(dest_locale)[:territories].dig(territory_code, alt) ||
+              get_resource(dest_locale)[:territories].dig(territory_code, :default)
+          end
         rescue
           nil
         end
@@ -60,31 +70,20 @@ module TwitterCldr
         # methods relating to phone and postal codes.
         def normalize_territory_code(territory_code)
           return if territory_code.nil?
-          territory_code.to_s.downcase.gsub(/^0+/, '').to_sym
+          territory_code.to_s.downcase.to_sym
         end
 
         # Normalizes each key in the 'arg' hash or constituent hashes as
         # if it were a territory code.
-        #
-        # In addition, removes entries in hashes where the key begins with a digit.
-        # Because of the way the twitter-cldr-rb YAML resource pipeline works,
-        # these three-digit codes get mangled (e.g. interpreted as octal then
-        # reinterpreted out in decimal), and translations for UN three-digit
-        # area codes cannot be trusted.
         def deep_normalize_territory_code_keys(arg)
           case arg
             when Array
               arg.map { |elem| deep_normalize_territory_code_keys(elem) }
             when Hash
-              normalized = arg.inject({}) do |carry, (key, value)|
+              arg.each_with_object({}) do |(key, value), carry|
                 normalized_key = normalize_territory_code(key)
                 carry[normalized_key] = deep_normalize_territory_code_keys(value)
-                carry
               end
-              normalized.delete_if do |key, _|
-                key.to_s =~ /^\d+$/
-              end
-              normalized
             else
               arg
           end

@@ -10,15 +10,28 @@
   - Include CLDR conformance test suite.
 * Run unit tests on pull requests, and on pushes to master only. (@dblock, #20)
 * Fix warnings under `ruby -w`, and remove a leftover `binding.irb` and `$debug` output. (@dblock, #18)
-* Improve locale parsing and handling
+* Improve locale parsing and handling (@camertron)
   - Canonicalize locales following the algorithm described in UTS #35.
   - Add conformance test suite.
-* Import RBNF rules for region-specific locales. Unfortunately the importer that handles RBNF rules was skipping locales with region codes because it looked for resource files with dasherized locale IDs instead of underscored ones.
+* Import RBNF rules for region-specific locales. Unfortunately the importer that handles RBNF rules was skipping locales with region codes because it looked for resource files with dasherized locale IDs instead of underscored ones (@dblock, #17)
   - Migrate away from ruby-cldr for RBNF rule imports.
   - Address dash vs underscore issue preventing region-specific locales from being imported.
   - Re-generate all resource files and tests.
   - Fix several small bugs that appeared.
-* Upgrade to CLDR v49, ICU 79.1, and Unicode v18.0.0.
+* Upgrade to CLDR v49, ICU 79.1, and Unicode v18.0.0 (@camertron)
+* Add support for locale display names (@camertron)
+  - Eg. the locale display name for the "es" locale in English is "Spanish."
+* Add a `allow_ancestors:` option to `TwitterCldr.supported_locale?` and `TwitterCldr.normalize_locale` (@camertron)
+  - When `false`, these methods do not consider ancestors containing a language that differs from the requested language.
+  - For example, `TwitterCldr.normalize_locale?("nn", allow_ancestors: false)` raises an error, since TwitterCLDR does not support Norwegian Nyorsk directly.
+  - However, `TwitterCldr.normalize_locale?("nn")` (`allow_ancestors:` is `true` by default) returns "no" since TwitterCLDR supports Norwegian, which is an ancestor of "nn."
+* The shape of language and territory data has changed, but the `Territories` and `Languages` interfaces have not changed return the same results (@camertron)
+  - The data used to be of the form `{ language_code: "language name" }`, but is now of the form `{ language_code: { default: "language name" } }`, which makes room for alternate names for certain languages/territories, eg. `:short`.
+* `Languages.from_code`, `Languages.from_code_for_locale`, `Territories.from_territory_code`, `Territories.from_territory_code_for_locale`, and `Territories.translate_territory` now accept an `alt:` keyword argument (@camertron)
+  - The argument controls the alternate value to return. If the variant exists, the associated name will be returned. If it does not exist, the default value is returned as a fallback.
+* Add `Locale#display_name` to get a human-readable display version of the locale.
+  - Pass `dialect: true` to combine the language and region when available, eg. "Spanish (Spain)" vs "European Spanish."
+  - Pass `language_alt:`, `script_alt:`, and/or `region_alt:` to use alternative names for the corresponding subtags (see the README for more info).
 
 #### Breaking
 

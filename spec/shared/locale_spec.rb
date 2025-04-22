@@ -96,5 +96,15 @@ describe TwitterCldr::Shared::Locale do
         expect(locale.max_supported.dasherized).to eq('ko')
       end
     end
+
+    describe "#display_name" do
+      it "returns the locale's display name" do
+        expect(TwitterCldr::Shared::Locale.parse('es-ES').display_name).to eq("Spanish (Spain)")
+      end
+
+      it "accepts the dialect: argument" do
+        expect(TwitterCldr::Shared::Locale.parse('es-ES').display_name(dialect: true)).to eq("European Spanish")
+      end
+    end
   end
 end

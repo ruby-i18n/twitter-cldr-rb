@@ -7,11 +7,18 @@ require 'spec_helper'
 
 describe TwitterCldr::Shared::Languages do
   describe "#translate_language" do
-    it "should translate a language from one locale to another" do
+    it "translates a language from one locale to another" do
       expect(described_class.translate_language("Russian", :en, :es)).to match_normalized("ruso")
       expect(described_class.translate_language("ruso", :es, :en)).to match_normalized("Russian")
       expect(described_class.translate_language("Spanish", :en, :es)).to match_normalized("español")
       expect(described_class.translate_language("ruso", :es, :ru)).to match_normalized("русский")
+    end
+
+    it "should return alternate names when requested" do
+      expect(described_class.translate_language("Azerbaijani", :en, :es)).to match_normalized("azerbaiyano")
+      expect(described_class.translate_language("Azerbaijani", :en, :es, alt: :short)).to match_normalized("azerí")
+      expect(described_class.translate_language("Azeri", :en, :es)).to match_normalized("azerbaiyano")
+      expect(described_class.translate_language("Azeri", :en, :es, alt: :short)).to match_normalized("azerí")
     end
 
     it "should be capitalization agnostic" do
@@ -19,20 +26,15 @@ describe TwitterCldr::Shared::Languages do
       expect(described_class.translate_language("RUSSIAN", :en, :es)).to match_normalized("ruso")
     end
 
-    it "defaults the destination language to English (or whatever the global locale is)" do
+    it "defaults the destination language to the global locale (en by default)" do
       expect(described_class.translate_language("Ruso", :es)).to match_normalized("Russian")
       expect(described_class.translate_language("русский", :ru)).to match_normalized("Russian")
     end
 
-    it "defaults source and destination language to English if not given" do
+    it "defaults source and destination language to the global locale (en by default) if not given" do
       expect(described_class.translate_language("Russian")).to match_normalized("Russian")
       TwitterCldr.locale = :es
       expect(described_class.translate_language("Russian")).to match_normalized("ruso")
-    end
-
-    it "successfully translates locale codes that are and are not in the CLDR using the locale map" do
-      expect(described_class.translate_language("Russian", :en, :'zh-cn')).to match_normalized("俄语")
-      expect(described_class.translate_language("Russian", :en, :'zh')).to match_normalized("俄语")
     end
 
     it "should return nil if no translation was found" do

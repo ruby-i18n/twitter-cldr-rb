@@ -1,463 +1,931 @@
 ---
 :zu:
   :languages:
-    :aa: isi-Afar
-    :ab: isi-Abkhazian
-    :ace: isi-Achinese
-    :ach: isi-Acoli
-    :ada: isi-Adangme
-    :ady: isi-Adyghe
-    :af: i-Afrikaans
-    :agq: isi-Aghem
-    :ain: isi-Ainu
-    :ak: isi-Akan
-    :ale: isi-Aleut
-    :alt: isi-Southern Altai
-    :am: isi-Amharic
-    :an: isi-Aragonese
-    :ann: isi-Obolo
-    :anp: isi-Angika
-    :ar: isi-Arabic
-    :arn: isi-Mapuche
-    :arp: isi-Arapaho
-    :ars: isi-Najdi Arabic
-    :as: isi-Assamese
-    :asa: isi-Asu
-    :ast: isi-Asturian
-    :atj: isi-Atikamekw
-    :av: isi-Avaric
-    :awa: isi-Awadhi
-    :ay: isi-Aymara
-    :az: isi-Azerbaijani
-    :ba: isi-Bashkir
-    :bal: isiBaluchi
-    :ban: isi-Balinese
-    :bas: isi-Basaa
-    :be: isi-Belarusian
-    :bem: isi-Bemba
-    :bez: isi-Bena
-    :bg: isi-Bulgari
-    :bgc: isi-Haryanvi
-    :bgn: isi-Western Balochi
-    :bho: isi-Bhojpuri
-    :bi: isi-Bislama
-    :bin: isi-Bini
-    :bla: isi-Siksika
-    :blo: isi-Anii
-    :bm: isi-Bambara
-    :bn: isi-Bengali
-    :bo: isi-Tibetan
-    :br: isi-Breton
-    :brx: isi-Bodo
-    :bs: isi-Bosnian
-    :bug: isi-Buginese
-    :byn: isi-Blin
-    :ca: isi-Catalan
-    :cay: isi-Cayuga
-    :ccp: i-Chakma
-    :ce: isi-Chechen
-    :ceb: isi-Cebuano
-    :cgg: isi-Chiga
-    :ch: isi-Chamorro
-    :chk: isi-Chuukese
-    :chm: isi-Mari
-    :cho: isi-Choctaw
-    :chp: isi-Chipewyan
-    :chr: isi-Cherokee
-    :chy: isi-Cheyenne
-    :ckb: isi-Central Kurdish
-    :clc: isi-Chilcotin
-    :co: isi-Corsican
-    :crg: isi-Michif
-    :crj: Southern East Cree
-    :crk: Plains Cree
-    :crl: isi-Northern East Cree
-    :crm: isi-Moose Cree
-    :crr: isi-Carolina Algonquian
-    :crs: i-Seselwa Creole French
-    :cs: isi-Czech
-    :csw: isi-Swampy Cree
-    :cu: isi-Church Slavic
-    :cv: isi-Chuvash
-    :cy: isi-Welsh
-    :da: isi-Danish
-    :dak: isi-Dakota
-    :dar: isi-Dargwa
-    :dav: isi-Taita
-    :de: isi-German
-    :dgr: isi-Dogrib
-    :dje: isi-Zarma
-    :doi: isi-Dogri
-    :dsb: isi-Lower Sorbian
-    :dua: isi-Duala
-    :dv: isi-Divehi
-    :dyo: isi-Jola-Fonyi
-    :dz: isi-Dzongkha
-    :dzg: isi-Dazaga
-    :ebu: isi-Embu
-    :ee: isi-Ewe
-    :efi: isi-Efik
-    :eka: isi-Ekajuk
-    :el: isi-Greek
-    :en: i-English
-    :en-AU: i-Australian English
-    :en-CA: i-Canadian English
-    :en-GB: i-British English
-    :en-US: i-American English
-    :eo: isi-Esperanto
-    :es: isi-Spanish
-    :es-419: isi-Latin American Spanish
-    :es-ES: isi-European Spanish
-    :es-MX: isi-Mexican Spanish
-    :et: isi-Estonia
-    :eu: isi-Basque
-    :ewo: isi-Ewondo
-    :fa: isi-Persian
-    :fa-AF: isi-Dari
-    :ff: isi-Fulah
-    :fi: isi-Finnish
-    :fil: isi-Filipino
-    :fj: isi-Fijian
-    :fo: isi-Faroese
-    :fon: isi-Fon
-    :fr: isi-French
-    :fr-CA: isi-Canadian French
-    :fr-CH: isi-Swiss French
-    :frc: isi-Cajun French
-    :frr: isi-Northern Frisian
-    :fur: isi-Friulian
-    :fy: isi-Western Frisian
-    :ga: isi-Irish
-    :gaa: isi-Ga
-    :gag: isi-Gagauz
-    :gan: isi-Gan Chinese
-    :gd: isi-Scottish Gaelic
-    :gez: isi-Geez
-    :gil: isi-Gilbertese
-    :gl: isi-Galicia
-    :gn: isi-Guarani
-    :gor: isi-Gorontalo
-    :gsw: isi-Swiss German
-    :gu: isi-Gujarati
-    :guz: isi-Gusli
-    :gv: isi-Manx
-    :gwi: isi-Gwichʼin
-    :ha: isi-Hausa
-    :hai: isi-Haida
-    :hak: isi-Hakka Chinese
-    :haw: isi-Hawaiian
-    :hax: Southern Haida
-    :he: isi-Hebrew
-    :hi: isi-Hindi
-    :hil: isi-Hiligaynon
-    :hmn: isi-Hmong
-    :hr: isi-Croatian
-    :hsb: isi-Upper Sorbian
-    :hsn: isi-Xiang Chinese
-    :ht: isi-Haitian
-    :hu: isi-Hungarian
-    :hup: isi-Hupa
-    :hur: isi-Halkomelem
-    :hy: isi-Armenia
-    :hz: isi-Herero
-    :ia: izilimi ezihlangene
-    :iba: isi-Iban
-    :ibb: isi-Ibibio
-    :id: isi-Indonesian
-    :ie: izimili
-    :ig: isi-Igbo
-    :ii: isi-Sichuan Yi
-    :ikt: Western Canadian Inuktitut
-    :ilo: isi-Iloko
-    :inh: isi-Ingush
-    :io: isi-Ido
-    :is: isi-Icelandic
-    :it: isi-Italian
-    :iu: isi-Inuktitut
-    :ja: isi-Japanese
-    :jbo: isi-Lojban
-    :jgo: isi-Ngomba
-    :jmc: isi-Machame
-    :jv: isi-Javanese
-    :ka: isi-Georgian
-    :kab: isi-Kabyle
-    :kac: isi-Kachin
-    :kaj: isi-Jju
-    :kam: isi-Kamba
-    :kbd: isi-Kabardian
-    :kcg: isi-Tyap
-    :kde: isi-Makonde
-    :kea: isi-Kabuverdianu
-    :kfo: isi-Koro
-    :kg: isi-Kongo
-    :kgp: isi-Kaingang
-    :kha: isi-Khasi
-    :khq: isi-Koyra Chiini
-    :ki: isi-Kikuyu
-    :kj: isi-Kuanyama
-    :kk: isi-Kazakh
-    :kkj: isi-Kako
-    :kl: isi-Kalaallisut
-    :kln: isi-Kalenjin
-    :km: isi-Khmer
-    :kmb: isi-Kimbundu
-    :kn: isi-Kannada
-    :ko: isi-Korean
-    :koi: isi-Komi-Permyak
-    :kok: isi-Konkani
-    :kpe: isi-Kpelle
-    :kr: isi-Kanuri
-    :krc: isi-Karachay-Balkar
-    :krl: isi-Karelian
-    :kru: isi-Kurukh
-    :ks: isi-Kashmiri
-    :ksb: isiShambala
-    :ksf: isi-Bafia
-    :ksh: isi-Colognian
-    :ku: isiKurmanji
-    :kum: isi-Kumyk
-    :kv: isi-Komi
-    :kw: isi-Cornish
-    :kwk: Kwakʼwala
-    :kxv: isiKuvi
-    :ky: isi-Kyrgyz
-    :la: isi-Latin
-    :lad: isi-Ladino
-    :lag: isi-Langi
-    :lb: isi-Luxembourgish
-    :lez: isi-Lezghian
-    :lg: isi-Ganda
-    :li: isi-Limburgish
-    :lij: isi-Ligurian
-    :lil: isi-Lillooet
-    :lkt: isi-Lakota
-    :lmo: isi-Lombard
-    :ln: isi-Lingala
-    :lo: isi-Lao
-    :lou: isi-Louisiana Creole
-    :loz: isi-Lozi
-    :lrc: isi-Northern Luri
-    :lsm: isi-Saamia
-    :lt: isi-Lithuanian
-    :lu: isi-Luba-Katanga
-    :lua: isi-Luba-Lulua
-    :lun: isi-Lunda
-    :luo: isi-Luo
-    :lus: isi-Mizo
-    :luy: isi-Luyia
-    :lv: isi-Latvian
-    :mad: isi-Madurese
-    :mag: isi-Magahi
-    :mai: isi-Maithili
-    :mak: isi-Makasar
-    :mas: isi-Masai
-    :mdf: isi-Moksha
-    :men: isi-Mende
-    :mer: isi-Meru
-    :mfe: isi-Morisyen
-    :mg: isi-Malagasy
-    :mgh: isi-Makhuwa-Meetto
-    :mgo: isi-Meta’
-    :mh: isi-Marshallese
-    :mi: isi-Maori
-    :mic: isi-Micmac
-    :min: isi-Minangkabau
-    :mk: isi-Macedonian
-    :ml: isi-Malayalam
-    :mn: isi-Mongolian
-    :mni: isi-Manipuri
-    :moe: isi-Innu-aimun
-    :moh: isi-Mohawk
-    :mos: isi-Mossi
-    :mr: isi-Marathi
-    :ms: isi-Malay
-    :mt: isi-Maltese
-    :mua: isi-Mundang
-    :mul: izilimi ezehlukene
-    :mus: isi-Creek
-    :mwl: isi-Mirandese
-    :my: isi-Burmese
-    :myv: isi-Erzya
-    :mzn: isi-Mazanderani
-    :na: isi-Nauru
-    :nan: isi-Min Nan Chinese
-    :nap: isi-Neapolitan
-    :naq: isi-Nama
-    :nb: isi-Norwegian Bokmål
-    :nd: isi-North Ndebele
-    :nds: isi-Low German
-    :nds-NL: isi-Low Saxon
-    :ne: isi-Nepali
-    :new: isi-Newari
-    :ng: isi-Ndonga
-    :nia: isi-Nias
-    :niu: isi-Niuean
-    :nl: isi-Dutch
-    :nl-BE: isi-Flemish
-    :nmg: isi-Kwasio
-    :nn: isi-Norwegian Nynorsk
-    :nnh: isi-Ngiemboon
-    :no: isi-Norwegian
-    :nog: isi-Nogai
-    :nqo: isi-N’Ko
-    :nr: isi-South Ndebele
-    :nso: isi-Northern Sotho
-    :nus: isi-Nuer
-    :nv: isi-Navajo
-    :ny: isi-Nyanja
-    :nyn: isi-Nyankole
-    :oc: isi-Occitan
-    :ojb: Northwestern Ojibwa
-    :ojc: isi-Central Ojibwa
-    :ojs: isi-Oji-Cree
-    :ojw: Western Ojibwa
-    :oka: isi-Okanagan
-    :om: isi-Oromo
-    :or: isi-Odia
-    :os: isi-Ossetic
-    :pa: isi-Punjabi
-    :pag: isi-Pangasinan
-    :pam: isi-Pampanga
-    :pap: isi-Papiamento
-    :pau: isi-Palauan
-    :pcm: isi-Nigerian Pidgin
-    :pis: Pijin
-    :pl: isi-Polish
-    :pms: isi-Piedmontese
-    :pqm: Maliseet-Passamaquoddy
-    :prg: isi-Prussian
-    :ps: isi-Pashto
-    :pt: isi-Portuguese
-    :pt-BR: isi-Brazillian Portuguese
-    :pt-PT: isi-European Portuguese
-    :qu: isi-Quechua
-    :quc: isi-Kʼicheʼ
-    :raj: isi-Rajasthani
-    :rap: isi-Rapanui
-    :rar: isi-Rarotongan
-    :rhg: Rohingya
-    :rm: isi-Romansh
-    :rn: isi-Rundi
-    :ro: isi-Romanian
-    :ro-MD: isi-Moldavian
-    :rof: isi-Rombo
-    :ru: isi-Russian
-    :rup: isi-Aromanian
-    :rw: isi-Kinyarwanda
-    :rwk: isi-Rwa
-    :sa: isi-Sanskrit
-    :sad: isi-Sandawe
-    :sah: i-Sakha
-    :saq: isi-Samburu
-    :sat: isi-Santali
-    :sba: isi-Ngambay
-    :sbp: isi-Sangu
-    :sc: isi-Sardinian
-    :scn: isi-Sicilian
-    :sco: isi-Scots
-    :sd: isi-Sindhi
-    :sdh: i-Southern Kurdish
-    :se: isi-Northern Sami
-    :seh: isi-Sena
-    :ses: isi-Koyraboro Senni
-    :sg: isi-Sango
-    :sh: isi-Serbo-Croatian
-    :shi: isi-Tachelhit
-    :shn: isi-Shan
-    :si: isi-Sinhala
-    :sk: isi-Slovak
-    :sl: isi-Slovenian
-    :slh: Southern Lushootseed
-    :sm: isi-Samoan
-    :sma: isi-Southern Sami
-    :smj: isi-Lule Sami
-    :smn: isi-Inari Sami
-    :sms: isi-Skolt Sami
-    :sn: isiShona
-    :snk: isi-Soninke
-    :so: isi-Somali
-    :sq: isi-Albania
-    :sr: isi-Serbian
-    :srn: isi-Sranan Tongo
-    :ss: isiSwati
-    :ssy: isi-Saho
-    :st: isi-Southern Sotho
-    :str: Straits Salish
-    :su: isi-Sundanese
-    :suk: isi-Sukuma
-    :sv: isi-Swedish
-    :sw: isiSwahili
-    :sw-CD: isi-Congo Swahili
-    :swb: isi-Comorian
-    :syr: isi-Syriac
-    :szl: iSilesian
-    :ta: isi-Tamil
-    :tce: Southern Tutchone
-    :te: isi-Telugu
-    :tem: isi-Timne
-    :teo: isi-Teso
-    :tet: isi-Tetum
-    :tg: isi-Tajik
-    :tgx: isi-Tagish
-    :th: isi-Thai
-    :tht: Tahltan
-    :ti: isi-Tigrinya
-    :tig: isi-Tigre
-    :tk: isi-Turkmen
-    :tlh: isi-Klingon
-    :tli: Tlingit
-    :tn: isi-Tswana
-    :to: isi-Tongan
-    :tok: Toki Pona
-    :tpi: isi-Tok Pisin
-    :tr: isi-Turkish
-    :trv: isi-Taroko
-    :ts: isi-Tsonga
-    :tt: isi-Tatar
-    :ttm: Northern Tutchone
-    :tum: isi-Tumbuka
-    :tvl: isi-Tuvalu
-    :tw: isi-Twi
-    :twq: isi-Tasawaq
-    :ty: isi-Tahitian
-    :tyv: isi-Tuvinian
-    :tzm: isi-Central Atlas Tamazight
-    :udm: isi-Udmurt
-    :ug: isi-Uighur
-    :uk: isi-Ukrainian
-    :umb: isi-Umbundu
-    :und: ulimi olungaziwa
-    :ur: isi-Urdu
-    :uz: isi-Uzbek
-    :vai: isi-Vai
-    :ve: isi-Venda
-    :vec: isiVenetian
-    :vi: isi-Vietnamese
-    :vmw: isiMakhuwa
-    :vo: isi-Volapük
-    :vun: isiVunjo
-    :wa: isi-Walloon
-    :wae: isi-Walser
-    :wal: isi-Wolaytta
-    :war: isi-Waray
-    :wbp: isi-Warlpiri
-    :wo: isi-Wolof
-    :wuu: isi-Wu Chinese
-    :xal: isi-Kalmyk
-    :xh: isiXhosa
-    :xnr: isi-Kangri
-    :xog: isi-Soga
-    :yav: isi-Yangben
-    :ybb: isi-Yemba
-    :yi: isi-Yiddish
-    :yo: isi-Yoruba
-    :yrl: isi-Nheengatu
-    :yue: isi-Cantonese
-    :za: isiZhuang
-    :zgh: isi-Moroccan Tamazight esivamile
-    :zh: isi-Chinese
-    :zh-Hans: isi-Chinese (esenziwe-lula)
-    :zu: isiZulu
-    :zun: isi-Zuni
-    :zxx: akukho okuqukethwe kolimi
-    :zza: isi-Zaza
+    :aa:
+      :default: isi-Afar
+    :ab:
+      :default: isi-Abkhazian
+    :ace:
+      :default: isi-Achinese
+    :ach:
+      :default: isi-Acoli
+    :ada:
+      :default: isi-Adangme
+    :ady:
+      :default: isi-Adyghe
+    :af:
+      :default: i-Afrikaans
+    :agq:
+      :default: isi-Aghem
+    :ain:
+      :default: isi-Ainu
+    :ak:
+      :default: isi-Akan
+    :ale:
+      :default: isi-Aleut
+    :alt:
+      :default: isi-Southern Altai
+    :am:
+      :default: isi-Amharic
+    :an:
+      :default: isi-Aragonese
+    :ann:
+      :default: isi-Obolo
+    :anp:
+      :default: isi-Angika
+    :ar:
+      :default: isi-Arabic
+    :arn:
+      :default: isi-Mapuche
+    :arp:
+      :default: isi-Arapaho
+    :ars:
+      :default: isi-Najdi Arabic
+    :as:
+      :default: isi-Assamese
+    :asa:
+      :default: isi-Asu
+    :ast:
+      :default: isi-Asturian
+    :atj:
+      :default: isi-Atikamekw
+    :av:
+      :default: isi-Avaric
+    :awa:
+      :default: isi-Awadhi
+    :ay:
+      :default: isi-Aymara
+    :az:
+      :default: isi-Azerbaijani
+      :short: isi-Azeria
+    :ba:
+      :default: isi-Bashkir
+    :bal:
+      :default: isiBaluchi
+    :ban:
+      :default: isi-Balinese
+    :bas:
+      :default: isi-Basaa
+    :be:
+      :default: isi-Belarusian
+    :bem:
+      :default: isi-Bemba
+    :bez:
+      :default: isi-Bena
+    :bg:
+      :default: isi-Bulgari
+    :bgc:
+      :default: isi-Haryanvi
+    :bgn:
+      :default: isi-Western Balochi
+    :bho:
+      :default: isi-Bhojpuri
+    :bi:
+      :default: isi-Bislama
+    :bin:
+      :default: isi-Bini
+    :bla:
+      :default: isi-Siksika
+    :blo:
+      :default: isi-Anii
+    :bm:
+      :default: isi-Bambara
+    :bn:
+      :default: isi-Bengali
+    :bo:
+      :default: isi-Tibetan
+    :br:
+      :default: isi-Breton
+    :brx:
+      :default: isi-Bodo
+    :bs:
+      :default: isi-Bosnian
+    :bug:
+      :default: isi-Buginese
+    :byn:
+      :default: isi-Blin
+    :ca:
+      :default: isi-Catalan
+    :cay:
+      :default: isi-Cayuga
+    :ccp:
+      :default: i-Chakma
+    :ce:
+      :default: isi-Chechen
+    :ceb:
+      :default: isi-Cebuano
+    :cgg:
+      :default: isi-Chiga
+    :ch:
+      :default: isi-Chamorro
+    :chk:
+      :default: isi-Chuukese
+    :chm:
+      :default: isi-Mari
+    :cho:
+      :default: isi-Choctaw
+    :chp:
+      :default: isi-Chipewyan
+    :chr:
+      :default: isi-Cherokee
+    :chy:
+      :default: isi-Cheyenne
+    :ckb:
+      :default: isi-Central Kurdish
+    :clc:
+      :default: isi-Chilcotin
+    :co:
+      :default: isi-Corsican
+    :crg:
+      :default: isi-Michif
+    :crj:
+      :default: Southern East Cree
+    :crk:
+      :default: Plains Cree
+    :crl:
+      :default: isi-Northern East Cree
+    :crm:
+      :default: isi-Moose Cree
+    :crr:
+      :default: isi-Carolina Algonquian
+    :crs:
+      :default: i-Seselwa Creole French
+    :cs:
+      :default: isi-Czech
+    :csw:
+      :default: isi-Swampy Cree
+    :cu:
+      :default: isi-Church Slavic
+    :cv:
+      :default: isi-Chuvash
+    :cy:
+      :default: isi-Welsh
+    :da:
+      :default: isi-Danish
+    :dak:
+      :default: isi-Dakota
+    :dar:
+      :default: isi-Dargwa
+    :dav:
+      :default: isi-Taita
+    :de:
+      :default: isi-German
+    :dgr:
+      :default: isi-Dogrib
+    :dje:
+      :default: isi-Zarma
+    :doi:
+      :default: isi-Dogri
+    :dsb:
+      :default: isi-Lower Sorbian
+    :dua:
+      :default: isi-Duala
+    :dv:
+      :default: isi-Divehi
+    :dyo:
+      :default: isi-Jola-Fonyi
+    :dz:
+      :default: isi-Dzongkha
+    :dzg:
+      :default: isi-Dazaga
+    :ebu:
+      :default: isi-Embu
+    :ee:
+      :default: isi-Ewe
+    :efi:
+      :default: isi-Efik
+    :eka:
+      :default: isi-Ekajuk
+    :el:
+      :default: isi-Greek
+    :en:
+      :default: i-English
+    :en-AU:
+      :default: i-Australian English
+    :en-CA:
+      :default: i-Canadian English
+    :en-GB:
+      :default: i-British English
+      :short: i-UK English
+    :en-US:
+      :default: i-American English
+      :short: i-English (US)
+    :eo:
+      :default: isi-Esperanto
+    :es:
+      :default: isi-Spanish
+    :es-419:
+      :default: isi-Latin American Spanish
+    :es-ES:
+      :default: isi-European Spanish
+    :es-MX:
+      :default: isi-Mexican Spanish
+    :et:
+      :default: isi-Estonia
+    :eu:
+      :default: isi-Basque
+    :ewo:
+      :default: isi-Ewondo
+    :fa:
+      :default: isi-Persian
+    :fa-AF:
+      :default: isi-Dari
+    :ff:
+      :default: isi-Fulah
+    :fi:
+      :default: isi-Finnish
+    :fil:
+      :default: isi-Filipino
+    :fj:
+      :default: isi-Fijian
+    :fo:
+      :default: isi-Faroese
+    :fon:
+      :default: isi-Fon
+    :fr:
+      :default: isi-French
+    :fr-CA:
+      :default: isi-Canadian French
+    :fr-CH:
+      :default: isi-Swiss French
+    :frc:
+      :default: isi-Cajun French
+    :frr:
+      :default: isi-Northern Frisian
+    :fur:
+      :default: isi-Friulian
+    :fy:
+      :default: isi-Western Frisian
+    :ga:
+      :default: isi-Irish
+    :gaa:
+      :default: isi-Ga
+    :gag:
+      :default: isi-Gagauz
+    :gan:
+      :default: isi-Gan Chinese
+    :gd:
+      :default: isi-Scottish Gaelic
+    :gez:
+      :default: isi-Geez
+    :gil:
+      :default: isi-Gilbertese
+    :gl:
+      :default: isi-Galicia
+    :gn:
+      :default: isi-Guarani
+    :gor:
+      :default: isi-Gorontalo
+    :gsw:
+      :default: isi-Swiss German
+    :gu:
+      :default: isi-Gujarati
+    :guz:
+      :default: isi-Gusli
+    :gv:
+      :default: isi-Manx
+    :gwi:
+      :default: isi-Gwichʼin
+    :ha:
+      :default: isi-Hausa
+    :hai:
+      :default: isi-Haida
+    :hak:
+      :default: isi-Hakka Chinese
+    :haw:
+      :default: isi-Hawaiian
+    :hax:
+      :default: Southern Haida
+    :he:
+      :default: isi-Hebrew
+    :hi:
+      :default: isi-Hindi
+    :hil:
+      :default: isi-Hiligaynon
+    :hmn:
+      :default: isi-Hmong
+    :hr:
+      :default: isi-Croatian
+    :hsb:
+      :default: isi-Upper Sorbian
+    :hsn:
+      :default: isi-Xiang Chinese
+    :ht:
+      :default: isi-Haitian
+    :hu:
+      :default: isi-Hungarian
+    :hup:
+      :default: isi-Hupa
+    :hur:
+      :default: isi-Halkomelem
+    :hy:
+      :default: isi-Armenia
+    :hz:
+      :default: isi-Herero
+    :ia:
+      :default: izilimi ezihlangene
+    :iba:
+      :default: isi-Iban
+    :ibb:
+      :default: isi-Ibibio
+    :id:
+      :default: isi-Indonesian
+    :ie:
+      :default: izimili
+    :ig:
+      :default: isi-Igbo
+    :ii:
+      :default: isi-Sichuan Yi
+    :ikt:
+      :default: Western Canadian Inuktitut
+    :ilo:
+      :default: isi-Iloko
+    :inh:
+      :default: isi-Ingush
+    :io:
+      :default: isi-Ido
+    :is:
+      :default: isi-Icelandic
+    :it:
+      :default: isi-Italian
+    :iu:
+      :default: isi-Inuktitut
+    :ja:
+      :default: isi-Japanese
+    :jbo:
+      :default: isi-Lojban
+    :jgo:
+      :default: isi-Ngomba
+    :jmc:
+      :default: isi-Machame
+    :jv:
+      :default: isi-Javanese
+    :ka:
+      :default: isi-Georgian
+    :kab:
+      :default: isi-Kabyle
+    :kac:
+      :default: isi-Kachin
+    :kaj:
+      :default: isi-Jju
+    :kam:
+      :default: isi-Kamba
+    :kbd:
+      :default: isi-Kabardian
+    :kcg:
+      :default: isi-Tyap
+    :kde:
+      :default: isi-Makonde
+    :kea:
+      :default: isi-Kabuverdianu
+    :kfo:
+      :default: isi-Koro
+    :kg:
+      :default: isi-Kongo
+    :kgp:
+      :default: isi-Kaingang
+    :kha:
+      :default: isi-Khasi
+    :khq:
+      :default: isi-Koyra Chiini
+    :ki:
+      :default: isi-Kikuyu
+    :kj:
+      :default: isi-Kuanyama
+    :kk:
+      :default: isi-Kazakh
+    :kkj:
+      :default: isi-Kako
+    :kl:
+      :default: isi-Kalaallisut
+    :kln:
+      :default: isi-Kalenjin
+    :km:
+      :default: isi-Khmer
+    :kmb:
+      :default: isi-Kimbundu
+    :kn:
+      :default: isi-Kannada
+    :ko:
+      :default: isi-Korean
+    :koi:
+      :default: isi-Komi-Permyak
+    :kok:
+      :default: isi-Konkani
+    :kpe:
+      :default: isi-Kpelle
+    :kr:
+      :default: isi-Kanuri
+    :krc:
+      :default: isi-Karachay-Balkar
+    :krl:
+      :default: isi-Karelian
+    :kru:
+      :default: isi-Kurukh
+    :ks:
+      :default: isi-Kashmiri
+    :ksb:
+      :default: isiShambala
+    :ksf:
+      :default: isi-Bafia
+    :ksh:
+      :default: isi-Colognian
+    :ku:
+      :default: isiKurmanji
+    :kum:
+      :default: isi-Kumyk
+    :kv:
+      :default: isi-Komi
+    :kw:
+      :default: isi-Cornish
+    :kwk:
+      :default: Kwakʼwala
+    :kxv:
+      :default: isiKuvi
+    :ky:
+      :default: isi-Kyrgyz
+    :la:
+      :default: isi-Latin
+    :lad:
+      :default: isi-Ladino
+    :lag:
+      :default: isi-Langi
+    :lb:
+      :default: isi-Luxembourgish
+    :lez:
+      :default: isi-Lezghian
+    :lg:
+      :default: isi-Ganda
+    :li:
+      :default: isi-Limburgish
+    :lij:
+      :default: isi-Ligurian
+    :lil:
+      :default: isi-Lillooet
+    :lkt:
+      :default: isi-Lakota
+    :lmo:
+      :default: isi-Lombard
+    :ln:
+      :default: isi-Lingala
+    :lo:
+      :default: isi-Lao
+    :lou:
+      :default: isi-Louisiana Creole
+    :loz:
+      :default: isi-Lozi
+    :lrc:
+      :default: isi-Northern Luri
+    :lsm:
+      :default: isi-Saamia
+    :lt:
+      :default: isi-Lithuanian
+    :lu:
+      :default: isi-Luba-Katanga
+    :lua:
+      :default: isi-Luba-Lulua
+    :lun:
+      :default: isi-Lunda
+    :luo:
+      :default: isi-Luo
+    :lus:
+      :default: isi-Mizo
+    :luy:
+      :default: isi-Luyia
+    :lv:
+      :default: isi-Latvian
+    :mad:
+      :default: isi-Madurese
+    :mag:
+      :default: isi-Magahi
+    :mai:
+      :default: isi-Maithili
+    :mak:
+      :default: isi-Makasar
+    :mas:
+      :default: isi-Masai
+    :mdf:
+      :default: isi-Moksha
+    :men:
+      :default: isi-Mende
+    :mer:
+      :default: isi-Meru
+    :mfe:
+      :default: isi-Morisyen
+    :mg:
+      :default: isi-Malagasy
+    :mgh:
+      :default: isi-Makhuwa-Meetto
+    :mgo:
+      :default: isi-Meta’
+    :mh:
+      :default: isi-Marshallese
+    :mi:
+      :default: isi-Maori
+    :mic:
+      :default: isi-Micmac
+    :min:
+      :default: isi-Minangkabau
+    :mk:
+      :default: isi-Macedonian
+    :ml:
+      :default: isi-Malayalam
+    :mn:
+      :default: isi-Mongolian
+    :mni:
+      :default: isi-Manipuri
+    :moe:
+      :default: isi-Innu-aimun
+    :moh:
+      :default: isi-Mohawk
+    :mos:
+      :default: isi-Mossi
+    :mr:
+      :default: isi-Marathi
+    :ms:
+      :default: isi-Malay
+    :mt:
+      :default: isi-Maltese
+    :mua:
+      :default: isi-Mundang
+    :mul:
+      :default: izilimi ezehlukene
+    :mus:
+      :default: isi-Creek
+    :mwl:
+      :default: isi-Mirandese
+    :my:
+      :default: isi-Burmese
+    :myv:
+      :default: isi-Erzya
+    :mzn:
+      :default: isi-Mazanderani
+    :na:
+      :default: isi-Nauru
+    :nan:
+      :default: isi-Min Nan Chinese
+    :nap:
+      :default: isi-Neapolitan
+    :naq:
+      :default: isi-Nama
+    :nb:
+      :default: isi-Norwegian Bokmål
+    :nd:
+      :default: isi-North Ndebele
+    :nds:
+      :default: isi-Low German
+    :nds-NL:
+      :default: isi-Low Saxon
+    :ne:
+      :default: isi-Nepali
+    :new:
+      :default: isi-Newari
+    :ng:
+      :default: isi-Ndonga
+    :nia:
+      :default: isi-Nias
+    :niu:
+      :default: isi-Niuean
+    :nl:
+      :default: isi-Dutch
+    :nl-BE:
+      :default: isi-Flemish
+    :nmg:
+      :default: isi-Kwasio
+    :nn:
+      :default: isi-Norwegian Nynorsk
+    :nnh:
+      :default: isi-Ngiemboon
+    :no:
+      :default: isi-Norwegian
+    :nog:
+      :default: isi-Nogai
+    :nqo:
+      :default: isi-N’Ko
+    :nr:
+      :default: isi-South Ndebele
+    :nso:
+      :default: isi-Northern Sotho
+    :nus:
+      :default: isi-Nuer
+    :nv:
+      :default: isi-Navajo
+    :ny:
+      :default: isi-Nyanja
+    :nyn:
+      :default: isi-Nyankole
+    :oc:
+      :default: isi-Occitan
+    :ojb:
+      :default: Northwestern Ojibwa
+    :ojc:
+      :default: isi-Central Ojibwa
+    :ojs:
+      :default: isi-Oji-Cree
+    :ojw:
+      :default: Western Ojibwa
+    :oka:
+      :default: isi-Okanagan
+    :om:
+      :default: isi-Oromo
+    :or:
+      :default: isi-Odia
+    :os:
+      :default: isi-Ossetic
+    :pa:
+      :default: isi-Punjabi
+    :pag:
+      :default: isi-Pangasinan
+    :pam:
+      :default: isi-Pampanga
+    :pap:
+      :default: isi-Papiamento
+    :pau:
+      :default: isi-Palauan
+    :pcm:
+      :default: isi-Nigerian Pidgin
+    :pis:
+      :default: Pijin
+    :pl:
+      :default: isi-Polish
+    :pms:
+      :default: isi-Piedmontese
+    :pqm:
+      :default: Maliseet-Passamaquoddy
+    :prg:
+      :default: isi-Prussian
+    :ps:
+      :default: isi-Pashto
+      :variant: isi-Pushto
+    :pt:
+      :default: isi-Portuguese
+    :pt-BR:
+      :default: isi-Brazillian Portuguese
+    :pt-PT:
+      :default: isi-European Portuguese
+    :qu:
+      :default: isi-Quechua
+    :quc:
+      :default: isi-Kʼicheʼ
+    :raj:
+      :default: isi-Rajasthani
+    :rap:
+      :default: isi-Rapanui
+    :rar:
+      :default: isi-Rarotongan
+    :rhg:
+      :default: Rohingya
+    :rm:
+      :default: isi-Romansh
+    :rn:
+      :default: isi-Rundi
+    :ro:
+      :default: isi-Romanian
+    :ro-MD:
+      :default: isi-Moldavian
+    :rof:
+      :default: isi-Rombo
+    :ru:
+      :default: isi-Russian
+    :rup:
+      :default: isi-Aromanian
+    :rw:
+      :default: isi-Kinyarwanda
+    :rwk:
+      :default: isi-Rwa
+    :sa:
+      :default: isi-Sanskrit
+    :sad:
+      :default: isi-Sandawe
+    :sah:
+      :default: i-Sakha
+    :saq:
+      :default: isi-Samburu
+    :sat:
+      :default: isi-Santali
+    :sba:
+      :default: isi-Ngambay
+    :sbp:
+      :default: isi-Sangu
+    :sc:
+      :default: isi-Sardinian
+    :scn:
+      :default: isi-Sicilian
+    :sco:
+      :default: isi-Scots
+    :sd:
+      :default: isi-Sindhi
+    :sdh:
+      :default: i-Southern Kurdish
+    :se:
+      :default: isi-Northern Sami
+    :seh:
+      :default: isi-Sena
+    :ses:
+      :default: isi-Koyraboro Senni
+    :sg:
+      :default: isi-Sango
+    :sh:
+      :default: isi-Serbo-Croatian
+    :shi:
+      :default: isi-Tachelhit
+    :shn:
+      :default: isi-Shan
+    :si:
+      :default: isi-Sinhala
+    :sk:
+      :default: isi-Slovak
+    :sl:
+      :default: isi-Slovenian
+    :slh:
+      :default: Southern Lushootseed
+    :sm:
+      :default: isi-Samoan
+    :sma:
+      :default: isi-Southern Sami
+    :smj:
+      :default: isi-Lule Sami
+    :smn:
+      :default: isi-Inari Sami
+    :sms:
+      :default: isi-Skolt Sami
+    :sn:
+      :default: isiShona
+    :snk:
+      :default: isi-Soninke
+    :so:
+      :default: isi-Somali
+    :sq:
+      :default: isi-Albania
+    :sr:
+      :default: isi-Serbian
+    :srn:
+      :default: isi-Sranan Tongo
+    :ss:
+      :default: isiSwati
+    :ssy:
+      :default: isi-Saho
+    :st:
+      :default: isi-Southern Sotho
+    :str:
+      :default: Straits Salish
+    :su:
+      :default: isi-Sundanese
+    :suk:
+      :default: isi-Sukuma
+    :sv:
+      :default: isi-Swedish
+    :sw:
+      :default: isiSwahili
+    :sw-CD:
+      :default: isi-Congo Swahili
+    :swb:
+      :default: isi-Comorian
+    :syr:
+      :default: isi-Syriac
+    :szl:
+      :default: iSilesian
+    :ta:
+      :default: isi-Tamil
+    :tce:
+      :default: Southern Tutchone
+    :te:
+      :default: isi-Telugu
+    :tem:
+      :default: isi-Timne
+    :teo:
+      :default: isi-Teso
+    :tet:
+      :default: isi-Tetum
+    :tg:
+      :default: isi-Tajik
+    :tgx:
+      :default: isi-Tagish
+    :th:
+      :default: isi-Thai
+    :tht:
+      :default: Tahltan
+    :ti:
+      :default: isi-Tigrinya
+    :tig:
+      :default: isi-Tigre
+    :tk:
+      :default: isi-Turkmen
+    :tlh:
+      :default: isi-Klingon
+    :tli:
+      :default: Tlingit
+    :tn:
+      :default: isi-Tswana
+    :to:
+      :default: isi-Tongan
+    :tok:
+      :default: Toki Pona
+    :tpi:
+      :default: isi-Tok Pisin
+    :tr:
+      :default: isi-Turkish
+    :trv:
+      :default: isi-Taroko
+    :ts:
+      :default: isi-Tsonga
+    :tt:
+      :default: isi-Tatar
+    :ttm:
+      :default: Northern Tutchone
+    :tum:
+      :default: isi-Tumbuka
+    :tvl:
+      :default: isi-Tuvalu
+    :tw:
+      :default: isi-Twi
+    :twq:
+      :default: isi-Tasawaq
+    :ty:
+      :default: isi-Tahitian
+    :tyv:
+      :default: isi-Tuvinian
+    :tzm:
+      :default: isi-Central Atlas Tamazight
+    :udm:
+      :default: isi-Udmurt
+    :ug:
+      :default: isi-Uighur
+    :uk:
+      :default: isi-Ukrainian
+    :umb:
+      :default: isi-Umbundu
+    :und:
+      :default: ulimi olungaziwa
+    :ur:
+      :default: isi-Urdu
+    :uz:
+      :default: isi-Uzbek
+    :vai:
+      :default: isi-Vai
+    :ve:
+      :default: isi-Venda
+    :vec:
+      :default: isiVenetian
+    :vi:
+      :default: isi-Vietnamese
+    :vmw:
+      :default: isiMakhuwa
+    :vo:
+      :default: isi-Volapük
+    :vun:
+      :default: isiVunjo
+    :wa:
+      :default: isi-Walloon
+    :wae:
+      :default: isi-Walser
+    :wal:
+      :default: isi-Wolaytta
+    :war:
+      :default: isi-Waray
+    :wbp:
+      :default: isi-Warlpiri
+    :wo:
+      :default: isi-Wolof
+    :wuu:
+      :default: isi-Wu Chinese
+    :xal:
+      :default: isi-Kalmyk
+    :xh:
+      :default: isiXhosa
+    :xnr:
+      :default: isi-Kangri
+    :xog:
+      :default: isi-Soga
+    :yav:
+      :default: isi-Yangben
+    :ybb:
+      :default: isi-Yemba
+    :yi:
+      :default: isi-Yiddish
+    :yo:
+      :default: isi-Yoruba
+    :yrl:
+      :default: isi-Nheengatu
+    :yue:
+      :default: isi-Cantonese
+      :menu: isi-Chinese, Cantonese
+    :za:
+      :default: isiZhuang
+    :zgh:
+      :default: isi-Moroccan Tamazight esivamile
+    :zh:
+      :default: isi-Chinese
+      :menu: isi-Chinese, Mandarin
+    :zh-Hans:
+      :default: isi-Chinese (esenziwe-lula)
+    :zh-Hant:
+      :long: isi-Chinese (sasendulo)
+    :zu:
+      :default: isiZulu
+    :zun:
+      :default: isi-Zuni
+    :zxx:
+      :default: akukho okuqukethwe kolimi
+    :zza:
+      :default: isi-Zaza

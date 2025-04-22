@@ -1,572 +1,1150 @@
 ---
 :lo:
   :languages:
-    :aa: ອະຟາ
-    :ab: ແອບຄາຊຽນ
-    :ace: ແອັກຊີເນັສ
-    :ach: ອາໂຄລີ
-    :ada: ອາແດງມີ
-    :ady: ເອດີຮິ
-    :ae: ອາເວັສແຕນ
-    :af: ອາຟຣິການ
-    :afh: ແອຟີຮີລີ
-    :agq: ອາເຮັມ
-    :ain: ໄອນູ
-    :ak: ອາການ
-    :akk: ອັກກາດຽມ
-    :ale: ອາເລີດ
-    :alt: ອານໄຕໃຕ້
-    :am: ອຳຮາຣິກ
-    :an: ອາຣາໂກເນັດ
-    :ang: ອັງກິດໂບຮານ
-    :ann: ໂອໂບໂລ
-    :anp: ແອນຈີກາ
-    :ar: ອາຣັບ
-    :ar-001: ອາຣາບິກມາດຕະຖານສະໄໝໃໝ່
-    :arc: ອາລາມິກ
-    :arn: ມາພຸດຊີ
-    :arp: ອາຣາປາໂຮ
-    :ars: ນາຈດີ ອາຣາບິກ
-    :arw: ອາຣາແວກ
-    :as: ອັສຊາມີສ
-    :asa: ອາຊູ
-    :ast: ອັສຕູຮຽນ
-    :atj: ອາຕິກາແມກ
-    :av: ອາວາຣິກ
-    :awa: ອາວາຮິ
-    :ay: ອາຍມາລາ
-    :az: ອາເຊີໄບຈານິ
-    :ba: ບາຣກີ
-    :bal: ບາລູຊີ
-    :ban: ບາລີເນັດ
-    :bas: ບາຊາ
-    :bax: ບາມຸນ
-    :bbj: ໂຄມາລາ
-    :be: ເບລາຣັສຊຽນ
-    :bej: ບີເຈ
-    :bem: ເບັມບາ
-    :bez: ບີນາ
-    :bfd: ບາຟັດ
-    :bg: ບັງກາຣຽນ
-    :bgc: ຮາຢານວີ
-    :bgn: ບາໂລຈີ ພາກຕາເວັນຕົກ
-    :bho: ໂບພູຣິ
-    :bi: ບິສລະມາ
-    :bik: ບີຄອນ
-    :bin: ບີນີ
-    :bkm: ກົມ
-    :bla: ຊິກຊິກາ
-    :blo: ອານີ
-    :bm: ບາມບາຣາ
-    :bn: ເບັງກາລີ
-    :bo: ທິເບທັນ
-    :br: ເບຣຕັນ
-    :bra: ບຣາ
-    :brx: ໂບດູ
-    :bs: ບອສນຽນ
-    :bss: ອາຄຸດ
-    :bua: ບູຣຽດ
-    :bug: ບູຈີເນັດ
-    :bum: ບູລູ
-    :byn: ບລິນ
-    :byv: ເມດູມບາ
-    :ca: ຄາຕາລານ
-    :cad: ແຄດໂດ
-    :car: ຄາຣິບ
-    :cay: ຄາຢູກາ
-    :cch: ອາດແຊມ
-    :ccp: ຊາກມາ
-    :ce: ຊີເຄນ
-    :ceb: ຊີບູໂນ
-    :cgg: ຊີກາ
-    :ch: ຊາມໍໂຣ
-    :chb: ຊິບຊາ
-    :chg: ຊາກາໄຕ
-    :chk: ຊູເກດ
-    :chm: ມາຣິ
-    :chn: ຊີນຸກຈາກອນ
-    :cho: ຊອກຕິວ
-    :chp: ຊີພິວຢານ
-    :chr: ຊີໂຣກີ
-    :chy: ຊີເຢນນີ
-    :ckb: ໂຊຣານິ ເຄີດິຊ
-    :clc: ຊິວໂຄຕິນ
-    :co: ຄໍຊິກາ
-    :cop: ຄອບຕິກ
-    :cr: ຄີ
-    :crg: ມິຊິຟ
-    :crh: ຄຣີເມນເຕີຄິຊ
-    :crj: ຄຣີຕາເວັນອອກສ່ຽງໃຕ້
-    :crk: ເພລນຄຣີ
-    :crl: ຄຣີຕາເວັນອອກສ່ຽງເໜືອ
-    :crm: ມູສຄຣີ
-    :crr: ຄາໂຣລິນາ ອາກອນຄວຽນ
-    :crs: ເຊເຊວາ ໂຄຣດ ຝຣັ່ງ
-    :cs: ເຊກ
-    :csb: ກາຊູບຽນ
-    :csw: ຊວາມປີຄຣີ
-    :cu: ໂບດສລາວິກ
-    :cv: ຊູວາຊ
-    :cy: ເວວ
-    :da: ແດນິຊ
-    :dak: ດາໂກຕາ
-    :dar: ດາກວາ
-    :dav: ໄຕຕາ
-    :de: ເຢຍລະມັນ
-    :de-AT: ເຢຍລະມັນ (ໂອສຕຣິດ)
-    :de-CH: ສະວິສ ໄຮ ເຈີແມນ
-    :del: ເດລາວາ
-    :den: ຊີເລັບ
-    :dgr: ໂດກຣິບ
-    :din: ດິນກາ
-    :dje: ຊາມາ
-    :doi: ດອກຣີ
-    :dsb: ຊໍບຽນຕໍ່ກວ່າ
-    :dua: ດົວລາ
-    :dum: ດັກກາງ
-    :dv: ດີວີຮີ
-    :dyo: ໂຈລາ-ຟອນຢີ
-    :dyu: ດູລາ
-    :dz: ດີຊອງຄາ
-    :dzg: ດາຊາກາ
-    :ebu: ເອັມບູ
-    :ee: ອິວາ
-    :efi: ອີຟິກ
-    :egy: ອີຢິບບູຮານ
-    :eka: ອີກາຈັກ
-    :el: ກຣີກ
-    :elx: ອີລາໄມ
-    :en: ອັງກິດ
-    :en-GB: ອັງກິດ (ບຣິດທິຊ)
-    :en-US: ອັງກິດ (ອາເມລິກັນ)
-    :enm: ອັງກິດກາງ
-    :eo: ເອສປາຍ
-    :es: ສະແປນນິຊ
-    :es-419: ລາຕິນ ອາເມຣິກັນ ສະແປນນິຊ
-    :es-ES: ສະເປັນ ຢຸໂຣບ
-    :es-MX: ເມັກຊິກັນ ສະແປນນິຊ
-    :et: ເອສໂຕນຽນ
-    :eu: ບັສກີ
-    :ewo: ອີວອນດູ
-    :fa: ເປີຊຽນ
-    :fa-AF: ດາຣີ
-    :fan: ແຟງ
-    :fat: ແຟນຕີ
-    :ff: ຟູລາ
-    :fi: ຟິນນິຊ
-    :fil: ຟີລິປີໂນ
-    :fj: ຟິຈຽນ
-    :fo: ຟາໂຣສ
-    :fon: ຟອນ
-    :fr: ຝຣັ່ງ
-    :fr-CH: ຝຣັ່ງ (ສວິສ)
-    :frc: ຝຣັ່ງເຄຈຸນ
-    :frm: ຟຮັ່ງເສດກາງ
-    :fro: ຟຮັ່ງເສດໂບຮານ
-    :frr: ຟຣີຊຽນເໜືອ
-    :frs: ຟຣີຊຽນຕາເວັນອອກ
-    :fur: ຟຣີລຽນ
-    :fy: ຟຣິຊຽນ ຕາເວັນຕົກ
-    :ga: ໄອຣິສ
-    :gaa: ກາ
-    :gag: ກາກາອຸຊ
-    :gay: ກາໂຢ
-    :gba: ບາຍາ
-    :gd: ສະກັອດເກລິກ
-    :gez: ກີ
-    :gil: ກິນເບີເທັດ
-    :gl: ກາລິຊຽນ
-    :gmh: ເຢຍລະມັນສູງກາງ
-    :gn: ກົວຣານີ
-    :goh: ເຢຍລະມັນສູງໂບຮານ
-    :gon: ກອນດີ
-    :gor: ໂກຣອນຕາໂຣ
-    :got: ກອດຮິກ
-    :grb: ກຣີໂບ
-    :grc: ແອນຊຽນກຣີກ
-    :gsw: ສະວິສ ເຈີແມນ
-    :gu: ກູຈາຣາຕິ
-    :guz: ກູຊິ
-    :gv: ແມງຊ໌
-    :gwi: ວິດອິນ
-    :ha: ເຮົາຊາ
-    :hai: ໄຮດາ
-    :haw: ຮາໄວອຽນ
-    :hax: ໄຮດາໃຕ້
-    :he: ຮີບຣິວ
-    :hi: ຮິນດິ
-    :hil: ຮິຣິໄກນອນ
-    :hit: ຮິດໄຕ
-    :hmn: ມອງ
-    :ho: ຮິຣິໂມຕູ
-    :hr: ໂຄຣເອທຽນ
-    :hsb: ຊໍບຽນ ທາງຕອນເໜືອ
-    :ht: ໄຮຕຽນ
-    :hu: ຮັງກາຣຽນ
-    :hup: ຮູປາ
-    :hur: ຮາລໂກເມລຽມ
-    :hy: ອາເມນຽນ
-    :hz: ເຮິຮິໂຣ
-    :ia: ອິນເຕີລິງລົວ
-    :iba: ໄອບານ
-    :ibb: ໄອໄບໄບໂອ
-    :id: ອິນໂດເນຊຽນ
-    :ie: ອິນເຕີລິງກຣີ
-    :ig: ອິກໂບ
-    :ii: ເສສວນ ອີ
-    :ik: ອິນນູປຽກ
-    :ikt: ອິນັກທິທັດຄານາດາຕາເວັນຕົກ
-    :ilo: ໄອໂລໂກ
-    :inh: ອິນກັຊ
-    :io: ອີໂດ
-    :is: ໄອສແລນດິກ
-    :it: ອິຕາລຽນ
-    :iu: ອິນນຸກຕິຕັດ
-    :ja: ຍີ່ປຸ່ນ
-    :jbo: ໂລບບັນ
-    :jgo: ງອມບາ
-    :jmc: ມາແຊມ
-    :jpr: ຈູແດວ-ເພີຊຽນ
-    :jrb: ຈູແດວ-ອາລາບິກ
-    :jv: ຈາແວນີສ
-    :ka: ຈໍຈຽນ
-    :kaa: ກາຣາ-ການປາກ
-    :kab: ກາໄບລ໌
-    :kac: ກາຊິນ
-    :kaj: ຈຣູ
-    :kam: ກາມບາ
-    :kaw: ກະວີ
-    :kbd: ກາບາດຽນ
-    :kbl: ຄາແນມບູ
-    :kcg: ຕີບ
-    :kde: ມາຄອນເດ
-    :kea: ຄາເວີເດຍນູ
-    :kfo: ໂຄໂລ
-    :kg: ຄອງໂກ
-    :kgp: ເຄນກັງ
-    :kha: ຄາສິ
-    :kho: ໂຄຕັນ
-    :khq: ຄອຍຣາ ຊິນີ
-    :ki: ຄິຄູຢຸ
-    :kj: ກວນຍາມາ
-    :kk: ຄາຊັກ
-    :kkj: ຄາໂກ
-    :kl: ກຣີນແລນລິດ
-    :kln: ຄາເລັນຈິນ
-    :km: ຂະເໝນ
-    :kmb: ຄິມບັນດູ
-    :kn: ຄັນນາດາ
-    :ko: ເກົາຫລີ
-    :koi: ໂຄມີ-ເພີມຢັກ
-    :kok: ກອນການີ
-    :kos: ຄູສໄລ
-    :kpe: ກາແປຣ
-    :kr: ຄານຸລິ
-    :krc: ກາຣາໄຊ-ບານກາ
-    :krl: ກາເຣລຽນ
-    :kru: ກູຣູກ
-    :ks: ຄາສເມຍຣິ
-    :ksb: ຊຳບາລ້າ
-    :ksf: ບາເຟຍ
-    :ksh: ໂຄລອກນຽນ
-    :ku: ເຄີມານຈິ
-    :kum: ຄູມີກ
-    :kut: ຄູເທໄນ
-    :kv: ໂຄມິ
-    :kw: ຄໍນິຊ
-    :kwk: ຄວາກຄວາກລາ
-    :kxv: ຄູວີ
-    :ky: ເກຍກີສ
-    :la: ລາຕິນ
-    :lad: ລາດີໂນ
-    :lag: ແລນກິ
-    :lah: ລານດາ
-    :lam: ແລມບາ
-    :lb: ລັກເຊມບວກກິຊ
-    :lez: ລີຊຽນ
-    :lg: ແກນດາ
-    :li: ລິມເບີກີຊ
-    :lij: ລີກູຣຽນ
-    :lil: ລິນລູເອັດ
-    :lkt: ລາໂກຕາ
-    :lmo: ລອມບາດ
-    :ln: ລິງກາລາ
-    :lo: ລາວ
-    :lol: ແມັງໂກ້
-    :lou: ລຸຍຊີອານນາ ຄຣີໂອນ
-    :loz: ໂລຊິ
-    :lrc: ລູຣິ ທາງຕອນເໜືອ
-    :lsm: ຊາອາເມຍ
-    :lt: ລິທົວນຽນ
-    :lu: ລູບາ-ຄາຕັງກາ
-    :lua: ລູບາ-ລູລົວ
-    :lui: ລູເຊໂນ
-    :lun: ລຸນດາ
-    :luo: ລົວ
-    :lus: ມີໂຊ
-    :luy: ລູໄຍ
-    :lv: ລັດວຽນ
-    :mad: ມາດູລາ
-    :maf: ມາຟາ
-    :mag: ມາກາຮິ
-    :mai: ໄມທີລິ
-    :mak: ມາກາຊາຣ
-    :man: ມັນດິງກາ
-    :mas: ມາໄຊ
-    :mde: ມາບາ
-    :mdf: ມອກຊາ
-    :mdr: ມານດາຣ
-    :men: ເມນເດ
-    :mer: ເມຣູ
-    :mfe: ມໍຣິສເຢນ
-    :mg: ມາລາກາສຊີ
-    :mga: ໄອລິດກາງ
-    :mgh: ມາຄູວາ-ມີດໂຕ
-    :mgo: ເມທາ
-    :mh: ມາຊານເລັດ
-    :mi: ມາວຣິ
-    :mic: ມິກແມກ
-    :min: ມີແນງກາບູ
-    :mk: ແມຊິໂດນຽນ
-    :ml: ມາເລອາລຳ
-    :mn: ມອງໂກເລຍ
-    :mnc: ແມນຈູ
-    :mni: ມານີພູຣິ
-    :moe: ອິນນຸໄອມັນ
-    :moh: ໂມຫາ
-    :mos: ມອສຊີ
-    :mr: ມາຣາທີ
-    :ms: ມາເລ
-    :mt: ມອລທີສ
-    :mua: ມັນດັງ
-    :mul: ຫລາຍພາສາ
-    :mus: ມັສໂກກີ
-    :mwl: ມີລັນດາ
-    :mwr: ມາວາຣິ
-    :my: ມຽນມາ
-    :mye: ມໍຢິນ
-    :myv: ເອີຍາ
-    :mzn: ມາແຊນເດີລັງ
-    :na: ນາຢູລູ
-    :nap: ນາໂປລີ
-    :naq: ນາມາ
-    :nb: ນໍເວຈຽນ ບັອກມອລ
-    :nd: ເອັນເດເບເລເໜືອ
-    :nds: ເຢຍລະມັນ ຕອນໃຕ້
-    :nds-NL: ຊາຊອນ ຕອນໄຕ
-    :ne: ເນປາລີ
-    :new: ນີວາຣິ
-    :ng: ເອັນດອງກາ
-    :nia: ນີ່ອັດ
-    :niu: ນີ່ອູ
-    :nl: ດັຊ
-    :nl-BE: ຟລີມິຊ
-    :nmg: ກວາຊີໂອ
-    :nn: ນໍເວຈຽນ ນີນອກ
-    :nnh: ຈີ່ມບູນ
-    :no: ນໍເວຈຽນ
-    :nog: ນໍໄກ
-    :non: ນໍໂບຮານ
-    :nqo: ເອັນໂກ
-    :nr: ນີບີລີໃຕ້
-    :nso: ໂຊໂທເໜືອ
-    :nus: ເນີ
-    :nv: ນາວາໂຈ
-    :nwc: ເນວາດັ້ງເດີມ
-    :ny: ນານຈາ
-    :nym: ນາມວີຊິ
-    :nyn: ນານຄອນ
-    :nyo: ໂນໂຣ
-    :nzi: ນິມາ
-    :oc: ອັອກຊີຕານ
-    :oj: ໂອຈິບວາ
-    :ojb: ໂອຈິບວາຕາເວັນຕົກສ່ຽງເໜືອ
-    :ojc: ໂອຈິບວາກາງ
-    :ojs: ໂອຈິຄຣີ
-    :ojw: ໂອຈິບວາຕາເວັນຕົກ
-    :oka: ໂອກະນາກັນ
-    :om: ໂອໂຣໂມ
-    :or: ໂອເດຍ
-    :os: ອອດເຊຕິກ
-    :osa: ໂອແຊກ
-    :ota: ຕູກີອອດໂຕມັນ
-    :pa: ປັນຈາບີ
-    :pag: ປານກາຊີນານ
-    :pal: ພາລາວີ
-    :pam: ປາມປານກາ
-    :pap: ປາມເປຍເມັນໂທ
-    :pau: ປາລົວອານ
-    :pcm: ໄນຈີຣຽນພິດກິນ
-    :peo: ເປີເຊຍໂບຮານ
-    :phn: ຟີນີເຊຍ
-    :pi: ປາລີ
-    :pis: ປິຈິນ
-    :pl: ໂປລິຊ
-    :pms: ປີເອມອນເຕ
-    :pon: ພອນເພ
-    :pqm: ມາລິຊີດ ພາສຊາມາໂຄດດີ
-    :prg: ປຣັສຊຽນ
-    :pro: ໂປວອງຊານໂບຮານ
-    :ps: ປາສໂຕ
-    :pt: ປອກຕຸຍກິສ
-    :pt-PT: ປອກຕຸຍກິສ ຢຸໂຣບ
-    :qu: ຄີຊົວ
-    :quc: Kʼicheʼ
-    :raj: ຣາຈັສທານິ
-    :rap: ຣາປານຸຍ
-    :rar: ຣາໂຣທອນການ
-    :rhg: ໂຣຮິນຢາ
-    :rm: ໂຣແມນຊ໌
-    :rn: ຣຸນດິ
-    :ro: ໂຣແມນຽນ
-    :ro-MD: ໂມດາວຽນ
-    :rof: ຣົມໂບ
-    :rom: ໂຣເມນີ
-    :ru: ລັດເຊຍ
-    :rup: ອາໂຣມານຽນ
-    :rw: ຄິນຢາວານດາ
-    :rwk: ອາຣວາ
-    :sa: ສັນສະກຣິດ
-    :sad: ຊັນດາວ
-    :sah: ຊາກາ
-    :sam: ສາມາຣິແຕນ-
-    :saq: ຊຳບູຣູ
-    :sas: ຊາຊັກ
-    :sat: ຊານທາລິ
-    :sba: ກຳເບ
-    :sbp: ຊານກູ
-    :sc: ສາດີນຽນ
-    :scn: ຊີຊິລີນ
-    :sco: ສກອດ
-    :sd: ສິນທິ
-    :sdh: ພາກໄຕ້ ຂອງ ກູດິດ
-    :se: ຊາມິເໜືອ
-    :see: ຊີນີກາ
-    :seh: ຊີນາ
-    :sel: ເຊນຄັບ
-    :ses: ໂຄຍຣາໂບໂຣ ເຊນນິ
-    :sg: ແຊງໂກ
-    :sga: ອີຣິຊເກົ່າ
-    :sh: ເຊີໂບ-ໂກເຊຍ
-    :shi: ທາເຊວຫິດ
-    :shn: ຊານ
-    :shu: ອາລັບ-ຊາດ
-    :si: ສິນຫາລາ
-    :sid: ຊິດາໂມ
-    :sk: ສະໂລແວັກ
-    :sl: ສະໂລເວນຽນ
-    :slh: ລູຊຸດຊີດໃຕ້
-    :sm: ຊາມົວ
-    :sma: ຊາມິໃຕ້
-    :smj: ລຸນຊາມິ
-    :smn: ອີນາຣິຊາມິ
-    :sms: ສກອດຊາມິ
-    :sn: ໂຊນາ
-    :snk: ໂຊນິນກີ
-    :so: ໂຊມາລີ
-    :sog: ຊອກດິນ
-    :sq: ອານບານຽນ
-    :sr: ເຊີບຽນ
-    :srn: ສຣານນານຕອນໂກ
-    :srr: ເຊເລີ
-    :ss: ສະວາຕິ
-    :ssy: ຊາໂຮ
-    :st: ໂຊໂທໃຕ້
-    :str: ຊ່ອງແຄບເຊລີຊ
-    :su: ຊຸນແດນນີສ
-    :suk: ຊູຄູມ້າ
-    :sus: ຊູຊູ
-    :sux: ຊູເມີເລຍ
-    :sv: ສະວີດິຊ
-    :sw: ຊວາຮີລິ
-    :sw-CD: ຄອງໂກ ຊວາຮີລິ
-    :swb: ໂຄໂນຣຽນ
-    :syc: ຊີເລຍແບບດັ້ງເດີມ
-    :syr: ຊີເລຍ
-    :szl: ຊີເລສຊຽນ
-    :ta: ທາມິລ
-    :tce: ທຸດຊອນໃຕ້
-    :te: ເຕລູກູ
-    :tem: ທີມເນ
-    :teo: ເຕໂຊ
-    :ter: ເຕເລໂນ
-    :tet: ເຕຕູມ
-    :tg: ທາຈິກ
-    :tgx: ທາກີຊ
-    :th: ໄທ
-    :tht: ທາວທັນ
-    :ti: ຕິກຣິນຢາ
-    :tig: ໄທກຣີ
-    :tiv: ຕີວ
-    :tk: ເທີກເມັນ
-    :tkl: ໂຕເກເລົາ
-    :tl: ຕາກາລອກ
-    :tlh: ຄຣິງກອນ
-    :tli: ທລີງກິດ
-    :tmh: ທາມາກເຊກ
-    :tn: ເຕສະວານາ
-    :to: ທອງການ
-    :tog: ນາຍອາຊາຕອງກາ
-    :tok: ໂທກີໂພນາ
-    :tpi: ທອກພີຊິນ
-    :tr: ເທີຄິຊ
-    :trv: ຕາໂລໂກ
-    :ts: ເຕຊອງກາ
-    :tsi: ຊີມຊີແອນ
-    :tt: ທາທາ
-    :ttm: ທັດໂຈນເເໜືອ
-    :tum: ຕຳບູກາ
-    :tvl: ຕູວາລູ
-    :tw: ທວີ
-    :twq: ຕາຊາວັກ
-    :ty: ຕາຮີຕຽນ
-    :tyv: ຕູວີນຽນ
-    :tzm: ອັດລາສ ທາມາຊີກ ກາງ
-    :udm: ອຸດມັດ
-    :ug: ອຸຍເຄີ
-    :uga: ຢູກາລິກ
-    :uk: ຢູເຄຣນຽນ
-    :umb: ອຳບັນດູ
-    :und: ບໍ່ສາມາດລະບຸພາສາ
-    :ur: ອູຣດູ
-    :uz: ອຸສເບກ
-    :vai: ໄວ
-    :ve: ເວນດາ
-    :vec: ເວເນຊຽນ
-    :vi: ຫວຽດນາມ
-    :vmw: ມາຄູວາ
-    :vo: ໂວລາພັກ
-    :vot: ໂວຕິກ
-    :vun: ວັນໂຈ
-    :wa: ວໍລູມ
-    :wae: ວາເຊີ
-    :wal: ໂວເລຕາ
-    :war: ວາເລ
-    :was: ວາໂຊ
-    :wbp: ວາຣພິຣິ
-    :wo: ວໍລອບ
-    :wuu: ຈີນອູ
-    :xal: ການມິກ
-    :xh: ໂຮຊາ
-    :xnr: ຄັງຣີ
-    :xog: ໂຊກາ
-    :yao: ເຢົ້າ
-    :yap: ຢັບ
-    :yav: ແຍງເບນ
-    :ybb: ແຢມບາ
-    :yi: ຢິວ
-    :yo: ໂຢຣູບາ
-    :yrl: ນີນກາຕູ
-    :yue: ກວາງຕຸ້ງ
-    :za: ຊວາງ
-    :zap: ຊາໂປແຕບ
-    :zbl: ສັນຍາລັກບລີຊິມ
-    :zen: ເຊນາກາ
-    :zgh: ໂມຣັອກແຄນ ທາມາຊີກ ມາດຕະຖານ
-    :zh: ຈີນ
-    :zh-Hans: ຈີນແບບຮຽບງ່າຍ
-    :zh-Hant: ຈີນແບບດັ້ງເດີມ
-    :zu: ຊູລູ
-    :zun: ຊູນີ
-    :zxx: ບໍ່ມີເນື້ອຫາພາສາ
-    :zza: ຊາຊາ
+    :aa:
+      :default: ອະຟາ
+    :ab:
+      :default: ແອບຄາຊຽນ
+    :ace:
+      :default: ແອັກຊີເນັສ
+    :ach:
+      :default: ອາໂຄລີ
+    :ada:
+      :default: ອາແດງມີ
+    :ady:
+      :default: ເອດີຮິ
+    :ae:
+      :default: ອາເວັສແຕນ
+    :af:
+      :default: ອາຟຣິການ
+    :afh:
+      :default: ແອຟີຮີລີ
+    :agq:
+      :default: ອາເຮັມ
+    :ain:
+      :default: ໄອນູ
+    :ak:
+      :default: ອາການ
+    :akk:
+      :default: ອັກກາດຽມ
+    :ale:
+      :default: ອາເລີດ
+    :alt:
+      :default: ອານໄຕໃຕ້
+    :am:
+      :default: ອຳຮາຣິກ
+    :an:
+      :default: ອາຣາໂກເນັດ
+    :ang:
+      :default: ອັງກິດໂບຮານ
+    :ann:
+      :default: ໂອໂບໂລ
+    :anp:
+      :default: ແອນຈີກາ
+    :ar:
+      :default: ອາຣັບ
+    :ar-001:
+      :default: ອາຣາບິກມາດຕະຖານສະໄໝໃໝ່
+    :arc:
+      :default: ອາລາມິກ
+    :arn:
+      :default: ມາພຸດຊີ
+    :arp:
+      :default: ອາຣາປາໂຮ
+    :ars:
+      :default: ນາຈດີ ອາຣາບິກ
+    :arw:
+      :default: ອາຣາແວກ
+    :as:
+      :default: ອັສຊາມີສ
+    :asa:
+      :default: ອາຊູ
+    :ast:
+      :default: ອັສຕູຮຽນ
+    :atj:
+      :default: ອາຕິກາແມກ
+    :av:
+      :default: ອາວາຣິກ
+    :awa:
+      :default: ອາວາຮິ
+    :ay:
+      :default: ອາຍມາລາ
+    :az:
+      :default: ອາເຊີໄບຈານິ
+      :short: ອາ​ເຊີ​ຣີ
+    :ba:
+      :default: ບາຣກີ
+    :bal:
+      :default: ບາລູຊີ
+    :ban:
+      :default: ບາລີເນັດ
+    :bas:
+      :default: ບາຊາ
+    :bax:
+      :default: ບາມຸນ
+    :bbj:
+      :default: ໂຄມາລາ
+    :be:
+      :default: ເບລາຣັສຊຽນ
+    :bej:
+      :default: ບີເຈ
+    :bem:
+      :default: ເບັມບາ
+    :bez:
+      :default: ບີນາ
+    :bfd:
+      :default: ບາຟັດ
+    :bg:
+      :default: ບັງກາຣຽນ
+    :bgc:
+      :default: ຮາຢານວີ
+    :bgn:
+      :default: ບາໂລຈີ ພາກຕາເວັນຕົກ
+    :bho:
+      :default: ໂບພູຣິ
+    :bi:
+      :default: ບິສລະມາ
+    :bik:
+      :default: ບີຄອນ
+    :bin:
+      :default: ບີນີ
+    :bkm:
+      :default: ກົມ
+    :bla:
+      :default: ຊິກຊິກາ
+    :blo:
+      :default: ອານີ
+    :bm:
+      :default: ບາມບາຣາ
+    :bn:
+      :default: ເບັງກາລີ
+    :bo:
+      :default: ທິເບທັນ
+    :br:
+      :default: ເບຣຕັນ
+    :bra:
+      :default: ບຣາ
+    :brx:
+      :default: ໂບດູ
+    :bs:
+      :default: ບອສນຽນ
+    :bss:
+      :default: ອາຄຸດ
+    :bua:
+      :default: ບູຣຽດ
+    :bug:
+      :default: ບູຈີເນັດ
+    :bum:
+      :default: ບູລູ
+    :byn:
+      :default: ບລິນ
+    :byv:
+      :default: ເມດູມບາ
+    :ca:
+      :default: ຄາຕາລານ
+    :cad:
+      :default: ແຄດໂດ
+    :car:
+      :default: ຄາຣິບ
+    :cay:
+      :default: ຄາຢູກາ
+    :cch:
+      :default: ອາດແຊມ
+    :ccp:
+      :default: ຊາກມາ
+    :ce:
+      :default: ຊີເຄນ
+    :ceb:
+      :default: ຊີບູໂນ
+    :cgg:
+      :default: ຊີກາ
+    :ch:
+      :default: ຊາມໍໂຣ
+    :chb:
+      :default: ຊິບຊາ
+    :chg:
+      :default: ຊາກາໄຕ
+    :chk:
+      :default: ຊູເກດ
+    :chm:
+      :default: ມາຣິ
+    :chn:
+      :default: ຊີນຸກຈາກອນ
+    :cho:
+      :default: ຊອກຕິວ
+    :chp:
+      :default: ຊີພິວຢານ
+    :chr:
+      :default: ຊີໂຣກີ
+    :chy:
+      :default: ຊີເຢນນີ
+    :ckb:
+      :default: ໂຊຣານິ ເຄີດິຊ
+    :clc:
+      :default: ຊິວໂຄຕິນ
+    :co:
+      :default: ຄໍຊິກາ
+    :cop:
+      :default: ຄອບຕິກ
+    :cr:
+      :default: ຄີ
+    :crg:
+      :default: ມິຊິຟ
+    :crh:
+      :default: ຄຣີເມນເຕີຄິຊ
+    :crj:
+      :default: ຄຣີຕາເວັນອອກສ່ຽງໃຕ້
+    :crk:
+      :default: ເພລນຄຣີ
+    :crl:
+      :default: ຄຣີຕາເວັນອອກສ່ຽງເໜືອ
+    :crm:
+      :default: ມູສຄຣີ
+    :crr:
+      :default: ຄາໂຣລິນາ ອາກອນຄວຽນ
+    :crs:
+      :default: ເຊເຊວາ ໂຄຣດ ຝຣັ່ງ
+    :cs:
+      :default: ເຊກ
+    :csb:
+      :default: ກາຊູບຽນ
+    :csw:
+      :default: ຊວາມປີຄຣີ
+    :cu:
+      :default: ໂບດສລາວິກ
+    :cv:
+      :default: ຊູວາຊ
+    :cy:
+      :default: ເວວ
+    :da:
+      :default: ແດນິຊ
+    :dak:
+      :default: ດາໂກຕາ
+    :dar:
+      :default: ດາກວາ
+    :dav:
+      :default: ໄຕຕາ
+    :de:
+      :default: ເຢຍລະມັນ
+    :de-AT:
+      :default: ເຢຍລະມັນ (ໂອສຕຣິດ)
+    :de-CH:
+      :default: ສະວິສ ໄຮ ເຈີແມນ
+    :del:
+      :default: ເດລາວາ
+    :den:
+      :default: ຊີເລັບ
+    :dgr:
+      :default: ໂດກຣິບ
+    :din:
+      :default: ດິນກາ
+    :dje:
+      :default: ຊາມາ
+    :doi:
+      :default: ດອກຣີ
+    :dsb:
+      :default: ຊໍບຽນຕໍ່ກວ່າ
+    :dua:
+      :default: ດົວລາ
+    :dum:
+      :default: ດັກກາງ
+    :dv:
+      :default: ດີວີຮີ
+    :dyo:
+      :default: ໂຈລາ-ຟອນຢີ
+    :dyu:
+      :default: ດູລາ
+    :dz:
+      :default: ດີຊອງຄາ
+    :dzg:
+      :default: ດາຊາກາ
+    :ebu:
+      :default: ເອັມບູ
+    :ee:
+      :default: ອິວາ
+    :efi:
+      :default: ອີຟິກ
+    :egy:
+      :default: ອີຢິບບູຮານ
+    :eka:
+      :default: ອີກາຈັກ
+    :el:
+      :default: ກຣີກ
+    :elx:
+      :default: ອີລາໄມ
+    :en:
+      :default: ອັງກິດ
+    :en-GB:
+      :default: ອັງກິດ (ບຣິດທິຊ)
+      :short: ອັງກິດ (ສະຫະລາດຊະອານາຈັກ)
+    :en-US:
+      :default: ອັງກິດ (ອາເມລິກັນ)
+      :short: ອັງກິດ (ສະຫະລັດອາເມລິກາ)
+    :enm:
+      :default: ອັງກິດກາງ
+    :eo:
+      :default: ເອສປາຍ
+    :es:
+      :default: ສະແປນນິຊ
+    :es-419:
+      :default: ລາຕິນ ອາເມຣິກັນ ສະແປນນິຊ
+    :es-ES:
+      :default: ສະເປັນ ຢຸໂຣບ
+    :es-MX:
+      :default: ເມັກຊິກັນ ສະແປນນິຊ
+    :et:
+      :default: ເອສໂຕນຽນ
+    :eu:
+      :default: ບັສກີ
+    :ewo:
+      :default: ອີວອນດູ
+    :fa:
+      :default: ເປີຊຽນ
+    :fa-AF:
+      :default: ດາຣີ
+    :fan:
+      :default: ແຟງ
+    :fat:
+      :default: ແຟນຕີ
+    :ff:
+      :default: ຟູລາ
+    :fi:
+      :default: ຟິນນິຊ
+    :fil:
+      :default: ຟີລິປີໂນ
+    :fj:
+      :default: ຟິຈຽນ
+    :fo:
+      :default: ຟາໂຣສ
+    :fon:
+      :default: ຟອນ
+    :fr:
+      :default: ຝຣັ່ງ
+    :fr-CH:
+      :default: ຝຣັ່ງ (ສວິສ)
+    :frc:
+      :default: ຝຣັ່ງເຄຈຸນ
+    :frm:
+      :default: ຟຮັ່ງເສດກາງ
+    :fro:
+      :default: ຟຮັ່ງເສດໂບຮານ
+    :frr:
+      :default: ຟຣີຊຽນເໜືອ
+    :frs:
+      :default: ຟຣີຊຽນຕາເວັນອອກ
+    :fur:
+      :default: ຟຣີລຽນ
+    :fy:
+      :default: ຟຣິຊຽນ ຕາເວັນຕົກ
+    :ga:
+      :default: ໄອຣິສ
+    :gaa:
+      :default: ກາ
+    :gag:
+      :default: ກາກາອຸຊ
+    :gay:
+      :default: ກາໂຢ
+    :gba:
+      :default: ບາຍາ
+    :gd:
+      :default: ສະກັອດເກລິກ
+    :gez:
+      :default: ກີ
+    :gil:
+      :default: ກິນເບີເທັດ
+    :gl:
+      :default: ກາລິຊຽນ
+    :gmh:
+      :default: ເຢຍລະມັນສູງກາງ
+    :gn:
+      :default: ກົວຣານີ
+    :goh:
+      :default: ເຢຍລະມັນສູງໂບຮານ
+    :gon:
+      :default: ກອນດີ
+    :gor:
+      :default: ໂກຣອນຕາໂຣ
+    :got:
+      :default: ກອດຮິກ
+    :grb:
+      :default: ກຣີໂບ
+    :grc:
+      :default: ແອນຊຽນກຣີກ
+    :gsw:
+      :default: ສະວິສ ເຈີແມນ
+    :gu:
+      :default: ກູຈາຣາຕິ
+    :guz:
+      :default: ກູຊິ
+    :gv:
+      :default: ແມງຊ໌
+    :gwi:
+      :default: ວິດອິນ
+    :ha:
+      :default: ເຮົາຊາ
+    :hai:
+      :default: ໄຮດາ
+    :haw:
+      :default: ຮາໄວອຽນ
+    :hax:
+      :default: ໄຮດາໃຕ້
+    :he:
+      :default: ຮີບຣິວ
+    :hi:
+      :default: ຮິນດິ
+    :hi-Latn:
+      :variant: ຮິນກລີຊ
+    :hil:
+      :default: ຮິຣິໄກນອນ
+    :hit:
+      :default: ຮິດໄຕ
+    :hmn:
+      :default: ມອງ
+    :ho:
+      :default: ຮິຣິໂມຕູ
+    :hr:
+      :default: ໂຄຣເອທຽນ
+    :hsb:
+      :default: ຊໍບຽນ ທາງຕອນເໜືອ
+    :ht:
+      :default: ໄຮຕຽນ
+    :hu:
+      :default: ຮັງກາຣຽນ
+    :hup:
+      :default: ຮູປາ
+    :hur:
+      :default: ຮາລໂກເມລຽມ
+    :hy:
+      :default: ອາເມນຽນ
+    :hz:
+      :default: ເຮິຮິໂຣ
+    :ia:
+      :default: ອິນເຕີລິງລົວ
+    :iba:
+      :default: ໄອບານ
+    :ibb:
+      :default: ໄອໄບໄບໂອ
+    :id:
+      :default: ອິນໂດເນຊຽນ
+    :ie:
+      :default: ອິນເຕີລິງກຣີ
+    :ig:
+      :default: ອິກໂບ
+    :ii:
+      :default: ເສສວນ ອີ
+    :ik:
+      :default: ອິນນູປຽກ
+    :ikt:
+      :default: ອິນັກທິທັດຄານາດາຕາເວັນຕົກ
+    :ilo:
+      :default: ໄອໂລໂກ
+    :inh:
+      :default: ອິນກັຊ
+    :io:
+      :default: ອີໂດ
+    :is:
+      :default: ໄອສແລນດິກ
+    :it:
+      :default: ອິຕາລຽນ
+    :iu:
+      :default: ອິນນຸກຕິຕັດ
+    :ja:
+      :default: ຍີ່ປຸ່ນ
+    :jbo:
+      :default: ໂລບບັນ
+    :jgo:
+      :default: ງອມບາ
+    :jmc:
+      :default: ມາແຊມ
+    :jpr:
+      :default: ຈູແດວ-ເພີຊຽນ
+    :jrb:
+      :default: ຈູແດວ-ອາລາບິກ
+    :jv:
+      :default: ຈາແວນີສ
+    :ka:
+      :default: ຈໍຈຽນ
+    :kaa:
+      :default: ກາຣາ-ການປາກ
+    :kab:
+      :default: ກາໄບລ໌
+    :kac:
+      :default: ກາຊິນ
+    :kaj:
+      :default: ຈຣູ
+    :kam:
+      :default: ກາມບາ
+    :kaw:
+      :default: ກະວີ
+    :kbd:
+      :default: ກາບາດຽນ
+    :kbl:
+      :default: ຄາແນມບູ
+    :kcg:
+      :default: ຕີບ
+    :kde:
+      :default: ມາຄອນເດ
+    :kea:
+      :default: ຄາເວີເດຍນູ
+    :kfo:
+      :default: ໂຄໂລ
+    :kg:
+      :default: ຄອງໂກ
+    :kgp:
+      :default: ເຄນກັງ
+    :kha:
+      :default: ຄາສິ
+    :kho:
+      :default: ໂຄຕັນ
+    :khq:
+      :default: ຄອຍຣາ ຊິນີ
+    :ki:
+      :default: ຄິຄູຢຸ
+    :kj:
+      :default: ກວນຍາມາ
+    :kk:
+      :default: ຄາຊັກ
+    :kkj:
+      :default: ຄາໂກ
+    :kl:
+      :default: ກຣີນແລນລິດ
+    :kln:
+      :default: ຄາເລັນຈິນ
+    :km:
+      :default: ຂະເໝນ
+    :kmb:
+      :default: ຄິມບັນດູ
+    :kn:
+      :default: ຄັນນາດາ
+    :ko:
+      :default: ເກົາຫລີ
+    :koi:
+      :default: ໂຄມີ-ເພີມຢັກ
+    :kok:
+      :default: ກອນການີ
+    :kos:
+      :default: ຄູສໄລ
+    :kpe:
+      :default: ກາແປຣ
+    :kr:
+      :default: ຄານຸລິ
+    :krc:
+      :default: ກາຣາໄຊ-ບານກາ
+    :krl:
+      :default: ກາເຣລຽນ
+    :kru:
+      :default: ກູຣູກ
+    :ks:
+      :default: ຄາສເມຍຣິ
+    :ksb:
+      :default: ຊຳບາລ້າ
+    :ksf:
+      :default: ບາເຟຍ
+    :ksh:
+      :default: ໂຄລອກນຽນ
+    :ku:
+      :default: ເຄີມານຈິ
+    :kum:
+      :default: ຄູມີກ
+    :kut:
+      :default: ຄູເທໄນ
+    :kv:
+      :default: ໂຄມິ
+    :kw:
+      :default: ຄໍນິຊ
+    :kwk:
+      :default: ຄວາກຄວາກລາ
+    :kxv:
+      :default: ຄູວີ
+    :ky:
+      :default: ເກຍກີສ
+    :la:
+      :default: ລາຕິນ
+    :lad:
+      :default: ລາດີໂນ
+    :lag:
+      :default: ແລນກິ
+    :lah:
+      :default: ລານດາ
+    :lam:
+      :default: ແລມບາ
+    :lb:
+      :default: ລັກເຊມບວກກິຊ
+    :lez:
+      :default: ລີຊຽນ
+    :lg:
+      :default: ແກນດາ
+    :li:
+      :default: ລິມເບີກີຊ
+    :lij:
+      :default: ລີກູຣຽນ
+    :lil:
+      :default: ລິນລູເອັດ
+    :lkt:
+      :default: ລາໂກຕາ
+    :lmo:
+      :default: ລອມບາດ
+    :ln:
+      :default: ລິງກາລາ
+    :lo:
+      :default: ລາວ
+    :lol:
+      :default: ແມັງໂກ້
+    :lou:
+      :default: ລຸຍຊີອານນາ ຄຣີໂອນ
+    :loz:
+      :default: ໂລຊິ
+    :lrc:
+      :default: ລູຣິ ທາງຕອນເໜືອ
+    :lsm:
+      :default: ຊາອາເມຍ
+    :lt:
+      :default: ລິທົວນຽນ
+    :lu:
+      :default: ລູບາ-ຄາຕັງກາ
+    :lua:
+      :default: ລູບາ-ລູລົວ
+    :lui:
+      :default: ລູເຊໂນ
+    :lun:
+      :default: ລຸນດາ
+    :luo:
+      :default: ລົວ
+    :lus:
+      :default: ມີໂຊ
+    :luy:
+      :default: ລູໄຍ
+    :lv:
+      :default: ລັດວຽນ
+    :mad:
+      :default: ມາດູລາ
+    :maf:
+      :default: ມາຟາ
+    :mag:
+      :default: ມາກາຮິ
+    :mai:
+      :default: ໄມທີລິ
+    :mak:
+      :default: ມາກາຊາຣ
+    :man:
+      :default: ມັນດິງກາ
+    :mas:
+      :default: ມາໄຊ
+    :mde:
+      :default: ມາບາ
+    :mdf:
+      :default: ມອກຊາ
+    :mdr:
+      :default: ມານດາຣ
+    :men:
+      :default: ເມນເດ
+    :mer:
+      :default: ເມຣູ
+    :mfe:
+      :default: ມໍຣິສເຢນ
+    :mg:
+      :default: ມາລາກາສຊີ
+    :mga:
+      :default: ໄອລິດກາງ
+    :mgh:
+      :default: ມາຄູວາ-ມີດໂຕ
+    :mgo:
+      :default: ເມທາ
+    :mh:
+      :default: ມາຊານເລັດ
+    :mi:
+      :default: ມາວຣິ
+    :mic:
+      :default: ມິກແມກ
+    :min:
+      :default: ມີແນງກາບູ
+    :mk:
+      :default: ແມຊິໂດນຽນ
+    :ml:
+      :default: ມາເລອາລຳ
+    :mn:
+      :default: ມອງໂກເລຍ
+    :mnc:
+      :default: ແມນຈູ
+    :mni:
+      :default: ມານີພູຣິ
+    :moe:
+      :default: ອິນນຸໄອມັນ
+    :moh:
+      :default: ໂມຫາ
+    :mos:
+      :default: ມອສຊີ
+    :mr:
+      :default: ມາຣາທີ
+    :ms:
+      :default: ມາເລ
+    :mt:
+      :default: ມອລທີສ
+    :mua:
+      :default: ມັນດັງ
+    :mul:
+      :default: ຫລາຍພາສາ
+    :mus:
+      :default: ມັສໂກກີ
+    :mwl:
+      :default: ມີລັນດາ
+    :mwr:
+      :default: ມາວາຣິ
+    :my:
+      :default: ມຽນມາ
+    :mye:
+      :default: ມໍຢິນ
+    :myv:
+      :default: ເອີຍາ
+    :mzn:
+      :default: ມາແຊນເດີລັງ
+    :na:
+      :default: ນາຢູລູ
+    :nap:
+      :default: ນາໂປລີ
+    :naq:
+      :default: ນາມາ
+    :nb:
+      :default: ນໍເວຈຽນ ບັອກມອລ
+    :nd:
+      :default: ເອັນເດເບເລເໜືອ
+    :nds:
+      :default: ເຢຍລະມັນ ຕອນໃຕ້
+    :nds-NL:
+      :default: ຊາຊອນ ຕອນໄຕ
+    :ne:
+      :default: ເນປາລີ
+    :new:
+      :default: ນີວາຣິ
+    :ng:
+      :default: ເອັນດອງກາ
+    :nia:
+      :default: ນີ່ອັດ
+    :niu:
+      :default: ນີ່ອູ
+    :nl:
+      :default: ດັຊ
+    :nl-BE:
+      :default: ຟລີມິຊ
+    :nmg:
+      :default: ກວາຊີໂອ
+    :nn:
+      :default: ນໍເວຈຽນ ນີນອກ
+    :nnh:
+      :default: ຈີ່ມບູນ
+    :no:
+      :default: ນໍເວຈຽນ
+    :nog:
+      :default: ນໍໄກ
+    :non:
+      :default: ນໍໂບຮານ
+    :nqo:
+      :default: ເອັນໂກ
+    :nr:
+      :default: ນີບີລີໃຕ້
+    :nso:
+      :default: ໂຊໂທເໜືອ
+    :nus:
+      :default: ເນີ
+    :nv:
+      :default: ນາວາໂຈ
+    :nwc:
+      :default: ເນວາດັ້ງເດີມ
+    :ny:
+      :default: ນານຈາ
+    :nym:
+      :default: ນາມວີຊິ
+    :nyn:
+      :default: ນານຄອນ
+    :nyo:
+      :default: ໂນໂຣ
+    :nzi:
+      :default: ນິມາ
+    :oc:
+      :default: ອັອກຊີຕານ
+    :oj:
+      :default: ໂອຈິບວາ
+    :ojb:
+      :default: ໂອຈິບວາຕາເວັນຕົກສ່ຽງເໜືອ
+    :ojc:
+      :default: ໂອຈິບວາກາງ
+    :ojs:
+      :default: ໂອຈິຄຣີ
+    :ojw:
+      :default: ໂອຈິບວາຕາເວັນຕົກ
+    :oka:
+      :default: ໂອກະນາກັນ
+    :om:
+      :default: ໂອໂຣໂມ
+    :or:
+      :default: ໂອເດຍ
+    :os:
+      :default: ອອດເຊຕິກ
+    :osa:
+      :default: ໂອແຊກ
+    :ota:
+      :default: ຕູກີອອດໂຕມັນ
+    :pa:
+      :default: ປັນຈາບີ
+    :pag:
+      :default: ປານກາຊີນານ
+    :pal:
+      :default: ພາລາວີ
+    :pam:
+      :default: ປາມປານກາ
+    :pap:
+      :default: ປາມເປຍເມັນໂທ
+    :pau:
+      :default: ປາລົວອານ
+    :pcm:
+      :default: ໄນຈີຣຽນພິດກິນ
+    :peo:
+      :default: ເປີເຊຍໂບຮານ
+    :phn:
+      :default: ຟີນີເຊຍ
+    :pi:
+      :default: ປາລີ
+    :pis:
+      :default: ປິຈິນ
+    :pl:
+      :default: ໂປລິຊ
+    :pms:
+      :default: ປີເອມອນເຕ
+    :pon:
+      :default: ພອນເພ
+    :pqm:
+      :default: ມາລິຊີດ ພາສຊາມາໂຄດດີ
+    :prg:
+      :default: ປຣັສຊຽນ
+    :pro:
+      :default: ໂປວອງຊານໂບຮານ
+    :ps:
+      :default: ປາສໂຕ
+    :pt:
+      :default: ປອກຕຸຍກິສ
+    :pt-PT:
+      :default: ປອກຕຸຍກິສ ຢຸໂຣບ
+    :qu:
+      :default: ຄີຊົວ
+    :quc:
+      :default: Kʼicheʼ
+    :raj:
+      :default: ຣາຈັສທານິ
+    :rap:
+      :default: ຣາປານຸຍ
+    :rar:
+      :default: ຣາໂຣທອນການ
+    :rhg:
+      :default: ໂຣຮິນຢາ
+    :rm:
+      :default: ໂຣແມນຊ໌
+    :rn:
+      :default: ຣຸນດິ
+    :ro:
+      :default: ໂຣແມນຽນ
+    :ro-MD:
+      :default: ໂມດາວຽນ
+    :rof:
+      :default: ຣົມໂບ
+    :rom:
+      :default: ໂຣເມນີ
+    :ru:
+      :default: ລັດເຊຍ
+    :rup:
+      :default: ອາໂຣມານຽນ
+    :rw:
+      :default: ຄິນຢາວານດາ
+    :rwk:
+      :default: ອາຣວາ
+    :sa:
+      :default: ສັນສະກຣິດ
+    :sad:
+      :default: ຊັນດາວ
+    :sah:
+      :default: ຊາກາ
+    :sam:
+      :default: ສາມາຣິແຕນ-
+    :saq:
+      :default: ຊຳບູຣູ
+    :sas:
+      :default: ຊາຊັກ
+    :sat:
+      :default: ຊານທາລິ
+    :sba:
+      :default: ກຳເບ
+    :sbp:
+      :default: ຊານກູ
+    :sc:
+      :default: ສາດີນຽນ
+    :scn:
+      :default: ຊີຊິລີນ
+    :sco:
+      :default: ສກອດ
+    :sd:
+      :default: ສິນທິ
+    :sdh:
+      :default: ພາກໄຕ້ ຂອງ ກູດິດ
+    :se:
+      :default: ຊາມິເໜືອ
+    :see:
+      :default: ຊີນີກາ
+    :seh:
+      :default: ຊີນາ
+    :sel:
+      :default: ເຊນຄັບ
+    :ses:
+      :default: ໂຄຍຣາໂບໂຣ ເຊນນິ
+    :sg:
+      :default: ແຊງໂກ
+    :sga:
+      :default: ອີຣິຊເກົ່າ
+    :sh:
+      :default: ເຊີໂບ-ໂກເຊຍ
+    :shi:
+      :default: ທາເຊວຫິດ
+    :shn:
+      :default: ຊານ
+    :shu:
+      :default: ອາລັບ-ຊາດ
+    :si:
+      :default: ສິນຫາລາ
+    :sid:
+      :default: ຊິດາໂມ
+    :sk:
+      :default: ສະໂລແວັກ
+    :sl:
+      :default: ສະໂລເວນຽນ
+    :slh:
+      :default: ລູຊຸດຊີດໃຕ້
+    :sm:
+      :default: ຊາມົວ
+    :sma:
+      :default: ຊາມິໃຕ້
+    :smj:
+      :default: ລຸນຊາມິ
+    :smn:
+      :default: ອີນາຣິຊາມິ
+    :sms:
+      :default: ສກອດຊາມິ
+    :sn:
+      :default: ໂຊນາ
+    :snk:
+      :default: ໂຊນິນກີ
+    :so:
+      :default: ໂຊມາລີ
+    :sog:
+      :default: ຊອກດິນ
+    :sq:
+      :default: ອານບານຽນ
+    :sr:
+      :default: ເຊີບຽນ
+    :srn:
+      :default: ສຣານນານຕອນໂກ
+    :srr:
+      :default: ເຊເລີ
+    :ss:
+      :default: ສະວາຕິ
+    :ssy:
+      :default: ຊາໂຮ
+    :st:
+      :default: ໂຊໂທໃຕ້
+    :str:
+      :default: ຊ່ອງແຄບເຊລີຊ
+    :su:
+      :default: ຊຸນແດນນີສ
+    :suk:
+      :default: ຊູຄູມ້າ
+    :sus:
+      :default: ຊູຊູ
+    :sux:
+      :default: ຊູເມີເລຍ
+    :sv:
+      :default: ສະວີດິຊ
+    :sw:
+      :default: ຊວາຮີລິ
+    :sw-CD:
+      :default: ຄອງໂກ ຊວາຮີລິ
+    :swb:
+      :default: ໂຄໂນຣຽນ
+    :syc:
+      :default: ຊີເລຍແບບດັ້ງເດີມ
+    :syr:
+      :default: ຊີເລຍ
+    :szl:
+      :default: ຊີເລສຊຽນ
+    :ta:
+      :default: ທາມິລ
+    :tce:
+      :default: ທຸດຊອນໃຕ້
+    :te:
+      :default: ເຕລູກູ
+    :tem:
+      :default: ທີມເນ
+    :teo:
+      :default: ເຕໂຊ
+    :ter:
+      :default: ເຕເລໂນ
+    :tet:
+      :default: ເຕຕູມ
+    :tg:
+      :default: ທາຈິກ
+    :tgx:
+      :default: ທາກີຊ
+    :th:
+      :default: ໄທ
+    :tht:
+      :default: ທາວທັນ
+    :ti:
+      :default: ຕິກຣິນຢາ
+    :tig:
+      :default: ໄທກຣີ
+    :tiv:
+      :default: ຕີວ
+    :tk:
+      :default: ເທີກເມັນ
+    :tkl:
+      :default: ໂຕເກເລົາ
+    :tl:
+      :default: ຕາກາລອກ
+    :tlh:
+      :default: ຄຣິງກອນ
+    :tli:
+      :default: ທລີງກິດ
+    :tmh:
+      :default: ທາມາກເຊກ
+    :tn:
+      :default: ເຕສະວານາ
+    :to:
+      :default: ທອງການ
+    :tog:
+      :default: ນາຍອາຊາຕອງກາ
+    :tok:
+      :default: ໂທກີໂພນາ
+    :tpi:
+      :default: ທອກພີຊິນ
+    :tr:
+      :default: ເທີຄິຊ
+    :trv:
+      :default: ຕາໂລໂກ
+    :ts:
+      :default: ເຕຊອງກາ
+    :tsi:
+      :default: ຊີມຊີແອນ
+    :tt:
+      :default: ທາທາ
+    :ttm:
+      :default: ທັດໂຈນເເໜືອ
+    :tum:
+      :default: ຕຳບູກາ
+    :tvl:
+      :default: ຕູວາລູ
+    :tw:
+      :default: ທວີ
+    :twq:
+      :default: ຕາຊາວັກ
+    :ty:
+      :default: ຕາຮີຕຽນ
+    :tyv:
+      :default: ຕູວີນຽນ
+    :tzm:
+      :default: ອັດລາສ ທາມາຊີກ ກາງ
+    :udm:
+      :default: ອຸດມັດ
+    :ug:
+      :default: ອຸຍເຄີ
+    :uga:
+      :default: ຢູກາລິກ
+    :uk:
+      :default: ຢູເຄຣນຽນ
+    :umb:
+      :default: ອຳບັນດູ
+    :und:
+      :default: ບໍ່ສາມາດລະບຸພາສາ
+    :ur:
+      :default: ອູຣດູ
+    :uz:
+      :default: ອຸສເບກ
+    :vai:
+      :default: ໄວ
+    :ve:
+      :default: ເວນດາ
+    :vec:
+      :default: ເວເນຊຽນ
+    :vi:
+      :default: ຫວຽດນາມ
+    :vmw:
+      :default: ມາຄູວາ
+    :vo:
+      :default: ໂວລາພັກ
+    :vot:
+      :default: ໂວຕິກ
+    :vun:
+      :default: ວັນໂຈ
+    :wa:
+      :default: ວໍລູມ
+    :wae:
+      :default: ວາເຊີ
+    :wal:
+      :default: ໂວເລຕາ
+    :war:
+      :default: ວາເລ
+    :was:
+      :default: ວາໂຊ
+    :wbp:
+      :default: ວາຣພິຣິ
+    :wo:
+      :default: ວໍລອບ
+    :wuu:
+      :default: ຈີນອູ
+    :xal:
+      :default: ການມິກ
+    :xh:
+      :default: ໂຮຊາ
+    :xnr:
+      :default: ຄັງຣີ
+    :xog:
+      :default: ໂຊກາ
+    :yao:
+      :default: ເຢົ້າ
+    :yap:
+      :default: ຢັບ
+    :yav:
+      :default: ແຍງເບນ
+    :ybb:
+      :default: ແຢມບາ
+    :yi:
+      :default: ຢິວ
+    :yo:
+      :default: ໂຢຣູບາ
+    :yrl:
+      :default: ນີນກາຕູ
+    :yue:
+      :default: ກວາງຕຸ້ງ
+      :menu: ພາສາຈີນ, ຈີນກວາງຕຸ້ງ
+    :za:
+      :default: ຊວາງ
+    :zap:
+      :default: ຊາໂປແຕບ
+    :zbl:
+      :default: ສັນຍາລັກບລີຊິມ
+    :zen:
+      :default: ເຊນາກາ
+    :zgh:
+      :default: ໂມຣັອກແຄນ ທາມາຊີກ ມາດຕະຖານ
+    :zh:
+      :default: ຈີນ
+      :menu: ພາສາຈີນ, ພາສາຈີນກາງ
+    :zh-Hans:
+      :default: ຈີນແບບຮຽບງ່າຍ
+      :long: ພາສາຈີນກາງ
+    :zh-Hant:
+      :default: ຈີນແບບດັ້ງເດີມ
+      :long: ພາສາຈີນແມນດາຣິນດັ້ງເດີມ
+    :zu:
+      :default: ຊູລູ
+    :zun:
+      :default: ຊູນີ
+    :zxx:
+      :default: ບໍ່ມີເນື້ອຫາພາສາ
+    :zza:
+      :default: ຊາຊາ
