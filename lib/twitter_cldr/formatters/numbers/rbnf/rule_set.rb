@@ -9,7 +9,7 @@ module TwitterCldr
   module Formatters
     module Rbnf
 
-      RuleSet = Struct.new(:rules, :name, :access) do
+      RuleSet = Struct.new(:rules, :name, :access, :locale) do
         def rule_for_value(base_value)
           if idx = rule_index_for(base_value)
             rules[idx]
@@ -27,11 +27,15 @@ module TwitterCldr
         end
 
         def improper_fraction_rule
-          rule_for_value(Rule::IMPROPER_FRACTION)
+          rule_for_value("x#{decimal_separator}x") ||
+            rule_for_value(Rule::IMPROPER_FRACTION) ||
+            rule_for_value(Rule::IMPROPER_FRACTION_ALT)
         end
 
         def proper_fraction_rule
-          rule_for_value(Rule::PROPER_FRACTION)
+          rule_for_value("0#{decimal_separator}x") ||
+            rule_for_value(Rule::PROPER_FRACTION) ||
+            rule_for_value(Rule::PROPER_FRACTION_ALT)
         end
 
         def negative_rule
@@ -175,9 +179,10 @@ module TwitterCldr
             rule
           elsif number < 0 && rule = negative_rule
             rule
-          elsif contains_fraction?(number) && number > 1 && rule = improper_fraction_rule
-            rule
           elsif contains_fraction?(number) && number > 0 && number < 1 && rule = proper_fraction_rule
+            rule
+          elsif contains_fraction?(number) && rule = improper_fraction_rule
+            # also used between 0 and 1 when there's no proper fraction rule, as in ICU
             rule
           else
             if rule = rule_for_value(number.abs)
@@ -252,6 +257,18 @@ module TwitterCldr
 
         def is_numeric?(val)
           !!(val.to_s =~ /\A[\d]+\.?[\d]{0,}\z/)
+        end
+
+        def decimal_separator
+          @decimal_separator ||= numbers_resource&.dig(:symbols, default_numbering_system, :decimal) || "."
+        end
+
+        def default_numbering_system
+          @default_numbering_system ||= (numbers_resource&.dig(:default_number_systems, :default) || :latn).to_sym
+        end
+
+        def numbers_resource
+          @numbers_resource ||= TwitterCldr.get_locale_resource(locale, "numbers").dig(locale, :numbers)
         end
       end
 

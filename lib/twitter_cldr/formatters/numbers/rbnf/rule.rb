@@ -11,7 +11,9 @@ module TwitterCldr
         SUBSTITUTION_TYPES = [:equals, :left_arrow, :right_arrow]
         MASTER = "x.0"
         IMPROPER_FRACTION = "x.x"
+        IMPROPER_FRACTION_ALT = "x,x"
         PROPER_FRACTION = "0.x"
+        PROPER_FRACTION_ALT = "0,x"
         NEGATIVE = "-x"
 
         attr_reader :base_value, :rule_text, :radix, :locale

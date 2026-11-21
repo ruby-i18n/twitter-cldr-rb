@@ -109,7 +109,8 @@ module TwitterCldr
               Rule.new(rule[:value], rule[:rule], rule[:radix], locale)
             end,
             rule_set_data[:type],
-            rule_set_data[:access] || "public"
+            rule_set_data[:access] || "public",
+            locale,
           )
         end
 

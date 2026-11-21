@@ -117,6 +117,13 @@ SpelloutRules:
     1143: míle céad is daichead a trí
     10311: deich míle trí chéad is a haon déag
     138400: céad tríocha is ocht mhíle ceithre chéad
+    0.4: náid pointe ceathair
+    21.001: fiche a haon pointe náid náid aon
+    5.22: cúig pointe dó dó
+    8.9: ocht pointe naoi
+    555.1212: cúig chéad is caoga a cúig pointe aon dó aon dó
+    -14.9: míneas ceathair déag pointe naoi
+    -999.701: míneas naoi gcéad is nócha a naoi pointe seacht náid aon
   spellout-numbering:
     -1141: míneas míle céad is daichead a haon
     -1142: míneas míle céad is daichead a dó
@@ -234,6 +241,13 @@ SpelloutRules:
     1143: míle céad is daichead a trí
     10311: deich míle trí chéad is a haon déag
     138400: céad tríocha is ocht mhíle ceithre chéad
+    0.4: a náid pointe a ceathair
+    21.001: fiche a haon pointe a náid a náid a haon
+    5.22: a cúig pointe a dó a dó
+    8.9: a hocht pointe a naoi
+    555.1212: cúig chéad is caoga a cúig pointe a haon a dó a haon a dó
+    -14.9: míneas a ceathair déag pointe a naoi
+    -999.701: míneas naoi gcéad is nócha a naoi pointe a seacht a náid a haon
   spellout-numbering-year:
     -1141: míneas míle céad is daichead a haon
     -1142: míneas míle céad is daichead a dó
@@ -587,6 +601,13 @@ DurationRules:
     1143: '19:03'
     10311: '2:51:51'
     138400: '38:26:40'
+    0.4: 0 sec.
+    21.001: 21 sec.
+    5.22: 5 sec.
+    8.9: 9 sec.
+    555.1212: '9:15'
+    -14.9: "-15 sec."
+    -999.701: "-17:-40"
   in-numerals:
     -1141: "-20:-01"
     -1142: "-20:-02"
@@ -704,6 +725,13 @@ DurationRules:
     1143: '19:03'
     10311: '2:51:51'
     138400: '38:26:40'
+    0.4: 0 sec.
+    21.001: 21 sec.
+    5.22: 5 sec.
+    8.9: 9 sec.
+    555.1212: '9:15'
+    -14.9: "-15 sec."
+    -999.701: "-17:-40"
   hms:
     -1141: "-20:-013600/60: <#,##0<>>>"
     -1142: "-20:-023600/60: <#,##0<>>>"
@@ -821,6 +849,13 @@ DurationRules:
     1143: '19:033600/60: <#,##0<>>>'
     10311: '171:513600/60: <#,##0<>>>'
     138400: '2306:403600/60: <#,##0<>>>'
+    0.4: ":00"
+    21.001: ":21"
+    5.22: ":05"
+    8.9: ":09"
+    555.1212: '09:153600/60: <#,##0<>>>'
+    -14.9: ":-15"
+    -999.701: "-17:-403600/60: <#,##0<>>>"
   with-words:
     -1141: "-19 nóiméad, -1 soicind"
     -1142: "-19 nóiméad, -2 soicind"
@@ -938,3 +973,10 @@ DurationRules:
     1143: 19 nóiméad, 3 soicind
     10311: 2 uair, 51 nóiméad, 51 soicind
     138400: 38 n-uaire, 26 nóiméad, 40 soicind
+    0.4: 0 soicind
+    21.001: 21 soicind
+    5.22: 5 soicind
+    8.9: 9 soicind
+    555.1212: 9 nóiméad, 15 soicind
+    -14.9: "-15 soicind"
+    -999.701: "-17 nóiméad, -40 soicind"
