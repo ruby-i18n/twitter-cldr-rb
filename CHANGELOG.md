@@ -32,6 +32,8 @@
 * Add `Locale#display_name` to get a human-readable display version of the locale (@aergonaut and @camertron, #3)
   - Pass `dialect: true` to combine the language and region when available, eg. "Spanish (Spain)" vs "European Spanish."
   - Pass `language_alt:`, `script_alt:`, and/or `region_alt:` to use alternative names for the corresponding subtags (see the README for more info).
+* RBNF: Spell out decimals with CLDR fraction rule sets (@dblock, #19)
+  - Eg. `две целых двадцать пять сотых` and `dwa przecinek dwadzieścia pięć`
 
 #### Breaking
 
