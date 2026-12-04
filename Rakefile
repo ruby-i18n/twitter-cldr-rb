@@ -273,4 +273,9 @@ namespace :update do
   task :likely_subtags_tests do
     TwitterCldr::Resources::LikelySubtagsTestsImporter.new.import
   end
+
+  desc 'Import locale canonicalization tests'
+  task :locale_canonicalization_tests do
+    TwitterCldr::Resources::LocaleCanonicalizationTestsImporter.new.import
+  end
 end

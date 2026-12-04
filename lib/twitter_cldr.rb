@@ -109,6 +109,8 @@ module TwitterCldr
 
         supported.dasherized.to_sym
       end
+    rescue TwitterCldr::Shared::UnrecognizedSubtagsError
+      raise UnsupportedLocaleError, "'#{obj.inspect}' is not a supported locale"
     end
 
     def supported_locales
@@ -120,7 +122,7 @@ module TwitterCldr
 
       begin
         locale = normalize_locale(locale)
-      rescue UnsupportedLocaleError
+      rescue UnsupportedLocaleError, TwitterCldr::Shared::UnrecognizedSubtagsError
         return false
       end
 

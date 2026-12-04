@@ -27,6 +27,7 @@ module TwitterCldr
     autoload :LikelySubtagsTestsImporter,        'twitter_cldr/resources/likely_subtags_tests_importer'
     autoload :ListFormatsImporter,               'twitter_cldr/resources/list_formats_importer'
     autoload :Loader,                            'twitter_cldr/resources/loader'
+    autoload :LocaleCanonicalizationTestsImporter, 'twitter_cldr/resources/locale_canonicalization_tests_importer'
     autoload :LocalesResourcesImporter,          'twitter_cldr/resources/locales_resources_importer'
     autoload :NumberFormatsImporter,             'twitter_cldr/resources/number_formats_importer'
     autoload :ParentLocalesImporter,             'twitter_cldr/resources/parent_locales_importer'

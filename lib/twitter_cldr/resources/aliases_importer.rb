@@ -12,7 +12,7 @@ module TwitterCldr
 
     class AliasesImporter < Importer
       # only these aliases will be imported
-      ALIAS_TAGS = %w(languageAlias territoryAlias zoneAlias)
+      ALIAS_TAGS = %w(languageAlias territoryAlias scriptAlias zoneAlias)
 
       requirement :cldr, Versions.cldr_version
       output_path 'shared/'

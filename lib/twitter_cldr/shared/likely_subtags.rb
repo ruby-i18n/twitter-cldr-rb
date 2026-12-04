@@ -5,10 +5,8 @@
 
 module TwitterCldr
   module Shared
-
-    class UnrecognizedSubtagsError < StandardError; end
-
     class LikelySubtags
+
       class << self
         def locale_for(locale_text)
           locale = Locale.parse(locale_text)
@@ -118,7 +116,7 @@ module TwitterCldr
             TwitterCldr.get_resource('shared', 'likely_subtags')[:subtags]
         end
       end
-    end
 
+    end
   end
 end

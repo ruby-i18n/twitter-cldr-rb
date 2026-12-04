@@ -16,7 +16,7 @@ describe TwitterCldr::Transforms::Transformer do
     end
 
     it 'accepts a TransformId' do
-      transform_id = TwitterCldr::Transforms::TransformId.find('Cyrillic', 'Latin')
+      transform_id = TwitterCldr::Transforms::TransformId.find('und_Cyrillic', 'und_Latin')
       expect(described_class.exists?(transform_id)).to eq(true)
     end
   end
@@ -53,7 +53,7 @@ describe TwitterCldr::Transforms::Transformer do
   end
 
   context 'with a uni-directional transformer' do
-    let(:transform_id) { TwitterCldr::Transforms::TransformId.find('Latin', 'Kannada') }
+    let(:transform_id) { TwitterCldr::Transforms::TransformId.find('und_Latin', 'und_Kannada') }
     let(:transformer) { described_class.send(:load, transform_id) }
 
     describe '#bidirectional?' do
@@ -81,7 +81,7 @@ describe TwitterCldr::Transforms::Transformer do
   end
 
   context 'with a bidirectional transformer' do
-    let(:transform_id) { TwitterCldr::Transforms::TransformId.find('Cyrillic', 'Latin') }
+    let(:transform_id) { TwitterCldr::Transforms::TransformId.find('und_Cyrillic', 'und_Latin') }
     let(:transformer) { described_class.send(:load, transform_id) }
 
     describe '#bidirectional?' do

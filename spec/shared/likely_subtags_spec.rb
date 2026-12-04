@@ -19,7 +19,7 @@ describe TwitterCldr::Shared::LikelySubtags do
     end
 
     it 'adds subtags when only the script is given' do
-      locale = described_class.locale_for('Hiragana')
+      locale = described_class.locale_for('und_Hiragana')
       verify_subtags(locale, 'ja', 'Hira', 'JP')
     end
 
@@ -72,8 +72,12 @@ describe TwitterCldr::Shared::LikelySubtags do
       test_cases.each do |test_case|
         it "maximizes #{test_case[:source]} correctly" do
           if TwitterCldr::Shared::Locale.valid?(test_case[:source])
-            locale = TwitterCldr::Shared::Locale.parse(test_case[:source])
-            got = locale.maximize.dasherized
+            begin
+              locale = TwitterCldr::Shared::Locale.parse(test_case[:source])
+              got = locale.maximize.dasherized
+            rescue TwitterCldr::Shared::UnrecognizedSubtagsError
+              got = "FAIL"
+            end
           else
             got = "FAIL"
           end
