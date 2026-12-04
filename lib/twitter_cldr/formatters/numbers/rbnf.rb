@@ -123,7 +123,15 @@ module TwitterCldr
         end
 
         def resource
-          @resource ||= TwitterCldr.get_locale_resource(locale, "rbnf")[locale][:rbnf][:grouping]
+          @resource ||= if TwitterCldr.locale_resource_exists?(locale, "rbnf")
+            TwitterCldr.get_locale_resource(locale, "rbnf")[locale][:rbnf][:grouping]
+          else
+            root_resource
+          end
+        end
+
+        def root_resource
+          @@root_resource ||= TwitterCldr.get_resource("shared", "rbnf_root")[:rbnf][:grouping]
         end
 
       end

@@ -55,14 +55,12 @@ module TwitterCldr
         languages
         currencies
         plural_rules
-        rbnf
         fields
       ]
 
       # transforms are done by the TransformsImporter
       SHARED_COMPONENTS = %w[
         currency_digits_and_rounding
-        rbnf_root
         numbering_systems
         territories_containment
         likely_subtags
@@ -96,7 +94,7 @@ module TwitterCldr
         Parallel.each(params[:locales], in_processes: Etc.nprocessors, finish: finish) do |locale|
           export_args = {
             locales: [locale],
-            components: components_for(locale),
+            components: LOCALE_COMPONENTS,
             target: File.join(output_path, 'locales'),
             merge: true  # fill in the gaps, eg fill in sub-locales like en_GB with en
           }
@@ -120,14 +118,6 @@ module TwitterCldr
 
         Cldr::Export.export(export_args) do |component, locale, path|
           deep_symbolize(path)
-        end
-      end
-
-      def components_for(locale)
-        if File.exist?(File.join(requirements[:cldr].source_path, 'common', 'rbnf', "#{locale}.xml"))
-          LOCALE_COMPONENTS
-        else
-          LOCALE_COMPONENTS - ['rbnf']
         end
       end
 

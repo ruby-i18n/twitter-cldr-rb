@@ -65,11 +65,11 @@ module TwitterCldr
           @dtd ||= CldrDTD.new(self)
         end
 
-        private
-
         def locale_for(locale)
           locales[locale] ||= CldrLocale.new(locale, self)
         end
+
+        private
 
         def locales
           @locales ||= {}

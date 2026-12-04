@@ -43,17 +43,28 @@ describe TwitterCldr::Formatters::Rbnf::RbnfFormatter do
     end
   end
 
-  TwitterCldr.supported_locales.each do |locale|
+  locales = if ENV["LOCALES"]
+    ENV["LOCALES"].split(",").map(&:to_sym)
+  else
+    TwitterCldr.supported_locales
+  end
+
+  requested_group_name = ENV["GROUP_NAME"]
+  requested_rule_set_name = ENV["RULE_SET_NAME"]
+
+  locales.each do |locale|
     next unless described_class.supported_locale?(locale)
 
     formatter = described_class.new(locale)
     test_data = YAML.load_file(RbnfTestHelpers.test_file_for(locale.to_s))
 
-    describe locale.localize.as_language_code do
+    describe "#{locale.localize.as_language_code} (#{locale.to_s})" do
       formatter.group_names.each do |group_name|
+        next if requested_group_name && requested_group_name != group_name
 
         describe group_name do
           formatter.rule_set_names_for_group(group_name).each do |rule_set_name|
+            next if requested_rule_set_name && requested_rule_set_name != rule_set_name
 
             describe rule_set_name.gsub("-", " ") do
 

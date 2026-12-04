@@ -209,6 +209,11 @@ namespace :update do
     TwitterCldr::Resources::BidiTestImporter.new.import
   end
 
+  desc 'Import rule-based number format rules'
+  task :rbnf_rules do
+    TwitterCldr::Resources::RbnfRulesImporter.new.import
+  end
+
   desc 'Import (generate) rule-based number format tests (should be executed using JRuby 1.7 in 1.9 mode)'
   task :rbnf_tests do
     TwitterCldr::Resources::RbnfTestImporter.new.import
