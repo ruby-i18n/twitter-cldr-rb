@@ -13,6 +13,15 @@
   - Include CLDR conformance test suite.
 * Run unit tests on pull requests, and on pushes to master only. (@dblock, #20)
 * Fix warnings under `ruby -w`, and remove a leftover `binding.irb` and `$debug` output. (@dblock, #18)
+* Improve locale parsing and handling
+  - Canonicalize locales following the algorithm described in UTS #35.
+  - Add canonicalization test suite.
+* Import RBNF rules for region-specific locales. Unfortunately the importer that handles RBNF rules was skipping locales with region codes because it looked for resource files with dasherized locale IDs instead of underscored ones.
+  - Migrate away from ruby-cldr for RBNF rule imports.
+  - Address dash vs underscore issue preventing region-specific locales from being imported.
+  - Re-generate all resource files and tests.
+  - Fix several small bugs that appeared.
+
 
 #### Breaking
 
@@ -32,6 +41,8 @@
 * `TwitterCldr::Localized::LocalizedDate#to_additional_s` has been replaced by `TwitterCldr::Localized::LocalizedDate#format`.
 * `TwitterCldr::Localized::LocalizedTime#to_additional_s` has been replaced by `TwitterCldr::Localized::LocalizedTime#format`.
 * `TwitterCldr::Localized::LocalizedDateTime#to_additional_s` has been replaced by `TwitterCldr::Localized::LocalizedDateTime#format`.
+* Locales are now required to start with a valid language ID or the "und" prefix.
+  - `Locale.parse("US")` will now raise an error, since US is not a valid language ID. Write `Locale.parse("und_US")` instead.
 
 ### 6.14.0 (Feb 21st, 2025)
 * Allow passing the `dst:` option to `LocalizedDateTime#to_*_s`. (@movermeyer, #280)
