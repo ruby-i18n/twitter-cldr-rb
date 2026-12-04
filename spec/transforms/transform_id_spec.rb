@@ -22,26 +22,26 @@ describe TwitterCldr::Transforms::TransformId do
     end
 
     it 'finds a transformer when given two scripts' do
-      id = described_class.find('Cyrillic', 'Latin')
+      id = described_class.find('und_Cyrillic', 'und_Latin')
       expect(id.source).to eq('Cyrillic')
       expect(id.target).to eq('Latin')
       expect(id.to_s).to eq('Cyrillic-Latin')
     end
 
     it 'finds a transformer when given one script and one locale' do
-      id = described_class.find('Cyrillic', 'en')
+      id = described_class.find('und_Cyrillic', 'en')
       expect(id.source).to eq('Cyrillic')
       expect(id.target).to eq('Latin')
       expect(id.to_s).to eq('Cyrillic-Latin')
 
-      id = described_class.find('ru', 'Latin')
+      id = described_class.find('ru', 'und_Latin')
       expect(id.source).to eq('Cyrillic')
       expect(id.target).to eq('Latin')
       expect(id.to_s).to eq('Cyrillic-Latin')
     end
 
     it 'handles abbreviated scripts' do
-      id = described_class.find('Cyrl', 'Latn')
+      id = described_class.find('und_Cyrl', 'und_Latn')
       expect(id.source).to eq('Cyrillic')
       expect(id.target).to eq('Latin')
       expect(id.to_s).to eq('Cyrillic-Latin')

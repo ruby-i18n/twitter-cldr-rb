@@ -18,6 +18,8 @@ module TwitterCldr
         def find(source_locale_or_str, target_locale_or_str)
           source_locale = parse_locale(source_locale_or_str)
           target_locale = parse_locale(target_locale_or_str)
+          return unless source_locale && target_locale
+
           source_chain = map_chain_for(source_locale)
           target_chain = map_chain_for(target_locale)
           variants = variants_for(source_locale, target_locale)
@@ -67,6 +69,7 @@ module TwitterCldr
             when TwitterCldr::Shared::Locale
               locale_or_str
             else
+              return unless TwitterCldr::Shared::Locale.valid?(locale_or_str.to_s)
               TwitterCldr::Shared::Locale.parse(locale_or_str.to_s).maximize
           end
         end
