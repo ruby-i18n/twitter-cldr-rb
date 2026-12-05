@@ -21,7 +21,7 @@
   - Address dash vs underscore issue preventing region-specific locales from being imported.
   - Re-generate all resource files and tests.
   - Fix several small bugs that appeared.
-
+* Spell out decimals with CLDR fraction rule sets (`две целых двадцать пять сотых`, `dwa przecinek dwadzieścia pięć`), and below one without a proper fraction rule; `>>>` digits have no spaces (`〇・〇五`). (@dblock, #19)
 
 #### Breaking
 
