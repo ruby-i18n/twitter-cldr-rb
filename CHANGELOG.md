@@ -2,9 +2,6 @@
 
 ### UNRELEASED
 
-* Add BigDecimal as a dependency (@noraj, #4)
-* Fix frozen string warning under Ruby 3.4 (@william-stacken, #2)
-* Upgrade to CLDR v48.2, ICU 78.3, and Unicode v17.0.0 (@camertron)
 * Add comprehensive likely subtags tests from CLDR conformance suite (@camertron)
 * Re-implement and modernize collation support to UCA v16.0.0 (@camertron)
 * Add support for es-ES (@camertron)
@@ -21,7 +18,6 @@
   - Address dash vs underscore issue preventing region-specific locales from being imported.
   - Re-generate all resource files and tests.
   - Fix several small bugs that appeared.
-
 
 #### Breaking
 
@@ -43,6 +39,11 @@
 * `TwitterCldr::Localized::LocalizedDateTime#to_additional_s` has been replaced by `TwitterCldr::Localized::LocalizedDateTime#format`.
 * Locales are now required to start with a valid language ID or the "und" prefix.
   - `Locale.parse("US")` will now raise an error, since US is not a valid language ID. Write `Locale.parse("und_US")` instead.
+
+### 6.15.0 (Dec 11th, 2026)
+* Upgrade to CLDR v48.2, ICU 78.3, and Unicode v17.0.0.
+* Add BigDecimal as a dependency (@noraj, #4)
+* Fix frozen string warning under Ruby 3.4 (@william-stacken, #2)
 
 ### 6.14.0 (Feb 21st, 2025)
 * Allow passing the `dst:` option to `LocalizedDateTime#to_*_s`. (@movermeyer, #280)
