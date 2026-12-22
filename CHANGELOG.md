@@ -2,6 +2,7 @@
 
 ### UNRELEASED
 
+* Use the default number format when a compact pattern is `"0"`, eg. `1234` in `:ja` short format is no longer abbreviated to `"1"`. (@wakabayashi1211)
 * Add comprehensive likely subtags tests from CLDR conformance suite (@camertron)
 * Re-implement and modernize collation support to UCA v16.0.0 (@camertron)
 * Add support for es-ES (@camertron)
