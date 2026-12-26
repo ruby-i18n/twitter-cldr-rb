@@ -110,6 +110,8 @@ module TwitterCldr
 
       def widths(node, kind, context, options = {})
         dtd.find_attr("#{kind}Width", 'type').values.each_with_object({}) do |width, result|
+          next if cldr_req.alt?(node)
+
           width_node = node.xpath("#{kind}Width[@type='#{width}']").first
           next unless width_node
 
@@ -189,6 +191,8 @@ module TwitterCldr
 
       def pattern(node, type)
         node.xpath("#{type}Format/pattern").each_with_object({}) do |node, result|
+          next if cldr_req.alt?(node)
+
           pattern = node.content
           pattern = pattern.gsub('{0}', '{{time}}').gsub('{1}', '{{date}}') if type == 'dateTime'
           result[:pattern] = pattern
