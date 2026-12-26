@@ -98,13 +98,13 @@
             11: ن
             12: د
           :wide:
-            1: ژانویهٔ
-            2: فوریهٔ
+            1: ژانویه
+            2: فوریه
             3: مارس
             4: آوریل
-            5: مهٔ
+            5: مه
             6: ژوئن
-            7: ژوئیهٔ
+            7: ژوئیه
             8: اوت
             9: سپتامبر
             10: اکتبر
@@ -335,14 +335,16 @@
             :atTime:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
         :day_of_week: "{1} {0}"
-        :era: "{1} {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} ({1})"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -368,6 +370,9 @@
         :GyMMM: MMM y G
         :GyMMMd: d MMM y G
         :GyMMMEd: E d MMM y G
+        :GyMMMM: MMMM y G
+        :GyMMMMd: d MMMM، y G
+        :GyMMMMEd: E، d MMMM، y G
         :h: h a
         :H: H
         :hm: h:mm a
@@ -387,6 +392,7 @@
         :MMMd: d LLL
         :MMMEd: E d LLL
         :MMMMd: d LLLL
+        :MMMMEd: E d LLLL
         :MMMMW: هفتهٔ Wم LLLL
         :ms: m:ss
         :y: "y"
@@ -400,7 +406,8 @@
         :yQQQ: QQQQ y
         :yQQQQ: QQQQ y
         :yw: هفتهٔ wم Y
-        :HHmmZ: HH:mm (Z)
-        :MMMMEd: E d LLLL
+        :HHmmv: HH:mm (v)
         :mmss: mm:ss
+        :yMMMMd: d MMMM y
+        :yMMMMEd: E، d MMMM y
         :yMMMMEEEEd: EEEE d MMMM y

@@ -262,26 +262,26 @@
         :day-short: Day
         :day-narrow: Day
         :dayOfYear: Day Of Year
-        :dayOfYear-short: usuku lonyaka
-        :dayOfYear-narrow: usuku lonyaka
+        :dayOfYear-short: Day Of Year
+        :dayOfYear-narrow: Day Of Year
         :weekday: Usuku evikini
         :weekday-short: Usuku evikini
         :weekday-narrow: Usuku evikini
-        :weekdayOfMonth: usuku lwenyanga
-        :weekdayOfMonth-short: usuku lwenyanga
-        :weekdayOfMonth-narrow: usuku lwenyanga
+        :weekdayOfMonth: Weekday Of Month
+        :weekdayOfMonth-short: Weekday Of Month
+        :weekdayOfMonth-narrow: Weekday Of Month
         :dayperiod: AM/PM
         :dayperiod-short: AM/PM
         :dayperiod-narrow: AM/PM
         :hour: Ihora
-        :hour-short: Ihora
+        :hour-short: Hour
         :hour-narrow: Hour
         :minute: Iminithi
-        :minute-short: Iminithi
-        :minute-narrow: Iminithi
+        :minute-short: Minute
+        :minute-narrow: Minute
         :second: Isekhondi
-        :second-short: Isekhondi
-        :second-narrow: Isekhondi
+        :second-short: Second
+        :second-narrow: Second
         :zone: Isikhathi sendawo
         :zone-short: Isikhathi sendawo
         :zone-narrow: Isikhathi sendawo
@@ -301,7 +301,7 @@
               :skeleton: yMMMd
           :short:
             :standard:
-              :pattern: M/d/yy
+              :pattern: y-MM-dd
               :skeleton: yyMd
         :time:
           :full:
@@ -334,14 +334,16 @@
             :standard:
               :pattern: "{{date}} {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1} {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -362,11 +364,14 @@
         :EHms: E HH:mm:ss
         :Gy: G y
         :GyM: G y-MM
-        :GyMd: M/d/y GGGGG
+        :GyMd: G y-MM-dd
         :GyMEd: G y-MM-dd, E
         :GyMMM: G y MMM
         :GyMMMd: G y MMM d
         :GyMMMEd: G y MMM d, E
+        :GyMMMM: G y MMMM
+        :GyMMMMd: G y MMMM d
+        :GyMMMMEd: G y MMMM d, E
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -386,6 +391,7 @@
         :MMMd: MMM d
         :MMMEd: E, MMM d
         :MMMMd: MMMM d
+        :MMMMEd: MMMM d, E
         :MMMMW: "'week' W 'of' MMMM"
         :ms: mm:ss
         :y: "y"
@@ -399,3 +405,5 @@
         :yQQQ: QQQ y
         :yQQQQ: QQQQ y
         :yw: "'week' w 'of' Y"
+        :yMMMMd: MMMM d, y
+        :yMMMMEd: EEE, MMMM d, y

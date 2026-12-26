@@ -60,9 +60,6 @@
         :concentr-item:
           :one: "{0} unidade"
           :other: "{0} unidades"
-        :concentr-part:
-          :one: "{0} parte"
-          :other: "{0} partes"
         :concentr-part-per-1e6:
           :one: "{0} parte por millón"
           :other: "{0} partes por millón"
@@ -741,8 +738,12 @@
           :one: "{0} thm U.S."
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100 km"
           :one: "{0} kWh/100 km"
@@ -793,6 +794,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1121,12 +1124,6 @@
           :one: "{0} pto."
           :other: "{0} ptos."
       :narrow:
-        :concentr-part:
-          :one: "{0} parte"
-          :other: "{0} partes"
-        :concentr-ofglucose:
-          :one: "{0} Glc"
-          :other: "{0} Glc"
         :duration-year:
           :one: "{0} a."
           :other: "{0} a."
@@ -1139,9 +1136,6 @@
         :duration-day:
           :one: "{0} d."
           :other: "{0} d."
-        :pressure-ofhg:
-          :one: "{0} Hg"
-          :other: "{0} Hg"
         :speed-knot:
           :one: "{0} nó"
           :other: "{0} nós"
@@ -1151,48 +1145,6 @@
         :temperature-fahrenheit:
           :one: "{0}°F"
           :other: "{0}°F"
-        :volume-fluid-ounce-metric:
-          :one: "{0} fl oz m."
-          :other: "{0} fl oz m."
-        :angle-steradian:
-          :one: "{0} sr"
-          :other: "{0} sr"
-        :concentr-katal:
-          :one: "{0} kat"
-          :other: "{0} kat"
-        :electric-coulomb:
-          :one: "{0} C"
-          :other: "{0} C"
-        :electric-farad:
-          :one: "{0} F"
-          :other: "{0} F"
-        :electric-henry:
-          :one: "{0} H"
-          :other: "{0} H"
-        :electric-siemens:
-          :one: "{0} S"
-          :other: "{0} S"
-        :energy-calorie-it:
-          :one: "{0} cal IT"
-          :other: "{0} cal IT"
-        :energy-becquerel:
-          :one: "{0} Bq"
-          :other: "{0} Bq"
-        :energy-sievert:
-          :one: "{0} Sv"
-          :other: "{0} Sv"
-        :energy-gray:
-          :one: "{0} Gy"
-          :other: "{0} Gy"
-        :force-kilogram-force:
-          :one: "{0} kgf"
-          :other: "{0} kgf"
-        :magnetic-tesla:
-          :one: "{0} T"
-          :other: "{0} T"
-        :magnetic-weber:
-          :one: "{0} Wb"
-          :other: "{0} Wb"
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

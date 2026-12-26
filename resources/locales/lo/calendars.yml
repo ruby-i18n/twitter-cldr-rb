@@ -339,14 +339,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1}, {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -372,6 +374,9 @@
         :GyMMM: MMM, G y
         :GyMMMd: d MMMM, G y
         :GyMMMEd: E d MMMM, G y
+        :GyMMMM: MMMM G y
+        :GyMMMMd: d MMMM, G y
+        :GyMMMMEd: E, d MMMM, G y
         :h: h ໂມງa
         :H: HH
         :hm: h:mm a
@@ -391,6 +396,7 @@
         :MMMd: d MMM
         :MMMEd: E d MMM
         :MMMMd: d MMMM
+        :MMMMEd: E, d MMMM
         :MMMMW: ອາທິດທີ່ W ຂອງເດືອນ M
         :ms: mm:ss
         :y: "y"
@@ -404,3 +410,5 @@
         :yQQQ: QQQ y
         :yQQQQ: QQQQ y
         :yw: ອາທິດທີ່ w ຂອງປີ Y
+        :yMMMMd: d MMMM y
+        :yMMMMEd: E, d MMMM, y

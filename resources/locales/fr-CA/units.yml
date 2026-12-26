@@ -67,7 +67,7 @@
           :one: "{0} item"
           :other: "{0} items"
         :concentr-part:
-          :one: "{0} part"
+          :one: "{0} part"
           :other: "{0} parts"
         :concentr-part-per-1e6:
           :one: "{0} partie par million"
@@ -597,21 +597,6 @@
         :energy-therm-us:
           :one: "{0} therm américain"
           :other: "{0} therms américains"
-        :pressure-bar:
-          :one: "{0} bar"
-          :other: "{0} bars"
-        :volume-cup:
-          :one: "{0} tasse"
-          :other: "{0} tasses"
-        :volume-jigger:
-          :one: "{0} gobelet doseur"
-          :other: "{0} gobelets doseurs"
-        :volume-pinch:
-          :one: "{0} pincée"
-          :other: "{0} pincées"
-        :duration-night:
-          :one: "{0} nuit"
-          :other: "{0} nuits"
       :short:
         :acceleration-g-force:
           :other: "{0} G"
@@ -817,9 +802,13 @@
         :force-pound-force:
           :other: "{0} lbf"
           :one: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
           :one: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100 km"
           :one: "{0} kWh/100 km"
@@ -889,6 +878,8 @@
         :length-inch:
           :other: "{0} po"
           :one: "{0} po"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
           :one: "{0} pc"
@@ -1616,9 +1607,6 @@
         :pressure-millimeter-ofhg:
           :one: "{0}mmHg"
           :other: "{0}mmHg"
-        :pressure-ofhg:
-          :one: "{0}deHg"
-          :other: "{0}deHg"
         :pressure-pound-force-per-square-inch:
           :one: "{0}psi"
           :other: "{0}psi"
@@ -1766,6 +1754,15 @@
         :volume-quart-imperial:
           :one: "{0}pte imp"
           :other: "{0}pte imp"
+        :energy-calorie-it:
+          :one: "{0}cal-IT"
+          :other: "{0}cal-IT"
+        :energy-sievert:
+          :one: "{0}Sv"
+          :other: "{0}Sv"
+        :energy-gray:
+          :one: "{0}Gy"
+          :other: "{0}Gy"
         :concentr-part-per-1e9:
           :one: "{0}pp10⁹"
           :other: "{0}pp10⁹"
@@ -1814,6 +1811,9 @@
         :mass-stone:
           :one: "{0}st"
           :other: "{0}st"
+        :pressure-ofhg:
+          :one: "{0}deHg"
+          :other: "{0}deHg"
         :pressure-inch-ofhg:
           :one: "{0}poHg"
           :other: "{0}poHg"
@@ -1844,18 +1844,9 @@
         :electric-siemens:
           :one: "{0}S"
           :other: "{0}S"
-        :energy-calorie-it:
-          :one: "{0}cal-IT"
-          :other: "{0}cal-IT"
         :energy-becquerel:
           :one: "{0}Bq"
           :other: "{0}Bq"
-        :energy-sievert:
-          :one: "{0}Sv"
-          :other: "{0}Sv"
-        :energy-gray:
-          :one: "{0}Gy"
-          :other: "{0}Gy"
         :force-kilogram-force:
           :one: "{0}kgf"
           :other: "{0}kgf"

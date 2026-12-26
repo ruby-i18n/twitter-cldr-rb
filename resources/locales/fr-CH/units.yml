@@ -67,7 +67,7 @@
           :one: "{0} item"
           :other: "{0} items"
         :concentr-part:
-          :one: "{0} parts"
+          :one: "{0} part"
           :other: "{0} parts"
         :concentr-part-per-1e6:
           :one: "{0} partie par million"
@@ -657,7 +657,7 @@
           :one: "{0} items"
         :concentr-part:
           :other: "{0} parts"
-          :one: "{0} parts"
+          :one: "{0} part"
         :concentr-part-per-1e6:
           :other: "{0} ppm"
           :one: "{0} ppm"
@@ -798,9 +798,13 @@
         :force-pound-force:
           :other: "{0} lbf"
           :one: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
           :one: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100 km"
           :one: "{0} kWh/100 km"
@@ -869,6 +873,8 @@
         :length-inch:
           :other: "{0} po"
           :one: "{0} po"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
           :one: "{0} pc"
@@ -1290,7 +1296,7 @@
           :one: "{0}item"
           :other: "{0}items"
         :concentr-part:
-          :one: "{0} parts"
+          :one: "{0} part"
           :other: "{0} parts"
         :concentr-part-per-1e6:
           :one: "{0}ppm"
@@ -1580,9 +1586,6 @@
         :pressure-millimeter-ofhg:
           :one: "{0} mmHg"
           :other: "{0} mmHg"
-        :pressure-ofhg:
-          :one: "{0} de Hg"
-          :other: "{0} de Hg"
         :pressure-pound-force-per-square-inch:
           :one: "{0} lb/po²"
           :other: "{0} lb/po²"
@@ -1730,6 +1733,15 @@
         :volume-quart-imperial:
           :one: "{0}qt imp."
           :other: "{0}qt imp."
+        :energy-calorie-it:
+          :one: "{0} cal-IT"
+          :other: "{0} cal-IT"
+        :energy-sievert:
+          :one: "{0} Sv"
+          :other: "{0} Sv"
+        :energy-gray:
+          :one: "{0} Gy"
+          :other: "{0} Gy"
         :concentr-part-per-1e9:
           :one: "{0}ppb"
           :other: "{0}ppb"

@@ -327,13 +327,9 @@
           :full:
             :standard:
               :pattern: "{{date}}, {{time}}"
-            :atTime:
-              :pattern: "{{date}} 'në' {{time}}"
           :long:
             :standard:
               :pattern: "{{date}}, {{time}}"
-            :atTime:
-              :pattern: "{{date}} 'në' {{time}}"
           :medium:
             :standard:
               :pattern: "{{date}}, {{time}}"
@@ -341,14 +337,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0}, {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1}, {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0}, {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -359,8 +357,8 @@
         :d: d
         :E: ccc
         :EBh: E, h B
-        :EBhm: E h:mm B
-        :EBhms: E h:mm:ss B
+        :EBhm: E, h:mm B
+        :EBhms: E, h:mm:ss B
         :Ed: E, d
         :Eh: E, h a
         :Ehm: E, h:mm a
@@ -374,6 +372,9 @@
         :GyMMM: MMM y G
         :GyMMMd: d MMM y G
         :GyMMMEd: E, d MMM y G
+        :GyMMMM: MMMM y G
+        :GyMMMMd: d MMMM y G
+        :GyMMMMEd: E, d MMMM y G
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -393,6 +394,7 @@
         :MMMd: d MMM
         :MMMEd: E, d MMM
         :MMMMd: d MMMM
+        :MMMMEd: E, d MMMM
         :MMMMW: "'java' W 'e' MMMM"
         :ms: mm:ss
         :y: "y"
@@ -407,4 +409,5 @@
         :yQQQQ: QQQQ, y
         :yw: "'java' w 'e' Y"
         :MMdd: d.M
-        :MMMMEd: E, d MMMM
+        :yMMMMd: d MMMM y
+        :yMMMMEd: E, d MMMM y

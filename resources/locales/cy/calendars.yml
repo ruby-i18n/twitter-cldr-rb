@@ -13,13 +13,13 @@
             :fri: Gwen
             :sat: Sad
           :narrow:
-            :sun: S
+            :sun: Su
             :mon: Ll
-            :tue: M
-            :wed: M
+            :tue: Ma
+            :wed: Me
             :thu: I
             :fri: G
-            :sat: S
+            :sat: Sa
           :short:
             :sun: Su
             :mon: Ll
@@ -46,13 +46,13 @@
             :fri: Gwe
             :sat: Sad
           :narrow:
-            :sun: S
+            :sun: Su
             :mon: Ll
-            :tue: M
-            :wed: M
+            :tue: Ma
+            :wed: Me
             :thu: I
             :fri: G
-            :sat: S
+            :sat: Sa
           :short:
             :sun: Su
             :mon: Ll
@@ -344,14 +344,16 @@
             :relative:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1}, {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -372,11 +374,14 @@
         :EHms: E, HH:mm:ss
         :Gy: y G
         :GyM: M/y G
-        :GyMd: M/d/y GGGGG
-        :GyMEd: E, M/d/y G
+        :GyMd: d/M/y GGGGG
+        :GyMEd: E, d/M/y G
         :GyMMM: MMM y G
         :GyMMMd: d MMM y G
         :GyMMMEd: E, d MMM y G
+        :GyMMMM: MMMM y G
+        :GyMMMMd: d, MMMM, y G
+        :GyMMMMEd: E, d MMMM, y G
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -395,7 +400,8 @@
         :MMM: LLL
         :MMMd: d MMM
         :MMMEd: E, d MMM
-        :MMMMd: MMMM d
+        :MMMMd: d MMMM
+        :MMMMEd: E, d MMMM
         :MMMMW: "'wythnos' W 'o' MMMM"
         :ms: mm:ss
         :y: "y"
@@ -409,4 +415,6 @@
         :yQQQ: QQQ y
         :yQQQQ: QQQQ y
         :yw: "'wythnos' w 'o' Y"
+        :yMMMMd: d MMMM y
+        :yMMMMEd: E, d MMMM y
         :yQ: Q y

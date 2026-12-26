@@ -277,7 +277,7 @@
         :year-narrow: ஆ.
         :quarter: காலாண்டு
         :quarter-short: கா.
-        :quarter-narrow: கா.
+        :quarter-narrow: Quarter
         :month: மாதம்
         :month-short: மாத.
         :month-narrow: மா.
@@ -304,13 +304,13 @@
         :dayperiod-narrow: AM/PM
         :hour: மணிநேரம்
         :hour-short: ம.
-        :hour-narrow: ம.
+        :hour-narrow: Hour
         :minute: நிமிடம்
         :minute-short: நிமி.
         :minute-narrow: Minute
         :second: விநாடி
         :second-short: வி.
-        :second-narrow: வி.
+        :second-narrow: Second
         :zone: நேர மண்டலம்
         :zone-short: மண்டலம்
         :zone-narrow: மண்டலம்
@@ -367,14 +367,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1}, {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -400,6 +402,9 @@
         :GyMMM: G y MMM
         :GyMMMd: G y MMM d
         :GyMMMEd: G y MMM d, E
+        :GyMMMM: G y MMMM
+        :GyMMMMd: G y MMMM d
+        :GyMMMMEd: G y MMMM d, E
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -419,6 +424,7 @@
         :MMMd: MMM d
         :MMMEd: MMM d, E
         :MMMMd: d MMMM
+        :MMMMEd: MMMM d, E
         :MMMMW: MMMM W -ஆம் வாரம்
         :ms: mm:ss
         :y: "y"
@@ -434,3 +440,5 @@
         :yw: Y ஆம் ஆண்டின் w -ஆம் வாரம்
         :MMdd: dd-MM
         :yMM: MM-y
+        :yMMMMd: d MMMM y
+        :yMMMMEd: E, d MMMM y

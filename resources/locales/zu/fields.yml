@@ -11,16 +11,24 @@
         1: unyaka ozayo
       :relative_time:
         :future:
-          :one: onyakeni ongu-{0} ozayo
+          :one: eminyakeni engu-{0} ezayo
           :other: eminyakeni engu-{0} ezayo
         :past:
-          :one: "{0} unyaka odlule"
+          :one: "{0} iminyaka edlule"
           :other: "{0} iminyaka edlule"
     :year-short:
       :relative_time:
+        :future:
+          :one: eminyakeni engu-{0} ezayo
+          :other: eminyakeni engu-{0} ezayo
         :past:
-          :one: "{0} unyaka odlule"
+          :one: "{0} iminyaka edlule"
           :other: "{0} unyaka odlule"
+    :year-narrow:
+      :relative_time:
+        :future:
+          :one: eminyakeni engu-{0} ezayo
+          :other: eminyakeni engu-{0} ezayo
     :quarter:
       :display_name: Ikota
       :relative:
@@ -29,13 +37,16 @@
         1: ikota ezayo
       :relative_time:
         :future:
-          :one: kwikota engu-{0} ezayo
+          :one: kumakota angu-{0} ezayo
           :other: kumakota angu-{0} ezayo
         :past:
-          :one: "{0} ikota edlule"
+          :one: "{0} amakota adlule"
           :other: "{0} amakota adlule"
     :quarter-short:
       :relative_time:
+        :future:
+          :one: kumakota angu-{0} ezayo
+          :other: kumakota angu-{0} ezayo
         :past:
           :one: "{0} amakota adlule"
           :other: "{0} amakota edlule"
@@ -52,7 +63,7 @@
         1: inyanga ezayo
       :relative_time:
         :future:
-          :one: enyangeni engu-{0}
+          :one: ezinyangeni ezingu-{0} ezizayo
           :other: ezinyangeni ezingu-{0} ezizayo
         :past:
           :one: "{0} inyanga edlule"
@@ -78,15 +89,15 @@
         1: iviki elizayo
       :relative_time:
         :future:
-          :one: evikini elingu-{0}
+          :one: emavikini angu-{0}
           :other: emavikini angu-{0}
         :past:
-          :one: evikini elingu-{0} eledlule
+          :one: amaviki angu-{0} edlule
           :other: amaviki angu-{0} edlule
     :week-short:
       :relative_time:
         :future:
-          :one: evikini elingu-{0} elizayo
+          :one: emavikini angu-{0} ezayo
           :other: emavikini angu-{0} ezayo
         :past:
           :one: amaviki angu-{0} edlule
@@ -108,22 +119,30 @@
         2: usuku olulandela olwakusasa
       :relative_time:
         :future:
-          :one: osukwini olungu-{0} oluzayo
+          :one: ezinsukwini ezingu-{0} ezizayo
           :other: ezinsukwini ezingu-{0} ezizayo
         :past:
-          :one: osukwini olungu-{0} olwedlule
+          :one: ezinsukwini ezingu-{0} ezedlule.
           :other: ezinsukwini ezingu-{0} ezedlule.
     :day-short:
       :relative_time:
         :past:
-          :one: "{0} usuku olwedlule"
+          :one: "{0} izinsuku ezedlule"
           :other: "{0} izinsuku ezedlule"
-    :dayOfYear-short:
-      :display_name: usuku lonyaka
+    :day-narrow:
+      :relative_time:
+        :future:
+          :one: ezinsukwini ezingu-{0} ezizayo
+          :other: ezinsukwini ezingu-{0} ezizayo
+        :past:
+          :one: "{0} izinsuku ezedlule"
+          :other: "{0} izinsuku ezedlule"
+    :dayOfYear-narrow:
+      :display_name: Day Of Year
     :weekday:
       :display_name: Usuku evikini
-    :weekdayOfMonth:
-      :display_name: usuku lwenyanga
+    :weekdayOfMonth-short:
+      :display_name: Weekday Of Month
     :sun:
       :relative:
         -1: iSonto eledlule
@@ -131,10 +150,10 @@
         1: iSonto elizayo
       :relative_time:
         :future:
-          :one: kwiSonto elingu-{0}
+          :one: kumaSonto angu-{0}
           :other: kumaSonto angu-{0}
         :past:
-          :one: "{0} iSonto eledlule"
+          :one: "{0} amaSonto edlule"
           :other: "{0} amaSonto edlule"
     :sun-short:
       :relative_time:
@@ -151,10 +170,10 @@
         1: uMsombuluko ozayo
       :relative_time:
         :future:
-          :one: ngoMsombuluko o-{0}
+          :one: ngeMisombuluko e-{0}
           :other: ngeMisombuluko e-{0}
         :past:
-          :one: ngoMsombuluko o-{0} odlule
+          :one: ngeMsombuluko e-{0} edlule
           :other: ngeMsombuluko e-{0} edlule
     :mon-short:
       :relative_time:
@@ -171,10 +190,10 @@
         1: uLwesibili oluzayo
       :relative_time:
         :future:
-          :one: ngoLwesibili olu-{0}
+          :one: ngoLwezibili abangu-{0}
           :other: ngoLwezibili abangu-{0}
         :past:
-          :one: ngoLwesibili ongu-{0} owedlule
+          :one: ngoLwezibili abangu-{0} abedlule
           :other: ngoLwezibili abangu-{0} abedlule
     :tue-short:
       :relative_time:
@@ -191,10 +210,10 @@
         1: uLwesithathu oluzayo
       :relative_time:
         :future:
-          :one: ngoLwesithathu o-{0}
+          :one: ngoLwezithathu abangu-{0}
           :other: ngoLwezithathu abangu-{0}
         :past:
-          :one: ngoLwesithathu olungu-{0} olwedlule
+          :one: ngoLwezithathu abangu-{0} abedlule
           :other: ngoLwezithathu abangu-{0} abedlule
     :wed-short:
       :relative_time:
@@ -211,10 +230,10 @@
         1: uLwesine oluzayo
       :relative_time:
         :future:
-          :one: ngoLwesine olu-{0}
+          :one: ngoLwezine abangu-{0}
           :other: ngoLwezine abangu-{0}
         :past:
-          :one: ngoLwesine olu-{0} olwedlule
+          :one: ngoLwezine abangu-{0} abedlule
           :other: ngoLwezine abangu-{0} abedlule
     :thu-short:
       :relative:
@@ -255,10 +274,10 @@
         1: uMgqibelo ozayo
       :relative_time:
         :future:
-          :one: ngoMgqibelo o-{0}
+          :one: ngeMgqibelo engu-{0}
           :other: ngeMgqibelo engu-{0}
         :past:
-          :one: ngoMgqibelo o-{0} odlule
+          :one: ngeMgqibelo engu-{0} edlule
           :other: ngeMgqibelo engu-{0} edlule
     :sat-short:
       :relative_time:
@@ -276,15 +295,23 @@
         0: leli hora
       :relative_time:
         :future:
-          :one: ehoreni elingu-{0} elizayo
+          :one: emahoreni angu-{0} ezayo
           :other: emahoreni angu-{0} ezayo
         :past:
-          :one: "{0} ihora eledlule"
+          :one: emahoreni angu-{0} edlule
           :other: emahoreni angu-{0} edlule
+    :hour-short:
+      :relative_time:
+        :future:
+          :one: emahoreni angu-{0} ezayo
+          :other: emahoreni angu-{0} ezayo
     :hour-narrow:
       :relative_time:
+        :future:
+          :one: emahoreni angu-{0} ezayo
+          :other: emahoreni angu-{0} ezayo
         :past:
-          :one: "{0} ihora eledlule"
+          :one: "{0} amphora edlule"
           :other: "{0} amahora edlule"
     :minute:
       :display_name: Iminithi
@@ -292,10 +319,23 @@
         0: leli minithi
       :relative_time:
         :future:
-          :one: kuminithi elingu-{0} elizayo
+          :one: kumaminithi angu-{0} ezayo
           :other: kumaminithi angu-{0} ezayo
         :past:
-          :one: "{0} iminithi eledlule"
+          :one: "{0} amaminithi edlule"
+          :other: "{0} amaminithi edlule"
+    :minute-short:
+      :relative_time:
+        :future:
+          :one: kumaminithi angu-{0} ezayo
+          :other: kumaminithi angu-{0} ezayo
+    :minute-narrow:
+      :relative_time:
+        :future:
+          :one: kumaminithi angu-{0}
+          :other: kumaminithi angu-{0}
+        :past:
+          :one: "{0} amaminithi edlule"
           :other: "{0} amaminithi edlule"
     :second:
       :display_name: Isekhondi
@@ -303,10 +343,26 @@
         0: manje
       :relative_time:
         :future:
-          :one: kusekhondi elingu-{0} elizayo
+          :one: kumasekhondi angu-{0} ezayo
           :other: kumasekhondi angu-{0} ezayo
         :past:
-          :one: "{0} isekhondi eledlule"
+          :one: "{0} amasekhondi edlule"
+          :other: "{0} amasekhondi edlule"
+    :second-short:
+      :relative_time:
+        :future:
+          :one: kumasekhondi angu-{0} ezayo
+          :other: kumasekhondi angu-{0} ezayo
+        :past:
+          :one: "{0} amasekhondi edlule"
+          :other: "{0} amasekhondi edlule"
+    :second-narrow:
+      :relative_time:
+        :future:
+          :one: kumasekhondi angu-{0} ezayo
+          :other: kumasekhondi angu-{0} ezayo
+        :past:
+          :one: "{0} amasekhondi edlule"
           :other: "{0} amasekhondi edlule"
     :zone:
       :display_name: Isikhathi sendawo

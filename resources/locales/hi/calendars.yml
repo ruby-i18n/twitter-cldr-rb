@@ -81,7 +81,7 @@
             7: जुल॰
             8: अग॰
             9: सित॰
-            10: अक्टू॰
+            10: अक्तू॰
             11: नव॰
             12: दिस॰
           :narrow:
@@ -107,7 +107,7 @@
             7: जुलाई
             8: अगस्त
             9: सितंबर
-            10: अक्टूबर
+            10: अक्तूबर
             11: नवंबर
             12: दिसंबर
         :stand-alone:
@@ -121,7 +121,7 @@
             7: जुल॰
             8: अग॰
             9: सित॰
-            10: अक्टू॰
+            10: अक्तू॰
             11: नव॰
             12: दिस॰
           :narrow:
@@ -147,7 +147,7 @@
             7: जुलाई
             8: अगस्त
             9: सितंबर
-            10: अक्टूबर
+            10: अक्तूबर
             11: नवंबर
             12: दिसंबर
       :eras:
@@ -327,11 +327,15 @@
               :pattern: "{{date}}, {{time}}"
             :atTime:
               :pattern: "{{date}} को {{time}} बजे"
+            :relative:
+              :pattern: "{{date}}, {{time}} बजे"
           :long:
             :standard:
               :pattern: "{{date}}, {{time}}"
             :atTime:
               :pattern: "{{date}} को {{time}} बजे"
+            :relative:
+              :pattern: "{{date}}, {{time}} बजे"
           :medium:
             :standard:
               :pattern: "{{date}}, {{time}}"
@@ -339,14 +343,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1}, {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -372,6 +378,9 @@
         :GyMMM: MMM G y
         :GyMMMd: d MMM y G
         :GyMMMEd: E, d MMM y G
+        :GyMMMM: MMMM y G
+        :GyMMMMd: d MMMM, y G
+        :GyMMMMEd: E, d MMMM, y G
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -391,6 +400,7 @@
         :MMMd: d MMM
         :MMMEd: E, d MMM
         :MMMMd: d MMMM
+        :MMMMEd: E, d MMMM
         :MMMMW: MMMM का सप्ताह W
         :ms: mm:ss
         :y: "y"
@@ -405,6 +415,7 @@
         :yQQQQ: QQQQ y
         :yw: Y का सप्ताह w
         :MMdd: dd/MM
-        :MMMMEd: E, d MMMM
         :yMM: MM/y
         :yMMdd: dd/MM/y
+        :yMMMMd: d MMMM, y
+        :yMMMMEd: E, d MMMM, y

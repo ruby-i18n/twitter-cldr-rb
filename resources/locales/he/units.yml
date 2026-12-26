@@ -331,20 +331,11 @@
           :two: "{0} הרץ"
           :many: "{0} הרץ"
           :other: "{0} הרץ"
-        :graphics-pixel:
-          :one: px ‏{0}
-          :two: px ‏{0}
-          :other: px ‏{0}
-        :graphics-pixel-per-centimeter:
-          :one: ppcm ‏{0}
-          :two: ppcm ‏{0}
-          :many: ppcm ‏{0}
-          :other: ppcm ‏{0}
         :graphics-pixel-per-inch:
-          :one: "{0} פיקסל לאינץ'"
-          :two: "{0} פיקסלים לאינץ'"
-          :many: "{0} פיקסלים לאינץ'"
-          :other: "{0} פיקסלים לאינץ'"
+          :one: "{0} פיקסל לאינץ׳"
+          :two: "{0} פיקסלים לאינץ׳"
+          :many: "{0} פיקסלים לאינץ׳"
+          :other: "{0} פיקסלים לאינץ׳"
         :graphics-dot-per-centimeter:
           :one: "{0} נקודות לסנטימטר"
           :two: "{0} נקודות לסנטימטר"
@@ -808,9 +799,9 @@
           :other: "{0} כפיות קינוחים"
         :volume-dessert-spoon-imperial:
           :one: "{0} כפית קינוחים בארה״ב"
-          :two: '{0} כפיות קינוחים בארה"ב'
-          :many: '{0} כפיות קינוחים בארה"ב'
-          :other: '{0} כפיות קינוחים בארה"ב'
+          :two: "{0} כפיות קינוחים בארה״ב"
+          :many: "{0} כפיות קינוחים בארה״ב"
+          :other: "{0} כפיות קינוחים בארה״ב"
         :volume-dram:
           :one: "{0} דראם אלכוהול"
           :two: "{0} דראם אלכוהול"
@@ -818,13 +809,9 @@
           :other: "{0} דראם אלכוהול"
         :volume-jigger:
           :one: "{0} ג׳יגר"
-          :two: "{0} ג'יגר"
-          :many: "{0} ג'יגר"
-          :other: "{0} ג'יגר"
-        :volume-pinch:
-          :one: "{0} פינץ׳"
-          :two: "{0} פינץ'"
-          :other: "{0} פינץ'"
+          :two: "{0} ג׳יגר"
+          :many: "{0} ג׳יגר"
+          :other: "{0} ג׳יגר"
         :volume-quart-imperial:
           :one: "{0} קווארט אימפריאלי"
           :two: "{0} קווארטות אימפריאליות"
@@ -961,7 +948,6 @@
           :other: PB‏{0}
           :one: PB‏{0}
           :two: PB‏{0}
-          :many: PB‏{0}
         :digital-terabyte:
           :other: "{0} TB"
           :one: TB‏{0}
@@ -970,7 +956,6 @@
           :other: Tb‏{0}
           :one: Tb‏{0}
           :two: Tb‏{0}
-          :many: Tb‏{0}
         :digital-gigabyte:
           :other: "{0} GB"
           :one: GB‏{0}
@@ -1075,8 +1060,12 @@
           :other: "{0} US therm"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} קוט״ש/100 ק״מ"
           :one: "{0} קוט״ש/100 ק״מ"
@@ -1103,12 +1092,10 @@
           :other: ppcm ‏{0}
           :one: ppcm ‏{0}
           :two: ppcm ‏{0}
-          :many: ppcm ‏{0}
         :graphics-pixel-per-inch:
           :other: ppi ‏{0}
           :one: ppi ‏{0}
           :two: ppi ‏{0}
-          :many: ppi ‏{0}
         :length-earth-radius:
           :other: "{0} R⊕"
         :length-kilometer:
@@ -1136,7 +1123,7 @@
         :length-nanometer:
           :other: "{0} nm"
         :length-picometer:
-          :other: '{0} פ"מ'
+          :other: "{0} פ״מ"
           :one: "{0} פ“מ"
           :two: "{0} פ״מ"
         :length-mile:
@@ -1151,6 +1138,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1170,7 +1159,7 @@
         :length-mile-scandinavian:
           :other: "{0} smi"
         :length-point:
-          :other: "{0} נק'"
+          :other: "{0} נק׳"
           :one: "{0} נק׳"
           :two: "{0} נק׳"
         :length-solar-radius:
@@ -1304,10 +1293,9 @@
           :one: "{0} קמ״ק"
           :two: "{0} קמ״ק"
         :volume-cubic-meter:
-          :other: '{0} מ"ק'
-          :one: '{0} מ"ק'
-          :two: '{0} מ"ק'
-          :many: '{0} מ"ק'
+          :other: "{0} מ״ק"
+          :one: "{0} מ״ק"
+          :two: "{0} מ״ק"
         :volume-cubic-centimeter:
           :other: "{0} סמ״ק"
           :one: "{0} סמ״ק"
@@ -1397,9 +1385,9 @@
         :volume-jigger:
           :other: "{0} jigger"
         :volume-pinch:
-          :other: "{0} פינץ'"
-          :one: "{0} פינץ'"
-          :two: "{0} פינץ'"
+          :other: "{0} פינץ׳"
+          :one: "{0} פינץ׳"
+          :two: "{0} פינץ׳"
         :volume-quart-imperial:
           :other: "{0} qt Imp."
         :angle-steradian:
@@ -1425,9 +1413,9 @@
         :energy-gray:
           :other: "{0} Gy"
         :force-kilogram-force:
-          :other: '{0} ק"ג כוח'
-          :one: '{0} ק"ג כוח'
-          :two: '{0} ק"ג כוח'
+          :other: "{0} ק״ג כוח"
+          :one: "{0} ק״ג כוח"
+          :two: "{0} ק״ג כוח"
         :length-rod:
           :other: "{0} rod"
         :length-chain:
@@ -1506,10 +1494,10 @@
           :many: dpi ‏{0}
           :other: dpi ‏{0}
         :graphics-dot:
-          :one: נק' קטנה אחת ({0})
-          :two: "{0} נק' קטנות"
-          :many: "{0} נק' קטנות"
-          :other: "{0} נק' קטנות"
+          :one: נק׳ קטנה אחת ({0})
+          :two: "{0} נק׳ קטנות"
+          :many: "{0} נק׳ קטנות"
+          :other: "{0} נק׳ קטנות"
       :narrow:
         :angle-arc-minute:
           :one: "{0} דקה"
@@ -1523,53 +1511,23 @@
           :other: "{0} שנ׳"
         :concentr-item:
           :one: "{0} פריט"
-          :two: "{0} פר'"
-          :many: "{0} פר'"
-          :other: "{0} פר'"
+          :two: "{0} פר׳"
+          :many: "{0} פר׳"
+          :other: "{0} פר׳"
         :concentr-part:
           :one: "{0} חלק"
           :two: "{0} חלקים"
           :other: "{0} חלקים"
-        :concentr-ofglucose:
-          :one: "{0} גלוקוז"
-          :two: "{0} Glc"
-          :other: "{0} Glc"
         :consumption-liter-per-100-kilometer:
           :one: "{0}ל׳/100ק״מ"
           :two: "{0}ל׳/100ק״מ"
           :many: "{0}ל׳/100ק״מ"
           :other: "{0}ל׳/100ק״מ"
-        :digital-petabyte:
-          :one: PB‏{0}
-          :two: PB‏{0}
-          :many: PB‏{0}
-          :other: PB‏{0}
         :digital-terabyte:
           :one: TB‏{0}
           :two: TB‏{0}
           :many: TB‏{0}
           :other: TB‏{0}
-        :digital-terabit:
-          :one: Tb‏{0}
-          :two: Tb‏{0}
-          :many: Tb‏{0}
-          :other: Tb‏{0}
-        :digital-gigabyte:
-          :one: GB‏{0}
-          :two: "{0} GB"
-          :other: "{0} GB"
-        :digital-megabyte:
-          :one: MB‏{0}
-          :two: "{0} MB"
-          :other: "{0} MB"
-        :digital-megabit:
-          :one: Mb‏{0}
-          :two: "{0} Mb"
-          :other: "{0} Mb"
-        :digital-kilobyte:
-          :one: kB‏{0}
-          :two: "{0} kB"
-          :other: "{0} kB"
         :digital-byte:
           :one: B‏{0}
           :two: B‏{0}
@@ -1603,36 +1561,16 @@
           :two: "{0} kWh/100km"
           :many: "{0} kWh/100km"
           :other: "{0} kWh"
-        :graphics-pixel:
-          :one: px ‏{0}
-          :two: px ‏{0}
-          :many: px ‏{0}
-          :other: px ‏{0}
-        :graphics-megapixel:
-          :one: MP ‏{0}
-          :two: MP ‏{0}
-          :many: MP ‏{0}
-          :other: MP ‏{0}
         :graphics-pixel-per-centimeter:
           :one: ppcm‏{0}
           :two: ppcm‏{0}
           :many: ppcm‏{0}
           :other: ppcm‏{0}
-        :graphics-pixel-per-inch:
-          :one: ppi ‏{0}
-          :two: ppi ‏{0}
-          :many: ppi ‏{0}
-          :other: ppi ‏{0}
         :graphics-dot-per-centimeter:
           :one: "‎dpcm‏{0}"
           :two: "‎dpcm‏{0}"
           :many: "‎dpcm‏{0}"
           :other: "‎dpcm‏{0}"
-        :graphics-dot:
-          :one: נק' קטנה אחת ({0})
-          :two: "{0} נק' קטנות"
-          :many: "{0} נק' קטנות"
-          :other: "{0} נק' קטנות"
         :mass-tonne:
           :one: "{0} t"
           :two: "{0} t"
@@ -1657,11 +1595,6 @@
           :one: "{0} B"
           :two: "{0} B"
           :other: "{0} B"
-        :volume-cubic-meter:
-          :one: '{0} מ"ק'
-          :two: '{0} מ"ק'
-          :many: '{0} מ"ק'
-          :other: '{0} מ"ק'
         :volume-gallon-imperial:
           :one: "{0}/galIm"
           :two: "{0}/galIm"
@@ -1672,10 +1605,6 @@
           :two: "{0}dsp-Imp"
           :many: "{0}dsp-Imp"
           :other: "{0}dsp-Imp"
-        :force-kilogram-force:
-          :one: '{0} ק"ג כוח'
-          :two: '{0} ק"ג כוח'
-          :other: '{0} ק"ג כוח'
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

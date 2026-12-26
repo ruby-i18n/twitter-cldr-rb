@@ -367,14 +367,16 @@
             :relative:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1}, {0}"
         :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{0} {1}"
@@ -400,6 +402,9 @@
         :GyMMM: MMM y G
         :GyMMMd: d MMM y G
         :GyMMMEd: E, d MMM y G
+        :GyMMMM: MMMM y G
+        :GyMMMMd: d MMMM y G
+        :GyMMMMEd: E, d MMMM y G
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -419,6 +424,7 @@
         :MMMd: dd MMM
         :MMMEd: E, dd MMM
         :MMMMd: d MMMM
+        :MMMMEd: E d MMMM
         :MMMMW: "'week' W 'of' MMMM"
         :ms: mm:ss
         :y: "y"
@@ -432,4 +438,26 @@
         :yQQQ: QQQ y
         :yQQQQ: QQQQ y
         :yw: "'week' w 'of' Y"
+        :GyMMMddd: MMM ddd, y G
+        :GyMMMEddd: E, ddd MMM y G
+        :GyMMMMddd: ddd MMMM y G
+        :GyMMMMEddd: E, ddd MMMM y G
+        :MMMddd: ddd MMM
+        :MMMEddd: E ddd MMM
+        :MMMMddd: ddd MMMM
+        :MMMMEddd: E ddd MMMM
+        :yMMMddd: ddd MMM y
+        :yMMMEddd: E, ddd MMM y
+        :yMMMMd: d MMMM y
+        :yMMMMddd: MMMM ddd, y
+        :yMMMMEd: E, d MMMM y
+        :yMMMMEddd: E, MMMM ddd, y
+        :yy: "’yy"
+        :yyMMM: MMM ’yy
+        :yyMMMd: d MMM ’yy
+        :GyMMMEEEEd: EEEE, d MMM y G
         :MMdd: dd/MM
+        :MMMEEEEd: EEEE d MMM
+        :MMMMEEEEd: EEEE d MMMM
+        :yMMMEEEEd: EEEE, d MMM y
+        :yMMMMEEEEd: EEEE, d MMMM y

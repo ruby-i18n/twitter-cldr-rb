@@ -90,15 +90,9 @@
         :digital-terabit:
           :one: "{0} ტერაბიტი"
           :other: "{0} ტერაბიტი"
-        :digital-gigabyte:
-          :one: "{0} გიგაბაიტი"
-          :other: "{0} გიგაბაიტი"
         :digital-gigabit:
           :one: "{0} გიგაბიტი"
           :other: "{0} გიგაბიტი"
-        :digital-megabyte:
-          :one: "{0} მეგაბაიტი"
-          :other: "{0} მეგაბაიტი"
         :digital-megabit:
           :one: "{0} მეგაბიტი"
           :other: "{0} მეგაბიტი"
@@ -706,9 +700,13 @@
           :one: "{0} აშშ თერმი"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} ნ"
           :one: "{0} ნ"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} კვტსთ/100კმ"
           :one: "{0} კვტსთ/100კმ"
@@ -778,6 +776,8 @@
         :length-inch:
           :other: "{0} დუიმი"
           :one: "{0} დუიმი"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} პს"
           :one: "{0} პს"
@@ -1164,15 +1164,6 @@
         :angle-arc-second:
           :one: "{0} წმ"
           :other: "{0} წმ"
-        :concentr-part:
-          :one: "{0} წ."
-          :other: "{0} წ."
-        :concentr-mole:
-          :one: "{0} მოლ"
-          :other: "{0} მოლ"
-        :concentr-ofglucose:
-          :one: "{0} Glc"
-          :other: "{0} Glc"
         :consumption-liter-per-100-kilometer:
           :one: "{0}ლ/100კმ"
           :other: "{0}ლ/100კმ"
@@ -1200,9 +1191,6 @@
         :energy-kilowatt-hour:
           :one: "{0} კვტ.სთ"
           :other: "{0} კვტ.სთ"
-        :force-newton:
-          :one: "{0} ნ"
-          :other: "{0} ნ"
         :graphics-pixel-per-inch:
           :one: "{0} პიქს/დუიმი"
           :other: "{0} პიქს/დუიმი"
@@ -1266,48 +1254,6 @@
         :volume-dram:
           :one: "{0} ბრიტანული თხევადი დრაქმა"
           :other: "{0} ბრიტანული თხევადი დრაქმა"
-        :angle-steradian:
-          :one: "{0} სრ"
-          :other: "{0} სრ"
-        :concentr-katal:
-          :one: "{0} კატ"
-          :other: "{0} კატ"
-        :electric-coulomb:
-          :one: "{0} კულ"
-          :other: "{0} კულ"
-        :electric-farad:
-          :one: "{0} ფ"
-          :other: "{0} ფ"
-        :electric-henry:
-          :one: "{0} ჰ"
-          :other: "{0} ჰ"
-        :electric-siemens:
-          :one: "{0} სიმ"
-          :other: "{0} სიმ"
-        :energy-calorie-it:
-          :one: "{0} კალ-IT"
-          :other: "{0} კალ-IT"
-        :energy-becquerel:
-          :one: "{0} ბკ"
-          :other: "{0} ბკ"
-        :energy-sievert:
-          :one: "{0} ზვ"
-          :other: "{0} ზვ"
-        :energy-gray:
-          :one: "{0} გრ"
-          :other: "{0} გრ"
-        :force-kilogram-force:
-          :one: "{0} კგძ"
-          :other: "{0} კგძ"
-        :magnetic-tesla:
-          :one: "{0} ტლ"
-          :other: "{0} ტლ"
-        :magnetic-weber:
-          :one: "{0} ვბ"
-          :other: "{0} ვბ"
-        :speed-light-speed:
-          :one: "{0} სინათლის სიჩქ."
-          :other: "{0}-მაგი სინათლის სიჩქ."
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

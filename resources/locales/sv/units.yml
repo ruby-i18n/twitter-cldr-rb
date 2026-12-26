@@ -63,9 +63,6 @@
         :concentr-item:
           :one: "{0} objekts"
           :other: "{0} objekts"
-        :concentr-part:
-          :one: "{0} del"
-          :other: "{0} delar"
         :concentr-part-per-1e6:
           :one: "{0} miljondels"
           :other: "{0} miljondelars"
@@ -236,7 +233,7 @@
           :other: "{0} pixlar per centimeters"
         :graphics-pixel-per-inch:
           :one: "{0} pixel per tum"
-          :other: "{0} pixel per tum"
+          :other: "{0} pixlar per tum"
         :graphics-dot-per-centimeter:
           :one: "{0} punkt per centimeter"
           :other: "{0} punkter per centimeter"
@@ -244,8 +241,8 @@
           :one: "{0} punkt per tum"
           :other: "{0} punkter per tum"
         :graphics-dot:
-          :one: "{0} punkt"
-          :other: "{0} punkter"
+          :one: "{0} bildpunkt"
+          :other: "{0} bildpunkter"
         :length-earth-radius:
           :one: "{0} jordradie"
           :other: "{0} jordradie"
@@ -724,8 +721,12 @@
           :one: "{0} am. therm"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100 km"
           :one: "{0} kWh/100 km"
@@ -779,6 +780,8 @@
         :length-inch:
           :other: "{0} tum"
           :one: "{0} tum"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} parsec"
           :one: "{0} parsec"
@@ -983,7 +986,6 @@
           :one: "{0} fl oz"
         :volume-fluid-ounce-imperial:
           :other: "{0} fl oz Imp."
-          :one: "{0} fl oz Imp."
         :volume-tablespoon:
           :other: "{0} msk"
           :one: "{0} msk"
@@ -1113,8 +1115,8 @@
           :one: "{0} dpi"
           :other: "{0} dpi"
         :graphics-dot:
-          :one: "{0} p"
-          :other: "{0} p"
+          :one: "{0} bildpunkt"
+          :other: "{0} bildpunkter"
       :narrow:
         :acceleration-g-force:
           :one: "{0}G"
@@ -1332,12 +1334,18 @@
         :frequency-hertz:
           :one: "{0}Hz"
           :other: "{0}Hz"
+        :graphics-pixel:
+          :one: "{0}px"
+          :other: "{0} px"
         :graphics-megapixel:
           :one: "{0}mpx"
           :other: "{0}mpx"
         :graphics-pixel-per-centimeter:
           :one: "{0}px/cm"
           :other: "{0}px/cm"
+        :graphics-pixel-per-inch:
+          :one: "{0}px/tum"
+          :other: "{0}px/tum"
         :graphics-dot-per-centimeter:
           :one: "{0}dpcm"
           :other: "{0}dpcm"
@@ -1488,9 +1496,6 @@
         :pressure-millimeter-ofhg:
           :one: "{0}mmHg"
           :other: "{0}mmHg"
-        :pressure-ofhg:
-          :one: "{0} Hg"
-          :other: "{0} Hg"
         :pressure-pound-force-per-square-inch:
           :one: "{0}psi"
           :other: "{0}psi"
@@ -1590,9 +1595,6 @@
         :volume-cup-metric:
           :one: "{0}mcup"
           :other: "{0}mcup"
-        :volume-fluid-ounce-metric:
-          :one: "{0} fl oz m."
-          :other: "{0} fl oz m."
         :volume-acre-foot:
           :one: "{0}en.td·fot"
           :other: "{0}en.td·fot"
@@ -1650,12 +1652,6 @@
         :volume-quart-imperial:
           :one: "{0}br.qt"
           :other: "{0}br.qt"
-        :electric-henry:
-          :one: "{0} H"
-          :other: "{0} H"
-        :electric-siemens:
-          :one: "{0} S"
-          :other: "{0} S"
         :energy-calorie-it:
           :one: "{0} calIT"
           :other: "{0} calIT"

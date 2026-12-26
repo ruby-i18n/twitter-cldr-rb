@@ -779,8 +779,12 @@
           :other: "{0} US therm"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100 km"
           :one: "{0} kWh/100 km"
@@ -829,6 +833,8 @@
         :length-inch:
           :other: "{0} in"
           :one: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1349,27 +1355,9 @@
         :angle-steradian:
           :one: "{0}sr"
           :other: "{0}sr"
-        :electric-coulomb:
-          :one: "{0} C"
-          :other: "{0} C"
-        :electric-farad:
-          :one: "{0} F"
-          :other: "{0} F"
-        :electric-henry:
-          :one: "{0} H"
-          :other: "{0} H"
-        :electric-siemens:
-          :one: "{0} S"
-          :other: "{0} S"
         :energy-calorie-it:
           :one: "{0} kcal [IT]"
           :other: "{0} kcal [IT]"
-        :energy-sievert:
-          :one: "{0} Sv"
-          :other: "{0} Sv"
-        :energy-gray:
-          :one: "{0} Gy"
-          :other: "{0} Gy"
         :magnetic-tesla:
           :one: "{0}T"
           :other: "{0}T"
@@ -1385,9 +1373,6 @@
         :volume-fluid-ounce-metric:
           :one: "{0} m. fl. oz."
           :other: "{0} m. fl. oz."
-        :concentr-katal:
-          :one: "{0} kat"
-          :other: "{0} kat"
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

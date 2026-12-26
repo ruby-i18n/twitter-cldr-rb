@@ -493,8 +493,8 @@
           :one: "{0} teekuppia"
           :other: "{0} teekuppia"
         :volume-fluid-ounce-metric:
-          :one: "{0} nesteunssi"
-          :other: "{0} nesteunssia"
+          :one: "{0} nesteunssi – m"
+          :other: "{0} nesteunssia – m"
         :volume-acre-foot:
           :one: "{0} eekkerijalka"
           :other: "{0} eekkerijalkaa"
@@ -513,9 +513,6 @@
         :volume-pint:
           :one: "{0} pint"
           :other: "{0} pinttiä"
-        :volume-cup:
-          :one: "{0} kuppi"
-          :other: "{0} kuppia"
         :volume-fluid-ounce:
           :one: "{0} nesteunssi"
           :other: "{0} nesteunssia"
@@ -579,9 +576,6 @@
         :magnetic-weber:
           :one: "{0} weber"
           :other: "{0} weberiä"
-        :speed-light-speed:
-          :one: "{0} valon nopeus"
-          :other: "{0} valon nopeus"
         :concentr-part-per-1e9:
           :one: "{0} miljardisosaa"
           :other: "{0} miljardisosaa"
@@ -754,8 +748,12 @@
           :other: "{0} US therm"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100 km"
           :one: "{0} kWh/100 km"
@@ -803,6 +801,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1182,9 +1182,6 @@
         :concentr-item:
           :one: "{0} kohde"
           :other: "{0} kohdetta"
-        :concentr-part:
-          :one: "{0} osa"
-          :other: "{0} osa"
         :concentr-part-per-1e6:
           :one: "{0}ppm"
           :other: "{0}ppm"
@@ -1503,6 +1500,9 @@
         :pressure-millimeter-ofhg:
           :one: "{0}mmHg"
           :other: "{0}mmHg"
+        :pressure-ofhg:
+          :one: "{0} Hg"
+          :other: "{0} Hg"
         :pressure-pound-force-per-square-inch:
           :one: "{0}psi"
           :other: "{0}psi"
@@ -1656,9 +1656,45 @@
         :volume-quart-imperial:
           :one: "{0}qt br."
           :other: "{0}qt br."
+        :angle-steradian:
+          :one: "{0} sr"
+          :other: "{0} sr"
+        :concentr-katal:
+          :one: "{0} kat"
+          :other: "{0} kat"
+        :electric-coulomb:
+          :one: "{0} C"
+          :other: "{0} C"
+        :electric-farad:
+          :one: "{0} F"
+          :other: "{0} F"
+        :electric-henry:
+          :one: "{0} H"
+          :other: "{0} H"
+        :electric-siemens:
+          :one: "{0} S"
+          :other: "{0} S"
+        :energy-calorie-it:
+          :one: "{0} cal-IT"
+          :other: "{0} cal-IT"
+        :energy-becquerel:
+          :one: "{0} Bq"
+          :other: "{0} Bq"
+        :energy-sievert:
+          :one: "{0} Sv"
+          :other: "{0} Sv"
+        :energy-gray:
+          :one: "{0} Gy"
+          :other: "{0} Gy"
         :force-kilogram-force:
           :one: "{0} kp"
           :other: "{0} kp"
+        :magnetic-tesla:
+          :one: "{0} T"
+          :other: "{0} T"
+        :magnetic-weber:
+          :one: "{0} Wb"
+          :other: "{0} Wb"
         :speed-light-speed:
           :one: "{0}valon nopeus"
           :other: "{0}valon nopeus"

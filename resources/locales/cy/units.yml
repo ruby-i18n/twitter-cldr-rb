@@ -1469,8 +1469,12 @@
           :other: "{0} US therm"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -1532,6 +1536,8 @@
           :two: "{0} fodfedd"
           :few: "{0} modfedd"
           :many: "{0} modfedd"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -2100,13 +2106,6 @@
           :few: "{0} kt"
           :many: "{0} kt"
           :other: "{0}kt"
-        :concentr-part:
-          :zero: "{0} rhan"
-          :one: "{0} rhan"
-          :two: "{0} rhan"
-          :few: "{0} rhan"
-          :many: "{0} rhan"
-          :other: "{0} rhan"
         :consumption-liter-per-kilometer:
           :zero: "{0}L/km"
           :one: "{0}L/km"
@@ -2802,11 +2801,11 @@
           :other: "{0}gal"
         :volume-gallon-imperial:
           :zero: "{0} gal Imp."
-          :one: "{0}galIm"
+          :one: "{0}gal-Im"
           :two: "{0} gal Imp."
           :few: "{0} gal Imp."
           :many: "{0} gal Imp."
-          :other: "{0}galIm"
+          :other: "{0}gal-Im"
         :volume-quart:
           :zero: "{0} qt"
           :one: "{0}qt"
@@ -2837,11 +2836,11 @@
           :other: "{0}fl oz Im"
         :volume-tablespoon:
           :zero: "{0} tbsp"
-          :one: "{0}tbsp"
+          :one: "{0} Llond llwy fwrdd"
           :two: "{0} tbsp"
           :few: "{0} tbsp"
           :many: "{0} tbsp"
-          :other: "{0}tbsp"
+          :other: "{0} Llond llwy fwrdd"
         :volume-dessert-spoon-imperial:
           :zero: "{0} dstspn Imp"
           :one: "{0}dsp-Imp"
@@ -2884,76 +2883,6 @@
           :few: "{0} qt Imp."
           :many: "{0} qt Imp."
           :other: "{0}qt-Imp."
-        :angle-steradian:
-          :zero: "{0} sr"
-          :one: "{0} sr"
-          :two: "{0} sr"
-          :few: "{0} sr"
-          :many: "{0} sr"
-          :other: "{0} sr"
-        :electric-coulomb:
-          :zero: "{0} C"
-          :one: "{0} C"
-          :two: "{0} C"
-          :few: "{0} C"
-          :many: "{0} C"
-          :other: "{0} C"
-        :electric-farad:
-          :zero: "{0} F"
-          :one: "{0} F"
-          :two: "{0} F"
-          :few: "{0} F"
-          :many: "{0} F"
-          :other: "{0} F"
-        :electric-henry:
-          :zero: "{0} H"
-          :one: "{0} H"
-          :two: "{0} H"
-          :few: "{0} H"
-          :many: "{0} H"
-          :other: "{0} H"
-        :electric-siemens:
-          :zero: "{0} S"
-          :one: "{0} S"
-          :two: "{0} S"
-          :few: "{0} S"
-          :many: "{0} S"
-          :other: "{0} S"
-        :energy-becquerel:
-          :zero: "{0} Bq"
-          :one: "{0} Bq"
-          :two: "{0} Bq"
-          :few: "{0} Bq"
-          :many: "{0} Bq"
-          :other: "{0} Bq"
-        :energy-sievert:
-          :zero: "{0} Sv"
-          :one: "{0} Sv"
-          :two: "{0} Sv"
-          :few: "{0} Sv"
-          :many: "{0} Sv"
-          :other: "{0} Sv"
-        :energy-gray:
-          :zero: "{0} Gy"
-          :one: "{0} Gy"
-          :two: "{0} Gy"
-          :few: "{0} Gy"
-          :many: "{0} Gy"
-          :other: "{0} Gy"
-        :magnetic-tesla:
-          :zero: "{0} T"
-          :one: "{0} T"
-          :two: "{0} T"
-          :few: "{0} T"
-          :many: "{0} T"
-          :other: "{0} T"
-        :magnetic-weber:
-          :zero: "{0} Wb"
-          :one: "{0} Wb"
-          :two: "{0} Wb"
-          :few: "{0} Wb"
-          :many: "{0} Wb"
-          :other: "{0} Wb"
         :speed-light-speed:
           :zero: "{0} golau"
           :one: "{0} golau"

@@ -634,7 +634,6 @@
           :other: "{0}‱"
         :concentr-mole:
           :other: "{0} mol"
-          :one: "{0} mol"
         :concentr-ofglucose:
           :other: "{0} Glc"
           :one: "{0} Glc"
@@ -738,8 +737,12 @@
           :one: "{0} амер. терм. ед."
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100 km"
           :one: "{0} kWh/100 km"
@@ -788,6 +791,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1106,12 +1111,6 @@
         :area-square-mile:
           :one: "{0} кв. миля"
           :other: "{0} кв. мили"
-        :concentr-part:
-          :one: "{0} част"
-          :other: "{0} част"
-        :concentr-mole:
-          :one: "{0} mol"
-          :other: "{0} mol"
         :duration-year:
           :one: "{0} г."
           :other: "{0} г."
@@ -1139,24 +1138,6 @@
         :volume-dessert-spoon-imperial:
           :one: "{0} брит. дес. лъж."
           :other: "{0} брит. дес. лъж."
-        :concentr-katal:
-          :one: "{0} kat"
-          :other: "{0} kat"
-        :energy-calorie-it:
-          :one: "{0} cal-IT"
-          :other: "{0} cal-IT"
-        :energy-gray:
-          :one: "{0} Gy"
-          :other: "{0} Gy"
-        :force-kilogram-force:
-          :one: "{0} kgf"
-          :other: "{0} kgf"
-        :magnetic-tesla:
-          :one: "{0} T"
-          :other: "{0} T"
-        :magnetic-weber:
-          :one: "{0} Wb"
-          :other: "{0} Wb"
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

@@ -342,14 +342,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1}, {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -375,6 +377,9 @@
         :GyMMM: MMM y G
         :GyMMMd: MMM d, y G
         :GyMMMEd: E, MMM d, y G
+        :GyMMMM: MMMM y G
+        :GyMMMMd: MMMM d, y G
+        :GyMMMMEd: E, MMMM d, y G
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -394,6 +399,7 @@
         :MMMd: MMM d
         :MMMEd: E, MMM d
         :MMMMd: MMMM d
+        :MMMMEd: E, MMMM d
         :MMMMW: "'linggo' W 'ng' MMMM"
         :ms: mm:ss
         :y: "y"
@@ -407,5 +413,6 @@
         :yQQQ: QQQ y
         :yQQQQ: QQQQ y
         :yw: "'linggo' w 'ng' Y"
-        :MMMMEd: E, MMMM d
         :yMM: MM/y
+        :yMMMMd: MMMM d, y
+        :yMMMMEd: E, MMMM d, y

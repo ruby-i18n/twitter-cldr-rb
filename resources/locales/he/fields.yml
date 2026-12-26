@@ -6,9 +6,9 @@
     :year:
       :display_name: שנה
       :relative:
-        -1: השנה שעברה
+        -1: בשנה שעברה
         0: השנה
-        1: השנה הבאה
+        1: בשנה הבאה
       :relative_time:
         :future:
           :one: בעוד שנה
@@ -20,6 +20,10 @@
           :other: לפני {0} שנים
     :year-short:
       :display_name: שנ׳
+      :relative:
+        -1: בשנה שעברה
+        0: השנה
+        1: בשנה הבאה
       :relative_time:
         :future:
           :one: בעוד שנה
@@ -30,15 +34,15 @@
           :two: לפני שנתיים ({0})
           :other: לפני {0} שנים
     :year-narrow:
+      :relative:
+        -1: בשנה שעברה
+        0: השנה
+        1: בשנה הבאה
       :relative_time:
         :future:
           :one: בעוד שנה ({0})
           :two: בעוד שנתיים ({0})
           :other: בעוד {0} שנים
-        :past:
-          :one: לפני שנה ({0})
-          :two: לפני שנתיים ({0})
-          :other: לפני {0} שנים
     :quarter:
       :display_name: רבעון
       :relative:
@@ -67,22 +71,12 @@
           :two: לפני {0} רבע׳
           :many: לפני {0} רבע׳
           :other: לפני {0} רבע׳
-    :quarter-narrow:
-      :relative_time:
-        :future:
-          :one: בעוד רבע׳ אחד ({0})
-          :two: בעוד {0} רבע׳
-          :other: בעוד {0} רבע׳
-        :past:
-          :one: לפני רבע׳ אחד ({0})
-          :two: לפני {0} רבע׳
-          :other: לפני {0} רבע׳
     :month:
       :display_name: חודש
       :relative:
-        -1: החודש שעבר
+        -1: בחודש שעבר
         0: החודש
-        1: החודש הבא
+        1: בחודש הבא
       :relative_time:
         :future:
           :one: בעוד חודש ({0})
@@ -94,7 +88,15 @@
           :other: לפני {0} חודשים
     :month-short:
       :display_name: חו׳
+      :relative:
+        -1: בחודש שעבר
+        0: החודש
+        1: בחודש הבא
     :month-narrow:
+      :relative:
+        -1: בחודש שעבר
+        0: החודש
+        1: בחודש הבא
       :relative_time:
         :future:
           :one: בעוד חו׳
@@ -109,9 +111,9 @@
     :week:
       :display_name: שבוע
       :relative:
-        -1: השבוע שעבר
+        -1: בשבוע שעבר
         0: השבוע
-        1: השבוע הבא
+        1: בשבוע הבא
       :relative_time:
         :future:
           :one: בעוד שבוע ({0})
@@ -123,6 +125,10 @@
           :other: לפני {0} שבועות
     :week-short:
       :display_name: שב׳
+      :relative:
+        -1: בשבוע שעבר
+        0: השבוע
+        1: בשבוע הבא
       :relative_time:
         :future:
           :one: בעוד שב׳ ({0})
@@ -135,11 +141,10 @@
           :many: לפני {0} שב׳
           :other: לפני {0} שב׳
     :week-narrow:
-      :relative_time:
-        :past:
-          :one: לפני שב׳ ({0})
-          :two: לפני שבועיים ({0})
-          :other: לפני {0} שב׳
+      :relative:
+        -1: בשבוע שעבר
+        0: השבוע
+        1: בשבוע הבא
     :weekOfMonth:
       :display_name: השבוע בחודש
     :day:
@@ -165,20 +170,6 @@
           :one: בעוד יום אחד ({0})
           :two: בעוד יומיים ({0})
           :other: בעוד {0} ימים
-        :past:
-          :one: לפני יום אחד ({0})
-          :two: לפני יומיים ({0})
-          :other: לפני {0} ימים
-    :day-narrow:
-      :relative_time:
-        :future:
-          :one: בעוד יום אחד ({0})
-          :two: בעוד יומיים ({0})
-          :other: בעוד {0} ימים
-        :past:
-          :one: לפני יום אחד ({0})
-          :two: לפני יומיים ({0})
-          :other: לפני {0} ימים
     :dayOfYear:
       :display_name: יום בשנה
     :weekday:
@@ -194,11 +185,11 @@
         1: ביום ראשון הבא
       :relative_time:
         :future:
-          :one: בעוד יום ראשון {0}
+          :one: בעוד יום ראשון אחד ({0})
           :two: בעוד {0} ימי ראשון
           :other: בעוד {0} ימי ראשון
         :past:
-          :one: לפני יום ראשון {0}
+          :one: לפני יום ראשון אחד ({0})
           :two: לפני {0} ימי ראשון
           :other: לפני {0} ימי ראשון
     :sun-short:
@@ -206,18 +197,6 @@
         -1: יום א׳ שעבר
         0: יום א׳
         1: יום א׳ הבא
-      :relative_time:
-        :future:
-          :one: בעוד יום א׳ אחד ({0})
-          :two: בעוד {0} ימי א׳
-          :many: בעוד {0} ימי א׳
-          :other: בעוד {0} ימי א׳
-        :past:
-          :one: לפני יום א׳ אחד ({0})
-          :two: לפני {0} ימי א׳
-          :many: לפני {0} ימי א׳
-          :other: לפני {0} ימי א׳
-    :sun-narrow:
       :relative_time:
         :future:
           :one: בעוד יום א׳ אחד ({0})
@@ -259,18 +238,6 @@
           :two: לפני {0} ימי ב׳
           :many: לפני {0} ימי ב׳
           :other: לפני {0} ימי ב׳
-    :mon-narrow:
-      :relative_time:
-        :future:
-          :one: בעוד יום ב׳ אחד ({0})
-          :two: בעוד {0} ימי ב׳
-          :many: בעוד {0} ימי ב׳
-          :other: בעוד {0} ימי ב׳
-        :past:
-          :one: לפני יום ב׳ אחד ({0})
-          :two: לפני {0} ימי ב׳
-          :many: לפני {0} ימי ב׳
-          :other: לפני {0} ימי ב׳
     :tue:
       :relative:
         -1: יום שלישי שעבר
@@ -290,18 +257,6 @@
         -1: יום ג׳ שעבר
         0: יום ג׳
         1: יום ג׳ הבא
-      :relative_time:
-        :future:
-          :one: בעוד יום ג׳ אחד ({0})
-          :two: בעוד {0} ימי ג׳
-          :many: בעוד {0} ימי ג׳
-          :other: בעוד {0} ימי ג׳
-        :past:
-          :one: לפני יום ג׳ אחד ({0})
-          :two: לפני {0} ימי ג׳
-          :many: לפני {0} ימי ג׳
-          :other: לפני {0} ימי ג׳
-    :tue-narrow:
       :relative_time:
         :future:
           :one: בעוד יום ג׳ אחד ({0})
@@ -343,18 +298,6 @@
           :two: לפני {0} ימי ד׳
           :many: לפני {0} ימי ד׳
           :other: לפני {0} ימי ד׳
-    :wed-narrow:
-      :relative_time:
-        :future:
-          :one: בעוד יום ד׳ אחד ({0})
-          :two: בעוד {0} ימי ד׳
-          :many: בעוד {0} ימי ד׳
-          :other: בעוד {0} ימי ד׳
-        :past:
-          :one: לפני יום ד׳ אחד ({0})
-          :two: לפני {0} ימי ד׳
-          :many: לפני {0} ימי ד׳
-          :other: לפני {0} ימי ד׳
     :thu:
       :relative:
         -1: יום חמישי שעבר
@@ -374,18 +317,6 @@
         -1: יום ה׳ שעבר
         0: יום ה׳
         1: יום ה׳ הבא
-      :relative_time:
-        :future:
-          :one: בעוד יום ה׳ אחד ({0})
-          :two: בעוד {0} ימי ה׳
-          :many: בעוד {0} ימי ה׳
-          :other: בעוד {0} ימי ה׳
-        :past:
-          :one: לפני יום ה׳ אחד ({0})
-          :two: לפני {0} ימי ה׳
-          :many: לפני {0} ימי ה׳
-          :other: לפני {0} ימי ה׳
-    :thu-narrow:
       :relative_time:
         :future:
           :one: בעוד יום ה׳ אחד ({0})
@@ -427,18 +358,6 @@
           :two: לפני {0} ימי ו׳
           :many: לפני {0} ימי ו׳
           :other: לפני {0} ימי ו׳
-    :fri-narrow:
-      :relative_time:
-        :future:
-          :one: בעוד יום ו׳ אחד ({0})
-          :two: בעוד {0} ימי ו׳
-          :many: בעוד {0} ימי ו׳
-          :other: בעוד {0} ימי ו׳
-        :past:
-          :one: לפני יום ו׳ אחד ({0})
-          :two: לפני {0} ימי ו׳
-          :many: לפני {0} ימי ו׳
-          :other: לפני {0} ימי ו׳
     :sat:
       :relative:
         -1: יום שבת שעבר
@@ -458,25 +377,6 @@
         -1: שבת שעברה
         0: שבת
         1: שבת הבאה
-      :relative_time:
-        :future:
-          :one: בעוד שבת אחת ({0})
-          :two: בעוד {0} שבתות
-          :other: בעוד {0} שבתות
-        :past:
-          :one: לפני שבת אחת ({0})
-          :two: לפני {0} שבתות
-          :other: לפני {0} שבתות
-    :sat-narrow:
-      :relative_time:
-        :future:
-          :one: בעוד שבת אחת ({0})
-          :two: בעוד {0} שבתות
-          :other: בעוד {0} שבתות
-        :past:
-          :one: לפני שבת אחת ({0})
-          :two: לפני {0} שבתות
-          :other: לפני {0} שבתות
     :dayperiod-short:
       :display_name: AM/PM
     :dayperiod:
@@ -508,15 +408,6 @@
           :other: לפני {0} שע׳
     :hour-narrow:
       :display_name: שע׳
-      :relative_time:
-        :future:
-          :one: בעוד שעה ({0})
-          :two: בעוד שעתיים ({0})
-          :other: בעוד {0} שע׳
-        :past:
-          :one: לפני שע׳ ({0})
-          :two: לפני שעתיים ({0})
-          :other: לפני {0} שע׳
     :minute:
       :display_name: דקה
       :relative:
@@ -559,28 +450,31 @@
           :two: לפני שתי שניות
           :other: לפני {0} שניות
     :second-short:
-      :display_name: שנ׳
+      :display_name: שני׳
       :relative_time:
         :future:
-          :one: בעוד שנ׳ ({0})
-          :two: בעוד {0} שנ׳
-          :many: בעוד {0} שנ׳
-          :other: בעוד {0} שנ׳
+          :one: בעוד שני׳ ({0})
+          :two: בעוד {0} שני׳
+          :many: בעוד {0} שני׳
+          :other: בעוד {0} שני׳
         :past:
-          :one: לפני שנ׳ ({0})
-          :two: לפני שתי שנ׳
-          :many: לפני {0} שנ׳
-          :other: לפני {0} שנ׳
+          :one: לפני שני׳ ({0})
+          :two: לפני שתי שני׳
+          :many: לפני {0} שני׳
+          :other: לפני {0} שני׳
     :second-narrow:
+      :display_name: שני׳
       :relative_time:
         :future:
-          :one: בעוד שנ׳ ({0})
-          :two: בעוד {0} שנ׳
-          :other: בעוד {0} שנ׳
+          :one: בעוד שני׳ ({0})
+          :two: בעוד {0} שני׳
+          :many: בעוד {0} שני׳
+          :other: בעוד {0} שני׳
         :past:
-          :one: לפני שנ׳ ({0})
-          :two: לפני שתי שנ׳
-          :other: לפני {0} שנ׳
+          :one: לפני שני׳ ({0})
+          :two: לפני שתי שני׳
+          :many: לפני {0} שני׳
+          :other: לפני {0} שני׳
     :zone:
       :display_name: אזור זמן
     :zone-short:

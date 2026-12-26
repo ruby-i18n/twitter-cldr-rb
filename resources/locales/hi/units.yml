@@ -235,7 +235,7 @@
           :one: "{0} पिकोमीटर"
           :other: "{0} पिकोमीटर"
         :length-yard:
-          :one: "{0} यार्ड"
+          :one: "{0} गज़"
           :other: "{0} गज़"
         :length-foot:
           :one: "{0} फुट"
@@ -354,6 +354,9 @@
         :speed-mile-per-hour:
           :one: "{0} मील प्रति घंटा"
           :other: "{0} मील प्रति घंटा"
+        :speed-beaufort:
+          :one: बोफ़र्ट {0}
+          :other: बोफ़र्ट {0}
         :temperature-generic:
           :one: "{0} डिग्री"
           :other: "{0} डिग्री"
@@ -405,6 +408,12 @@
         :volume-milliliter:
           :one: "{0} मिलीलीटर"
           :other: "{0} मिलीलीटर"
+        :volume-pint-metric:
+          :one: "{0} मेट्रिक पाइंट"
+          :other: "{0} मेट्रिक पाइंट"
+        :volume-cup-metric:
+          :one: "{0} मेट्रिक कप"
+          :other: "{0} मेट्रिक कप"
         :volume-fluid-ounce-metric:
           :one: "{0} मेट्रिक फ़्लूड आउंस"
           :other: "{0} मेट्रिक फ़्लूड आउंस"
@@ -476,7 +485,10 @@
           :other: "{0} वेबर"
         :concentr-part-per-1e9:
           :one: "{0} पार्ट प्रति बिलियन"
-          :other: "{0} पार्ट्स प्रति बिलियन"
+          :other: "{0} पार्ट प्रति बिलियन"
+        :duration-night:
+          :one: "{0} रात"
+          :other: "{0} रातों"
       :short:
         :acceleration-g-force:
           :other: "{0} गु॰"
@@ -631,11 +643,11 @@
           :other: "{0} नैनो से॰"
           :one: "{0} नैनो से॰"
         :electric-ampere:
-          :other: "{0} ए॰"
-          :one: "{0} ए॰"
+          :other: "{0} A"
+          :one: "{0} A"
         :electric-milliampere:
-          :other: "{0} मि॰ ए॰"
-          :one: "{0} मि॰ ए॰"
+          :other: "{0} mA"
+          :one: "{0} mA"
         :electric-ohm:
           :other: "{0} Ω"
         :electric-volt:
@@ -661,9 +673,13 @@
           :one: "{0} यूएस थेर्म"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} न्यू॰"
           :one: "{0} न्यू॰"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -714,14 +730,16 @@
           :other: "{0} मील"
           :one: "{0} मील"
         :length-yard:
-          :other: "{0} यार्ड"
-          :one: "{0} यार्ड"
+          :other: "{0} गज़"
+          :one: "{0} गज़"
         :length-foot:
           :other: "{0} फ़ीट"
           :one: "{0} फ़ीट"
         :length-inch:
           :other: "{0} इंच"
           :one: "{0} इंच"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} पार्सेक"
           :one: "{0} पार्सेक"
@@ -825,16 +843,16 @@
         :pressure-atmosphere:
           :other: "{0} atm"
         :pressure-pascal:
-          :other: "{0} पा॰"
-          :one: "{0} पा॰"
+          :other: "{0} Pa"
+          :one: "{0} Pa"
         :pressure-hectopascal:
           :other: "{0} hPa"
         :pressure-kilopascal:
-          :other: "{0} किपा॰"
-          :one: "{0} किपा॰"
+          :other: "{0} kPa"
+          :one: "{0} kPa"
         :pressure-megapascal:
-          :other: "{0} मेपा॰"
-          :one: "{0} मेपा॰"
+          :other: "{0} MPa"
+          :one: "{0} MPa"
         :speed-kilometer-per-hour:
           :other: "{0} कि॰मी॰/घं॰"
           :one: "{0} कि॰मी॰/घं॰"
@@ -848,8 +866,8 @@
           :other: "{0} नॉट"
           :one: "{0} नॉट"
         :speed-beaufort:
-          :other: ब्यूफ़ोर्ट {0}
-          :one: ब्यूफ़ोर्ट {0}
+          :other: बोफ़र्ट {0}
+          :one: बोफ़र्ट {0}
         :temperature-generic:
           :other: "{0}°"
         :temperature-celsius:
@@ -905,8 +923,8 @@
           :other: "{0} मि॰ ली॰"
           :one: "{0} मि॰ ली॰"
         :volume-pint-metric:
-          :other: "{0} मीट्रिक पिंट"
-          :one: "{0} मीट्रिक पिंट"
+          :other: "{0} mpt"
+          :one: "{0} mpt"
         :volume-cup-metric:
           :other: "{0} मीट्रिक कप"
           :one: "{0} मीट्रिक कप"
@@ -1111,9 +1129,6 @@
         :area-square-inch:
           :one: "{0} व इं"
           :other: "{0} व इं"
-        :concentr-part:
-          :one: "{0} भाग"
-          :other: "{0} भाग"
         :consumption-liter-per-100-kilometer:
           :one: "{0} ली/100 किमी"
           :other: "{0} ली/100 किमी"
@@ -1138,18 +1153,15 @@
         :duration-nanosecond:
           :one: "{0} नैनो से"
           :other: "{0} नैनो से"
-        :energy-calorie:
-          :one: "{0} कै"
-          :other: "{0} कै"
+        :electric-ampere:
+          :one: "{0} A"
+          :other: "{0} A"
+        :electric-milliampere:
+          :one: "{0} mA"
+          :other: "{0} mA"
         :energy-foodcalorie:
           :one: "{0} कै"
           :other: "{0} कै"
-        :energy-kilojoule:
-          :one: "{0} किजू"
-          :other: "{0} किजू"
-        :energy-joule:
-          :one: "{0} जू"
-          :other: "{0} जू"
         :length-kilometer:
           :one: "{0} किमी"
           :other: "{0} किमी"
@@ -1165,9 +1177,9 @@
         :length-nanometer:
           :one: "{0} नैमी"
           :other: "{0} नैमी"
-        :length-picometer:
-          :one: "{0}पि॰मी॰"
-          :other: "{0}पि॰मी॰"
+        :length-yard:
+          :one: "{0} गज़"
+          :other: "{0} गज़"
         :length-foot:
           :one: "{0}′"
           :other: "{0}′"
@@ -1210,24 +1222,21 @@
         :mass-ounce:
           :one: "{0} औं॰"
           :other: "{0} औं॰"
-        :power-kilowatt:
-          :one: "{0} किवॉ"
-          :other: "{0} किवॉ"
-        :power-watt:
-          :one: "{0} वॉ"
-          :other: "{0} वॉ"
-        :power-horsepower:
-          :one: "{0} एचपी"
-          :other: "{0} एचपी"
-        :pressure-ofhg:
-          :one: "{0} Hg"
-          :other: "{0} Hg"
         :pressure-inch-ofhg:
           :one: '{0}" Hg'
           :other: '{0}" Hg'
         :pressure-millibar:
           :one: "{0}mb"
           :other: "{0}mb"
+        :pressure-pascal:
+          :one: "{0} Pa"
+          :other: "{0} Pa"
+        :pressure-kilopascal:
+          :one: "{0} kPa"
+          :other: "{0} kPa"
+        :pressure-megapascal:
+          :one: "{0} MPa"
+          :other: "{0} MPa"
         :speed-kilometer-per-hour:
           :one: "{0} किमी/घं"
           :other: "{0} किमी/घं"
@@ -1235,8 +1244,8 @@
           :one: "{0} मीप्रघं"
           :other: "{0} मीप्रघं"
         :speed-beaufort:
-          :one: ब्यूफ़ोर्ट{0}
-          :other: ब्यूफ़ोर्ट{0}
+          :one: B {0}
+          :other: B {0}
         :temperature-fahrenheit:
           :one: "{0}°F"
           :other: "{0}°F"
@@ -1267,6 +1276,9 @@
         :volume-milliliter:
           :one: "{0} मिली"
           :other: "{0} मिली"
+        :volume-pint-metric:
+          :one: "{0} mpt"
+          :other: "{0} mpt"
         :volume-acre-foot:
           :one: "{0} एकड़ फ़ीट"
           :other: "{0} एकड़ फ़ीट"
@@ -1279,9 +1291,6 @@
         :volume-gallon-imperial:
           :one: "{0} इम्पी गैलन"
           :other: "{0} इम्पी गैलन"
-        :volume-pint:
-          :one: "{0} पा"
-          :other: "{0} पा"
         :volume-fluid-ounce:
           :one: "{0} fl oz"
           :other: "{0} fl oz"
@@ -1306,15 +1315,6 @@
         :volume-quart-imperial:
           :one: "{0} qt-Imp."
           :other: "{0} qt-Imp."
-        :energy-becquerel:
-          :one: "{0} Bq"
-          :other: "{0} Bq"
-        :energy-sievert:
-          :one: "{0} Sv"
-          :other: "{0} Sv"
-        :energy-gray:
-          :one: "{0} Gy"
-          :other: "{0} Gy"
         :duration-night:
           :one: "{0}रात"
           :other: "{0}रातें"

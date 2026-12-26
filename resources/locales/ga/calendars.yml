@@ -317,14 +317,16 @@
             :atTime:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1} {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -350,6 +352,9 @@
         :GyMMM: MMM y G
         :GyMMMd: d MMM y G
         :GyMMMEd: E d MMM y G
+        :GyMMMM: MMMM y G
+        :GyMMMMd: MMMM d, y G
+        :GyMMMMEd: E, MMMM d, y G
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -369,6 +374,7 @@
         :MMMd: d MMM
         :MMMEd: E d MMM
         :MMMMd: d MMMM
+        :MMMMEd: E, MMMM d
         :MMMMW: 'MMMM: ''seachtain'' W'
         :ms: mm:ss
         :y: "y"
@@ -382,3 +388,5 @@
         :yQQQ: QQQ y
         :yQQQQ: QQQQ y
         :yw: "'seachtain' w 'in' Y"
+        :yMMMMd: MMMM d, y
+        :yMMMMEd: E, MMMM d, y

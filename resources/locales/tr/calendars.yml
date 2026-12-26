@@ -357,6 +357,7 @@
             :standard:
               :pattern: "{{date}} {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
         :day_of_week: "{0} {1}"
         :era: "{1} {0}"
@@ -365,6 +366,7 @@
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -374,7 +376,7 @@
         :Bhms: B h:mm:ss
         :d: d
         :E: ccc
-        :EBh: E h B
+        :EBh: E B h
         :EBhm: E B h:mm
         :EBhms: E B h:mm:ss
         :Ed: d E
@@ -384,12 +386,15 @@
         :Ehms: E a h:mm:ss
         :EHms: E HH:mm:ss
         :Gy: G y
-        :GyM: MM/y G
-        :GyMd: G dd.MM.y
-        :GyMEd: G dd.MM.y E
+        :GyM: G M/y
+        :GyMd: G d.M.y
+        :GyMEd: G d.M.y E
         :GyMMM: G MMM y
         :GyMMMd: G d MMM y
         :GyMMMEd: G d MMM y E
+        :GyMMMM: G MMMM y
+        :GyMMMMd: G d MMMM y
+        :GyMMMMEd: G d MMMM y E
         :h: a h
         :H: HH
         :hm: a h:mm
@@ -400,7 +405,7 @@
         :Hmsv: HH:mm:ss v
         :hmv: a h:mm v
         :Hmv: HH:mm v
-        :hv: h a v
+        :hv: a h v
         :Hv: HH v
         :M: L
         :Md: d/M
@@ -409,11 +414,12 @@
         :MMMd: d MMM
         :MMMEd: d MMM E
         :MMMMd: d MMMM
+        :MMMMEd: d MMMM E
         :MMMMW: MMMM 'ayının' W. 'haftası'
         :ms: mm:ss
         :y: "y"
         :yM: MM/y
-        :yMd: dd.MM.y
+        :yMd: d.M.y
         :yMEd: d.M.y E
         :yMMM: MMM y
         :yMMMd: d MMM y
@@ -422,6 +428,7 @@
         :yQQQ: y QQQ
         :yQQQQ: y QQQQ
         :yw: Y 'yılının' w. 'haftası'
-        :MMMMEd: d MMMM E
         :mmss: mm:ss
         :yMM: MM.y
+        :yMMMMd: d MMMM y
+        :yMMMMEd: d MMMM y E

@@ -1181,8 +1181,12 @@
           :many: "{0} thm"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100 km"
           :one: "{0} kWh/100 km"
@@ -1235,6 +1239,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1637,16 +1643,6 @@
           :few: "{0} mb"
           :many: "{0} mb"
           :other: "{0} mb"
-        :volume-fluid-ounce-metric:
-          :one: "{0} fl oz m"
-          :few: "{0} fl oz m"
-          :many: "{0} fl oz m"
-          :other: "{0} fl oz m"
-        :force-kilogram-force:
-          :one: "{0} kp"
-          :few: "{0} kp"
-          :many: "{0} kp"
-          :other: "{0} kp"
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

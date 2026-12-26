@@ -118,11 +118,6 @@
           :few: "{0} базісныя пункты"
           :many: "{0} базісных пунктаў"
           :other: "{0} базіснага пункта"
-        :concentr-ofglucose:
-          :one: "{0} глюкозы"
-          :few: "{0} глюкозы"
-          :many: "{0} глюкозы"
-          :other: "{0} глюкозы"
         :consumption-liter-per-kilometer:
           :one: "{0} літр на кіламетр"
           :few: "{0} літры на кіламетр"
@@ -888,11 +883,6 @@
           :few: "{0} часткі на мільярд"
           :many: "{0} частак на мільярд"
           :other: "{0} часткі на мільярд"
-        :duration-night:
-          :one: "{0} ноч"
-          :few: "{0} ночы"
-          :many: "{0} начэй"
-          :other: "{0} ночы"
       :short:
         :acceleration-g-force:
           :other: "{0} g"
@@ -1224,11 +1214,15 @@
           :one: "{0} фунт-сіла"
           :few: "{0} фунт-сілы"
           :many: "{0} фунт-сіл"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} Н"
           :one: "{0} Н"
           :few: "{0} Н"
           :many: "{0} Н"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} кВт·г/100 км"
           :one: "{0} кВт·г/100 км"
@@ -1341,6 +1335,8 @@
           :one: "{0} цал"
           :few: "{0} цал"
           :many: "{0} цал"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} пк"
           :one: "{0} пк"
@@ -1939,21 +1935,11 @@
           :many: "{0} кр"
           :other: "{0} кр"
       :narrow:
-        :concentr-part:
-          :one: "{0} ч."
-          :few: "{0} ч."
-          :many: "{0} ч."
-          :other: "{0} ч."
         :concentr-percent:
           :one: "{0}%"
           :few: "{0}%"
           :many: "{0}%"
           :other: "{0}%"
-        :concentr-ofglucose:
-          :one: "{0} глюкозы"
-          :few: "{0} глюкозы"
-          :many: "{0} глюкозы"
-          :other: "{0} глюкозы"
         :energy-therm-us:
           :one: "{0} амер. тэрм"
           :few: "{0} амер. тэрмы"
@@ -1964,96 +1950,16 @@
           :few: "{0} фунт-сілы"
           :many: "{0} фунт-сіл"
           :other: "{0} фунт-сілы"
-        :pressure-ofhg:
-          :one: "{0} рт. сл."
-          :few: "{0} рт. сл."
-          :many: "{0} рт. сл."
-          :other: "{0} рт. сл."
-        :volume-fluid-ounce-metric:
-          :one: "{0} м. вадк. унц."
-          :few: "{0} м. вадк. унц."
-          :many: "{0} м. вадк. унц."
-          :other: "{0} м. вадк. унц."
         :volume-dessert-spoon:
           :one: "{0} дэс. лыжка"
           :few: "{0} дэс. лыжкі"
           :many: "{0} дэс. лыжак"
           :other: "{0} дэс. лыжкі"
-        :angle-steradian:
-          :one: "{0} ср"
-          :few: "{0} ср"
-          :many: "{0} ср"
-          :other: "{0} ср"
-        :concentr-katal:
-          :one: "{0} кат"
-          :few: "{0} кат"
-          :many: "{0} кат"
-          :other: "{0} кат"
-        :electric-coulomb:
-          :one: "{0} Кл"
-          :few: "{0} Кл"
-          :many: "{0} Кл"
-          :other: "{0} Кл"
-        :electric-farad:
-          :one: "{0} Ф"
-          :few: "{0} Ф"
-          :many: "{0} Ф"
-          :other: "{0} Ф"
-        :electric-henry:
-          :one: "{0} Гн"
-          :few: "{0} Гн"
-          :many: "{0} Гн"
-          :other: "{0} Гн"
-        :electric-siemens:
-          :one: "{0} См"
-          :few: "{0} См"
-          :many: "{0} См"
-          :other: "{0} См"
-        :energy-calorie-it:
-          :one: "{0} калм"
-          :few: "{0} калм"
-          :many: "{0} калм"
-          :other: "{0} калм"
-        :energy-becquerel:
-          :one: "{0} Бк"
-          :few: "{0} Бк"
-          :many: "{0} Бк"
-          :other: "{0} Бк"
-        :energy-sievert:
-          :one: "{0} Зв"
-          :few: "{0} Зв"
-          :many: "{0} Зв"
-          :other: "{0} Зв"
-        :energy-gray:
-          :one: "{0} Гр"
-          :few: "{0} Гр"
-          :many: "{0} Гр"
-          :other: "{0} Гр"
-        :force-kilogram-force:
-          :one: "{0} кгс"
-          :few: "{0} кгс"
-          :many: "{0} кгс"
-          :other: "{0} кгс"
-        :magnetic-tesla:
-          :one: "{0} Тл"
-          :few: "{0} Тл"
-          :many: "{0} Тл"
-          :other: "{0} Тл"
-        :magnetic-weber:
-          :one: "{0} Вб"
-          :few: "{0} Вб"
-          :many: "{0} Вб"
-          :other: "{0} Вб"
         :speed-light-speed:
           :one: "{0} с"
           :few: "{0} с"
           :many: "{0} с"
           :other: "{0} с"
-        :duration-night:
-          :one: "{0} ноч"
-          :few: "{0} ночы"
-          :many: "{0} начэй"
-          :other: "{0} ночы"
     :durationUnit:
       :hm: hh:mm
       :hms: hh:mm:ss

@@ -134,12 +134,12 @@
           :other: "{0} ಬಿಟ್‍ಗಳಲ್ಲಿ"
         :duration-century:
           :one: "{0} ಶತಮಾನ"
-          :other: "{0} ಶತಮಾನಗಳಲ್ಲಿ"
+          :other: "{0} ಶತಮಾನಗಳು"
         :duration-decade:
-          :one: "{0} ದಶಕದಲ್ಲಿ"
+          :one: "{0} ದಶಕ"
           :other: "{0} ದಶಕಗಳಲ್ಲಿ"
         :duration-year:
-          :one: "{0} ವರ್ಷ"
+          :one: "{0} ವರ್ಷದಲ್ಲಿ"
           :other: "{0} ವರ್ಷಗಳಲ್ಲಿ"
         :duration-quarter:
           :one: "{0} ತ್ರೈಮಾಸಿಕದಲ್ಲಿ"
@@ -148,26 +148,26 @@
           :one: "{0} ತಿಂಗಳಲ್ಲಿ"
           :other: "{0} ತಿಂಗಳುಗಳು"
         :duration-week:
-          :one: "{0} ವಾರದಲ್ಲಿ"
+          :one: "{0} ವಾರ"
           :other: "{0} ವಾರಗಳಲ್ಲಿ"
         :duration-day:
-          :one: "{0} ದಿನದಲ್ಲಿ"
+          :one: "{0} ದಿನ"
           :other: "{0} ದಿನಗಳಲ್ಲಿ"
         :duration-hour:
           :one: "{0} ಗಂಟೆಯಲ್ಲಿ"
           :other: "{0} ಗಂಟೆಗಳಲ್ಲಿ"
         :duration-minute:
-          :one: "{0} ನಿಮಿಷದಲ್ಲಿ"
+          :one: "{0} ನಿಮಿಷ"
           :other: "{0} ನಿಮಿಷಗಳಲ್ಲಿ"
         :duration-second:
-          :one: "{0} ಸೆಕೆಂಡಿನಲ್ಲಿ"
+          :one: "{0} ಸೆಕೆಂಡ್‌ನಲ್ಲಿ"
           :other: "{0} ಸೆಕೆಂಡುಗಳಲ್ಲಿ"
         :duration-millisecond:
-          :one: "{0} ಮಿಲಿಸೆಕೆಂಡಿನಲ್ಲಿ"
-          :other: "{0} ಮಿಲಿಸೆಕೆಂಡುಗಳಲ್ಲಿ"
+          :one: "{0} ಮಿಲಿಸೆಕೆಂಡ್‌ನಲ್ಲಿ"
+          :other: "{0} ಮಿಲಿಸೆಕೆಂಡ್‌ಗಳಲ್ಲಿ"
         :duration-microsecond:
           :one: "{0} ಮೈಕ್ರೊಸೆಕೆಂಡ್‌ನಲ್ಲಿ"
-          :other: "{0} ಮೈಕ್ರೊಸೆಕೆಂಡುಗಳಲ್ಲಿ"
+          :other: "{0} ಮೈಕ್ರೊಸೆಕೆಂಡ್‌ಗಳಲ್ಲಿ"
         :duration-nanosecond:
           :one: "{0} ನ್ಯಾನೊಸೆಕೆಂಡ್‌ನಲ್ಲಿ"
           :other: "{0} ನ್ಯಾನೊಸೆಕೆಂಡುಗಳಲ್ಲಿ"
@@ -803,9 +803,13 @@
         :force-pound-force:
           :other: "{0} ಎಲ್‌ಬಿಎಫ್"
           :one: "{0} ಎಲ್‌ಬಿಎಫ್"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} ನ್ಯೂ"
           :one: "{0} ನ್ಯೂ"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} ಕಿವ್ಯಾಗಂ/100ಕಿಮೀ"
           :one: "{0} ಕಿವ್ಯಾಗಂ/100ಕಿಮೀ"
@@ -867,6 +871,8 @@
         :length-inch:
           :other: "{0} ಅಂ"
           :one: "{0} ಅಂ"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} ಪಾ.ಸೆ"
           :one: "{0} ಪಾ.ಸೆ"
@@ -1284,18 +1290,12 @@
         :concentr-item:
           :one: "{0}ವಸ್ತು"
           :other: "{0}ವಸ್ತು"
-        :concentr-part:
-          :one: "{0} ಪಾರ್ಟ್"
-          :other: "{0} ಪಾರ್ಟ್"
         :concentr-part-per-1e6:
           :one: "{0}ಭಾಪ್ರಮಿ"
           :other: "{0}ಭಾಪ್ರಮಿ"
         :concentr-mole:
           :one: "{0}ಮೋಲ್"
           :other: "{0}ಮೋಲ್"
-        :concentr-ofglucose:
-          :one: "{0} Glc"
-          :other: "{0} Glc"
         :consumption-liter-per-100-kilometer:
           :one: "{0} ಲೀ/100ಕಿಮೀ"
           :other: "{0} ಲೀ/100ಕಿಮೀ"
@@ -1338,6 +1338,9 @@
         :digital-bit:
           :one: "{0}ಬಿಟ್"
           :other: "{0}ಬಿಟ್"
+        :duration-century:
+          :one: "{0}ಶ"
+          :other: "{0}ಶ"
         :duration-decade:
           :one: "{0} ದಶಕ"
           :other: "{0} ದಶಕ"
@@ -1689,9 +1692,9 @@
         :volume-quart-imperial:
           :one: "{0}qt-Imp."
           :other: "{0}qt-Imp."
-        :concentr-katal:
-          :one: "{0} ಕ್ಯಾಟ್"
-          :other: "{0} ಕ್ಯಾಟ್"
+        :electric-henry:
+          :one: "{0} H"
+          :other: "{0} H"
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

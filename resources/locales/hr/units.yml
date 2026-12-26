@@ -79,10 +79,6 @@
           :one: "{0} stavkom"
           :few: "{0} stavke"
           :other: "{0} stavki"
-        :concentr-part:
-          :one: "{0} dio"
-          :few: "{0} dijela"
-          :other: "{0} dijelova"
         :concentr-part-per-1e6:
           :one: "{0} dijelom na milijun"
           :few: "{0} dijela na milijun"
@@ -660,9 +656,9 @@
           :few: "{0} metričke šalice"
           :other: "{0} metričkih šalica"
         :volume-fluid-ounce-metric:
-          :one: "{0} tekuća unca"
-          :few: "{0} tekuće unce"
-          :other: "{0} tekućih unci"
+          :one: "{0} metrička tekuća unca"
+          :few: "{0} metričke tekuće unce"
+          :other: "{0} metričkih tekućih unci"
         :volume-acre-foot:
           :one: "{0} aker-stopa"
           :few: "{0} aker-stope"
@@ -747,10 +743,6 @@
           :one: "{0} henri"
           :few: "{0} henrija"
           :other: "{0} henrija"
-        :electric-siemens:
-          :one: "{0} S"
-          :few: "{0} S"
-          :other: "{0} S"
         :energy-calorie-it:
           :one: "{0} kalorija [IT]"
           :few: "{0} kalorije [IT]"
@@ -988,8 +980,12 @@
           :few: "{0} SAD therma"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100 km"
           :one: "{0} kWh/100 km"
@@ -1040,6 +1036,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1405,18 +1403,10 @@
           :one: "{0}′"
           :few: "{0}′"
           :other: "{0}′"
-        :concentr-part:
-          :one: "{0} dio"
-          :few: "{0} dijela"
-          :other: "{0} dijelova"
         :concentr-mole:
           :one: "{0} mol"
           :few: "{0} mola"
           :other: "{0} mola"
-        :concentr-ofglucose:
-          :one: "{0} Glc"
-          :few: "{0} Glc"
-          :other: "{0} Glc"
         :consumption-liter-per-100-kilometer:
           :one: "{0}l/100km"
           :few: "{0}l/100km"
@@ -1437,10 +1427,6 @@
           :one: "{0}″"
           :few: "{0}″"
           :other: "{0}″"
-        :pressure-ofhg:
-          :one: "{0} Hg"
-          :few: "{0} Hg"
-          :other: "{0} Hg"
         :pressure-millibar:
           :one: "{0} mb"
           :few: "{0} mb"
@@ -1465,58 +1451,6 @@
           :one: "{0} jigger"
           :few: "{0} jiggera"
           :other: "{0} jiggera"
-        :angle-steradian:
-          :one: "{0} sr"
-          :few: "{0} sr"
-          :other: "{0} sr"
-        :concentr-katal:
-          :one: "{0} kat"
-          :few: "{0} kat"
-          :other: "{0} kat"
-        :electric-coulomb:
-          :one: "{0} C"
-          :few: "{0} C"
-          :other: "{0} C"
-        :electric-farad:
-          :one: "{0} F"
-          :few: "{0} F"
-          :other: "{0} F"
-        :electric-henry:
-          :one: "{0} H"
-          :few: "{0} H"
-          :other: "{0} H"
-        :electric-siemens:
-          :one: "{0} S"
-          :few: "{0} S"
-          :other: "{0} S"
-        :energy-calorie-it:
-          :one: "{0} cal [IT]"
-          :few: "{0} cal [IT]"
-          :other: "{0} cal [IT]"
-        :energy-becquerel:
-          :one: "{0} Bq"
-          :few: "{0} Bq"
-          :other: "{0} Bq"
-        :energy-sievert:
-          :one: "{0} Sv"
-          :few: "{0} Sv"
-          :other: "{0} Sv"
-        :energy-gray:
-          :one: "{0} Gy"
-          :few: "{0} Gy"
-          :other: "{0} Gy"
-        :force-kilogram-force:
-          :one: "{0} kgf"
-          :few: "{0} kgf"
-          :other: "{0} kgf"
-        :magnetic-tesla:
-          :one: "{0} T"
-          :few: "{0} T"
-          :other: "{0} T"
-        :magnetic-weber:
-          :one: "{0} Wb"
-          :few: "{0} Wb"
-          :other: "{0} Wb"
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

@@ -357,14 +357,16 @@
             :relative:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1} {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} ({1})"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -390,6 +392,9 @@
         :GyMMM: LLL y. G
         :GyMMMd: d. MMM y. G
         :GyMMMEd: E, d. MMM y. G
+        :GyMMMM: LLLL y. G
+        :GyMMMMd: d. MMMM y. G
+        :GyMMMMEd: E, d. MMMM y. G
         :h: h a
         :H: HH
         :hm: hh:mm a
@@ -409,6 +414,7 @@
         :MMMd: d. MMM
         :MMMEd: E, d. MMM
         :MMMMd: d. MMMM
+        :MMMMEd: E, d. MMMM
         :MMMMW: W. 'tjedan' MMMM
         :ms: mm:ss
         :y: y.
@@ -423,5 +429,6 @@
         :yQQQQ: QQQQ y.
         :yw: w. 'tjedan' 'u' Y.
         :MMdd: dd. MM.
-        :MMMMEd: E, d. MMMM
         :yMM: MM. y.
+        :yMMMMd: d. MMMM y.
+        :yMMMMEd: E, d. MMMM y.

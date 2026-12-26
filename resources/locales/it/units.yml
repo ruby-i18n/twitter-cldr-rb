@@ -63,9 +63,6 @@
         :concentr-item:
           :one: "{0} elemento"
           :other: "{0} elementi"
-        :concentr-part:
-          :one: "{0} parte"
-          :other: "{0} parti"
         :concentr-part-per-1e6:
           :one: "{0} parte per milione"
           :other: "{0} parti per milione"
@@ -642,8 +639,8 @@
           :other: "{0} mpg"
           :one: "{0} mpg"
         :consumption-mile-per-gallon-imperial:
-          :other: "{0} mi/Imp gal"
-          :one: "{0} mi/Imp gal"
+          :other: "{0} mpg imp."
+          :one: "{0} mpg imp."
         :digital-petabyte:
           :other: "{0} PB"
         :digital-terabyte:
@@ -727,8 +724,12 @@
           :one: "{0} therm US"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -775,6 +776,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -971,7 +974,8 @@
         :volume-dessert-spoon:
           :other: "{0} dstspn"
         :volume-dessert-spoon-imperial:
-          :other: "{0} dstspn Imp"
+          :other: "{0} cd imp."
+          :one: "{0} cd imp."
         :volume-drop:
           :other: "{0} gocce"
           :one: "{0} goccia"
@@ -984,8 +988,8 @@
           :other: "{0} pizzichi"
           :one: "{0} pizzico"
         :volume-quart-imperial:
-          :other: "{0} imp qt"
-          :one: "{0} imp qt"
+          :other: "{0} qt imp."
+          :one: "{0} qt imp."
         :angle-steradian:
           :other: "{0} sr"
           :one: "{0} sr"
@@ -1169,8 +1173,8 @@
           :one: "{0}mpg"
           :other: "{0}mpg"
         :consumption-mile-per-gallon-imperial:
-          :one: "{0}mi/Imp gal"
-          :other: "{0}mi/Imp gal"
+          :one: "{0}mpg imp."
+          :other: "{0}mpg imp."
         :digital-petabyte:
           :one: "{0}PB"
           :other: "{0}PB"
@@ -1465,9 +1469,6 @@
         :pressure-millimeter-ofhg:
           :one: "{0}mm Hg"
           :other: "{0}mm Hg"
-        :pressure-ofhg:
-          :one: "{0} di Hg"
-          :other: "{0} di Hg"
         :pressure-pound-force-per-square-inch:
           :one: "{0}psi"
           :other: "{0}psi"
@@ -1613,8 +1614,8 @@
           :one: "{0}dstspn"
           :other: "{0}dstspn"
         :volume-dessert-spoon-imperial:
-          :one: "{0}dstspn im"
-          :other: "{0}dstspn im"
+          :one: "{0}cd imp."
+          :other: "{0}cd imp."
         :volume-drop:
           :one: "{0}goccia"
           :other: "{0}gocce"
@@ -1628,8 +1629,8 @@
           :one: "{0}pizzico"
           :other: "{0}pizzichi"
         :volume-quart-imperial:
-          :one: "{0}imp qt"
-          :other: "{0}imp qt"
+          :one: "{0}qt imp."
+          :other: "{0}qt imp."
         :angle-steradian:
           :one: "{0}sr"
           :other: "{0}sr"

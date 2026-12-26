@@ -122,7 +122,7 @@
             8: আগস্ট
             9: সেপ্ট
             10: অক্টো
-            11: নভেম্বর
+            11: নভে
             12: ডিসে
           :narrow:
             1: জা
@@ -156,27 +156,27 @@
           1: খ্রিস্টাব্দ
         :abbr:
           0: খ্রিস্টপূর্ব
-          1: খৃষ্টাব্দ
+          1: খ্রি.
         :narrow:
           0: BCE
           1: CE
       :quarters:
         :format:
           :abbreviated:
-            1: ত্রৈমাসিক
-            2: দ্বিতীয় ত্রৈমাসিক
-            3: তৃতীয় ত্রৈমাসিক
-            4: চতুর্থ ত্রৈমাসিক
+            1: ১ম ত্রৈমাসিক
+            2: ২য় ত্রৈমাসিক
+            3: ৩য় ত্রৈমাসিক
+            4: ৪র্থ ত্রৈমাসিক
           :narrow:
             1: ১
             2: ২
             3: ৩
             4: ৪
           :wide:
-            1: ত্রৈমাসিক
-            2: দ্বিতীয় ত্রৈমাসিক
-            3: তৃতীয় ত্রৈমাসিক
-            4: চতুর্থ ত্রৈমাসিক
+            1: ১ম ত্রৈমাসিক
+            2: ২য় ত্রৈমাসিক
+            3: ৩য় ত্রৈমাসিক
+            4: ৪র্থ ত্রৈমাসিক
         :stand-alone:
           :abbreviated:
             1: Q1
@@ -189,10 +189,10 @@
             3: ৩
             4: ৪
           :wide:
-            1: ত্রৈমাসিক
-            2: দ্বিতীয় ত্রৈমাসিক
-            3: তৃতীয় ত্রৈমাসিক
-            4: চতুর্থ ত্রৈমাসিক
+            1: ১ম ত্রৈমাসিক
+            2: ২য় ত্রৈমাসিক
+            3: ৩য় ত্রৈমাসিক
+            4: ৪র্থ ত্রৈমাসিক
       :periods:
         :format:
           :abbreviated:
@@ -255,8 +255,8 @@
         :era-short: যুগ
         :era-narrow: যুগ
         :year: বছর
-        :year-short: বছর
-        :year-narrow: বছর
+        :year-short: Year
+        :year-narrow: Year
         :quarter: ত্রৈমাসিক
         :quarter-short: ত্রৈমাসিক
         :quarter-narrow: ত্রৈমাসিক
@@ -285,8 +285,8 @@
         :dayperiod-short: AM/PM
         :dayperiod-narrow: AM/PM
         :hour: ঘণ্টা
-        :hour-short: Hour
-        :hour-narrow: Hour
+        :hour-short: ঘণ্টা
+        :hour-narrow: ঘণ্টা
         :minute: মিনিট
         :minute-short: মিনিট
         :minute-narrow: মিনিট
@@ -359,14 +359,16 @@
             :relative:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1}, {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -376,7 +378,7 @@
         :Bhms: h:mm:ss B
         :d: d
         :E: ccc
-        :EBh: E h B
+        :EBh: E B h
         :EBhm: E h:mm B
         :EBhms: E h:mm:ss B
         :Ed: d E
@@ -386,12 +388,15 @@
         :Ehms: E h:mm:ss a
         :EHms: E HH:mm:ss
         :Gy: y G
-        :GyM: G y-MM
+        :GyM: MM-y G
         :GyMd: dd-MM-y GGGGG
-        :GyMEd: G y-MM-dd, E
+        :GyMEd: E, d/M/y G
         :GyMMM: MMM y G
         :GyMMMd: d MMM, y G
         :GyMMMEd: E, d MMM, y G
+        :GyMMMM: MMMM y G
+        :GyMMMMd: d MMMM, y G
+        :GyMMMMEd: E, d MMMM, y G
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -406,11 +411,12 @@
         :Hv: HH v
         :M: L
         :Md: d/M
-        :MEd: E, d-M
+        :MEd: E, d/M
         :MMM: LLL
         :MMMd: d MMM
         :MMMEd: E d MMM
         :MMMMd: d MMMM
+        :MMMMEd: E, d MMMM
         :MMMMW: MMMM এর Wয় সপ্তাহ
         :ms: mm:ss
         :y: "y"
@@ -425,5 +431,6 @@
         :yQQQQ: QQQQ y
         :yw: Y এর wতম সপ্তাহ
         :MMdd: dd-MM
-        :MMMMEd: E d MMMM
         :yMM: MM-y
+        :yMMMMd: d MMMM, y
+        :yMMMMEd: E, d MMMM, y

@@ -205,8 +205,8 @@
             :evening1: երեկոյան
             :night1: գիշերը
           :narrow:
-            :am: ա
-            :pm: հ
+            :am: AM
+            :pm: PM
             :midnight: կգ․
             :noon: կօ․
             :morning1: առվ
@@ -298,11 +298,11 @@
               :skeleton: yMMMMEEEEd
           :long:
             :standard:
-              :pattern: dd MMMM, y թ.
+              :pattern: y թ. MMMM d
               :skeleton: yMMMMdd
           :medium:
             :standard:
-              :pattern: dd MMM, y թ.
+              :pattern: y թ. MMM d
               :skeleton: yMMMdd
           :short:
             :standard:
@@ -339,14 +339,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1}, {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -372,6 +374,9 @@
         :GyMMM: G y թ. MMM
         :GyMMMd: G y թ․ MMM d
         :GyMMMEd: G y թ. MMM d, E
+        :GyMMMM: G y թ․ LLLL
+        :GyMMMMd: G y թ․ MMMM d
+        :GyMMMMEd: G y թ․ MMMM d, E
         :h: h a
         :H: H
         :hm: h:mm a
@@ -391,16 +396,19 @@
         :MMMd: d MMM
         :MMMEd: MMM d, E
         :MMMMd: MMMM d
+        :MMMMEd: MMMM d, E
         :MMMMW: MMMM W-րդ շաբաթ
         :ms: mm:ss
-        :y: "y"
+        :y: y թ․
         :yM: MM.y
         :yMd: dd.MM.y
         :yMEd: d.MM.y, E
         :yMMM: y թ. LLL
-        :yMMMd: d MMM, y թ.
+        :yMMMd: y թ. MMM d
         :yMMMEd: y թ. MMM d, E
         :yMMMM: y թ․ LLLL
         :yQQQ: y թ. QQQ
         :yQQQQ: y թ. QQQQ
         :yw: Y թ․ w-րդ շաբաթ
+        :yMMMMd: y թ․ MMMM d
+        :yMMMMEd: y թ․ MMMM d, E

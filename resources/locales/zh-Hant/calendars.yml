@@ -341,21 +341,15 @@
           :full:
             :standard:
               :pattern: "{{date}} {{time}}"
-            :atTime:
-              :pattern: "{{date}} {{time}}"
             :relative:
               :pattern: "{{date}}{{time}}"
           :long:
             :standard:
               :pattern: "{{date}} {{time}}"
-            :atTime:
-              :pattern: "{{date}} {{time}}"
             :relative:
               :pattern: "{{date}}{{time}}"
           :medium:
             :standard:
-              :pattern: "{{date}} {{time}}"
-            :atTime:
               :pattern: "{{date}} {{time}}"
             :relative:
               :pattern: "{{date}}{{time}}"
@@ -365,14 +359,16 @@
             :relative:
               :pattern: "{{date}}{{time}}"
       :append_items:
+        :date_timezone: "{1} {0}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{0}{1}"
+        :era: "{1}{0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}{0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -398,6 +394,9 @@
         :GyMMM: Gy年M月
         :GyMMMd: Gy年M月d日
         :GyMMMEd: Gy年M月d日 E
+        :GyMMMM: Gy年M月
+        :GyMMMMd: Gy年M月d日
+        :GyMMMMEd: Gy年M月d日 E
         :h: Bh時
         :H: H時
         :hm: Bh:mm
@@ -417,6 +416,7 @@
         :MMMd: M月d日
         :MMMEd: M月d日E
         :MMMMd: M月d日
+        :MMMMEd: M月d日E
         :MMMMW: MMMM的第W週
         :ms: mm:ss
         :y: y年
@@ -433,3 +433,5 @@
         :MMdd: MM/dd
         :yMEEEEd: y年M月d日 EEEE
         :yMM: y/MM
+        :yMMMMd: y年M月d日
+        :yMMMMEd: y年M月d日 E

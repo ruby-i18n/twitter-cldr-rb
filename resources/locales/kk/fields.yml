@@ -6,8 +6,8 @@
     :year:
       :display_name: жыл
       :relative:
-        -1: былтырғы жыл
-        0: биылғы жыл
+        -1: былтыр
+        0: биыл
         1: келесі жыл
       :relative_time:
         :future:
@@ -18,6 +18,10 @@
           :other: "{0} жыл бұрын"
     :year-short:
       :display_name: ж.
+      :relative:
+        -1: былтыр
+        0: биыл
+        1: келесі жыл
       :relative_time:
         :future:
           :one: "{0} ж. кейін"
@@ -25,6 +29,11 @@
         :past:
           :one: "{0} ж. бұрын"
           :other: "{0} ж. бұрын"
+    :year-narrow:
+      :relative:
+        -1: былтыр
+        0: биыл
+        1: келесі жыл
     :quarter:
       :display_name: ширек
       :relative:

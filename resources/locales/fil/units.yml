@@ -55,8 +55,8 @@
           :one: "{0} karat"
           :other: "{0} na karat"
         :concentr-milligram-ofglucose-per-deciliter:
-          :one: "{0} milligram per deciliter"
-          :other: "{0} milligrams per deciliter"
+          :one: "{0} miligramo kada desilitro"
+          :other: "{0} na miligramo kada desilitro"
         :concentr-millimole-per-liter:
           :one: "{0} millimole per liter"
           :other: "{0} millimoles per liter"
@@ -64,7 +64,7 @@
           :one: "{0} item"
           :other: "{0} na item"
         :concentr-part:
-          :one: "{0} part"
+          :one: "{0} part"
           :other: "{0} parts"
         :concentr-part-per-1e6:
           :one: "{0} part per million"
@@ -425,7 +425,7 @@
           :other: "{0} degrees kelvin"
         :torque-pound-force-foot:
           :one: "{0} pound-force-foot"
-          :other: "{0} pound-feet"
+          :other: "{0} na pound-force-foot"
         :torque-newton-meter:
           :one: "{0} newton-meter"
           :other: "{0} newton-meter"
@@ -474,6 +474,9 @@
         :volume-cup-metric:
           :one: "{0} metric cup"
           :other: "{0} na metric cup"
+        :volume-fluid-ounce-metric:
+          :one: "{0} metric fluid ounce"
+          :other: "{0} na metric fluid ounce"
         :volume-acre-foot:
           :one: "{0} acre-foot"
           :other: "{0} acre-feet"
@@ -485,7 +488,7 @@
           :other: "{0} na galon"
         :volume-quart:
           :one: "{0} quart"
-          :other: "{0} na quarts"
+          :other: "{0} na quart"
         :volume-pint:
           :one: "{0} pint"
           :other: "{0} pints"
@@ -522,6 +525,9 @@
         :angle-steradian:
           :one: "{0} steradian"
           :other: "{0} steradians"
+        :concentr-katal:
+          :one: "{0} katal"
+          :other: "{0} na katal"
         :electric-coulomb:
           :one: "{0} coulomb"
           :other: "{0} coulombs"
@@ -549,6 +555,9 @@
         :force-kilogram-force:
           :one: "{0} kilogram-force"
           :other: "{0} kilograms-force"
+        :magnetic-tesla:
+          :one: "{0} tesla"
+          :other: "{0} na tesla"
         :magnetic-weber:
           :one: "{0} weber"
           :other: "{0} webers"
@@ -605,7 +614,8 @@
         :concentr-item:
           :other: "{0} item"
         :concentr-part:
-          :other: "{0} part"
+          :other: "{0} na part"
+          :one: "{0} part"
         :concentr-part-per-1e6:
           :other: "{0} ppm"
         :concentr-percent:
@@ -618,6 +628,7 @@
           :other: "{0} mol"
         :concentr-ofglucose:
           :other: "{0} Glc"
+          :one: "{0} Glc"
         :consumption-liter-per-kilometer:
           :other: "{0} L/km"
         :consumption-liter-per-100-kilometer:
@@ -711,8 +722,12 @@
           :other: "{0} US therm"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -762,6 +777,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} na pc"
           :one: "{0} pc"
@@ -920,6 +937,7 @@
           :one: "{0} mc"
         :volume-fluid-ounce-metric:
           :other: "{0} fl oz m."
+          :one: "{0} fl oz m."
         :volume-acre-foot:
           :other: "{0} ac ft"
         :volume-bushel:
@@ -967,9 +985,11 @@
         :volume-quart-imperial:
           :other: "{0} qt Imp."
         :angle-steradian:
-          :other: "{0} sr"
+          :other: "{0} sr"
+          :one: "{0} sr"
         :concentr-katal:
-          :other: "{0} kat"
+          :other: "{0} kat"
+          :one: "{0} kat"
         :electric-coulomb:
           :other: "{0} C"
           :one: "{0} C"
@@ -996,15 +1016,18 @@
           :other: "{0} Gy"
           :one: "{0} Gy"
         :force-kilogram-force:
-          :other: "{0} kgf"
+          :other: "{0} kgf"
+          :one: "{0} kgf"
         :length-rod:
           :other: "{0} rod"
         :length-chain:
           :other: "{0} chain"
         :magnetic-tesla:
-          :other: "{0} T"
+          :other: "{0} T"
+          :one: "{0} T"
         :magnetic-weber:
-          :other: "{0} Wb"
+          :other: "{0} Wb"
+          :one: "{0} Wb"
         :temperature-rankine:
           :other: "{0} °R"
         :duration-fortnight:
@@ -1078,6 +1101,9 @@
         :angle-radian:
           :one: "{0}rad"
           :other: "{0}rad"
+        :angle-degree:
+          :one: "{0}°"
+          :other: "{0}°"
         :angle-arc-minute:
           :one: "{0}′"
           :other: "{0}′"
@@ -1102,6 +1128,9 @@
         :concentr-item:
           :one: "{0} item"
           :other: "{0}item"
+        :concentr-part:
+          :one: "{0} part"
+          :other: "{0} na part"
         :consumption-liter-per-100-kilometer:
           :one: "{0}L/100km"
           :other: "{0}L/100km"
@@ -1109,8 +1138,8 @@
           :one: "{0} mpg"
           :other: "{0}mpg"
         :consumption-mile-per-gallon-imperial:
-          :one: "{0}mpg"
-          :other: "{0}mpg"
+          :one: "{0}m/gUK"
+          :other: "{0}m/gUK"
         :digital-byte:
           :one: "{0} B"
           :other: "{0} B"
@@ -1279,6 +1308,9 @@
         :volume-pint-metric:
           :one: "{0} mpt"
           :other: "{0} mpt"
+        :volume-cup-metric:
+          :one: "{0} mc"
+          :other: "{0}mc"
         :volume-fluid-ounce-imperial:
           :one: "{0}fl oz Im"
           :other: "{0}fl oz Im"
@@ -1303,6 +1335,27 @@
         :volume-quart-imperial:
           :one: "{0} qt Imp."
           :other: "{0}qt-Imp."
+        :electric-coulomb:
+          :one: "{0} C"
+          :other: "{0} C"
+        :electric-farad:
+          :one: "{0} F"
+          :other: "{0} F"
+        :electric-henry:
+          :one: "{0} H"
+          :other: "{0} H"
+        :energy-calorie-it:
+          :one: "{0} cal-IT"
+          :other: "{0} cal-IT"
+        :energy-becquerel:
+          :one: "{0} Bq"
+          :other: "{0} Bq"
+        :energy-sievert:
+          :one: "{0} Sv"
+          :other: "{0} Sv"
+        :energy-gray:
+          :one: "{0} Gy"
+          :other: "{0} Gy"
         :concentr-part-per-1e9:
           :one: "{0}ppb"
           :other: "{0}ppb"

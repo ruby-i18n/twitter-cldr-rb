@@ -351,15 +351,17 @@
             :standard:
               :pattern: "{{date}} {{time}}"
       :append_items:
+        :date_timezone: "{0}{1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{0}{1}"
+        :era: "{1}{0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
-        :timezone: "{1}{0}"
+        :time_day_of_week: "{1}{0}"
+        :timezone: "{1} {0}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
       :additional_formats:
@@ -384,6 +386,9 @@
         :GyMMM: Gy年M月
         :GyMMMd: Gy年M月d日
         :GyMMMEd: Gy年M月d日E
+        :GyMMMM: Gy年M月
+        :GyMMMMd: Gy年M月d日
+        :GyMMMMEd: Gy年M月d日E
         :h: ah时
         :H: H时
         :hm: ah:mm
@@ -403,6 +408,7 @@
         :MMMd: M月d日
         :MMMEd: M月d日E
         :MMMMd: M月d日
+        :MMMMEd: M月d日E
         :MMMMW: MMMM第W周
         :ms: mm:ss
         :y: y年
@@ -419,3 +425,5 @@
         :MMdd: MM/dd
         :yMEEEEd: y年M月d日EEEE
         :yMM: y年M月
+        :yMMMMd: y年M月d日
+        :yMMMMEd: y年M月d日E

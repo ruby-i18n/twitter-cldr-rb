@@ -83,10 +83,6 @@
           :one: "{0} ставком"
           :few: "{0} ставке"
           :other: "{0} ставки"
-        :concentr-part:
-          :one: "{0} део"
-          :few: "{0} дела"
-          :other: "{0} делова"
         :concentr-part-per-1e6:
           :one: "{0} честицом на милион"
           :few: "{0} честице на милион"
@@ -942,8 +938,12 @@
           :few: "{0} US therms"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -994,6 +994,8 @@
           :other: "{0} инча"
           :one: "{0} инч"
           :few: "{0} инча"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1098,8 +1100,6 @@
           :other: "{0} kn"
         :speed-beaufort:
           :other: B {0}
-          :one: B {0}
-          :few: B {0}
         :temperature-generic:
           :other: "{0}°"
         :temperature-celsius:
@@ -1309,10 +1309,6 @@
           :few: "{0} тачке"
           :other: "{0} тачака"
       :narrow:
-        :concentr-part:
-          :one: "{0} део"
-          :few: "{0} дела"
-          :other: "{0} делова"
         :consumption-liter-per-100-kilometer:
           :one: "{0} L/100km"
           :few: "{0} L/100km"
@@ -1377,10 +1373,6 @@
           :one: "{0} кс"
           :few: "{0} кс"
           :other: "{0} кс"
-        :speed-beaufort:
-          :one: B {0}
-          :few: B {0}
-          :other: B {0}
         :volume-gallon-imperial:
           :one: "{0}/gal Imp"
           :few: "{0}/gal Imp"

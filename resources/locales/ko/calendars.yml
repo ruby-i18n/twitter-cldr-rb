@@ -208,19 +208,54 @@
           :narrow:
             :am: 오전
             :pm: 오후
+            :midnight: 자정
+            :noon: 정오
+            :morning1: 아침
+            :morning2: 오전
+            :afternoon1: 오후
+            :evening1: 저녁
+            :night1: 밤
           :wide:
             :am: 오전
             :pm: 오후
+            :midnight: 자정
+            :noon: 정오
+            :morning1: 아침
+            :morning2: 오전
+            :afternoon1: 오후
+            :evening1: 저녁
+            :night1: 밤
         :stand-alone:
           :abbreviated:
             :am: 오전
             :pm: 오후
+            :midnight: 자정
+            :noon: 정오
+            :morning1: 아침
+            :morning2: 오전
+            :afternoon1: 오후
+            :evening1: 저녁
+            :night1: 밤
           :narrow:
             :am: 오전
             :pm: 오후
+            :midnight: 자정
+            :noon: 정오
+            :morning1: 아침
+            :morning2: 오전
+            :afternoon1: 오후
+            :evening1: 저녁
+            :night1: 밤
           :wide:
             :am: 오전
             :pm: 오후
+            :midnight: 자정
+            :noon: 정오
+            :morning1: 아침
+            :morning2: 오전
+            :afternoon1: 오후
+            :evening1: 저녁
+            :night1: 밤
       :fields:
         :era: 연호
         :era-short: 연호
@@ -316,14 +351,16 @@
             :standard:
               :pattern: "{{date}} {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{0} ({1})"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "({1}) {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -337,7 +374,7 @@
         :EBhm: "(E) B h:mm"
         :EBhms: "(E) B h:mm:ss"
         :Ed: d일 (E)
-        :Eh: E h a
+        :Eh: E a h시
         :Ehm: "(E) a h:mm"
         :EHm: "(E) HH:mm"
         :Ehms: "(E) a h:mm:ss"
@@ -349,14 +386,17 @@
         :GyMMM: G y년 MMM
         :GyMMMd: G y년 MMM d일
         :GyMMMEd: G y년 MMM d일 (E)
+        :GyMMMM: G y MMMM
+        :GyMMMMd: G y MMMM d
+        :GyMMMMEd: G y MMMM d, E
         :h: a h시
         :H: H시
         :hm: a h:mm
         :Hm: HH:mm
         :hms: a h:mm:ss
-        :Hms: H시 m분 s초
+        :Hms: HH:mm:ss
         :hmsv: a h:mm:ss v
-        :Hmsv: H시 m분 s초 v
+        :Hmsv: HH:mm:ss v
         :hmv: a h:mm v
         :Hmv: HH:mm v
         :hv: h a v
@@ -368,12 +408,13 @@
         :MMMd: MMM d일
         :MMMEd: MMM d일 (E)
         :MMMMd: MMMM d일
+        :MMMMEd: MMMM d, E
         :MMMMW: MMMM W번째 주
         :ms: mm:ss
         :y: y년
-        :yM: y. M.
-        :yMd: y. M. d.
-        :yMEd: y. M. d. (E)
+        :yM: y/M
+        :yMd: y/M/d
+        :yMEd: y/M/d E
         :yMMM: y년 MMM
         :yMMMd: y년 MMM d일
         :yMMMEd: y년 MMM d일 (E)
@@ -387,6 +428,8 @@
         :MEEEEd: M. d. EEEE
         :MMMEEEEd: MMM d일 EEEE
         :mmss: mm:ss
-        :yMEEEEd: y. M. d. EEEE
-        :yMM: y. M.
+        :yMEEEEd: y/M/d EEEE
+        :yMM: y/M
         :yMMMEEEEd: y년 MMM d일 EEEE
+        :yMMMMd: y년 MMMM d일
+        :yMMMMEd: y년 MMMM d일 (E)

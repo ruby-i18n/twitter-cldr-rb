@@ -214,8 +214,14 @@
             :evening1: вечерта
             :night1: през нощта
           :wide:
-            :am: пр.об.
-            :pm: сл.об.
+            :am: am
+            :pm: pm
+            :midnight: полунощ
+            :morning1: сутринта
+            :morning2: на обяд
+            :afternoon1: следобед
+            :evening1: вечерта
+            :night1: през нощта
         :stand-alone:
           :abbreviated:
             :am: am
@@ -275,9 +281,9 @@
         :weekdayOfMonth: работен ден от месеца
         :weekdayOfMonth-short: раб. ден от мес.
         :weekdayOfMonth-narrow: раб. ден от мес.
-        :dayperiod: пр.об./сл.об.
-        :dayperiod-short: пр.об./сл.об.
-        :dayperiod-narrow: пр.об./сл.об.
+        :dayperiod: am/pm
+        :dayperiod-short: am/pm
+        :dayperiod-narrow: am/pm
         :hour: час
         :hour-short: ч
         :hour-narrow: Hour
@@ -332,32 +338,40 @@
             :atTime:
               :pattern: "{{date}} 'в' {{time}}"
             :relative:
-              :pattern: "{{date}} 'в' {{time}} 'ч'"
+              :pattern: "{{date}} 'в' {{time}} 'ч'."
           :long:
             :standard:
               :pattern: "{{date}}, {{time}}"
             :atTime:
               :pattern: "{{date}} 'в' {{time}}"
             :relative:
-              :pattern: "{{date}} 'в' {{time}} 'ч'"
+              :pattern: "{{date}} 'в' {{time}} 'ч'."
           :medium:
             :standard:
               :pattern: "{{date}}, {{time}}"
+            :atTime:
+              :pattern: "{{date}}, {{time}} 'ч'."
             :relative:
-              :pattern: "{{date}}, {{time}} 'ч'"
+              :pattern: "{{date}}, {{time}} 'ч'."
           :short:
             :standard:
               :pattern: "{{date}}, {{time}}"
+            :atTime:
+              :pattern: "{{date}}, {{time}} 'ч'."
+            :relative:
+              :pattern: "{{date}}, {{time}} 'ч'."
       :append_items:
+        :date_timezone: "{1}, {0}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1}, {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
-        :timezone: "{0} {1}"
+        :time_day_of_week: "{1}, {0} ч."
+        :timezone: "{0} ч. {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
       :additional_formats:
@@ -366,7 +380,7 @@
         :Bhms: h:mm:ss 'ч'. B
         :d: d
         :E: ccc
-        :EBh: E, h B
+        :EBh: E, h 'ч'. B
         :EBhm: E, h:mm 'ч'. B
         :EBhms: E, h:mm:ss 'ч'. B
         :Ed: E, d
@@ -382,6 +396,9 @@
         :GyMMM: MM.y 'г'. G
         :GyMMMd: d.MM.y 'г'. G
         :GyMMMEd: E, d.MM.y 'г'. G
+        :GyMMMM: MMMM y 'г'. G
+        :GyMMMMd: d MMMM y 'г'. G
+        :GyMMMMEd: E, d MMMM y 'г'. G
         :h: h 'ч'. a
         :H: HH 'ч'.
         :hm: h:mm 'ч'. a
@@ -395,12 +412,13 @@
         :hv: h 'ч'. a v
         :Hv: HH 'ч' v
         :M: L
-        :Md: d.MM
-        :MEd: E, d.MM
-        :MMM: MM
-        :MMMd: d.MM
-        :MMMEd: E, d.MM
+        :Md: d.MM.
+        :MEd: E, d.MM.
+        :MMM: MM.
+        :MMMd: d.MM.
+        :MMMEd: E, d.MM.
         :MMMMd: d MMMM
+        :MMMMEd: E, d MMMM
         :MMMMW: "'седмица' W 'от' MMMM"
         :ms: m:ss
         :y: y 'г'.
@@ -414,11 +432,7 @@
         :yQQQ: QQQ y 'г'.
         :yQQQQ: QQQQ y 'г'.
         :yw: "'седмица' w 'от' Y 'г'."
-        :GyMMMM: MMMM y 'г'. G
-        :GyMMMMd: d MMMM y 'г'. G
-        :GyMMMMEd: E, d MMMM y 'г'. G
         :MMMM: LLLL
         :MMMMdd: d MMMM
-        :MMMMEd: E, d MMMM
         :yMMMMd: d MMMM y 'г'.
         :yMMMMEd: E, d MMMM y 'г'.

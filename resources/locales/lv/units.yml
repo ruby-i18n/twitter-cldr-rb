@@ -515,10 +515,6 @@
           :zero: "{0} dzīvsudraba stabiņa milimetru"
           :one: "{0} dzīvsudraba stabiņa milimetrā"
           :other: "{0} dzīvsudraba stabiņa milimetros"
-        :pressure-ofhg:
-          :zero: "{0} pēc dzīvsudraba staba"
-          :one: "{0} pēc dzīvsudraba staba"
-          :other: "{0} pēc dzīvsudraba staba"
         :pressure-pound-force-per-square-inch:
           :zero: "{0} mārciņu uz kvadrātcollu"
           :one: "{0} mārciņa uz kvadrātcollu"
@@ -980,8 +976,12 @@
           :other: "{0} US therm"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -1032,6 +1032,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1443,10 +1445,6 @@
           :zero: "{0} daļu"
           :one: "{0} daļa"
           :other: "{0} daļa"
-        :concentr-ofglucose:
-          :zero: "{0} Glc"
-          :one: "{0} Glc"
-          :other: "{0} Glc"
         :duration-quarter:
           :zero: "{0} cet."
           :one: "{0} c."
@@ -1579,38 +1577,6 @@
           :zero: "{0}mi³"
           :one: "{0}mi³"
           :other: "{0}mi³"
-        :electric-coulomb:
-          :zero: "{0} C"
-          :one: "{0} C"
-          :other: "{0} C"
-        :electric-farad:
-          :zero: "{0} F"
-          :one: "{0} F"
-          :other: "{0} F"
-        :electric-henry:
-          :zero: "{0} H"
-          :one: "{0} H"
-          :other: "{0} H"
-        :electric-siemens:
-          :zero: "{0} S"
-          :one: "{0} S"
-          :other: "{0} S"
-        :energy-becquerel:
-          :zero: "{0} Bq"
-          :one: "{0} Bq"
-          :other: "{0} Bq"
-        :energy-sievert:
-          :zero: "{0} Sv"
-          :one: "{0} Sv"
-          :other: "{0} Sv"
-        :energy-gray:
-          :zero: "{0} Gy"
-          :one: "{0} Gy"
-          :other: "{0} Gy"
-        :magnetic-weber:
-          :zero: "{0} Wb"
-          :one: "{0} Wb"
-          :other: "{0} Wb"
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

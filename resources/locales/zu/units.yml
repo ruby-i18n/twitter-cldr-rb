@@ -36,9 +36,6 @@
         :digital-byte:
           :one: "{0} i-byte"
           :other: "{0} ama-bytes"
-        :digital-bit:
-          :one: "{0} i-bit"
-          :other: "{0} ama-bits"
         :duration-decade:
           :one: "{0} dec"
           :other: "{0} decades"
@@ -63,14 +60,11 @@
         :energy-foodcalorie:
           :one: "{0} Calorie"
           :other: "{0} Calories"
-        :energy-joule:
-          :one: "{0} i-joule"
-          :other: "{0} J"
         :graphics-megapixel:
           :one: "{0} MP"
           :other: "{0} megapixels"
         :graphics-dot-per-centimeter:
-          :one: "{0} ichashazi ngesenthimitha"
+          :one: "{0} ichashazi ngesentimitha"
           :other: "{0} amachashazi ngesethimitha"
         :graphics-dot-per-inch:
           :one: "{0} ichashazi nge-inch"
@@ -87,12 +81,6 @@
         :speed-knot:
           :one: "{0} amafindo"
           :other: "{0} amafindo"
-        :volume-dessert-spoon:
-          :one: "{0} sipuni dessert"
-          :other: "{0} dstspn"
-        :volume-dessert-spoon-imperial:
-          :one: "{0} Imp. isipuni dessert"
-          :other: "{0} dstspn Imp"
         :volume-quart-imperial:
           :one: "{0} Imp. quart"
           :other: "{0} qt Imp."
@@ -211,7 +199,7 @@
           :one: "{0} iminithi"
         :duration-second:
           :other: "{0} sec"
-          :one: "{0} sekhondi"
+          :one: "{0} sec"
         :duration-millisecond:
           :other: "{0} ms"
         :duration-microsecond:
@@ -244,8 +232,12 @@
           :other: "{0} US therm"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -292,6 +284,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:

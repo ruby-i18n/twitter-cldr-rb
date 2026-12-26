@@ -323,14 +323,16 @@
             :relative:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1} {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -356,6 +358,9 @@
         :GyMMM: G y MMM
         :GyMMMd: G y MMM d
         :GyMMMEd: G y MMM d, E
+        :GyMMMM: G y MMMM
+        :GyMMMMd: G y MMMM d
+        :GyMMMMEd: G y MMMM d, E
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -375,6 +380,7 @@
         :MMMd: MMM d
         :MMMEd: MMM d, E
         :MMMMd: MMMM d
+        :MMMMEd: MMMM d, E
         :MMMMW: "'iveki' W 'ka' MMMM"
         :ms: mm:ss
         :y: "y"
@@ -388,3 +394,5 @@
         :yQQQ: QQQ y
         :yQQQQ: QQQQ y
         :yw: "'iveki' w 'ka' Y"
+        :yMMMMd: MMMM d, y
+        :yMMMMEd: EEE, MMMM d, y

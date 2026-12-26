@@ -15,8 +15,6 @@
           :other: 每分升{0}毫克
         :concentr-millimole-per-liter:
           :other: 每升{0}毫摩尔
-        :concentr-part:
-          :other: "{0}份"
         :concentr-part-per-1e6:
           :other: 百万分之{0}
         :concentr-mole:
@@ -179,8 +177,6 @@
           :other: "{0}磅英尺"
         :torque-newton-meter:
           :other: "{0}牛顿米"
-        :volume-fluid-ounce-metric:
-          :other: "{0}公制液量盎司"
         :volume-dessert-spoon-imperial:
           :other: "{0}英制甜点匙"
         :volume-dram:
@@ -203,10 +199,6 @@
           :other: "{0}国际蒸汽表卡路里"
         :energy-becquerel:
           :other: "{0}贝克勒尔"
-        :energy-sievert:
-          :other: "{0} 西弗"
-        :energy-gray:
-          :other: "{0}戈瑞"
         :force-kilogram-force:
           :other: "{0}千克力"
         :magnetic-tesla:
@@ -354,8 +346,12 @@
           :other: "{0}美制克卡"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0}牛"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -402,6 +398,8 @@
           :other: "{0}英尺"
         :length-inch:
           :other: "{0}英寸"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0}秒差距"
         :length-light-year:
@@ -607,9 +605,9 @@
         :energy-becquerel:
           :other: "{0}贝克"
         :energy-sievert:
-          :other: "{0}西弗"
+          :other: "{0} Sv"
         :energy-gray:
-          :other: "{0}戈瑞"
+          :other: "{0} Gy"
         :force-kilogram-force:
           :other: "{0}kgf"
         :length-rod:
@@ -711,12 +709,8 @@
           :other: "{0}mg/dL"
         :concentr-millimole-per-liter:
           :other: "{0}mmol/L"
-        :concentr-part:
-          :other: "{0}份"
         :concentr-mole:
           :other: "{0}mol"
-        :concentr-ofglucose:
-          :other: "{0}Glc"
         :consumption-liter-per-kilometer:
           :other: "{0}L/km"
         :consumption-liter-per-100-kilometer:
@@ -871,8 +865,6 @@
           :other: "{0}hp"
         :pressure-millimeter-ofhg:
           :other: "{0}mmHg"
-        :pressure-ofhg:
-          :other: "{0}Hg"
         :pressure-pound-force-per-square-inch:
           :other: "{0}psi"
         :pressure-inch-ofhg:
@@ -967,10 +959,6 @@
           :other: "{0}pn"
         :volume-quart-imperial:
           :other: "{0}qt-Imp."
-        :angle-steradian:
-          :other: "{0}sr"
-        :concentr-katal:
-          :other: "{0}kat"
         :energy-calorie-it:
           :other: "{0}cal-IT"
         :energy-becquerel:
@@ -979,14 +967,6 @@
           :other: "{0}Sv"
         :energy-gray:
           :other: "{0}Gy"
-        :force-kilogram-force:
-          :other: "{0}kgf"
-        :magnetic-tesla:
-          :other: "{0}T"
-        :magnetic-weber:
-          :other: "{0}Wb"
-        :concentr-part-per-1e9:
-          :other: "{0}ppb"
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

@@ -127,10 +127,10 @@
         :adlm: &2
           :default: "#,##,##0.###"
           :long:
-            :1000: &3
+            :1000:
               :other: 0 thousand
               :one: 0 thousand
-            :10000: &4
+            :10000:
               :other: 00 thousand
               :one: 00 thousand
             :100000:
@@ -163,7 +163,7 @@
             :100000000000000:
               :other: 000 lakh crore
               :one: 000 lakh crore
-          :short: &5
+          :short:
             :1000:
               :other: 0K
               :one: 0K
@@ -230,42 +230,7 @@
         :lana: *2
         :lanatham: *2
         :laoo: *2
-        :latn:
-          :default: "#,##,##0.###"
-          :long:
-            :1000: *3
-            :10000: *4
-            :100000:
-              :other: 000 thousand
-              :one: 000 thousand
-            :1000000:
-              :other: 0 million
-              :one: 0 million
-            :10000000:
-              :other: 00 million
-              :one: 00 million
-            :100000000:
-              :other: 000 million
-              :one: 000 million
-            :1000000000:
-              :other: 0 billion
-              :one: 0 billion
-            :10000000000:
-              :other: 00 billion
-              :one: 00 billion
-            :100000000000:
-              :other: 000 billion
-              :one: 000 billion
-            :1000000000000:
-              :other: 0 trillion
-              :one: 0 trillion
-            :10000000000000:
-              :other: 00 trillion
-              :one: 00 trillion
-            :100000000000000:
-              :other: 000 trillion
-              :one: 000 trillion
-          :short: *5
+        :latn: *2
         :lepc: *2
         :limb: *2
         :mathbold: *2
@@ -313,168 +278,168 @@
         :wara: *2
         :wcho: *2
       :scientific:
-        :adlm: &6
+        :adlm: &3
           :default: "#E0"
-        :ahom: *6
-        :arab: *6
-        :arabext: *6
-        :bali: *6
-        :beng: *6
-        :bhks: *6
-        :brah: *6
-        :cakm: *6
-        :cham: *6
-        :deva: *6
-        :diak: *6
-        :fullwide: *6
-        :gara: *6
-        :gong: *6
-        :gonm: *6
-        :gujr: *6
-        :gukh: *6
-        :guru: *6
-        :hanidec: *6
-        :hmng: *6
-        :hmnp: *6
-        :java: *6
-        :kali: *6
-        :kawi: *6
-        :khmr: *6
-        :knda: *6
-        :krai: *6
-        :lana: *6
-        :lanatham: *6
-        :laoo: *6
-        :latn: *6
-        :lepc: *6
-        :limb: *6
-        :mathbold: *6
-        :mathdbl: *6
-        :mathmono: *6
-        :mathsanb: *6
-        :mathsans: *6
-        :mlym: *6
-        :modi: *6
-        :mong: *6
-        :mroo: *6
-        :mtei: *6
-        :mymr: *6
-        :mymrepka: *6
-        :mymrpao: *6
-        :mymrshan: *6
-        :mymrtlng: *6
-        :nagm: *6
-        :newa: *6
-        :nkoo: *6
-        :olck: *6
-        :onao: *6
-        :orya: *6
-        :osma: *6
-        :outlined: *6
-        :rohg: *6
-        :saur: *6
-        :segment: *6
-        :shrd: *6
-        :sind: *6
-        :sinh: *6
-        :sora: *6
-        :sund: *6
-        :sunu: *6
-        :takr: *6
-        :talu: *6
-        :tamldec: *6
-        :telu: *6
-        :thai: *6
-        :tibt: *6
-        :tirh: *6
-        :tnsa: *6
-        :tols: *6
-        :vaii: *6
-        :wara: *6
-        :wcho: *6
+        :ahom: *3
+        :arab: *3
+        :arabext: *3
+        :bali: *3
+        :beng: *3
+        :bhks: *3
+        :brah: *3
+        :cakm: *3
+        :cham: *3
+        :deva: *3
+        :diak: *3
+        :fullwide: *3
+        :gara: *3
+        :gong: *3
+        :gonm: *3
+        :gujr: *3
+        :gukh: *3
+        :guru: *3
+        :hanidec: *3
+        :hmng: *3
+        :hmnp: *3
+        :java: *3
+        :kali: *3
+        :kawi: *3
+        :khmr: *3
+        :knda: *3
+        :krai: *3
+        :lana: *3
+        :lanatham: *3
+        :laoo: *3
+        :latn: *3
+        :lepc: *3
+        :limb: *3
+        :mathbold: *3
+        :mathdbl: *3
+        :mathmono: *3
+        :mathsanb: *3
+        :mathsans: *3
+        :mlym: *3
+        :modi: *3
+        :mong: *3
+        :mroo: *3
+        :mtei: *3
+        :mymr: *3
+        :mymrepka: *3
+        :mymrpao: *3
+        :mymrshan: *3
+        :mymrtlng: *3
+        :nagm: *3
+        :newa: *3
+        :nkoo: *3
+        :olck: *3
+        :onao: *3
+        :orya: *3
+        :osma: *3
+        :outlined: *3
+        :rohg: *3
+        :saur: *3
+        :segment: *3
+        :shrd: *3
+        :sind: *3
+        :sinh: *3
+        :sora: *3
+        :sund: *3
+        :sunu: *3
+        :takr: *3
+        :talu: *3
+        :tamldec: *3
+        :telu: *3
+        :thai: *3
+        :tibt: *3
+        :tirh: *3
+        :tnsa: *3
+        :tols: *3
+        :vaii: *3
+        :wara: *3
+        :wcho: *3
       :percent:
-        :adlm: &7
+        :adlm: &4
           :default: "#,##,##0%"
-        :ahom: *7
+        :ahom: *4
         :arab:
           :default: "#,##0%"
-        :arabext: *7
-        :bali: *7
-        :beng: *7
-        :bhks: *7
-        :brah: *7
-        :cakm: *7
-        :cham: *7
-        :deva: *7
-        :diak: *7
-        :fullwide: *7
-        :gara: *7
-        :gong: *7
-        :gonm: *7
-        :gujr: *7
-        :gukh: *7
-        :guru: *7
-        :hanidec: *7
-        :hmng: *7
-        :hmnp: *7
-        :java: *7
-        :kali: *7
-        :kawi: *7
-        :khmr: *7
-        :knda: *7
-        :krai: *7
-        :lana: *7
-        :lanatham: *7
-        :laoo: *7
-        :latn: *7
-        :lepc: *7
-        :limb: *7
-        :mathbold: *7
-        :mathdbl: *7
-        :mathmono: *7
-        :mathsanb: *7
-        :mathsans: *7
-        :mlym: *7
-        :modi: *7
-        :mong: *7
-        :mroo: *7
-        :mtei: *7
-        :mymr: *7
-        :mymrepka: *7
-        :mymrpao: *7
-        :mymrshan: *7
-        :mymrtlng: *7
-        :nagm: *7
-        :newa: *7
-        :nkoo: *7
-        :olck: *7
-        :onao: *7
-        :orya: *7
-        :osma: *7
-        :outlined: *7
-        :rohg: *7
-        :saur: *7
-        :segment: *7
-        :shrd: *7
-        :sind: *7
-        :sinh: *7
-        :sora: *7
-        :sund: *7
-        :sunu: *7
-        :takr: *7
-        :talu: *7
-        :tamldec: *7
-        :telu: *7
-        :thai: *7
-        :tibt: *7
-        :tirh: *7
-        :tnsa: *7
-        :tols: *7
-        :vaii: *7
-        :wara: *7
-        :wcho: *7
+        :arabext: *4
+        :bali: *4
+        :beng: *4
+        :bhks: *4
+        :brah: *4
+        :cakm: *4
+        :cham: *4
+        :deva: *4
+        :diak: *4
+        :fullwide: *4
+        :gara: *4
+        :gong: *4
+        :gonm: *4
+        :gujr: *4
+        :gukh: *4
+        :guru: *4
+        :hanidec: *4
+        :hmng: *4
+        :hmnp: *4
+        :java: *4
+        :kali: *4
+        :kawi: *4
+        :khmr: *4
+        :knda: *4
+        :krai: *4
+        :lana: *4
+        :lanatham: *4
+        :laoo: *4
+        :latn: *4
+        :lepc: *4
+        :limb: *4
+        :mathbold: *4
+        :mathdbl: *4
+        :mathmono: *4
+        :mathsanb: *4
+        :mathsans: *4
+        :mlym: *4
+        :modi: *4
+        :mong: *4
+        :mroo: *4
+        :mtei: *4
+        :mymr: *4
+        :mymrepka: *4
+        :mymrpao: *4
+        :mymrshan: *4
+        :mymrtlng: *4
+        :nagm: *4
+        :newa: *4
+        :nkoo: *4
+        :olck: *4
+        :onao: *4
+        :orya: *4
+        :osma: *4
+        :outlined: *4
+        :rohg: *4
+        :saur: *4
+        :segment: *4
+        :shrd: *4
+        :sind: *4
+        :sinh: *4
+        :sora: *4
+        :sund: *4
+        :sunu: *4
+        :takr: *4
+        :talu: *4
+        :tamldec: *4
+        :telu: *4
+        :thai: *4
+        :tibt: *4
+        :tirh: *4
+        :tnsa: *4
+        :tols: *4
+        :vaii: *4
+        :wara: *4
+        :wcho: *4
       :currency:
-        :adlm: &8
+        :adlm: &5
           :default: "¤#,##,##0.00"
           :short:
             :1000:
@@ -516,81 +481,81 @@
           :unit:
             :other: "{0} {1}"
             :one: "{0} {1}"
-        :ahom: *8
+        :ahom: *5
         :arab:
           :default: "#,##0.00 ¤"
-        :arabext: *8
-        :bali: *8
-        :beng: *8
-        :bhks: *8
-        :brah: *8
-        :cakm: *8
-        :cham: *8
-        :deva: *8
-        :diak: *8
-        :fullwide: *8
-        :gara: *8
-        :gong: *8
-        :gonm: *8
-        :gujr: *8
-        :gukh: *8
-        :guru: *8
-        :hanidec: *8
-        :hmng: *8
-        :hmnp: *8
-        :java: *8
-        :kali: *8
-        :kawi: *8
-        :khmr: *8
-        :knda: *8
-        :krai: *8
-        :lana: *8
-        :lanatham: *8
-        :laoo: *8
-        :latn: *8
-        :lepc: *8
-        :limb: *8
-        :mathbold: *8
-        :mathdbl: *8
-        :mathmono: *8
-        :mathsanb: *8
-        :mathsans: *8
-        :mlym: *8
-        :modi: *8
-        :mong: *8
-        :mroo: *8
-        :mtei: *8
-        :mymr: *8
-        :mymrepka: *8
-        :mymrpao: *8
-        :mymrshan: *8
-        :mymrtlng: *8
-        :nagm: *8
-        :newa: *8
-        :nkoo: *8
-        :olck: *8
-        :onao: *8
-        :orya: *8
-        :osma: *8
-        :outlined: *8
-        :rohg: *8
-        :saur: *8
-        :segment: *8
-        :shrd: *8
-        :sind: *8
-        :sinh: *8
-        :sora: *8
-        :sund: *8
-        :sunu: *8
-        :takr: *8
-        :talu: *8
-        :tamldec: *8
-        :telu: *8
-        :thai: *8
-        :tibt: *8
-        :tirh: *8
-        :tnsa: *8
-        :tols: *8
-        :vaii: *8
-        :wara: *8
-        :wcho: *8
+        :arabext: *5
+        :bali: *5
+        :beng: *5
+        :bhks: *5
+        :brah: *5
+        :cakm: *5
+        :cham: *5
+        :deva: *5
+        :diak: *5
+        :fullwide: *5
+        :gara: *5
+        :gong: *5
+        :gonm: *5
+        :gujr: *5
+        :gukh: *5
+        :guru: *5
+        :hanidec: *5
+        :hmng: *5
+        :hmnp: *5
+        :java: *5
+        :kali: *5
+        :kawi: *5
+        :khmr: *5
+        :knda: *5
+        :krai: *5
+        :lana: *5
+        :lanatham: *5
+        :laoo: *5
+        :latn: *5
+        :lepc: *5
+        :limb: *5
+        :mathbold: *5
+        :mathdbl: *5
+        :mathmono: *5
+        :mathsanb: *5
+        :mathsans: *5
+        :mlym: *5
+        :modi: *5
+        :mong: *5
+        :mroo: *5
+        :mtei: *5
+        :mymr: *5
+        :mymrepka: *5
+        :mymrpao: *5
+        :mymrshan: *5
+        :mymrtlng: *5
+        :nagm: *5
+        :newa: *5
+        :nkoo: *5
+        :olck: *5
+        :onao: *5
+        :orya: *5
+        :osma: *5
+        :outlined: *5
+        :rohg: *5
+        :saur: *5
+        :segment: *5
+        :shrd: *5
+        :sind: *5
+        :sinh: *5
+        :sora: *5
+        :sund: *5
+        :sunu: *5
+        :takr: *5
+        :talu: *5
+        :tamldec: *5
+        :telu: *5
+        :thai: *5
+        :tibt: *5
+        :tirh: *5
+        :tnsa: *5
+        :tols: *5
+        :vaii: *5
+        :wara: *5
+        :wcho: *5

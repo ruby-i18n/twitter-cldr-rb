@@ -156,7 +156,7 @@
           1: ခရစ်နှစ်
         :abbr:
           0: ဘီစီ
-          1: အဒေီ
+          1: အေဒီ
         :narrow:
           0: BCE
           1: CE
@@ -283,7 +283,7 @@
         :weekdayOfMonth-narrow: တစ်လအတွင်းရှိအလုပ်ရက်
         :dayperiod: နံနက်/ညနေ
         :dayperiod-short: နံနက်/ညနေ
-        :dayperiod-narrow: နံနက်/ညနေ
+        :dayperiod-narrow: AM/PM
         :hour: နာရီ
         :hour-short: နာရီ
         :hour-narrow: နာရီ
@@ -300,7 +300,7 @@
         :date:
           :full:
             :standard:
-              :pattern: y MMMM d EEEE
+              :pattern: y MMMM d၊ EEEE
               :skeleton: yMMMMEEEEd
           :long:
             :standard:
@@ -345,14 +345,16 @@
             :standard:
               :pattern: "{{date}} {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1} {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{1} {0}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -372,12 +374,15 @@
         :Ehms: E a h:mm:ss
         :EHms: E HH:mm:ss
         :Gy: G y
-        :GyM: G y-MM
+        :GyM: G y/MM
         :GyMd: G y/M/d
-        :GyMEd: G y-MM-dd၊ E
+        :GyMEd: G y/MM/dd/ E
         :GyMMM: G y MMM
         :GyMMMd: G y MMM d
         :GyMMMEd: G y MMM d၊ E
+        :GyMMMM: G y MMMM
+        :GyMMMMd: G y MMMM d
+        :GyMMMMEd: G y MMMM d၊ E
         :h: a h
         :H: HH
         :hm: a h:mm
@@ -395,19 +400,21 @@
         :MEd: d/M E
         :MMM: LLL
         :MMMd: MMM d
-        :MMMEd: MMM d E
+        :MMMEd: MMM d၊ E
         :MMMMd: MMMM d
+        :MMMMEd: MMMM d၊ E
         :MMMMW: MMMM လ W ပတ်မြောက်
         :ms: mm:ss
         :y: "y"
-        :yM: y-MM
+        :yM: y/MM
         :yMd: d/M/y
         :yMEd: d/M/y E
         :yMMM: y MMM
         :yMMMd: y MMM d
-        :yMMMEd: y MMM d E
+        :yMMMEd: y MMM d၊ E
         :yMMMM: y MMMM
         :yQQQ: y QQQ
         :yQQQQ: y QQQQ
         :yw: Y ခု w ပတ်မြောက်
-        :MMMMEd: MMMM d E
+        :yMMMMd: y MMMM d
+        :yMMMMEd: y MMMM d၊ E

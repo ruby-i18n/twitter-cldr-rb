@@ -339,14 +339,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1} {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -369,9 +371,12 @@
         :GyM: G y-MM
         :GyMd: d.M.y GGGGG
         :GyMEd: G y-MM-dd, E
-        :GyMMM: MMM. y G
-        :GyMMMd: d MMM. y G
-        :GyMMMEd: E, d MMM. y G
+        :GyMMM: G MMM. y
+        :GyMMMd: G d MMM. y
+        :GyMMMEd: G E, d MMM. y
+        :GyMMMM: G MMMM, y
+        :GyMMMMd: G d MMMM, y
+        :GyMMMMEd: G E, d MMMM, y
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -391,6 +396,7 @@
         :MMMd: d MMM
         :MMMEd: E, d MMM
         :MMMMd: d MMMM
+        :MMMMEd: E, d MMMM
         :MMMMW: MMMMს კვირა W
         :ms: mm:ss
         :y: "y"
@@ -404,3 +410,17 @@
         :yQQQ: QQQ, y
         :yQQQQ: QQQQ, y
         :yw: კვირა w, Y
+        :GyMMMddd: G ddd MMM y
+        :GyMMMEddd: G E, ddd MMM. y
+        :GyMMMMddd: G ddd MMMM, y
+        :GyMMMMEddd: G E, ddd MMMM, y
+        :MMMddd: ddd MMM
+        :MMMEddd: E, ddd MMM
+        :MMMMddd: ddd MMMM
+        :MMMMEddd: E, ddd MMMM
+        :yMMMddd: ddd MMM y
+        :yMMMEddd: E, ddd MMM y
+        :yMMMMd: d MMMM, y
+        :yMMMMddd: ddd MMMM, y
+        :yMMMMEd: E, MMMM d, y
+        :yMMMMEddd: E, MMMM ddd, y

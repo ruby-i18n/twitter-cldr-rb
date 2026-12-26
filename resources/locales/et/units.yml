@@ -60,9 +60,6 @@
         :concentr-millimole-per-liter:
           :one: "{0} millimool liitri kohta"
           :other: "{0} millimooli liitri kohta"
-        :concentr-part:
-          :one: "{0} osa"
-          :other: "{0} osa"
         :concentr-part-per-1e6:
           :one: "{0} osa miljoni kohta"
           :other: "{0} osa miljoni kohta"
@@ -573,9 +570,6 @@
         :magnetic-weber:
           :one: "{0} veeber"
           :other: "{0} veebrit"
-        :speed-light-speed:
-          :one: "{0} valgus"
-          :other: "{0} valgust"
       :short:
         :acceleration-g-force:
           :other: "{0} G"
@@ -739,8 +733,12 @@
           :one: "{0} USA term"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh / 100 km"
           :one: "{0} kWh / 100 km"
@@ -789,6 +787,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1114,12 +1114,6 @@
           :one: "{0} p"
           :other: "{0} p"
       :narrow:
-        :area-acre:
-          :one: "{0} aaker"
-          :other: "{0} aakrit"
-        :concentr-part:
-          :one: "{0} osa"
-          :other: "{0} osa"
         :consumption-liter-per-100-kilometer:
           :one: "{0} l/100km"
           :other: "{0} l/100km"
@@ -1144,18 +1138,6 @@
         :force-kilowatt-hour-per-100-kilometer:
           :one: "{0}kWh/100km"
           :other: "{0}kWh/100km"
-        :length-mile:
-          :one: "{0} miil"
-          :other: "{0} miili"
-        :length-yard:
-          :one: "{0} jard"
-          :other: "{0} jardi"
-        :length-foot:
-          :one: "{0} jalg"
-          :other: "{0} jalga"
-        :length-inch:
-          :one: "{0} toll"
-          :other: "{0} tolli"
         :pressure-inch-ofhg:
           :one: "{0} toll Hg"
           :other: "{0} tolli Hg"

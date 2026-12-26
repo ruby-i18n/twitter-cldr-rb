@@ -20,6 +20,33 @@
           :two: pred {0} letoma
           :few: pred {0} leti
           :other: pred {0} leti
+    :year-short:
+      :relative:
+        -1: lani
+        0: letos
+        1: nasl. leto
+      :relative_time:
+        :past:
+          :one: pred {0} l.
+          :two: pred {0} l.
+          :few: pred {0} leti
+          :other: pred {0} leti
+    :year-narrow:
+      :relative:
+        -1: lani
+        0: letos
+        1: nasl. l.
+      :relative_time:
+        :future:
+          :one: čez {0} l.
+          :two: čez {0} l.
+          :few: čez {0} l.
+          :other: čez {0} l.
+        :past:
+          :one: pred {0} l.
+          :two: pred {0} l.
+          :few: pred {0} l.
+          :other: pred {0} l.
     :quarter:
       :display_name: četrtletje
       :relative:

@@ -60,9 +60,6 @@
         :concentr-millimole-per-liter:
           :one: "{0} milimol por litro"
           :other: "{0} milimoles por litro"
-        :concentr-part:
-          :one: "{0} parte"
-          :other: "{0} partes"
         :concentr-part-per-1e6:
           :one: "{0} parte por millón"
           :other: "{0} partes por millón"
@@ -187,8 +184,8 @@
           :one: "{0} kilocaloría"
           :other: "{0} kilocalorías"
         :energy-kilojoule:
-          :one: "{0} kilojule"
-          :other: "{0} kilojules"
+          :one: "{0} kilojoule"
+          :other: "{0} kilojoules"
         :energy-joule:
           :one: "{0} joule"
           :other: "{0} joules"
@@ -600,6 +597,9 @@
         :concentr-part-per-1e9:
           :one: "{0} parte por mil millones"
           :other: "{0} partes por mil millones"
+        :concentr-part:
+          :one: "{0} parte"
+          :other: "{0} partes"
       :short:
         :acceleration-g-force:
           :other: "{0} G"
@@ -655,8 +655,8 @@
         :concentr-part-per-1e6:
           :other: "{0} ppm"
         :concentr-percent:
-          :other: "{0} %"
-          :one: "{0} %"
+          :other: "{0}%"
+          :one: "{0}%"
         :concentr-permille:
           :other: "{0} ‰"
           :one: "{0} ‰"
@@ -666,7 +666,8 @@
         :concentr-mole:
           :other: "{0} mol"
         :concentr-ofglucose:
-          :other: "{0} Glc"
+          :other: "{0} Glc"
+          :one: "{0} Glc"
         :consumption-liter-per-kilometer:
           :other: "{0} l/km"
           :one: "{0} l/km"
@@ -764,8 +765,12 @@
           :one: "{0} thm EE. UU."
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100 km"
           :one: "{0} kWh/100 km"
@@ -816,6 +821,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} in"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1042,9 +1049,11 @@
           :other: "{0} qt imp."
           :one: "{0} qt imp."
         :angle-steradian:
-          :other: "{0} sr"
+          :other: "{0} sr"
+          :one: "{0} sr"
         :concentr-katal:
-          :other: "{0} kat"
+          :other: "{0} kat"
+          :one: "{0} kat"
         :electric-coulomb:
           :other: "{0} C"
         :electric-farad:
@@ -1072,9 +1081,11 @@
         :length-chain:
           :other: "{0} chain"
         :magnetic-tesla:
-          :other: "{0} T"
+          :other: "{0} T"
+          :one: "{0} T"
         :magnetic-weber:
-          :other: "{0} Wb"
+          :other: "{0} Wb"
+          :one: "{0} Wb"
         :temperature-rankine:
           :other: "{0} °R"
         :duration-fortnight:
@@ -1528,9 +1539,6 @@
         :pressure-millimeter-ofhg:
           :one: "{0}mmHg"
           :other: "{0}mmHg"
-        :pressure-ofhg:
-          :one: "{0}de Hg"
-          :other: "{0}de Hg"
         :pressure-pound-force-per-square-inch:
           :one: "{0}psi"
           :other: "{0}psi"
@@ -1684,6 +1692,12 @@
         :volume-quart-imperial:
           :one: "{0}qt imp"
           :other: "{0}qt imp"
+        :energy-calorie-it:
+          :one: "{0}cal-IT"
+          :other: "{0}cal-IT"
+        :force-kilogram-force:
+          :one: "{0}kgf"
+          :other: "{0}kgf"
         :speed-light-speed:
           :one: "{0}luz"
           :other: "{0}luz"
@@ -1696,6 +1710,9 @@
         :concentr-ofglucose:
           :one: "{0}Glc"
           :other: "{0}Glc"
+        :pressure-ofhg:
+          :one: "{0}de Hg"
+          :other: "{0}de Hg"
         :volume-milliliter:
           :one: "{0}ml"
           :other: "{0}ml"
@@ -1723,9 +1740,6 @@
         :electric-siemens:
           :one: "{0}S"
           :other: "{0}S"
-        :energy-calorie-it:
-          :one: "{0}cal-IT"
-          :other: "{0}cal-IT"
         :energy-becquerel:
           :one: "{0}Bq"
           :other: "{0}Bq"
@@ -1735,9 +1749,6 @@
         :energy-gray:
           :one: "{0}Gy"
           :other: "{0}Gy"
-        :force-kilogram-force:
-          :one: "{0}kgf"
-          :other: "{0}kgf"
         :magnetic-tesla:
           :one: "{0}T"
           :other: "{0}T"

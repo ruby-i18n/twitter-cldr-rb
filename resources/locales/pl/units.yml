@@ -1221,8 +1221,12 @@
           :many: "{0} thermów amer."
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -1278,6 +1282,8 @@
           :one: "{0} cal"
           :few: "{0} cale"
           :many: "{0} cali"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1705,11 +1711,6 @@
           :few: "{0} in²"
           :many: "{0} in²"
           :other: "{0} in²"
-        :concentr-part:
-          :one: "{0} cz."
-          :few: "{0} cz."
-          :many: "{0} cz."
-          :other: "{0} cz."
         :duration-year:
           :one: "{0} r."
           :few: "{0} l."
@@ -1785,11 +1786,6 @@
           :few: "{0} in³"
           :many: "{0} in³"
           :other: "{0} in³"
-        :energy-calorie-it:
-          :one: "{0} cal [IT]"
-          :few: "{0} cal [IT]"
-          :many: "{0} cal [IT]"
-          :other: "{0} cal [IT]"
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

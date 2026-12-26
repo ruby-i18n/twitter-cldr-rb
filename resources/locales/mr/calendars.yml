@@ -152,7 +152,7 @@
             12: डिसेंबर
       :eras:
         :name:
-          0: ईसवीसनपूर्व
+          0: ई. स. पू. कालखंड
           1: ईसवीसन
         :abbr:
           0: ई. स. पू.
@@ -343,11 +343,15 @@
               :pattern: "{{date}}, {{time}}"
             :atTime:
               :pattern: "{{date}} रोजी {{time}}"
+            :relative:
+              :pattern: "{{date}}, {{time}} वाजता"
           :long:
             :standard:
               :pattern: "{{date}}, {{time}}"
             :atTime:
               :pattern: "{{date}} रोजी {{time}} वाजता"
+            :relative:
+              :pattern: "{{date}}, {{time}} वाजता"
           :medium:
             :standard:
               :pattern: "{{date}}, {{time}}"
@@ -355,14 +359,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1} {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -388,6 +394,9 @@
         :GyMMM: MMM G y
         :GyMMMd: d MMM, G y
         :GyMMMEd: E, d MMM, G y
+        :GyMMMM: G y MMMM
+        :GyMMMMd: G y MMMM d
+        :GyMMMMEd: G y MMMM d, E
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -407,6 +416,7 @@
         :MMMd: d MMM
         :MMMEd: E, d MMM
         :MMMMd: d MMMM
+        :MMMMEd: d MMMM E
         :MMMMW: MMMM चा W रा आठवडा
         :ms: mm:ss
         :y: "y"
@@ -422,3 +432,5 @@
         :yw: Y चा w वा आठवडा
         :MMdd: dd-MM
         :yMM: MM-y
+        :yMMMMd: d MMMM, y
+        :yMMMMEd: EEE, d, MMMM y

@@ -357,14 +357,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1} {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -390,6 +392,9 @@
         :GyMMM: MMM y 'г'. G
         :GyMMMd: d MMM y 'г'. G
         :GyMMMEd: E, d MMM y 'г'. G
+        :GyMMMM: MMMM y 'г'. G
+        :GyMMMMd: d MMMM y 'г'. G
+        :GyMMMMEd: E, d MMMM y 'г'. G
         :h: h a
         :H: H
         :hm: h:mm a
@@ -401,7 +406,7 @@
         :hmv: h:mm a v
         :Hmv: HH:mm v
         :hv: h a v
-        :Hv: HH v
+        :Hv: H 'ч'. v
         :M: L
         :Md: d.M
         :MEd: E, d.M
@@ -409,6 +414,7 @@
         :MMMd: d MMM
         :MMMEd: E, d MMM
         :MMMMd: d MMMM
+        :MMMMEd: E, d MMMM
         :MMMMW: W. 'седмица' 'од' MMMM
         :ms: mm:ss
         :y: y 'г'.
@@ -422,5 +428,18 @@
         :yQQQ: QQQ y 'г'.
         :yQQQQ: QQQQ y 'г'.
         :yw: w. 'седмица' 'од' Y
+        :GyMMMddd: ddd MMM y 'г'. G
+        :GyMMMEddd: E, ddd MMM y 'г'. G
+        :GyMMMMddd: ddd MMMM y 'г'. G
+        :GyMMMMEddd: E, ddd MMMM y 'г'. G
         :Mdd: d.M
-        :MMMMEd: E, d MMMM
+        :MMMddd: ddd MMM
+        :MMMEddd: E, ddd MMM
+        :MMMMddd: ddd MMMM
+        :MMMMEddd: E, ddd MMMM
+        :yMMMddd: ddd MMM y 'г'.
+        :yMMMEddd: E, ddd MMM y 'г'.
+        :yMMMMd: d MMMM y 'г'
+        :yMMMMddd: ddd MMMM y 'г'
+        :yMMMMEd: E, d MMMM y 'г'
+        :yMMMMEddd: E, ddd MMMM y 'г'

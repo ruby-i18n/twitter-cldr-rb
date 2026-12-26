@@ -80,7 +80,7 @@
             6: jun
             7: jul
             8: ago
-            9: sept
+            9: sep
             10: oct
             11: nov
             12: dic
@@ -120,7 +120,7 @@
             6: jun
             7: jul
             8: ago
-            9: sept
+            9: sep
             10: oct
             11: nov
             12: dic
@@ -331,14 +331,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1}, {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -364,6 +366,9 @@
         :GyMMM: MMM y G
         :GyMMMd: d MMM y G
         :GyMMMEd: E, d MMM y G
+        :GyMMMM: MMMM 'de' y G
+        :GyMMMMd: d 'de' MMMM 'de' y G
+        :GyMMMMEd: E, d 'de' MMMM 'de' y G
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -383,6 +388,7 @@
         :MMMd: d MMM
         :MMMEd: E, d 'de' MMM
         :MMMMd: d 'de' MMMM
+        :MMMMEd: E, d 'de' MMMM
         :MMMMW: "'semana' W 'de' MMMM"
         :ms: mm:ss
         :y: "y"
@@ -396,15 +402,11 @@
         :yQQQ: QQQ y
         :yQQQQ: QQQQ 'de' y
         :yw: "'semana' w 'de' Y"
-        :GyMMMM: MMMM 'de' y G
-        :GyMMMMd: d 'de' MMMM 'de' y G
-        :GyMMMMEd: E, d 'de' MMMM 'de' y G
         :hmsvvvv: h:mm:ss a (vvvv)
         :Hmsvvvv: HH:mm:ss (vvvv)
         :MMd: d/MM
         :MMdd: dd/MM
-        :MMMMEd: E, d 'de' MMMM
         :yMM: MM/y
         :yMMMMd: d 'de' MMMM 'de' y
-        :yMMMMEd: EEE, d 'de' MMMM 'de' y
+        :yMMMMEd: E, d 'de' MMMM 'de' y
         :MMMdd: dd-MMM

@@ -327,7 +327,7 @@
               :skeleton: HHmmss
           :short:
             :standard:
-              :pattern: HH:mm
+              :pattern: HH:mm น.
               :skeleton: HHmm
         :datetime:
           :full:
@@ -351,14 +351,16 @@
             :standard:
               :pattern: "{{date}} {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1}ที่ {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -384,6 +386,9 @@
         :GyMMM: MMM G y
         :GyMMMd: d MMM G y
         :GyMMMEd: E d MMM G y
+        :GyMMMM: MMMM G y
+        :GyMMMMd: d MMMM G y
+        :GyMMMMEd: E d MMMM G y
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -392,7 +397,7 @@
         :Hms: HH:mm:ss
         :hmsv: h:mm:ss a v
         :Hmsv: HH:mm:ss v
-        :hmv: h:mm น. a v
+        :hmv: h:mm a v
         :Hmv: HH:mm v
         :hv: h a v
         :Hv: HH v
@@ -403,6 +408,7 @@
         :MMMd: d MMM
         :MMMEd: E d MMM
         :MMMMd: d MMMM
+        :MMMMEd: E d MMMM
         :MMMMW: สัปดาห์ที่ W ของเดือนMMMM
         :ms: mm:ss
         :y: "y"
@@ -418,7 +424,6 @@
         :yw: สัปดาห์ที่ w ของปี Y
         :GyMMMEEEEd: EEEEที่ d MMM G y
         :MMMEEEEd: EEEEที่ d MMM
-        :MMMMEd: E d MMMM
         :MMMMEEEEd: EEEEที่ d MMMM
         :mmss: mm:ss
         :yMMMEEEEd: EEEEที่ d MMM y

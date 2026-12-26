@@ -52,8 +52,8 @@
           :one: "{0} پارٹ"
           :other: "{0} پارٹس"
         :concentr-part-per-1e6:
-          :one: "{0} فی ملین حصے"
-          :other: "{0} فی ملین حصے"
+          :one: "{0} جزو فی ملین"
+          :other: "{0} اجزا فی ملین"
         :concentr-percent:
           :one: "{0} فیصد"
           :other: "{0} فیصد"
@@ -204,6 +204,9 @@
         :length-decimeter:
           :one: "{0} ڈیسی میٹر"
           :other: "{0} ڈیسی میٹر"
+        :length-millimeter:
+          :one: "{0} ملی میٹر"
+          :other: "{0} ملی میٹر"
         :length-micrometer:
           :one: "{0} مائیکرو میٹر"
           :other: "{0} مائیکرو میٹر"
@@ -310,8 +313,8 @@
           :one: "{0} ملی میٹر مرکری"
           :other: "{0} ملی میٹر مرکری"
         :pressure-ofhg:
-          :one: "{0} مرکری کے"
-          :other: "{0} مرکری کے"
+          :one: "{0} مرکری"
+          :other: "{0} مرکری"
         :pressure-pound-force-per-square-inch:
           :one: "{0} پاؤنڈ فی مربع انچ"
           :other: "{0} پاؤنڈز فی مربع انچ"
@@ -351,6 +354,9 @@
         :speed-beaufort:
           :one: "{0} بیوفورٹ"
           :other: "{0} بیوفورٹ"
+        :temperature-generic:
+          :one: "{0} ڈگری درجۂ حرارت"
+          :other: "{0} ڈگری درجۂ حرارت"
         :temperature-celsius:
           :one: "{0} ڈگری سیلسیس"
           :other: "{0} ڈگری سیلسیس"
@@ -464,13 +470,13 @@
           :other: "{0} کاتلز"
         :electric-coulomb:
           :one: "{0} کولمب"
-          :other: "{0} کولمبز"
+          :other: "{0} کولمب"
         :electric-farad:
           :one: "{0} فیراڈ"
           :other: "{0} فیراڈ"
         :electric-henry:
-          :one: "{0} ہینری"
-          :other: "{0} ہینریز"
+          :one: "{0} ہنری"
+          :other: "{0} ہنری"
         :electric-siemens:
           :one: "{0} سیمنز"
           :other: "{0} سیمنز"
@@ -665,8 +671,12 @@
           :one: "{0} امریکی تھرم"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -701,7 +711,7 @@
           :other: "{0} سینٹی میٹر"
           :one: "{0} سینٹی میٹر"
         :length-millimeter:
-          :other: "{0} ملیمیٹر"
+          :other: "{0} ملی میٹر"
           :one: "{0} ملی میٹر"
         :length-micrometer:
           :other: "{0} μm"
@@ -722,6 +732,8 @@
         :length-inch:
           :other: "{0} in"
           :one: "{0} انچ"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -798,8 +810,8 @@
         :pressure-millimeter-ofhg:
           :other: "{0} mm Hg"
         :pressure-ofhg:
-          :other: "{0} of Hg"
-          :one: "{0} of Hg"
+          :other: "{0} Hg"
+          :one: "{0} Hg"
         :pressure-pound-force-per-square-inch:
           :other: "{0} psi"
         :pressure-inch-ofhg:
@@ -1042,6 +1054,9 @@
         :acceleration-g-force:
           :one: "{0}g"
           :other: "{0}g"
+        :angle-degree:
+          :one: "{0}°"
+          :other: "{0}°"
         :angle-arc-minute:
           :one: "{0}′"
           :other: "{0}′"
@@ -1057,9 +1072,6 @@
         :concentr-part:
           :one: "{0} پارٹ"
           :other: "{0} پارٹ"
-        :concentr-ofglucose:
-          :one: "{0} Glc"
-          :other: "{0} Glc"
         :consumption-liter-per-100-kilometer:
           :one: "{0}L/100km"
           :other: "{0}L/100km"
@@ -1082,8 +1094,8 @@
           :one: "{0}cm"
           :other: "{0}cm"
         :length-millimeter:
-          :one: "{0} ملی میٹر"
-          :other: "{0}ملی میٹر"
+          :one: "{0} mm"
+          :other: "{0} mm"
         :length-picometer:
           :one: "{0}pm"
           :other: "{0}pm"
@@ -1118,8 +1130,8 @@
           :one: "{0}hp"
           :other: "{0}hp"
         :pressure-ofhg:
-          :one: "{0} of Hg"
-          :other: "{0} of Hg"
+          :one: "{0} Hg"
+          :other: "{0} Hg"
         :pressure-inch-ofhg:
           :one: "{0} انچ مرکری"
           :other: "{0} انچ مرکری"
@@ -1147,6 +1159,9 @@
         :volume-cubic-mile:
           :one: "{0}mi³"
           :other: "{0}mi³"
+        :volume-fluid-ounce-metric:
+          :one: "{0} fl oz m."
+          :other: "{0} fl oz m."
         :volume-gallon-imperial:
           :one: "{0}galIm"
           :other: "{0}galIm"
@@ -1162,30 +1177,21 @@
         :volume-dram:
           :one: "{0}fl.dr."
           :other: "{0}fl.dr."
-        :angle-steradian:
-          :one: "{0} sr"
-          :other: "{0} sr"
-        :concentr-katal:
-          :one: "{0} kat"
-          :other: "{0} kat"
-        :energy-calorie-it:
-          :one: "{0} cal-IT"
-          :other: "{0} cal-IT"
-        :energy-sievert:
-          :one: "{0} Sv"
-          :other: "{0} Sv"
-        :energy-gray:
-          :one: "{0} Gy"
-          :other: "{0} Gy"
-        :force-kilogram-force:
-          :one: "{0} kgf"
-          :other: "{0} kgf"
-        :magnetic-tesla:
-          :one: "{0} T"
-          :other: "{0} T"
-        :magnetic-weber:
-          :one: "{0} Wb"
-          :other: "{0} Wb"
+        :electric-coulomb:
+          :one: "{0} C"
+          :other: "{0} C"
+        :electric-farad:
+          :one: "{0} F"
+          :other: "{0} F"
+        :electric-henry:
+          :one: "{0} H"
+          :other: "{0} H"
+        :electric-siemens:
+          :one: "{0} S"
+          :other: "{0} S"
+        :energy-becquerel:
+          :one: "{0} Bq"
+          :other: "{0} Bq"
         :concentr-part-per-1e9:
           :one: "{0}ppb"
           :other: "{0}ppb"

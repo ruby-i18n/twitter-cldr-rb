@@ -732,8 +732,12 @@
           :one: "{0} thm EUA"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100 km"
           :one: "{0} kWh/100 km"
@@ -775,7 +779,6 @@
           :other: "{0} pm"
         :length-mile:
           :other: "{0} mi"
-          :one: "{0} mi"
         :length-yard:
           :other: "{0} yd"
         :length-foot:
@@ -783,6 +786,8 @@
         :length-inch:
           :other: "{0} pol."
           :one: "{0} pol."
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1112,9 +1117,6 @@
         :area-acre:
           :one: "{0} acre"
           :other: "{0} acres"
-        :concentr-part:
-          :one: "{0} parte"
-          :other: "{0} parte"
         :digital-byte:
           :one: "{0} B"
           :other: "{0} B"
@@ -1139,18 +1141,9 @@
         :mass-carat:
           :one: "{0} ct"
           :other: "{0} ct"
-        :pressure-ofhg:
-          :one: "{0} de Hg"
-          :other: "{0} de Hg"
         :pressure-millibar:
           :one: "{0} mb"
           :other: "{0} mb"
-        :speed-kilometer-per-hour:
-          :one: "{0} km/h"
-          :other: "{0} km/h"
-        :volume-liter:
-          :one: "{0} l"
-          :other: "{0} l"
         :volume-fluid-ounce:
           :one: "{0} fl oz"
           :other: "{0} fl oz"
@@ -1163,15 +1156,18 @@
         :force-kilowatt-hour-per-100-kilometer:
           :one: "{0}kWh/100 km"
           :other: "{0}kWh/100 km"
-        :length-mile:
-          :one: "{0} mi"
-          :other: "{0} mi"
         :pressure-inch-ofhg:
           :one: "{0}″ Hg"
           :other: "{0}″ Hg"
+        :speed-kilometer-per-hour:
+          :one: "{0} km/h"
+          :other: "{0} km/h"
         :temperature-celsius:
           :one: "{0}°C"
           :other: "{0}°C"
+        :volume-liter:
+          :one: "{0} l"
+          :other: "{0} l"
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

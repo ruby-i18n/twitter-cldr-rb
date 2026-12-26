@@ -33,10 +33,6 @@
           :other: "{0} inch vuông"
         :concentr-karat:
           :other: "{0} carat"
-        :concentr-part:
-          :other: "{0} phần"
-        :concentr-part-per-1e6:
-          :other: "{0} phần triệu"
         :concentr-permyriad:
           :other: "{0} phần vạn"
         :concentr-ofglucose:
@@ -63,6 +59,8 @@
           :other: "{0} kilobyte"
         :digital-kilobit:
           :other: "{0} kilobit"
+        :duration-hour:
+          :other: "{0} tiếng"
         :electric-ampere:
           :other: "{0} ampe"
         :electric-milliampere:
@@ -297,10 +295,6 @@
           :other: "{0} tesla"
         :magnetic-weber:
           :other: "{0} weber"
-        :speed-light-speed:
-          :other: "{0} ánh sáng"
-        :concentr-part-per-1e9:
-          :other: "{0} phần tỷ"
       :short:
         :acceleration-g-force:
           :other: "{0} G"
@@ -403,7 +397,7 @@
         :duration-day:
           :other: "{0} ngày"
         :duration-hour:
-          :other: "{0} giờ"
+          :other: "{0} tiếng"
         :duration-minute:
           :other: "{0} phút"
         :duration-second:
@@ -440,8 +434,12 @@
           :other: "{0} therm Mỹ"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -488,6 +486,8 @@
           :other: "{0} ft"
         :length-inch:
           :other: "{0} inch"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -769,14 +769,10 @@
           :other: "{0}G"
         :area-hectare:
           :other: "{0}ha"
-        :concentr-part:
-          :other: "{0} phần"
-        :concentr-part-per-1e6:
-          :other: "{0} phần triệu"
-        :concentr-ofglucose:
-          :other: "{0} Glc"
         :digital-byte:
           :other: "{0} B"
+        :duration-hour:
+          :other: "{0} tiếng"
         :length-kilometer:
           :other: "{0}km"
         :length-meter:
@@ -801,8 +797,6 @@
           :other: "{0}W"
         :power-horsepower:
           :other: "{0}hp"
-        :pressure-ofhg:
-          :other: "{0} of Hg"
         :pressure-inch-ofhg:
           :other: '{0}" Hg'
         :pressure-millibar:
@@ -813,40 +807,8 @@
           :other: "{0}mi³"
         :volume-liter:
           :other: "{0}L"
-        :volume-fluid-ounce-metric:
-          :other: "{0} fl oz m."
         :volume-fluid-ounce-imperial:
           :other: "{0} fl ozIm"
-        :angle-steradian:
-          :other: "{0} sr"
-        :concentr-katal:
-          :other: "{0} kat"
-        :electric-coulomb:
-          :other: "{0} C"
-        :electric-farad:
-          :other: "{0} F"
-        :electric-henry:
-          :other: "{0} H"
-        :electric-siemens:
-          :other: "{0} S"
-        :energy-calorie-it:
-          :other: "{0} cal-IT"
-        :energy-becquerel:
-          :other: "{0} Bq"
-        :energy-sievert:
-          :other: "{0} Sv"
-        :energy-gray:
-          :other: "{0} Gy"
-        :force-kilogram-force:
-          :other: "{0} kgf"
-        :magnetic-tesla:
-          :other: "{0} T"
-        :magnetic-weber:
-          :other: "{0} Wb"
-        :speed-light-speed:
-          :other: "{0} ánh sáng"
-        :concentr-part-per-1e9:
-          :other: "{0} phần tỷ"
     :durationUnit:
       :hm: h:mm
       :hms: h:mm:ss

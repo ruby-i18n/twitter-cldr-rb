@@ -236,8 +236,14 @@
             :night1: לילה
             :night2: לפנות בוקר
           :narrow:
-            :am: לפנה״צ
-            :pm: אחה״צ
+            :am: AM
+            :pm: PM
+            :morning1: בוקר
+            :afternoon1: צהריים
+            :afternoon2: אחה״צ
+            :evening1: ערב
+            :night1: לילה
+            :night2: לפנות בוקר
           :wide:
             :am: AM
             :pm: PM
@@ -256,7 +262,7 @@
         :year-narrow: Year
         :quarter: רבעון
         :quarter-short: רבע׳
-        :quarter-narrow: Quarter
+        :quarter-narrow: רבע׳
         :month: חודש
         :month-short: חו׳
         :month-narrow: Month
@@ -288,8 +294,8 @@
         :minute-short: דק׳
         :minute-narrow: דק׳
         :second: שנייה
-        :second-short: שנ׳
-        :second-narrow: Second
+        :second-short: שני׳
+        :second-narrow: שני׳
         :zone: אזור זמן
         :zone-short: אזור
         :zone-narrow: אזור
@@ -346,14 +352,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1} {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -379,6 +387,9 @@
         :GyMMM: MMM y G
         :GyMMMd: d בMMM y G
         :GyMMMEd: E, d בMMM y G
+        :GyMMMM: MMMM y G
+        :GyMMMMd: d בMMMM y G
+        :GyMMMMEd: E, d בMMMM y G
         :h: "‏h a"
         :H: H
         :hm: h:mm a
@@ -398,6 +409,7 @@
         :MMMd: d בMMM
         :MMMEd: E, d בMMM
         :MMMMd: d בMMMM
+        :MMMMEd: E, d בMMMM
         :MMMMW: שבוע W בMMMM
         :ms: mm:ss
         :y: "y"
@@ -412,3 +424,5 @@
         :yQQQQ: QQQQ y
         :yw: שבוע w בשנת Y
         :yMM: M.y
+        :yMMMMd: d בMMMM y
+        :yMMMMEd: E, d בMMMM y

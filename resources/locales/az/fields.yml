@@ -1,87 +1,180 @@
 ---
 :az:
   :fields:
+    :era:
+      :display_name: era
+    :era-short:
+      :display_name: era
+    :era-narrow:
+      :display_name: era
     :year:
-      :display_name: İl
+      :display_name: il
       :relative:
         -1: keçən il
         0: bu il
         1: gələn il
       :relative_time:
         :future:
-          :one: "{0} il ərzində"
-          :other: "{0} il ərzində"
+          :one: "{0} il sonra"
+          :other: "{0} il sonra"
         :past:
-          :one: "{0} il öncə"
-          :other: "{0} il öncə"
+          :one: "{0} il əvvəl"
+          :other: "{0} il əvvəl"
     :year-short:
       :display_name: il
+      :relative_time:
+        :future:
+          :one: "{0} il sonra"
+          :other: "{0} il sonra"
+        :past:
+          :one: "{0} il əvvəl"
+          :other: "{0} il əvvəl"
+    :year-narrow:
+      :relative_time:
+        :future:
+          :one: "{0} il sonra"
+          :other: "{0} il sonra"
+        :past:
+          :one: "{0} il əvvəl"
+          :other: "{0} il əvvəl"
     :quarter:
-      :display_name: Rüb
+      :display_name: rüb
       :relative:
         -1: keçən rüb
         0: bu rüb
         1: gələn rüb
       :relative_time:
         :future:
-          :one: "{0} rüb ərzində"
-          :other: "{0} rüb ərzində"
+          :one: "{0} rüb sonra"
+          :other: "{0} rüb sonra"
         :past:
-          :one: "{0} rüb öncə"
-          :other: "{0} rüb öncə"
+          :one: "{0} rüb əvvəl"
+          :other: "{0} rüb əvvəl"
     :quarter-short:
       :display_name: rüb
+      :relative_time:
+        :future:
+          :one: "{0} rb sonra"
+          :other: "{0} rb sonra"
+        :past:
+          :one: "{0} rb əvvəl"
+          :other: "{0} rb əvvəl"
+    :quarter-narrow:
+      :relative_time:
+        :future:
+          :one: "{0} r sonra"
+          :other: "{0} r sonra"
+        :past:
+          :one: "{0} r əvvəl"
+          :other: "{0} r əvvəl"
     :month:
-      :display_name: Ay
+      :display_name: ay
       :relative:
         -1: keçən ay
         0: bu ay
         1: gələn ay
       :relative_time:
         :future:
-          :one: "{0} ay ərzində"
-          :other: "{0} ay ərzində"
+          :one: "{0} ay sonra"
+          :other: "{0} ay sonra"
         :past:
-          :one: "{0} ay öncə"
-          :other: "{0} ay öncə"
+          :one: "{0} ay əvvəl"
+          :other: "{0} ay əvvəl"
     :month-short:
       :display_name: ay
+      :relative_time:
+        :future:
+          :one: "{0} ay sonra"
+          :other: "{0} ay sonra"
+        :past:
+          :one: "{0} ay əvvəl"
+          :other: "{0} ay əvvəl"
+    :month-narrow:
+      :relative_time:
+        :future:
+          :one: "{0} ay sonra"
+          :other: "{0} ay sonra"
+        :past:
+          :one: "{0} ay əvvəl"
+          :other: "{0} ay əvvəl"
     :week:
-      :display_name: Həftə
+      :display_name: həftə
       :relative:
         -1: keçən həftə
         0: bu həftə
         1: gələn həftə
       :relative_time:
         :future:
-          :one: "{0} həftə ərzində"
-          :other: "{0} həftə ərzində"
+          :one: "{0} həftə sonra"
+          :other: "{0} həftə sonra"
         :past:
-          :one: "{0} həftə öncə"
-          :other: "{0} həftə öncə"
+          :one: "{0} həftə əvvəl"
+          :other: "{0} həftə əvvəl"
     :week-short:
-      :display_name: həftə
+      :display_name: hft.
+      :relative:
+        -1: keçən hft
+        0: bu hft
+        1: gələn hft
+      :relative_time:
+        :future:
+          :one: "{0} hft sonra"
+          :other: "{0} hft sonra"
+        :past:
+          :one: "{0} hft əvvəl"
+          :other: "{0} hft əvvəl"
+    :week-narrow:
+      :display_name: hft
+      :relative:
+        -1: keçən h
+        0: bu h
+        1: gələn h
+      :relative_time:
+        :future:
+          :one: "{0} h sonra"
+          :other: "{0} h sonra"
+        :past:
+          :one: "{0} h əvvəl"
+          :other: "{0} h əvvəl"
     :weekOfMonth:
-      :display_name: Ayın həftəsi
+      :display_name: ayın həftəsi
     :weekOfMonth-short:
       :display_name: ay hft.
     :day:
-      :display_name: Gün
+      :display_name: gün
       :relative:
         -1: dünən
         0: bu gün
         1: sabah
       :relative_time:
         :future:
-          :one: "{0} gün ərzində"
-          :other: "{0} gün ərzində"
+          :one: "{0} gün sonra"
+          :other: "{0} gün sonra"
         :past:
-          :one: "{0} gün öncə"
-          :other: "{0} gün öncə"
+          :one: "{0} gün əvvəl"
+          :other: "{0} gün əvvəl"
+    :day-short:
+      :display_name: gün
+      :relative_time:
+        :future:
+          :one: "{0} gün sonra"
+          :other: "{0} gün sonra"
+        :past:
+          :one: "{0} gün əvvəl"
+          :other: "{0} gün əvvəl"
+    :day-narrow:
+      :display_name: gün
+      :relative_time:
+        :future:
+          :one: "{0} g sonra"
+          :other: "{0} g sonra"
+        :past:
+          :one: "{0} g əvvəl"
+          :other: "{0} g əvvəl"
     :dayOfYear:
       :display_name: ilin günü
     :weekday:
-      :display_name: Həftənin Günü
+      :display_name: həftənin günü
     :weekday-short:
       :display_name: hft. günü
     :weekdayOfMonth:
@@ -95,11 +188,35 @@
         1: gələn bazar
       :relative_time:
         :future:
-          :one: "{0} bazar ərzində"
-          :other: "{0} bazar ərzində"
+          :one: "{0} bazar sonra"
+          :other: "{0} bazar sonra"
         :past:
-          :one: "{0} bazar öncə"
-          :other: "{0} bazar öncə"
+          :one: "{0} bazar əvvəl"
+          :other: "{0} bazar əvvəl"
+    :sun-short:
+      :relative:
+        -1: keçən b.
+        0: bu b.
+        1: gələn b.
+      :relative_time:
+        :future:
+          :one: "{0} b. sonra"
+          :other: "{0} b. sonra"
+        :past:
+          :one: "{0} b. əvvəl"
+          :other: "{0} b. əvvəl"
+    :sun-narrow:
+      :relative:
+        -1: keçən b
+        0: bu b
+        1: gələn b
+      :relative_time:
+        :future:
+          :one: "{0} b sonra"
+          :other: "{0} b sonra"
+        :past:
+          :one: "{0} b əvvəl"
+          :other: "{0} b əvvəl"
     :mon:
       :relative:
         -1: keçən bazar ertəsi
@@ -107,21 +224,35 @@
         1: gələn bazar ertəsi
       :relative_time:
         :future:
-          :one: "{0} bazar ertəsi ərzində"
-          :other: "{0} bazar ertəsi əzrində"
+          :one: "{0} bazar ertəsi sonra"
+          :other: "{0} bazar ertəsi sonra"
         :past:
-          :one: "{0} bazar ertəsi öncə"
-          :other: "{0} bazar ertəsi öncə"
+          :one: "{0} bazar ertəsi əvvəl"
+          :other: "{0} bazar ertəsi əvvəl"
     :mon-short:
+      :relative:
+        -1: keçən b.er.
+        0: bu b.er.
+        1: gələn b.er.
       :relative_time:
         :future:
-          :one: "{0} bazar ertəsi ərzində"
-          :other: "{0} bazar ertəsi ərzində"
+          :one: "{0} b.er. sonra"
+          :other: "{0} b.er. sonra"
+        :past:
+          :one: "{0} b.er. əvvəl"
+          :other: "{0} b.er. əvvəl"
     :mon-narrow:
       :relative:
-        -1: keçən BE
-        0: bu BE
-        1: gələn BE
+        -1: keçən b.e.
+        0: bu b.e.
+        1: gələn b.e.
+      :relative_time:
+        :future:
+          :one: "{0} b.e. sonra"
+          :other: "{0} b.e. sonra"
+        :past:
+          :one: "{0} b.e. əvvəl"
+          :other: "{0} b.e. əvvəl"
     :tue:
       :relative:
         -1: keçən çərşənbə axşamı
@@ -129,20 +260,35 @@
         1: gələn çərşənbə axşamı
       :relative_time:
         :future:
-          :one: "{0} çərşənbə axşamı ərzində"
-          :other: "{0} çərşənbə axşamı ərzində"
+          :one: "{0} çərşənbə axşamı sonra"
+          :other: "{0} çərşənbə axşamı sonra"
         :past:
-          :one: "{0} çərşənbə axşamı öncə"
-          :other: "{0} çərşənbə axşamı öncə"
+          :one: "{0} çərşənbə axşamı əvvəl"
+          :other: "{0} çərşənbə axşamı əvvəl"
     :tue-short:
       :relative:
-        -1: keçən Ç.ax.
-        0: bu ÇƏ
-        1: gələn ÇƏ
+        -1: keçən çər.ax.
+        0: bu çər.ax.
+        1: gələn çər.ax.
       :relative_time:
         :future:
-          :one: "{0} çərşənbə axşamı sonra"
-          :other: "{0} çərşənbə axşamı ərzində"
+          :one: çər.ax. sonra
+          :other: "{0} çər.ax. sonra"
+        :past:
+          :one: "{0} çər.ax. əvvəl"
+          :other: "{0} çər.ax. əvvəl"
+    :tue-narrow:
+      :relative:
+        -1: keçən ç.a.
+        0: bu ç.a.
+        1: gələn ç.a.
+      :relative_time:
+        :future:
+          :one: "{0} ç.a. sonra"
+          :other: "{0} ç.a. sonra"
+        :past:
+          :one: "{0} ç.a. əvvəl"
+          :other: "{0} ç.a. əvvəl"
     :wed:
       :relative:
         -1: keçən çərşənbə
@@ -150,16 +296,35 @@
         1: gələn çərşənbə
       :relative_time:
         :future:
-          :one: "{0} çərşənbə ərzində"
-          :other: "{0} çərşənbə ərzində"
+          :one: "{0} çərşənbə sonra"
+          :other: "{0} çərşənbə sonra"
         :past:
-          :one: "{0} çərşənbə öncə"
-          :other: "{0} çərşənbə öncə"
+          :one: "{0} çərşənbə əvvəl"
+          :other: "{0} çərşənbə əvvəl"
+    :wed-short:
+      :relative:
+        -1: keçən çər.
+        0: bu çər.
+        1: gələn çər.
+      :relative_time:
+        :future:
+          :one: "{0} çər. sonra"
+          :other: "{0} çər. sonra"
+        :past:
+          :one: "{0} çər. əvvəl"
+          :other: "{0} çər. əvvəl"
     :wed-narrow:
       :relative:
-        -1: keçən Ç
-        0: bu Ç
-        1: gələn Ç
+        -1: keçən ç.
+        0: bu ç.
+        1: gələn ç.
+      :relative_time:
+        :future:
+          :one: "{0} ç. sonra"
+          :other: "{0} ç. sonra"
+        :past:
+          :one: "{0} ç. əvvəl"
+          :other: "{0} ç. əvvəl"
     :thu:
       :relative:
         -1: keçən cümə axşamı
@@ -167,16 +332,35 @@
         1: gələn cümə axşamı
       :relative_time:
         :future:
-          :one: "{0} cümə axşamı ərzində"
-          :other: "{0} cümə axşamı ərzində"
+          :one: "{0} cümə axşamı sonra"
+          :other: "{0} cümə axşamı sonra"
         :past:
-          :one: "{0} cümə axşamı öncə"
-          :other: "{0} cümə axşamı öncə"
+          :one: "{0} cümə axşamı əvvəl"
+          :other: "{0} cümə axşamı əvvəl"
+    :thu-short:
+      :relative:
+        -1: keçən c.ax.
+        0: bu c.ax.
+        1: gələn c.ax.
+      :relative_time:
+        :future:
+          :one: "{0} c.ax. sonra"
+          :other: "{0} c.ax. sonra"
+        :past:
+          :one: "{0} c.ax. əvvəl"
+          :other: "{0} c.ax. əvvəl"
     :thu-narrow:
       :relative:
-        -1: keçən CA
-        0: bu CA
-        1: gələn CA
+        -1: keçən c.a.
+        0: bu c.a.
+        1: gələn c.a.
+      :relative_time:
+        :future:
+          :one: "{0} c.a. sonra"
+          :other: "{0} c.a. sonra"
+        :past:
+          :one: "{0} c.a. əvvəl"
+          :other: "{0} c.a. əvvəl"
     :fri:
       :relative:
         -1: keçən cümə
@@ -184,16 +368,35 @@
         1: gələn cümə
       :relative_time:
         :future:
-          :one: "{0} cümə ərzində"
-          :other: "{0} cümə ərzində"
+          :one: "{0} cümə sonra"
+          :other: "{0} cümə sonra"
         :past:
-          :one: "{0} cümə öncə"
-          :other: "{0} cümə öncə"
+          :one: "{0} cümə əvvəl"
+          :other: "{0} cümə əvvəl"
+    :fri-short:
+      :relative:
+        -1: keçən cüm.
+        0: bu cüm.
+        1: gələn cüm.
+      :relative_time:
+        :future:
+          :one: "{0} cüm. sonra"
+          :other: "{0} cüm. sonra"
+        :past:
+          :one: "{0} cüm. əvvəl"
+          :other: "{0} cüm. əvvəl"
     :fri-narrow:
       :relative:
-        -1: keçən C
-        0: bu C
-        1: gələn C
+        -1: keçən c.
+        0: bu c.
+        1: gələn c.
+      :relative_time:
+        :future:
+          :one: "{0} c. sonra"
+          :other: "{0} c. sonra"
+        :past:
+          :one: "{0} c. əvvəl"
+          :other: "{0} c. əvvəl"
     :sat:
       :relative:
         -1: keçən şənbə
@@ -201,58 +404,125 @@
         1: gələn şənbə
       :relative_time:
         :future:
-          :one: "{0} şənbə ərzində"
-          :other: "{0} şənbə ərzində"
+          :one: "{0} şənbə sonra"
+          :other: "{0} şənbə sonra"
         :past:
-          :one: "{0} şənbə öncə"
-          :other: "{0} şənbə öncə"
+          :one: "{0} şənbə əvvəl"
+          :other: "{0} şənbə əvvəl"
+    :sat-short:
+      :relative:
+        -1: keçən şən.
+        0: bu şən.
+        1: gələn şən.
+      :relative_time:
+        :future:
+          :one: "{0} şən. sonra"
+          :other: "{0} şən. sonra"
+        :past:
+          :one: "{0} şən. əvvəl"
+          :other: "{0} şən. əvvəl"
     :sat-narrow:
       :relative:
-        -1: keçən Ş
-        0: bu Ş
-        1: gələn Ş
+        -1: keçən ş.
+        0: bu ş.
+        1: gələn ş.
+      :relative_time:
+        :future:
+          :one: "{0} ş. sonra"
+          :other: "{0} ş. sonra"
+        :past:
+          :one: "{0} ş. əvvəl"
+          :other: "{0} ş. əvvəl"
     :dayperiod:
       :display_name: AM/PM
     :hour:
-      :display_name: Saat
+      :display_name: saat
       :relative:
         0: bu saat
       :relative_time:
         :future:
-          :one: "{0} saat ərzində"
-          :other: "{0} saat ərzində"
+          :one: "{0} saat sonra"
+          :other: "{0} saat sonra"
         :past:
-          :one: "{0} saat öncə"
-          :other: "{0} saat öncə"
+          :one: "{0} saat əvvəl"
+          :other: "{0} saat əvvəl"
     :hour-short:
-      :display_name: saat
+      :display_name: st.
+      :relative_time:
+        :future:
+          :one: "{0} st sonra"
+          :other: "{0} st sonra"
+        :past:
+          :one: "{0} st əvvəl"
+          :other: "{0} st əvvəl"
+    :hour-narrow:
+      :display_name: st
+      :relative_time:
+        :future:
+          :one: "{0} st sonra"
+          :other: "{0} st sonra"
+        :past:
+          :one: "{0} st əvvəl"
+          :other: "{0} st əvvəl"
     :minute:
-      :display_name: Dəqiqə
+      :display_name: dəqiqə
       :relative:
         0: bu dəqiqə
       :relative_time:
         :future:
-          :one: "{0} dəqiqə ərzində"
-          :other: "{0} dəqiqə ərzində"
+          :one: "{0} dəqiqə sonra"
+          :other: "{0} dəqiqə sonra"
         :past:
-          :one: "{0} dəqiqə öncə"
-          :other: "{0} dəqiqə öncə"
+          :one: "{0} dəqiqə əvvəl"
+          :other: "{0} dəqiqə əvvəl"
     :minute-short:
       :display_name: dəq.
+      :relative_time:
+        :future:
+          :one: "{0} dəq sonra"
+          :other: "{0} dəq sonra"
+        :past:
+          :one: "{0} dəq əvvəl"
+          :other: "{0} dəq əvvəl"
+    :minute-narrow:
+      :display_name: dəq
+      :relative_time:
+        :future:
+          :one: "{0} dq sonra"
+          :other: "{0} dq sonra"
+        :past:
+          :one: "{0} dq əvvəl"
+          :other: "{0} dq əvvəl"
     :second:
-      :display_name: Saniyə
+      :display_name: saniyə
       :relative:
         0: indi
       :relative_time:
         :future:
-          :one: "{0} saniyə ərzində"
-          :other: "{0} saniyə ərzində"
+          :one: "{0} saniyə sonra"
+          :other: "{0} saniyə sonra"
         :past:
-          :one: "{0} saniyə öncə"
-          :other: "{0} saniyə öncə"
+          :one: "{0} saniyə əvvəl"
+          :other: "{0} saniyə əvvəl"
     :second-short:
       :display_name: san.
+      :relative_time:
+        :future:
+          :one: "{0} san sonra"
+          :other: "{0} san sonra"
+        :past:
+          :one: "{0} san əvvəl"
+          :other: "{0} san əvvəl"
+    :second-narrow:
+      :display_name: san
+      :relative_time:
+        :future:
+          :one: "{0} sn sonra"
+          :other: "{0} sn sonra"
+        :past:
+          :one: "{0} sn əvvəl"
+          :other: "{0} sn əvvəl"
     :zone:
-      :display_name: Saat Qurşağı
+      :display_name: saat qurşağı
     :zone-short:
       :display_name: qurşaq

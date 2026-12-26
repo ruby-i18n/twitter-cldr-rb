@@ -1,6 +1,10 @@
 ---
 :ur:
   :currencies:
+    :AED:
+      :symbol: "⃃"
+      :one: متحدہ عرب اماراتی درہم
+      :name: متحدہ عرب اماراتی درہم
     :AFN:
       :symbol: "؋"
       :narrow_symbol: "؋"
@@ -21,7 +25,6 @@
       :narrow_symbol: "$"
       :one: ارجنٹائن پیسو
       :name: ارجنٹائن پیسو
-      :other: ارجنٹائن پیسو
     :AUD:
       :symbol: A$
       :narrow_symbol: "$"
@@ -88,12 +91,16 @@
       :narrow_symbol: "$"
       :one: کنیڈین ڈالر
       :name: کنیڈین ڈالر
+    :CHF:
+      :symbol: CHF
+      :narrow_symbol: Fr.
+      :one: سوئس فرانکس
+      :name: سوئس فرانکس
     :CLP:
       :symbol: "$"
       :narrow_symbol: "$"
       :one: چلین پیسو
       :name: چلین پیسو
-      :other: چلین پیسو
     :CNY:
       :symbol: CN¥
       :narrow_symbol: "¥"
@@ -104,7 +111,6 @@
       :narrow_symbol: "$"
       :one: کولمبین پیسو
       :name: کولمبین پیسو
-      :other: کولمبین پیسو
     :CRC:
       :symbol: "₡"
       :narrow_symbol: "₡"
@@ -157,8 +163,9 @@
     :FKP:
       :symbol: "£"
       :narrow_symbol: "£"
-      :one: فاکلینڈ آئلینڈز پونڈ
-      :name: فاکلینڈ آئلینڈز پونڈ
+      :one: فاکلینڈ آئلینڈز پاؤنڈ
+      :name: فاکلینڈ آئلینڈز پاؤنڈ
+      :other: فاکلینڈ آئلینڈز پاؤنڈ
     :GBP:
       :symbol: "£"
       :narrow_symbol: "£"
@@ -177,8 +184,9 @@
     :GIP:
       :symbol: "£"
       :narrow_symbol: "£"
-      :one: جبل الطارق پونڈ
-      :name: جبل الطارق پونڈ
+      :one: جبل الطارق پاؤنڈ
+      :name: جبل الطارق پاؤنڈ
+      :other: جبل الطارق پاؤنڈ
     :GNF:
       :symbol: FG
       :narrow_symbol: FG
@@ -290,8 +298,9 @@
     :LBP:
       :symbol: L£
       :narrow_symbol: L£
-      :one: لبنانی پونڈ
-      :name: لبنانی پونڈ
+      :one: لبنانی پاؤنڈ
+      :name: لبنانی پاؤنڈ
+      :other: لبنانی پاؤنڈ
     :LKR:
       :symbol: Rs
       :narrow_symbol: Rs
@@ -332,12 +341,15 @@
       :narrow_symbol: Rs
       :one: ماریشس کا روپیہ
       :name: ماریشس کا روپیہ
+    :MVR:
+      :symbol: "⃂"
+      :one: مالدیپ کا روفیہ
+      :name: مالدیپ کا روفیہ
     :MXN:
       :symbol: MX$
       :narrow_symbol: "$"
       :one: میکسیکی پیسو
       :name: میکسیکی پیسو
-      :other: میکسیکی پیسو
     :MYR:
       :symbol: RM
       :narrow_symbol: RM
@@ -373,12 +385,15 @@
       :narrow_symbol: "$"
       :one: نیوزی لینڈ ڈالر
       :name: نیوزی لینڈ ڈالر
+    :OMR:
+      :symbol: "⃄"
+      :one: عمانی ریال
+      :name: عمانی ریال
     :PHP:
       :symbol: PHP
       :narrow_symbol: "₱"
       :one: فلپائنی پیسو
       :name: فلپائنی پیسو
-      :other: فلپائنی پیسو
     :PKR:
       :symbol: Rs
       :narrow_symbol: Rs
@@ -454,8 +469,9 @@
     :SYP:
       :symbol: "£"
       :narrow_symbol: "£"
-      :one: شامی پونڈ
-      :name: شامی پونڈ
+      :one: شامی پاؤنڈ
+      :name: شامی پاؤنڈ
+      :other: شامی پاؤنڈ
     :THB:
       :symbol: "฿"
       :narrow_symbol: "฿"
@@ -537,16 +553,14 @@
     :ZAR:
       :symbol: R
       :narrow_symbol: R
-      :one: جنوبی افریقی رانڈ
-      :name: جنوبی افریقی رانڈ
+      :one: جنوبی افریقی رینڈ
+      :name: جنوبی افریقی رینڈ
+      :other: جنوبی افریقی رینڈ
     :ZMW:
       :symbol: ZK
       :narrow_symbol: ZK
       :one: زامبیائی کواچا
       :name: زامبیائی کواچا
-    :AED:
-      :one: متحدہ عرب اماراتی درہم
-      :name: متحدہ عرب اماراتی درہم
     :ALL:
       :one: البانیا کا لیک
       :name: البانیا کا لیک
@@ -579,9 +593,6 @@
     :CDF:
       :one: کانگولیز فرانک
       :name: کانگولیز فرانک
-    :CHF:
-      :one: سوئس فرانکس
-      :name: سوئس فرانکس
     :CNH:
       :one: چینی یوآن (آف شور)
       :name: چینی یوآن (آف شور)
@@ -654,9 +665,6 @@
     :MRU:
       :one: موریطانیائی اوگوئیا
       :name: موریطانیائی اوگوئیا
-    :MVR:
-      :one: مالدیپ کا روفیہ
-      :name: مالدیپ کا روفیہ
     :MWK:
       :one: ملاوی کواچا
       :name: ملاوی کواچا
@@ -664,9 +672,6 @@
       :one: موزامبیقی میٹیکل
       :name: موزامبیقی میٹیکل
       :other: موزامبیقی میٹیکلز
-    :OMR:
-      :one: عمانی ریال
-      :name: عمانی ریال
     :PAB:
       :one: پنامہ کا بالبوآ
       :name: پنامہ کا بالبوآ
@@ -748,4 +753,3 @@
     :ZWG:
       :one: زمبابوے گولڈ
       :name: زمبابوے گولڈ
-      :other: زمبابوے گولڈ

@@ -313,14 +313,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1}, {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -346,6 +348,9 @@
         :GyMMM: LLL y 'г'. G
         :GyMMMd: d MMM y 'г'. G
         :GyMMMEd: E, d MMM y 'г'. G
+        :GyMMMM: MMM y 'г'. G
+        :GyMMMMd: d MMMM y 'г'. G
+        :GyMMMMEd: E, d MMMM y 'г'. G
         :h: hh a
         :H: H
         :hm: h:mm a
@@ -365,6 +370,7 @@
         :MMMd: d MMM
         :MMMEd: E, d MMM
         :MMMMd: d MMMM
+        :MMMMEd: E, d MMMM
         :MMMMW: W 'тыдзень' MMMM
         :ms: mm.ss
         :y: "y"
@@ -378,4 +384,5 @@
         :yQQQ: QQQ y
         :yQQQQ: QQQQ y
         :yw: w 'тыдзень' Y
-        :MMMMEd: E, d MMMM
+        :yMMMMd: d MMMM y 'г'.
+        :yMMMMEd: E, d MMMM y 'г'.

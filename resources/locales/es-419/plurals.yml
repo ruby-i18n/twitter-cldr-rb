@@ -11,8 +11,9 @@
     - :many
     - :other
   :ordinal:
-    :rule: lambda { |num, runtime| n = runtime.n(num); i = runtime.i(num); f = runtime.f(num);
+    :rule: 'lambda { |num, runtime| n = runtime.n(num); i = runtime.i(num); f = runtime.f(num);
       t = runtime.t(num); v = runtime.v(num); w = runtime.w(num); e = runtime.e(num);
-      :other }
+      (((((n % 10 == 1) || (n % 10 == 3))) && (n % 100 != 11)) ? :one : :other) }'
     :names:
+    - :one
     - :other

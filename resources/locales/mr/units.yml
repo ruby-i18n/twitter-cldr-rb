@@ -10,8 +10,8 @@
           :one: "{0} मीटर प्रति सेकंद चौरसमध्ये"
           :other: "{0} मीटर प्रति सेकंद चौरसात"
         :angle-revolution:
-          :one: "{0} परिभ्रमणाशी"
-          :other: "{0} परिभ्रमणांचा"
+          :one: "{0} रिव्हॉल्यूशन"
+          :other: "{0} रिव्हॉल्यूशन्स"
         :angle-radian:
           :one: "{0} रेडियनशी"
           :other: "{0} रेडियनचा"
@@ -62,10 +62,10 @@
           :other: "{0} आयटममध्ये"
         :concentr-part:
           :one: "{0} पार्ट"
-          :other: "{0} part"
+          :other: "{0} पार्ट"
         :concentr-part-per-1e6:
-          :one: "{0} भाग प्रति दशलक्षाशी"
-          :other: "{0} भाग प्रति दशलक्षांचा"
+          :one: "{0} ppm"
+          :other: "{0} ppm"
         :concentr-percent:
           :one: "{0} टक्क्याशी"
           :other: "{0} टक्क्यांचा"
@@ -77,7 +77,7 @@
           :other: "{0} पर्मिरेडचा"
         :concentr-mole:
           :one: "{0} मोलशी"
-          :other: "{0} मोल्स"
+          :other: "{0} मोल्सचा"
         :consumption-liter-per-kilometer:
           :one: "{0} लीटर प्रति किलोमीटरमध्ये"
           :other: "{0} लीटर प्रति किलोमीटरमध्ये"
@@ -459,9 +459,6 @@
         :volume-cup-metric:
           :one: "{0} मेट्रिक कपशी"
           :other: "{0} मेट्रिक कपचा"
-        :volume-fluid-ounce-metric:
-          :one: "{0} मेट्रिक फ्लुइड औंस"
-          :other: "{0} मेट्रिक फ्लुइड औंसेस"
         :volume-acre-foot:
           :one: "{0} एकर-फूट"
           :other: "{0} एकर-फूट"
@@ -523,20 +520,20 @@
           :one: "{0} फॅरड"
           :other: "{0} फॅरड्स"
         :electric-henry:
-          :one: "{0} हे"
-          :other: "{0} हे"
+          :one: "{0} हेन्री"
+          :other: "{0} हेन्रीज"
         :electric-siemens:
           :one: "{0} सिमेन्स"
           :other: "{0} सिमेन्स"
+        :energy-calorie-it:
+          :one: "{0} कॅलरी-IT"
+          :other: "{0} कॅ-IT"
         :energy-becquerel:
           :one: "{0} बेकरल"
           :other: "{0} बेकरल्स"
         :energy-sievert:
           :one: "{0} सिव्हर्ट"
           :other: "{0} सिव्हर्ट्स"
-        :energy-gray:
-          :one: "{0} ग्रे"
-          :other: "{0} ग्रेज"
         :force-kilogram-force:
           :one: "{0} किलोग्रॅम्स-फोर्स"
           :other: "{0} kgf"
@@ -616,7 +613,8 @@
           :other: "{0} आयटम"
           :one: "{0} आयटम"
         :concentr-part:
-          :other: "{0} part"
+          :other: "{0} पार्ट"
+          :one: "{0} पार्ट"
         :concentr-part-per-1e6:
           :other: "{0} ppm"
         :concentr-percent:
@@ -690,8 +688,8 @@
           :other: "{0} ता"
           :one: "{0} ता"
         :duration-minute:
-          :other: "{0} मिनि"
-          :one: "{0} मिनि"
+          :other: "{0} मि."
+          :one: "{0} मि."
         :duration-second:
           :other: "{0} से"
           :one: "{0} से"
@@ -731,8 +729,12 @@
           :other: "{0} US therm"
         :force-pound-force:
           :other: "{0} lbf"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} N"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} kWh/100km"
         :frequency-gigahertz:
@@ -793,6 +795,8 @@
         :length-inch:
           :other: "{0} इंच"
           :one: "{0} इंच"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} pc"
         :length-light-year:
@@ -1027,13 +1031,14 @@
           :other: "{0} फॅ"
           :one: "{0} फॅ"
         :electric-henry:
-          :other: "{0} हे"
-          :one: "{0} हे"
+          :other: "{0} हेन्रीज"
+          :one: "{0} हेन्रीज"
         :electric-siemens:
           :other: "{0} सि"
           :one: "{0} सि"
         :energy-calorie-it:
-          :other: "{0} cal-IT"
+          :other: "{0} कॅ-IT"
+          :one: "{0} कॅ-IT"
         :energy-british-thermal-unit-it:
           :other: "{0} BTU-IT"
         :energy-becquerel:
@@ -1145,6 +1150,9 @@
         :concentr-item:
           :one: "{0}आयटम"
           :other: "{0}आयटम"
+        :concentr-part:
+          :one: "{0} पार्ट"
+          :other: "{0} पार्ट"
         :concentr-part-per-1e6:
           :one: "{0}ppm"
           :other: "{0}ppm"
@@ -1331,33 +1339,15 @@
         :volume-quart-imperial:
           :one: "{0}qt-Imp."
           :other: "{0}qt-Imp."
-        :concentr-katal:
-          :one: "{0} कॅ"
-          :other: "{0} कॅ"
-        :electric-coulomb:
-          :one: "{0} कू"
-          :other: "{0} कू"
-        :electric-farad:
-          :one: "{0} फॅ"
-          :other: "{0} फॅ"
         :electric-henry:
-          :one: "{0} हे"
-          :other: "{0} हे"
-        :electric-siemens:
-          :one: "{0} सि"
-          :other: "{0} सि"
+          :one: "{0} हेन्रीज"
+          :other: "{0} हेन्रीज"
         :energy-calorie-it:
-          :one: "{0} कॅल-IT"
-          :other: "{0} कॅल-IT"
-        :energy-becquerel:
-          :one: "{0} बेक"
-          :other: "{0} बेक"
+          :one: "{0} कॅ-IT"
+          :other: "{0} कॅ-IT"
         :energy-sievert:
           :one: "{0} सिव्ह"
           :other: "{0} सिव्ह"
-        :energy-gray:
-          :one: "{0} ग्रे"
-          :other: "{0} ग्रेज"
         :concentr-part-per-1e9:
           :one: "{0} भाग/अब्ज"
           :other: "{0} भाग/अब्ज"

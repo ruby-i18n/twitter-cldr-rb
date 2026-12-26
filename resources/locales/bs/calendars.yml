@@ -89,7 +89,7 @@
             2: feb
             3: mar
             4: apr
-            5: may
+            5: maj
             6: jun
             7: jul
             8: aug
@@ -227,8 +227,8 @@
             :evening1: navečer
             :night1: po noći
           :narrow:
-            :am: prijepodne
-            :pm: popodne
+            :am: AM
+            :pm: PM
           :wide:
             :am: prijepodne
             :pm: popodne
@@ -253,7 +253,7 @@
         :weekOfMonth-narrow: sedm. u mj.
         :day: dan
         :day-short: dan
-        :day-narrow: Day
+        :day-narrow: dan
         :dayOfYear: dan u godini
         :dayOfYear-short: dan u god.
         :dayOfYear-narrow: dan u g.
@@ -271,7 +271,7 @@
         :hour-narrow: h
         :minute: minuta
         :minute-short: min
-        :minute-narrow: Minute
+        :minute-narrow: min
         :second: sekunda
         :second-short: s
         :second-narrow: s
@@ -339,14 +339,16 @@
             :atTime:
               :pattern: "{{date}} 'u' {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1} {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -366,22 +368,25 @@
         :Ehms: E h:mm:ss a
         :EHms: E HH:mm:ss
         :Gy: y. G
-        :GyM: G y-MM
+        :GyM: MM. y. G
         :GyMd: d. M. y. G
-        :GyMEd: G y-MM-dd, E
+        :GyMEd: E, d. M. y. G
         :GyMMM: MMM y. G
         :GyMMMd: d. MMM y. G
         :GyMMMEd: E, d. MMM y. G
+        :GyMMMM: MMMM y. G
+        :GyMMMMd: d. MMMM y. G
+        :GyMMMMEd: E, d. MMMM y. G
         :h: h a
         :H: HH
-        :hm: hh:mm a
+        :hm: h:mm a
         :Hm: HH:mm
-        :hms: hh:mm:ss a
+        :hms: h:mm:ss a
         :Hms: HH:mm:ss
-        :hmsv: h:mm:ss a (v)
-        :Hmsv: HH:mm:ss (v)
-        :hmv: h:mm a (v)
-        :Hmv: HH:mm (v)
+        :hmsv: h:mm:ss a v
+        :Hmsv: HH:mm:ss v
+        :hmv: h:mm a v
+        :Hmv: HH:mm v
         :hv: h a v
         :Hv: HH v
         :M: L
@@ -391,10 +396,11 @@
         :MMMd: d. MMM
         :MMMEd: E, d. MMM
         :MMMMd: d. MMMM
+        :MMMMEd: E, d. MMMM
         :MMMMW: W. 'sedmica' 'mjesec' MMMM
         :ms: mm:ss
         :y: y.
-        :yM: MM/y
+        :yM: MM. y.
         :yMd: d. M. y.
         :yMEd: E, d. M. y.
         :yMMM: MMM y.
@@ -405,5 +411,6 @@
         :yQQQQ: QQQQ y.
         :yw: w. 'sedmica' 'u' Y.
         :MMdd: d. M.
-        :MMMMEd: E, d. MMMM
         :yMM: M. y.
+        :yMMMMd: d. MMMM y.
+        :yMMMMEd: E, d MMMM y.

@@ -253,7 +253,7 @@
         :era-narrow: дәуір
         :year: жыл
         :year-short: ж.
-        :year-narrow: ж.
+        :year-narrow: Year
         :quarter: ширек
         :quarter-short: ш.
         :quarter-narrow: ш.
@@ -342,14 +342,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1} {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1} {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -375,6 +377,9 @@
         :GyMMM: G y 'ж'. MMM
         :GyMMMd: G y 'ж'. d MMM
         :GyMMMEd: G y 'ж'. d MMM, E
+        :GyMMMM: G y 'ж'. MMMM
+        :GyMMMMd: G y 'ж'. d MMMM
+        :GyMMMMEd: G y 'ж'. d MMMM, E
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -394,6 +399,7 @@
         :MMMd: d MMM
         :MMMEd: d MMM, E
         :MMMMd: d MMMM
+        :MMMMEd: d MMMM, E
         :MMMMW: MMMM 'айының' W-'аптасы'
         :ms: mm:ss
         :y: "y"
@@ -407,3 +413,5 @@
         :yQQQ: y 'ж'. QQQ
         :yQQQQ: y 'ж'. QQQQ
         :yw: Y 'жылдың' w-'аптасы'
+        :yMMMMd: y 'ж'. d MMMM
+        :yMMMMEd: y 'ж'. d MMMM, E

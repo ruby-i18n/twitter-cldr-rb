@@ -113,7 +113,7 @@
       :display_name: دن
       :relative:
         -2: گزشتہ پرسوں
-        -1: گزشتہ کل
+        -1: کل
         0: آج
         1: آئندہ کل
         2: آنے والا پرسوں
@@ -125,10 +125,19 @@
           :one: "{0} دن پہلے"
           :other: "{0} دنوں پہلے"
     :day-short:
+      :relative:
+        -1: کل
+        0: آج
+        1: آئندہ کل
       :relative_time:
         :past:
           :one: "{0} دن پہلے"
           :other: "{0} دن پہلے"
+    :day-narrow:
+      :relative:
+        -1: کل
+        0: آج
+        1: آئندہ کل
     :dayOfYear:
       :display_name: یوم سال
     :weekday:

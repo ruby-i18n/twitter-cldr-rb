@@ -345,14 +345,16 @@
             :standard:
               :pattern: "{{date}} {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1} {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -378,6 +380,9 @@
         :GyMMM: LLL y G
         :GyMMMd: d MMM 'del' y G
         :GyMMMEd: E, d MMM 'del' y G
+        :GyMMMM: LLLL 'del' y G
+        :GyMMMMd: d MMMM 'del' y G
+        :GyMMMMEd: E, d MMMM 'del' y G
         :h: h a
         :H: H
         :hm: h:mm a
@@ -397,6 +402,7 @@
         :MMMd: d MMM
         :MMMEd: E, d MMM
         :MMMMd: d MMMM
+        :MMMMEd: E, d MMMM
         :MMMMW: "'setmana' W MMMM"
         :ms: mm:ss
         :y: "y"
@@ -410,13 +416,9 @@
         :yQQQ: QQQ y
         :yQQQQ: QQQQ 'del' y
         :yw: "'setmana' w 'del' Y"
-        :GyMMMM: LLLL 'del' y G
-        :GyMMMMd: d MMMM 'del' y G
-        :GyMMMMEd: E, d MMMM 'del' y G
         :hmsvvvv: h:mm:ss a (vvvv)
         :Hmsvvvv: H:mm:ss (vvvv)
         :hmvvvv: h:mm a (vvvv)
         :Hmvvvv: H:mm (vvvv)
-        :MMMMEd: E, d MMMM
         :yMMMMd: d MMMM 'del' y
         :yMMMMEd: E, d MMMM 'del' y

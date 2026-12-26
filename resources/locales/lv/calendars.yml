@@ -342,14 +342,16 @@
             :standard:
               :pattern: "{{date}} {{time}}"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
+        :day_of_week: "{1}, {0}"
         :era: "{1} {0}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -370,11 +372,14 @@
         :EHms: E, HH:mm:ss
         :Gy: G y. 'g'.
         :GyM: G y-MM
-        :GyMd: GGGGG dd-MM-y
+        :GyMd: d.M.y. G
         :GyMEd: G y-MM-dd, E
         :GyMMM: G y. 'g'. MMM
         :GyMMMd: G y. 'g'. d. MMM
-        :GyMMMEd: E, G y. 'g'. d. MMM
+        :GyMMMEd: E, y. 'g'. d. MMM, G
+        :GyMMMM: y. 'gada' MMMM, G
+        :GyMMMMd: y. 'gada' d. MMMM, G
+        :GyMMMMEd: E, y. 'gada' d. MMMM, G
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -394,6 +399,7 @@
         :MMMd: d. MMM
         :MMMEd: E, d. MMM
         :MMMMd: d. MMMM
+        :MMMMEd: E, d. MMMM
         :MMMMW: MMMM, W. 'nedēļa'
         :ms: mm:ss
         :y: y. 'g'.
@@ -403,9 +409,10 @@
         :yMMM: y. 'g'. MMM
         :yMMMd: y. 'g'. d. MMM
         :yMMMEd: E, y. 'g'. d. MMM
-        :yMMMM: y. 'g'. MMMM
+        :yMMMM: y. 'gada'. MMMM
         :yQQQ: y. 'g'. QQQ
         :yQQQQ: y. 'g'. QQQQ
         :yw: Y. 'g'. w. 'nedēļa'
-        :MMMMEd: E, d. MMMM
         :mmss: mm:ss
+        :yMMMMd: y. 'gada' d. MMMM
+        :yMMMMEd: E, y. 'gada' d. MMMM

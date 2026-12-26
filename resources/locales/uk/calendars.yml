@@ -353,14 +353,16 @@
             :standard:
               :pattern: "{{date}}, {{time}}"
       :append_items:
+        :date_timezone: "{0}, {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1}, {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} {1}"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -380,14 +382,17 @@
         :Ehms: E h:mm:ss a
         :EHms: E HH:mm:ss
         :Gy: y G
-        :GyM: MM y G
-        :GyMd: dd-MM-y GGGGG
-        :GyMEd: dd-MM-y, E, G
+        :GyM: MM.y G
+        :GyMd: dd.MM.y GGGGG
+        :GyMEd: dd.MM.y, E, G
         :GyMMM: LLL y 'р'. G
         :GyMMMd: d MMM y 'р'. G
         :GyMMMEd: E, d MMM y 'р'. G
+        :GyMMMM: LLLL y 'р'. G
+        :GyMMMMd: d MMMM y 'р'. G
+        :GyMMMMEd: E, d MMMM y 'р'. G
         :h: h a
-        :H: H
+        :H: HH
         :hm: h:mm a
         :Hm: HH:mm
         :hms: h:mm:ss a
@@ -405,6 +410,7 @@
         :MMMd: d MMM
         :MMMEd: E, d MMM
         :MMMMd: d MMMM
+        :MMMMEd: E, d MMMM
         :MMMMW: W-'й' 'тиж'. MMMM
         :ms: mm:ss
         :y: "y"
@@ -418,4 +424,17 @@
         :yQQQ: QQQ y
         :yQQQQ: QQQQ y 'р'.
         :yw: w-'й' 'тиж'. Y 'р'.
-        :MMMMEd: E, d MMMM
+        :GyMMMddd: d MMM y 'р'. G
+        :GyMMMEddd: E, d MMM y 'р'. G
+        :GyMMMMddd: ddd MMMM y 'р'. G
+        :GyMMMMEddd: E, ddd MMMM y 'р'. G
+        :MMMddd: ddd MMM
+        :MMMEddd: E, ddd MMM
+        :MMMMddd: ddd MMMM
+        :MMMMEddd: E, ddd MMMM
+        :yMMMddd: ddd MMM y 'р'.
+        :yMMMEddd: E, ddd MMM y 'р'.
+        :yMMMMd: d MMMM y 'р'.
+        :yMMMMddd: y 'р'., ddd MMMM
+        :yMMMMEd: E, d MMMM y 'р'.
+        :yMMMMEddd: y 'р'., ddd MMMM, E

@@ -60,9 +60,6 @@
         :concentr-item:
           :one: "{0} միույթում"
           :other: "{0} միույթում"
-        :concentr-part:
-          :one: "{0} մաս"
-          :other: "{0} մաս"
         :concentr-part-per-1e6:
           :one: "{0} մասում միլիոնի վրա"
           :other: "{0} մասում միլիոնի վրա"
@@ -78,9 +75,6 @@
         :concentr-mole:
           :one: "{0} մոլում"
           :other: "{0} մոլում"
-        :concentr-ofglucose:
-          :one: "{0} գլյուկոզ"
-          :other: "{0} գլյուկոզ"
         :consumption-liter-per-kilometer:
           :one: "{0} լիտրում կիլոմետրի վրա"
           :other: "{0} լիտրում կիլոմետրի վրա"
@@ -243,6 +237,9 @@
         :graphics-dot-per-inch:
           :one: "{0} կետ մատնաչափի վրա"
           :other: "{0} կետ մատնաչափի վրա"
+        :graphics-dot:
+          :one: "{0} կետիկ"
+          :other: "{0} կետիկ"
         :length-earth-radius:
           :one: "{0} երկրի շառավիղ"
           :other: "{0} երկրի շառավիղ"
@@ -304,8 +301,8 @@
           :one: "{0} սկանդինավյան մղոնում"
           :other: "{0} սկանդինավյան մղոնում"
         :length-point:
-          :one: "{0} կտ"
-          :other: "{0} կտ"
+          :one: "{0} կետում"
+          :other: "{0} կետում"
         :length-solar-radius:
           :one: "{0} արեգակնային շառավիղ"
           :other: "{0} արեգակնային շառավիղ"
@@ -546,9 +543,6 @@
         :electric-siemens:
           :one: "{0} սիմենս"
           :other: "{0} սիմենս"
-        :energy-calorie-it:
-          :one: "{0} միջազգային կալորիա"
-          :other: "{0} միջազգային կալորիա"
         :energy-becquerel:
           :one: "{0} բեքերել"
           :other: "{0} բեքերել"
@@ -777,9 +771,13 @@
         :force-pound-force:
           :other: "{0} ֆնտ․ ու․"
           :one: "{0} ֆնտ․ ու․"
+        :force-poundal:
+          :other: "{0} pdl"
         :force-newton:
           :other: "{0} Ն"
           :one: "{0} Ն"
+        :force-dyne:
+          :other: "{0} dyn"
         :force-kilowatt-hour-per-100-kilometer:
           :other: "{0} կՎտ⋅ժ/100 կմ"
           :one: "{0} կՎտ⋅ժ/100 կմ"
@@ -847,6 +845,8 @@
         :length-inch:
           :other: "{0} մատ"
           :one: "{0} մատ"
+        :length-milliinch:
+          :other: "{0} milli-inch"
         :length-parsec:
           :other: "{0} պկ"
           :one: "{0} պկ"
@@ -869,7 +869,8 @@
           :other: "{0} սկանդ․ մղ"
           :one: "{0} սկանդ․ մղ"
         :length-point:
-          :other: "{0} pt"
+          :other: "{0} կտ"
+          :one: "{0} կտ"
         :length-solar-radius:
           :other: "{0} R☉"
         :light-lux:
@@ -1225,8 +1226,8 @@
           :one: "{0} կմչ"
           :other: "{0} կմչ"
         :graphics-dot:
-          :one: "{0} կետ"
-          :other: "{0} կետ"
+          :one: "{0} կտկ"
+          :other: "{0} կտկ"
       :narrow:
         :acceleration-g-force:
           :one: "{0}G"
@@ -1282,9 +1283,6 @@
         :concentr-mole:
           :one: "{0}մոլ"
           :other: "{0}մոլ"
-        :concentr-ofglucose:
-          :one: "{0} գլյուկոզ"
-          :other: "{0} գլյուկոզ"
         :consumption-liter-per-kilometer:
           :one: "{0}լ/կմ"
           :other: "{0}լ/կմ"
@@ -1384,6 +1382,9 @@
         :graphics-em:
           :one: "{0}em"
           :other: "{0}em"
+        :graphics-dot:
+          :one: "{0} կտկ"
+          :other: "{0} կտկ"
         :length-yard:
           :one: "{0}յդ"
           :other: "{0}յդ"
@@ -1396,6 +1397,9 @@
         :length-light-year:
           :one: "{0} լ. տ."
           :other: "{0} լ. տ."
+        :length-point:
+          :one: "{0} կտ"
+          :other: "{0} կտ"
         :light-lux:
           :one: "{0}լք"
           :other: "{0}լք"
@@ -1558,15 +1562,9 @@
         :concentr-katal:
           :one: "{0}կատ"
           :other: "{0}կատ"
-        :electric-farad:
-          :one: "{0} Ֆ"
-          :other: "{0} Ֆ"
         :electric-siemens:
           :one: "{0} S"
           :other: "{0} S"
-        :energy-calorie-it:
-          :one: "{0} միջազգային կալորիա"
-          :other: "{0} միջազգային կալորիա"
         :energy-becquerel:
           :one: "{0}Բք"
           :other: "{0}Բք"

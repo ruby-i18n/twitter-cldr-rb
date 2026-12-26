@@ -348,14 +348,16 @@
             :standard:
               :pattern: "{{date}} ({{time}})"
       :append_items:
+        :date_timezone: "{0} {1}"
         :day: "{0} ({2}: {1})"
-        :day_of_week: "{0} {1}"
-        :era: "{1} {0}"
+        :day_of_week: "{1}, {0}"
+        :era: "{0} {1}"
         :hour: "{0} ({2}: {1})"
         :minute: "{0} ({2}: {1})"
         :month: "{0} ({2}: {1})"
         :quarter: "{0} ({2}: {1})"
         :second: "{0} ({2}: {1})"
+        :time_day_of_week: "{1}, {0}"
         :timezone: "{0} ({1})"
         :week: "{0} ({2}: {1})"
         :year: "{1} {0}"
@@ -376,11 +378,14 @@
         :EHms: E HH:mm:ss
         :Gy: G y
         :GyM: G y/M
-        :GyMd: G y-MM-dd
+        :GyMd: G y/MM/dd
         :GyMEd: G y/M/d, E
         :GyMMM: G y. 'urteko' MMM
         :GyMMMd: G y. 'urteko' MMM d('a')
         :GyMMMEd: G y. 'urteko' MMM d('a'), E
+        :GyMMMM: G y('e')'ko' MMMM
+        :GyMMMMd: G y('e')'ko' MMMM'ren' d('a')
+        :GyMMMMEd: G y('e')'ko' MMMM'ren' d('a'), E
         :h: h a
         :H: HH
         :hm: h:mm a
@@ -400,6 +405,7 @@
         :MMMd: MMM d('a')
         :MMMEd: MMM d('a'), E
         :MMMMd: MMMM'ren' d('a')
+        :MMMMEd: MMMM'ren' d('a'), E
         :MMMMW: MMMM'ren' W. 'astea'
         :ms: mm:ss
         :y: "y"
