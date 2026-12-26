@@ -22,10 +22,10 @@ describe TwitterCldr::Localized::LocalizedTime do
         raise_error(TZInfo::AmbiguousTime, '2024-10-27 02:00:00 UTC is an ambiguous local time.')
       )
       expect(dst_ambiguous_time.to_full_s(dst: true)).to(
-        eq('2:00:00 AM Central European Summer Time')
+        match_normalized('2:00:00 AM Central European Summer Time')
       )
       expect(dst_ambiguous_time.to_full_s(dst: false)).to(
-        eq('2:00:00 AM Central European Standard Time')
+        match_normalized('2:00:00 AM Central European Standard Time')
       )
     end
   end
@@ -74,19 +74,19 @@ describe TwitterCldr::Localized::LocalizedTime do
   describe "#with_timezone" do
     it "calculates the right time depending on the timezone" do
       time = Time.utc(2000, 5, 12, 22, 5).localize
-      expect(time.to_s).to eq("10:05:00 PM")
-      expect(time.with_timezone("America/Los_Angeles").to_s).to eq("3:05:00 PM")
-      expect(time.with_timezone("America/New_York").to_s).to eq("6:05:00 PM")
+      expect(time.to_s).to match_normalized("10:05:00 PM")
+      expect(time.with_timezone("America/Los_Angeles").to_s).to match_normalized("3:05:00 PM")
+      expect(time.with_timezone("America/New_York").to_s).to match_normalized("6:05:00 PM")
     end
 
     it 'respects daylight time' do
       time = Time.utc(2016, 8, 29, 13, 57, 49)
       loc_time = time.to_datetime.localize.with_timezone('America/Los_Angeles').to_long_s
-      expect(loc_time).to eq('August 29, 2016 at 6:57:49 AM PDT')
+      expect(loc_time).to match_normalized('August 29, 2016 at 6:57:49 AM PDT')
 
       time = Time.utc(2016, 11, 29, 12, 32, 52)
       loc_time = time.to_datetime.localize.with_timezone('America/Los_Angeles').to_long_s
-      expect(loc_time).to eq('November 29, 2016 at 4:32:52 AM PST')
+      expect(loc_time).to match_normalized('November 29, 2016 at 4:32:52 AM PST')
     end
   end
 

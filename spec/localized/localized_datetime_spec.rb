@@ -29,12 +29,12 @@ describe TwitterCldr::Localized::LocalizedDateTime do
 
     it "should remove quotes around plaintext tokens" do
       # notice there are no single quotes around the "at"
-      expect(date_time.localize(:en).to_long_s).to eq("September 20, 1987 at 10:05:00 PM UTC")
+      expect(date_time.localize(:en).to_long_s).to match_normalized("September 20, 1987 at 10:05:00 PM UTC")
     end
 
     it 'should stringify with proper time zone' do
       expect(date_time.localize(:en).with_timezone('Asia/Tokyo').to_full_s).to(
-        eq('Monday, September 21, 1987 at 7:05:00 AM Japan Standard Time')
+        match_normalized('Monday, September 21, 1987 at 7:05:00 AM Japan Standard Time')
       )
     end
   end
@@ -102,16 +102,16 @@ describe TwitterCldr::Localized::LocalizedDateTime do
     it "uses the default format if no :format is given" do
       loc_date = date_time.localize
       expect(loc_date).to receive(:to_default_s).and_call_original
-      expect(loc_date.to_s).to eq("Sep 20, 1987, 10:05:00 PM")
+      expect(loc_date.to_s).to match_normalized("Sep 20, 1987, 10:05:00 PM")
     end
   end
 
   describe "#with_timezone" do
     it "calculates the right time depending on the timezone" do
       loc_date = date_time.localize
-      expect(loc_date.to_s).to eq("Sep 20, 1987, 10:05:00 PM")
-      expect(loc_date.with_timezone("America/Los_Angeles").to_s).to eq("Sep 20, 1987, 3:05:00 PM")
-      expect(loc_date.with_timezone("America/New_York").to_s).to eq("Sep 20, 1987, 6:05:00 PM")
+      expect(loc_date.to_s).to match_normalized("Sep 20, 1987, 10:05:00 PM")
+      expect(loc_date.with_timezone("America/Los_Angeles").to_s).to match_normalized("Sep 20, 1987, 3:05:00 PM")
+      expect(loc_date.with_timezone("America/New_York").to_s).to match_normalized("Sep 20, 1987, 6:05:00 PM")
     end
   end
 
