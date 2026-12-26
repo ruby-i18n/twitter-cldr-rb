@@ -17,7 +17,7 @@ module TwitterCldr
           if Psych::VERSION >= '4'
             YAML.safe_load(yaml, permitted_classes: permitted_classes, aliases: true)
           else
-            YAML.safe_load(yaml, permitted_classes, aliases: true)
+            YAML.safe_load(yaml, permitted_classes, [], true)
           end
         end
       end
