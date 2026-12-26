@@ -10,7 +10,7 @@
 
 require 'spec_helper'
 
-BIDI_TEST_PATH = File.join(File.dirname(__FILE__), 'classpath_bidi_test.txt')
+BIDI_TEST_PATH = File.join(File.dirname(__FILE__), 'BidiTest.txt')
 DIRECTIONS = [nil, :LTR, :RTL]
 
 def expand_bitset_str(bitset)
@@ -18,7 +18,7 @@ def expand_bitset_str(bitset)
 end
 
 describe TwitterCldr::Shared::Bidi do
-  it "should pass the derived tests in classpath_bidi_test.txt", slow: true do
+  it "should pass the tests in BidiTest.txt", slow: true do
     expected_level_data = []
     expected_reorder_data = []
     num_failed = 0
@@ -40,7 +40,6 @@ describe TwitterCldr::Shared::Bidi do
           end
         else
           input, bitset = cur_line.split("; ")
-          result_list = []
 
           expand_bitset_str(bitset).each_with_index do |check, index|
             if check
