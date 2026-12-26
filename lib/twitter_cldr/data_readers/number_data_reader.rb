@@ -25,6 +25,7 @@ module TwitterCldr
       DEFAULT_TYPE = :decimal
       DEFAULT_FORMAT = :default
       DEFAULT_SIGN = :positive
+      USE_DEFAULT_FORMAT_PATTERN = "0"
 
       FORMATTERS = {
         decimal: TwitterCldr::Formatters::DecimalFormatter,
@@ -53,6 +54,12 @@ module TwitterCldr
       def format_number(number, options = {})
         precision = options[:precision] || 0
         pattern_for_number = pattern(number, precision == 0)
+        sign = number < 0 ? :negative : :positive
+
+        if format != DEFAULT_FORMAT && pattern_for_number == pattern_for_sign(USE_DEFAULT_FORMAT_PATTERN, sign)
+          return default_format_reader.format_number(number, options)
+        end
+
         options[:locale] = self.locale
         tokens = tokenizer.tokenize(pattern_for_number)
         formatter.format(tokens, number, options)
@@ -111,6 +118,12 @@ module TwitterCldr
       end
 
       private
+
+      def default_format_reader
+        @default_format_reader ||= self.class.new(
+          locale, type: type, format: DEFAULT_FORMAT, number_system: number_system
+        )
+      end
 
       def traverse_finding_best_fit(path_pattern, path, hash = resource)
         if path_pattern.empty?

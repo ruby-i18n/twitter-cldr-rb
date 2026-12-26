@@ -41,6 +41,10 @@
 * Locales are now required to start with a valid language ID or the "und" prefix.
   - `Locale.parse("US")` will now raise an error, since US is not a valid language ID. Write `Locale.parse("und_US")` instead.
 
+### 6.15.2 (Dec 26th, 2026)
+* Use the default number format when a compact pattern is a literal `"0"`.
+  - This prevents `1234` in `:ja` (short format) from being abbreviated as `"1"`. (@wakabayashi1211, #23)
+
 ### 6.15.1 (Dec 26th, 2026)
 * Fix date formatting in en-GB and other locales based on en.
   - Merging the entire ancestor chain without filtering out "alt" nodes resulted in the last node winning.

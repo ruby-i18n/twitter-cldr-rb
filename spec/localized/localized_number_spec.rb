@@ -63,6 +63,25 @@ describe TwitterCldr::Localized::LocalizedNumber do
           expect(described_class.new(93_000_000, :ja, type: :decimal, format: :short).to_s).to match_normalized("9300万")
         end
       end
+
+      context "when the pattern is '0'" do
+        it "does not abbreviate the number" do
+          expect(described_class.new(1234, :ja, type: :decimal, format: :short).to_s).to match_normalized("1,234")
+        end
+
+        it "does not abbreviate negative numbers" do
+          expect(described_class.new(-1234, :ja, type: :decimal, format: :short).to_s).to match_normalized("-1,234")
+        end
+
+        it "does not abbreviate negative numbers when the locale's minus sign is not ASCII" do
+          expect(described_class.new(-1234, :eu, type: :decimal, format: :short).to_s).to match_normalized("−1.234")
+        end
+
+        it "formats fraction digits like the locale's default format" do
+          expect(described_class.new(1234.56, :ja, type: :decimal, format: :short).to_s).to match_normalized("1,234.56")
+          expect(described_class.new(-1234.56, :ja, type: :decimal, format: :short).to_s).to match_normalized("-1,234.56")
+        end
+      end
     end
 
     describe "to_long_decimal" do

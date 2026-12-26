@@ -210,6 +210,8 @@ module TwitterCldr
 
       def pattern(node, type)
         node.xpath("pattern").each_with_object({}) do |node, result|
+          next if cldr_req.alt?(node)
+
           pattern = node.content
           pattern = pattern.gsub('{0}', '{{time}}').gsub('{1}', '{{date}}') if type == 'dateTime'
           result[:pattern] = pattern
