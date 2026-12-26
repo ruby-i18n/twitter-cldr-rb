@@ -14,5 +14,4 @@ jobs:
           ruby-version: ${{ matrix.ruby-version }}
           bundler-cache: true
       - name: Run Tests
-        continue-on-error: true
-        run: FULL_SPEC=true bundle exec rspec
+        run: bundle exec rake spec:full
