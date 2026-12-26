@@ -117,14 +117,14 @@ namespace :update do
     TwitterCldr::Resources::AliasesImporter.new.import
   end
 
-  desc 'Import tailoring resources from CLDR data (should be executed using JRuby 1.7 in 1.9 mode)'
-  task :tailoring_data do
-    TwitterCldr::Resources::TailoringImporter.new.import
-  end
-
   desc 'Import territory data'
   task :territories do
     TwitterCldr::Resources::TerritoriesImporter.new.import
+  end
+
+  desc 'Import metazone data'
+  task :metazones do
+    TwitterCldr::Resources::MetazonesImporter.new.import
   end
 
   desc 'Import Unicode data resources'
@@ -204,7 +204,7 @@ namespace :update do
     TwitterCldr::Resources::SegmentTestsImporter.new.import
   end
 
-  desc 'Import (generate) bidi tests (should be executed using JRuby 1.7 in 1.9 mode)'
+  desc 'Import (generate) bidi tests'
   task :bidi_tests do
     TwitterCldr::Resources::BidiTestImporter.new.import
   end
@@ -214,7 +214,7 @@ namespace :update do
     TwitterCldr::Resources::RbnfRulesImporter.new.import
   end
 
-  desc 'Import (generate) rule-based number format tests (should be executed using JRuby 1.7 in 1.9 mode)'
+  desc 'Import (generate) rule-based number format tests'
   task :rbnf_tests do
     TwitterCldr::Resources::RbnfTestImporter.new.import
   end
