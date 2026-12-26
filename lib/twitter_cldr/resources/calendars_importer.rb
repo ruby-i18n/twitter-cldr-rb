@@ -111,6 +111,8 @@ module TwitterCldr
 
       def widths(node, kind, context, options = {})
         dtd.find_attr("#{kind}Width", 'type').values.each_with_object({}) do |width, result|
+          next if cldr_req.alt?(node)
+
           width_node = node.xpath("#{kind}Width[@type='#{width}']").first
           next unless width_node
 
