@@ -5,9 +5,9 @@
 
 module TwitterCldr
   module Versions
-    CLDR_VERSION    = '48.2'
-    ICU_VERSION     = '78.3'
-    UNICODE_VERSION = '17.0.0'
+    CLDR_VERSION    = '49'
+    ICU_VERSION     = '79.1'
+    UNICODE_VERSION = '18.0.0'
     UCA_VERSION     = '16.0.0'
 
     class << self

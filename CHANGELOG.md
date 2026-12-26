@@ -12,12 +12,13 @@
 * Fix warnings under `ruby -w`, and remove a leftover `binding.irb` and `$debug` output. (@dblock, #18)
 * Improve locale parsing and handling
   - Canonicalize locales following the algorithm described in UTS #35.
-  - Add canonicalization test suite.
+  - Add conformance test suite.
 * Import RBNF rules for region-specific locales. Unfortunately the importer that handles RBNF rules was skipping locales with region codes because it looked for resource files with dasherized locale IDs instead of underscored ones.
   - Migrate away from ruby-cldr for RBNF rule imports.
   - Address dash vs underscore issue preventing region-specific locales from being imported.
   - Re-generate all resource files and tests.
   - Fix several small bugs that appeared.
+* Upgrade to CLDR v49, ICU 79.1, and Unicode v18.0.0.
 
 #### Breaking
 
