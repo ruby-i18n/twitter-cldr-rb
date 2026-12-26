@@ -26,8 +26,6 @@
   :Africa/Banjul:
   - :metazone: GMT
   :Africa/Bissau:
-  - :metazone: Africa_FarWestern
-    :to: '1975-01-01T01:00:00+00:00'
   - :metazone: GMT
     :from: '1975-01-01T01:00:00+00:00'
   :Africa/Blantyre:
@@ -47,6 +45,8 @@
   - :metazone: Europe_Western
     :from: '1985-12-31T23:00:00+00:00'
     :to: '2018-10-28T02:00:00+00:00'
+  - :metazone: Europe_Western
+    :from: '2026-09-20T01:00:00+00:00'
   :Africa/Ceuta:
   - :metazone: Europe_Western
     :to: '1984-03-16T00:00:00+00:00'
@@ -63,11 +63,11 @@
   :Africa/Douala:
   - :metazone: Africa_Western
   :Africa/El_Aaiun:
-  - :metazone: Africa_FarWestern
-    :to: '1976-04-14T01:00:00+00:00'
   - :metazone: Europe_Western
     :from: '1976-04-14T01:00:00+00:00'
     :to: '2018-10-28T02:00:00+00:00'
+  - :metazone: Europe_Western
+    :from: '2026-09-20T01:00:00+00:00'
   :Africa/Freetown:
   - :metazone: GMT
   :Africa/Gaborone:
@@ -121,10 +121,8 @@
   :Africa/Mogadishu:
   - :metazone: Africa_Eastern
   :Africa/Monrovia:
-  - :metazone: Liberia
-    :to: '1972-01-07T00:45:00+00:00'
   - :metazone: GMT
-    :from: '1972-01-07T00:45:00+00:00'
+    :from: '1972-01-07T00:44:30+00:00'
   :Africa/Nairobi:
   - :metazone: Africa_Eastern
   :Africa/Ndjamena:
@@ -176,16 +174,14 @@
   - :metazone: Africa_Western
     :from: '1994-03-20T22:00:00+00:00'
     :to: '2017-10-23T22:00:00+00:00'
+    :utc_offset: 3600
+    :dst_offset: 7200
   - :metazone: Africa_Central
     :from: '2017-10-23T22:00:00+00:00'
   :America/Adak:
-  - :metazone: Bering
-    :to: '1983-10-30T12:00:00+00:00'
   - :metazone: Hawaii_Aleutian
     :from: '1983-11-30T10:00:00+00:00'
   :America/Anchorage:
-  - :metazone: Alaska_Hawaii
-    :to: '1983-10-30T11:00:00+00:00'
   - :metazone: Alaska
     :from: '1983-11-30T09:00:00+00:00'
   :America/Anguilla:
@@ -414,6 +410,8 @@
   - :metazone: Atlantic
   :America/Edmonton:
   - :metazone: America_Mountain
+    :utc_offset: -25200
+    :dst_offset: -21600
   :America/Eirunepe:
   - :metazone: Acre
     :to: '2008-06-24T05:00:00+00:00'
@@ -441,9 +439,6 @@
   :America/Goose_Bay:
   - :metazone: Atlantic
     :to: '1988-04-03T04:01:00+00:00'
-  - :metazone: Goose_Bay
-    :from: '1988-04-03T04:01:00+00:00'
-    :to: '1988-10-30T02:01:00+00:00'
   - :metazone: Atlantic
     :from: '1988-10-30T02:01:00+00:00'
   :America/Grand_Turk:
@@ -527,6 +522,8 @@
     :to: '1979-04-29T10:00:00+00:00'
   - :metazone: America_Mountain
     :from: '1979-04-29T10:00:00+00:00'
+    :utc_offset: -25200
+    :dst_offset: -21600
   :America/Iqaluit:
   - :metazone: America_Eastern
     :to: '1999-10-31T06:00:00+00:00'
@@ -657,8 +654,6 @@
   :America/New_York:
   - :metazone: America_Eastern
   :America/Nome:
-  - :metazone: Bering
-    :to: '1983-10-30T12:00:00+00:00'
   - :metazone: Alaska
     :from: '1983-11-30T09:00:00+00:00'
   :America/Noronha:
@@ -689,8 +684,6 @@
   :America/Panama:
   - :metazone: America_Eastern
   :America/Paramaribo:
-  - :metazone: Dutch_Guiana
-    :to: '1975-11-20T03:30:00+00:00'
   - :metazone: Suriname
     :from: '1975-11-20T03:30:00+00:00'
   :America/Phoenix:
@@ -705,10 +698,12 @@
   - :metazone: Atlantic
   :America/Punta_Arenas:
   - :metazone: Chile
-    :to: '2016-12-03T23:00:00+00:00'
+    :utc_offset: -14400
+    :dst_offset: -10800
   :America/Coyhaique:
   - :metazone: Chile
-    :to: '2025-03-20T03:00:00+00:00'
+    :utc_offset: -14400
+    :dst_offset: -10800
   :America/Rankin_Inlet:
   - :metazone: America_Central
     :to: '2000-10-29T07:00:00+00:00'
@@ -751,8 +746,6 @@
   :America/Santiago:
   - :metazone: Chile
   :America/Santo_Domingo:
-  - :metazone: Dominican
-    :to: '1974-10-27T05:00:00+00:00'
   - :metazone: Atlantic
     :from: '1974-10-27T05:00:00+00:00'
     :to: '2000-10-29T06:00:00+00:00'
@@ -764,8 +757,6 @@
   :America/Sao_Paulo:
   - :metazone: Brasilia
   :America/Scoresbysund:
-  - :metazone: Greenland_Central
-    :to: '1981-03-29T02:00:00+00:00'
   - :metazone: Greenland_Eastern
     :from: '1981-03-29T02:00:00+00:00'
     :to: '2024-03-31T01:00:00+00:00'
@@ -805,6 +796,8 @@
   - :metazone: Atlantic
   :America/Vancouver:
   - :metazone: America_Pacific
+    :utc_offset: -28800
+    :dst_offset: -25200
   :America/Whitehorse:
   - :metazone: America_Pacific
     :to: '2020-11-01T07:00:00+00:00'
@@ -812,6 +805,8 @@
     :from: '2020-11-01T07:00:00+00:00'
   :America/Winnipeg:
   - :metazone: America_Central
+    :utc_offset: -21600
+    :dst_offset: -18000
   :America/Yakutat:
   - :metazone: Alaska
     :from: '1983-11-30T09:00:00+00:00'
@@ -894,8 +889,6 @@
   :Asia/Aden:
   - :metazone: Arabian
   :Asia/Almaty:
-  - :metazone: Almaty
-    :to: '2004-10-30T20:00:00+00:00'
   - :metazone: Kazakhstan_Eastern
     :from: '2004-10-30T20:00:00+00:00'
     :to: '2024-02-29T18:00:00+00:00'
@@ -913,30 +906,18 @@
   - :metazone: Kamchatka
     :from: '2011-03-26T15:00:00+00:00'
   :Asia/Aqtau:
-  - :metazone: Shevchenko
-    :to: '1991-12-15T19:00:00+00:00'
-  - :metazone: Aqtau
-    :from: '1991-12-15T19:00:00+00:00'
-    :to: '2004-10-30T22:00:00+00:00'
   - :metazone: Kazakhstan_Western
     :from: '2004-10-30T22:00:00+00:00'
     :to: '2024-02-29T18:00:00+00:00'
   - :metazone: Kazakhstan
     :from: '2024-02-29T18:00:00+00:00'
   :Asia/Aqtobe:
-  - :metazone: Aktyubinsk
-    :to: '1991-12-15T19:00:00+00:00'
-  - :metazone: Aqtobe
-    :from: '1991-12-15T19:00:00+00:00'
-    :to: '2004-10-30T21:00:00+00:00'
   - :metazone: Kazakhstan_Western
     :from: '2004-10-30T21:00:00+00:00'
     :to: '2024-02-29T18:00:00+00:00'
   - :metazone: Kazakhstan
     :from: '2024-02-29T18:00:00+00:00'
   :Asia/Ashgabat:
-  - :metazone: Ashkhabad
-    :to: '1992-01-18T22:00:00+00:00'
   - :metazone: Turkmenistan
     :from: '1992-01-18T22:00:00+00:00'
   :Asia/Atyrau:
@@ -953,8 +934,6 @@
   - :metazone: Arabian
     :from: '1972-05-31T20:00:00+00:00'
   :Asia/Baku:
-  - :metazone: Baku
-    :to: '1991-03-30T22:00:00+00:00'
   - :metazone: Azerbaijan
     :from: '1991-03-30T22:00:00+00:00'
   :Asia/Bangkok:
@@ -965,8 +944,6 @@
   :Asia/Beirut:
   - :metazone: Europe_Eastern
   :Asia/Bishkek:
-  - :metazone: Frunze
-    :to: '1991-03-30T20:00:00+00:00'
   - :metazone: Kyrgystan
     :from: '1991-03-30T20:00:00+00:00'
   :Asia/Brunei:
@@ -984,17 +961,12 @@
   :Asia/Colombo:
   - :metazone: India
     :to: '1996-05-24T18:30:00+00:00'
-  - :metazone: Lanka
-    :from: '1996-05-24T18:30:00+00:00'
-    :to: '2006-04-14T18:30:00+00:00'
   - :metazone: India
     :from: '2006-04-14T18:30:00+00:00'
   :Asia/Damascus:
   - :metazone: Europe_Eastern
     :to: '2022-10-27T21:00:00+00:00'
   :Asia/Dhaka:
-  - :metazone: Dacca
-    :to: '1971-03-25T18:00:00+00:00'
   - :metazone: Bangladesh
     :from: '1971-03-25T18:00:00+00:00'
   :Asia/Dili:
@@ -1008,8 +980,6 @@
   :Asia/Dubai:
   - :metazone: Gulf
   :Asia/Dushanbe:
-  - :metazone: Dushanbe
-    :to: '1991-09-08T21:00:00+00:00'
   - :metazone: Tajikistan
     :from: '1991-09-08T21:00:00+00:00'
   :Asia/Famagusta:
@@ -1044,8 +1014,6 @@
   :Asia/Kamchatka:
   - :metazone: Kamchatka
   :Asia/Karachi:
-  - :metazone: Karachi
-    :to: '1971-03-25T19:00:00+00:00'
   - :metazone: Pakistan
     :from: '1971-03-25T19:00:00+00:00'
   :Asia/Katmandu:
@@ -1064,20 +1032,14 @@
   :Asia/Krasnoyarsk:
   - :metazone: Krasnoyarsk
   :Asia/Kuala_Lumpur:
-  - :metazone: Malaya
-    :to: '1981-12-31T16:00:00+00:00'
   - :metazone: Malaysia
     :from: '1981-12-31T16:00:00+00:00'
   :Asia/Kuching:
-  - :metazone: Borneo
-    :to: '1981-12-31T16:00:00+00:00'
   - :metazone: Malaysia
     :from: '1981-12-31T16:00:00+00:00'
   :Asia/Kuwait:
   - :metazone: Arabian
   :Asia/Macau:
-  - :metazone: Macau
-    :to: '1999-12-19T16:00:00+00:00'
   - :metazone: China
     :from: '1999-12-19T16:00:00+00:00'
   :Asia/Magadan:
@@ -1106,11 +1068,6 @@
   :Asia/Omsk:
   - :metazone: Omsk
   :Asia/Oral:
-  - :metazone: Uralsk
-    :to: '1991-12-15T20:00:00+00:00'
-  - :metazone: Oral
-    :from: '1991-12-15T20:00:00+00:00'
-    :to: '2004-10-30T22:00:00+00:00'
   - :metazone: Kazakhstan_Western
     :from: '2004-10-30T22:00:00+00:00'
     :to: '2024-02-29T18:00:00+00:00'
@@ -1143,11 +1100,6 @@
   - :metazone: Kazakhstan
     :from: '2024-02-29T18:00:00+00:00'
   :Asia/Qyzylorda:
-  - :metazone: Kizilorda
-    :to: '1991-12-15T19:00:00+00:00'
-  - :metazone: Qyzylorda
-    :from: '1991-12-15T19:00:00+00:00'
-    :to: '2004-10-30T21:00:00+00:00'
   - :metazone: Kazakhstan_Eastern
     :from: '2004-10-30T21:00:00+00:00'
     :to: '2018-12-20T18:00:00+00:00'
@@ -1172,14 +1124,6 @@
   - :metazone: Magadan
     :from: '2016-04-26T16:00:00+00:00'
   :Asia/Samarkand:
-  - :metazone: Samarkand
-    :to: '1981-09-30T18:00:00+00:00'
-  - :metazone: Tashkent
-    :from: '1981-09-30T18:00:00+00:00'
-    :to: '1982-03-31T18:00:00+00:00'
-  - :metazone: Samarkand
-    :from: '1982-03-31T18:00:00+00:00'
-    :to: '1991-08-31T18:00:00+00:00'
   - :metazone: Uzbekistan
     :from: '1991-08-31T18:00:00+00:00'
   :Asia/Seoul:
@@ -1196,13 +1140,9 @@
   :Asia/Taipei:
   - :metazone: Taipei
   :Asia/Tashkent:
-  - :metazone: Tashkent
-    :to: '1991-03-30T20:00:00+00:00'
   - :metazone: Uzbekistan
     :from: '1991-03-30T20:00:00+00:00'
   :Asia/Tbilisi:
-  - :metazone: Tbilisi
-    :to: '1991-03-30T22:00:00+00:00'
   - :metazone: Georgia
     :from: '1991-03-30T22:00:00+00:00'
   :Asia/Tehran:
@@ -1236,13 +1176,9 @@
   :Asia/Yakutsk:
   - :metazone: Yakutsk
   :Asia/Yekaterinburg:
-  - :metazone: Sverdlovsk
-    :to: '1992-01-18T22:00:00+00:00'
   - :metazone: Yekaterinburg
     :from: '1992-01-18T22:00:00+00:00'
   :Asia/Yerevan:
-  - :metazone: Yerevan
-    :to: '1991-03-30T22:00:00+00:00'
   - :metazone: Armenia
     :from: '1991-03-30T22:00:00+00:00'
   :Atlantic/Azores:
@@ -1333,22 +1269,18 @@
   - :metazone: Europe_Central
   :Europe/Dublin:
   - :metazone: Irish
-    :to: '1971-10-31T02:00:00+00:00'
-  - :metazone: GMT
     :from: '1971-10-31T02:00:00+00:00'
+    :utc_offset: 0
+    :dst_offset: 3600
   :Europe/Gibraltar:
   - :metazone: Europe_Central
   :Europe/Guernsey:
   - :metazone: British
-    :to: '1971-10-31T02:00:00+00:00'
-  - :metazone: GMT
     :from: '1971-10-31T02:00:00+00:00'
   :Europe/Helsinki:
   - :metazone: Europe_Eastern
   :Europe/Isle_of_Man:
   - :metazone: British
-    :to: '1971-10-31T02:00:00+00:00'
-  - :metazone: GMT
     :from: '1971-10-31T02:00:00+00:00'
   :Europe/Istanbul:
   - :metazone: Europe_Eastern
@@ -1363,8 +1295,6 @@
     :from: '2016-09-06T21:00:00+00:00'
   :Europe/Jersey:
   - :metazone: British
-    :to: '1971-10-31T02:00:00+00:00'
-  - :metazone: GMT
     :from: '1971-10-31T02:00:00+00:00'
   :Europe/Kaliningrad:
   - :metazone: Moscow
@@ -1397,8 +1327,6 @@
   - :metazone: Europe_Central
   :Europe/London:
   - :metazone: British
-    :to: '1971-10-31T02:00:00+00:00'
-  - :metazone: GMT
     :from: '1971-10-31T02:00:00+00:00'
   :Europe/Luxembourg:
   - :metazone: Europe_Central
@@ -1445,8 +1373,6 @@
   :Europe/Rome:
   - :metazone: Europe_Central
   :Europe/Samara:
-  - :metazone: Kuybyshev
-    :to: '1989-03-25T22:00:00+00:00'
   - :metazone: Moscow
     :from: '1989-03-25T22:00:00+00:00'
     :to: '1991-03-30T23:00:00+00:00'
@@ -1579,8 +1505,6 @@
   :Pacific/Guadalcanal:
   - :metazone: Solomon
   :Pacific/Guam:
-  - :metazone: Guam
-    :to: '2000-12-22T14:00:00+00:00'
   - :metazone: Chamorro
     :from: '2000-12-22T14:00:00+00:00'
   :Pacific/Honolulu:
@@ -1590,8 +1514,6 @@
   :Pacific/Kosrae:
   - :metazone: Kosrae
   :Pacific/Kwajalein:
-  - :metazone: Kwajalein
-    :to: '1993-08-21T12:00:00+00:00'
   - :metazone: Marshall_Islands
     :from: '1993-08-21T12:00:00+00:00'
   :Pacific/Majuro:
@@ -1599,8 +1521,6 @@
   :Pacific/Marquesas:
   - :metazone: Marquesas
   :Pacific/Midway:
-  - :metazone: Bering
-    :to: '1983-10-30T12:00:00+00:00'
   - :metazone: Samoa
     :from: '1983-10-30T12:00:00+00:00'
   :Pacific/Nauru:
@@ -1612,8 +1532,6 @@
   :Pacific/Noumea:
   - :metazone: New_Caledonia
   :Pacific/Pago_Pago:
-  - :metazone: Bering
-    :to: '1983-10-30T12:00:00+00:00'
   - :metazone: Samoa
     :from: '1983-10-30T12:00:00+00:00'
   :Pacific/Palau:
@@ -1627,8 +1545,6 @@
   :Pacific/Rarotonga:
   - :metazone: Cook
   :Pacific/Saipan:
-  - :metazone: North_Mariana
-    :to: '2000-12-22T14:00:00+00:00'
   - :metazone: Chamorro
     :from: '2000-12-22T14:00:00+00:00'
   :Pacific/Tahiti:
@@ -1716,9 +1632,6 @@
 - :type: Indian/Mayotte
   :territory: YT
   :other: Africa_Eastern
-- :type: Africa/El_Aaiun
-  :territory: '001'
-  :other: Africa_FarWestern
 - :type: Africa/Johannesburg
   :territory: '001'
   :other: Africa_Southern
@@ -1761,18 +1674,9 @@
 - :type: Africa/Ndjamena
   :territory: TD
   :other: Africa_Western
-- :type: Asia/Aqtobe
-  :territory: '001'
-  :other: Aktyubinsk
 - :type: America/Juneau
   :territory: '001'
   :other: Alaska
-- :type: America/Anchorage
-  :territory: '001'
-  :other: Alaska_Hawaii
-- :type: Asia/Almaty
-  :territory: '001'
-  :other: Almaty
 - :type: America/Manaus
   :territory: '001'
   :other: Amazon
@@ -1842,12 +1746,6 @@
 - :type: Pacific/Apia
   :territory: '001'
   :other: Apia
-- :type: Asia/Aqtau
-  :territory: '001'
-  :other: Aqtau
-- :type: Asia/Aqtobe
-  :territory: '001'
-  :other: Aqtobe
 - :type: Asia/Riyadh
   :territory: '001'
   :other: Arabian
@@ -1875,9 +1773,6 @@
 - :type: Asia/Yerevan
   :territory: '001'
   :other: Armenia
-- :type: Asia/Ashgabat
-  :territory: '001'
-  :other: Ashkhabad
 - :type: America/Halifax
   :territory: '001'
   :other: Atlantic
@@ -1965,24 +1860,15 @@
 - :type: Atlantic/Azores
   :territory: '001'
   :other: Azores
-- :type: Asia/Baku
-  :territory: '001'
-  :other: Baku
 - :type: Asia/Dhaka
   :territory: '001'
   :other: Bangladesh
-- :type: America/Adak
-  :territory: '001'
-  :other: Bering
 - :type: Asia/Thimphu
   :territory: '001'
   :other: Bhutan
 - :type: America/La_Paz
   :territory: '001'
   :other: Bolivia
-- :type: Asia/Kuching
-  :territory: '001'
-  :other: Borneo
 - :type: America/Sao_Paulo
   :territory: '001'
   :other: Brasilia
@@ -2000,9 +1886,6 @@
   :other: Casey
 - :type: Pacific/Saipan
   :territory: '001'
-  :other: Chamorro
-- :type: Pacific/Guam
-  :territory: GU
   :other: Chamorro
 - :type: Pacific/Chatham
   :territory: '001'
@@ -2028,24 +1911,12 @@
 - :type: America/Havana
   :territory: '001'
   :other: Cuba
-- :type: Asia/Dhaka
-  :territory: '001'
-  :other: Dacca
 - :type: Antarctica/Davis
   :territory: '001'
   :other: Davis
-- :type: America/Santo_Domingo
-  :territory: '001'
-  :other: Dominican
 - :type: Antarctica/DumontDUrville
   :territory: '001'
   :other: DumontDUrville
-- :type: Asia/Dushanbe
-  :territory: '001'
-  :other: Dushanbe
-- :type: America/Paramaribo
-  :territory: '001'
-  :other: Dutch_Guiana
 - :type: Asia/Dili
   :territory: '001'
   :other: East_Timor
@@ -2202,9 +2073,6 @@
 - :type: Indian/Kerguelen
   :territory: '001'
   :other: French_Southern
-- :type: Asia/Bishkek
-  :territory: '001'
-  :other: Frunze
 - :type: Pacific/Galapagos
   :territory: '001'
   :other: Galapagos
@@ -2226,9 +2094,6 @@
 - :type: Africa/Abidjan
   :territory: CI
   :other: GMT
-- :type: Europe/London
-  :territory: GB
-  :other: GMT
 - :type: Africa/Accra
   :territory: GH
   :other: GMT
@@ -2237,9 +2102,6 @@
   :other: GMT
 - :type: Africa/Conakry
   :territory: GN
-  :other: GMT
-- :type: Europe/Dublin
-  :territory: IE
   :other: GMT
 - :type: Africa/Bamako
   :territory: ML
@@ -2259,24 +2121,15 @@
 - :type: Africa/Lome
   :territory: TG
   :other: GMT
-- :type: America/Goose_Bay
-  :territory: '001'
-  :other: Goose_Bay
 - :type: America/Godthab
   :territory: '001'
   :other: Greenland
-- :type: America/Scoresbysund
-  :territory: '001'
-  :other: Greenland_Central
 - :type: America/Scoresbysund
   :territory: '001'
   :other: Greenland_Eastern
 - :type: America/Godthab
   :territory: '001'
   :other: Greenland_Western
-- :type: Pacific/Guam
-  :territory: '001'
-  :other: Guam
 - :type: Asia/Dubai
   :territory: '001'
   :other: Gulf
@@ -2343,9 +2196,6 @@
 - :type: Asia/Kamchatka
   :territory: '001'
   :other: Kamchatka
-- :type: Asia/Karachi
-  :territory: '001'
-  :other: Karachi
 - :type: Asia/Almaty
   :territory: '001'
   :other: Kazakhstan
@@ -2355,9 +2205,6 @@
 - :type: Asia/Aqtobe
   :territory: '001'
   :other: Kazakhstan_Western
-- :type: Asia/Qyzylorda
-  :territory: '001'
-  :other: Kizilorda
 - :type: Asia/Seoul
   :territory: '001'
   :other: Korea
@@ -2367,36 +2214,18 @@
 - :type: Asia/Krasnoyarsk
   :territory: '001'
   :other: Krasnoyarsk
-- :type: Europe/Samara
-  :territory: '001'
-  :other: Kuybyshev
-- :type: Pacific/Kwajalein
-  :territory: '001'
-  :other: Kwajalein
 - :type: Asia/Bishkek
   :territory: '001'
   :other: Kyrgystan
-- :type: Asia/Colombo
-  :territory: '001'
-  :other: Lanka
-- :type: Africa/Monrovia
-  :territory: '001'
-  :other: Liberia
 - :type: Pacific/Kiritimati
   :territory: '001'
   :other: Line_Islands
 - :type: Australia/Lord_Howe
   :territory: '001'
   :other: Lord_Howe
-- :type: Asia/Macau
-  :territory: '001'
-  :other: Macau
 - :type: Asia/Magadan
   :territory: '001'
   :other: Magadan
-- :type: Asia/Kuala_Lumpur
-  :territory: '001'
-  :other: Malaya
 - :type: Asia/Kuching
   :territory: '001'
   :other: Malaysia
@@ -2454,18 +2283,12 @@
 - :type: America/Noronha
   :territory: '001'
   :other: Noronha
-- :type: Pacific/Saipan
-  :territory: '001'
-  :other: North_Mariana
 - :type: Asia/Novosibirsk
   :territory: '001'
   :other: Novosibirsk
 - :type: Asia/Omsk
   :territory: '001'
   :other: Omsk
-- :type: Asia/Oral
-  :territory: '001'
-  :other: Oral
 - :type: Asia/Karachi
   :territory: '001'
   :other: Pakistan
@@ -2499,9 +2322,6 @@
 - :type: Asia/Pyongyang
   :territory: '001'
   :other: Pyongyang
-- :type: Asia/Qyzylorda
-  :territory: '001'
-  :other: Qyzylorda
 - :type: Indian/Reunion
   :territory: '001'
   :other: Reunion
@@ -2514,18 +2334,12 @@
 - :type: Europe/Samara
   :territory: '001'
   :other: Samara
-- :type: Asia/Samarkand
-  :territory: '001'
-  :other: Samarkand
 - :type: Pacific/Pago_Pago
   :territory: '001'
   :other: Samoa
 - :type: Indian/Mahe
   :territory: '001'
   :other: Seychelles
-- :type: Asia/Aqtau
-  :territory: '001'
-  :other: Shevchenko
 - :type: Asia/Singapore
   :territory: '001'
   :other: Singapore
@@ -2538,9 +2352,6 @@
 - :type: America/Paramaribo
   :territory: '001'
   :other: Suriname
-- :type: Asia/Yekaterinburg
-  :territory: '001'
-  :other: Sverdlovsk
 - :type: Antarctica/Syowa
   :territory: '001'
   :other: Syowa
@@ -2553,12 +2364,6 @@
 - :type: Asia/Dushanbe
   :territory: '001'
   :other: Tajikistan
-- :type: Asia/Tashkent
-  :territory: '001'
-  :other: Tashkent
-- :type: Asia/Tbilisi
-  :territory: '001'
-  :other: Tbilisi
 - :type: Pacific/Fakaofo
   :territory: '001'
   :other: Tokelau
@@ -2577,9 +2382,6 @@
 - :type: Pacific/Funafuti
   :territory: '001'
   :other: Tuvalu
-- :type: Asia/Oral
-  :territory: '001'
-  :other: Uralsk
 - :type: America/Montevideo
   :territory: '001'
   :other: Uruguay
@@ -2616,9 +2418,6 @@
 - :type: Asia/Yekaterinburg
   :territory: '001'
   :other: Yekaterinburg
-- :type: Asia/Yerevan
-  :territory: '001'
-  :other: Yerevan
 - :type: America/Whitehorse
   :territory: '001'
   :other: Yukon
