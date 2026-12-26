@@ -9,17 +9,75 @@
         - :value: x.x
           :rule: "=0.0=;"
         - :value: 0
-          :rule: "=%spellout-numbering=;"
+          :rule: "=%spellout-ordinal-feminine=;"
       - :type: spellout-numbering
         :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "<< зарез >>;"
+        - :value: Inf
+          :rule: бесконачност;
         - :value: 0
           :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 1000
+          :rule: хиљада[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$[
+            >>];"
+        - :value: 1000000
+          :rule: милион[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$[
+            >>];"
+        - :value: 1000000000
+          :rule: милијарда[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: билион[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: билијарда[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: cardinal-prefix-tens
+        :rules:
+        - :value: 1
+          :rule: један;
+        - :value: 2
+          :rule: два;
+        - :value: 3
+          :rule: три;
+        - :value: 4
+          :rule: четр;
+        - :value: 5
+          :rule: пе;
+        - :value: 6
+          :rule: шез;
+        - :value: 7
+          :rule: седам;
+        - :value: 8
+          :rule: осам;
+        - :value: 9
+          :rule: деве;
+        - :value: 10
+          :rule: "=%spellout-cardinal-masculine=;"
+        :access: private
       - :type: spellout-cardinal-masculine
         :rules:
         - :value: "-x"
           :rule: минус >>;
         - :value: x.x
-          :rule: "<< кома >>;"
+          :rule: "<< зарез >>;"
+        - :value: Inf
+          :rule: бесконачан;
         - :value: 0
           :rule: нула;
         - :value: 1
@@ -61,41 +119,36 @@
         - :value: 19
           :rule: деветнаест;
         - :value: 20
-          :rule: двадесет[ и >>];
-        - :value: 30
-          :rule: тридесет[ и >>];
-        - :value: 40
-          :rule: четрдесет[ и >>];
-        - :value: 50
-          :rule: педесет[ и >>];
-        - :value: 60
-          :rule: шездесет[ и >>];
-        - :value: 70
-          :rule: седамдесет[ и >>];
-        - :value: 80
-          :rule: осамдесет[ и >>];
-        - :value: 90
-          :rule: деведесет[ и >>];
+          :rule: "<%%cardinal-prefix-tens<десет[ >>];"
         - :value: 100
           :rule: сто[ >>];
         - :value: 200
-          :rule: двеста[ >>];
-        - :value: 300
-          :rule: триста[ >>];
-        - :value: 400
-          :rule: "<%spellout-cardinal-feminine<сто[ >>];"
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сто})$[ >>];"
         - :value: 1000
-          :rule: "<%spellout-cardinal-feminine< хиљаду[ >>];"
+          :rule: хиљаду[ >>];
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine< хиљада[ >>];"
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$[
+            >>];"
         - :value: 1000000
-          :rule: "<%spellout-cardinal-masculine< милион[ >>];"
+          :rule: милион[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$[
+            >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-masculine< милијарда[ >>];"
+          :rule: милијарду[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$[
+            >>];"
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-masculine< билион[ >>];"
+          :rule: билион[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$[
+            >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-masculine< билијарда[ >>];"
+          :rule: билијарду[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$[
+            >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: spellout-cardinal-neuter
@@ -103,7 +156,9 @@
         - :value: "-x"
           :rule: минус >>;
         - :value: x.x
-          :rule: "<< кома >>;"
+          :rule: "<< зарез >>;"
+        - :value: Inf
+          :rule: бесконачно;
         - :value: 0
           :rule: нула;
         - :value: 1
@@ -113,41 +168,36 @@
         - :value: 3
           :rule: "=%spellout-cardinal-masculine=;"
         - :value: 20
-          :rule: двадесет[ и >>];
-        - :value: 30
-          :rule: тридесет[ и >>];
-        - :value: 40
-          :rule: четрдесет[ и >>];
-        - :value: 50
-          :rule: педесет[ и >>];
-        - :value: 60
-          :rule: шездесет[ и >>];
-        - :value: 70
-          :rule: седамдесет[ и >>];
-        - :value: 80
-          :rule: осамдесет[ и >>];
-        - :value: 90
-          :rule: деведесет[ и >>];
+          :rule: "<%%cardinal-prefix-tens<десет[ >>];"
         - :value: 100
           :rule: сто[ >>];
         - :value: 200
-          :rule: двеста[ >>];
-        - :value: 300
-          :rule: триста[ >>];
-        - :value: 400
-          :rule: "<%spellout-cardinal-feminine<сто[ >>];"
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сто})$[ >>];"
         - :value: 1000
-          :rule: "<%spellout-cardinal-feminine< хиљаду[ >>];"
+          :rule: хиљаду[ >>];
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine< хиљада[ >>];"
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$[
+            >>];"
         - :value: 1000000
-          :rule: "<%spellout-cardinal-masculine< милион[ >>];"
+          :rule: милион[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$[
+            >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-masculine< милијарда[ >>];"
+          :rule: милијарду[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$[
+            >>];"
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-masculine< билион[ >>];"
+          :rule: билион[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$[
+            >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-masculine< билијарда[ >>];"
+          :rule: билијарду[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$[
+            >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: spellout-cardinal-feminine
@@ -155,7 +205,9 @@
         - :value: "-x"
           :rule: минус >>;
         - :value: x.x
-          :rule: "<< кома >>;"
+          :rule: "<< зарез >>;"
+        - :value: Inf
+          :rule: бесконачна;
         - :value: 0
           :rule: нула;
         - :value: 1
@@ -165,63 +217,466 @@
         - :value: 3
           :rule: "=%spellout-cardinal-masculine=;"
         - :value: 20
-          :rule: двадесет[ и >>];
-        - :value: 30
-          :rule: тридесет[ и >>];
-        - :value: 40
-          :rule: четрдесет[ и >>];
-        - :value: 50
-          :rule: педесет[ и >>];
-        - :value: 60
-          :rule: шездесет[ и >>];
-        - :value: 70
-          :rule: седамдесет[ и >>];
-        - :value: 80
-          :rule: осамдесет[ и >>];
-        - :value: 90
-          :rule: деведесет[ и >>];
+          :rule: "<%%cardinal-prefix-tens<десет[ >>];"
         - :value: 100
           :rule: сто[ >>];
         - :value: 200
-          :rule: двеста[ >>];
-        - :value: 300
-          :rule: триста[ >>];
-        - :value: 400
-          :rule: "<%spellout-cardinal-feminine<сто[ >>];"
+          :rule: "<<$(cardinal,few{ста}other{сто})$[ >>];"
         - :value: 1000
-          :rule: "<%spellout-cardinal-feminine< хиљаду[ >>];"
+          :rule: хиљаду[ >>];
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine< хиљада[ >>];"
+          :rule: "<< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$[ >>];"
         - :value: 1000000
-          :rule: "<%spellout-cardinal-masculine< милион[ >>];"
+          :rule: милион[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$[
+            >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-masculine< милијарда[ >>];"
+          :rule: милијарду[ >>];
+        - :value: 2000000000
+          :rule: "<< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$[ >>];"
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-masculine< билион[ >>];"
+          :rule: билион[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$[
+            >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-masculine< билијарда[ >>];"
+          :rule: билијарду[ >>];
+        - :value: 2000000000000000
+          :rule: "<< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$[ >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
-      - :type: ordi
-        :rules:
-        - :value: 0
-          :rule: и;
-        - :value: 1
-          :rule: " и =%spellout-ordinal=;"
-        :access: private
-      - :type: ordti
-        :rules:
-        - :value: 0
-          :rule: ти;
-        - :value: 1
-          :rule: " =%spellout-ordinal=;"
-        :access: private
-      - :type: spellout-ordinal
+      - :type: spellout-cardinal-masculine-genitive
         :rules:
         - :value: "-x"
           :rule: минус >>;
         - :value: x.x
-          :rule: "=#,##0.#=;"
+          :rule: "<< зарез >>;"
+        - :value: Inf
+          :rule: бесконачног;
+        - :value: 0
+          :rule: нуле;
+        - :value: 1
+          :rule: једног;
+        - :value: 2
+          :rule: двају;
+        - :value: 3
+          :rule: трију;
+        - :value: 4
+          :rule: четирију;
+        - :value: 5
+          :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<десет[ >>];"
+        - :value: 100
+          :rule: сто[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сто})$[ >>];"
+        - :value: 1000
+          :rule: хиљаде[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{хиљаде}few{хиљаде}other{хиљада})$[
+            >>];"
+        - :value: 1000000
+          :rule: милиона[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{милиона}few{милиона}other{милиона})$[
+            >>];"
+        - :value: 1000000000
+          :rule: милијарде[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{милијарде}few{милијарде}other{милијарди})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: билиона[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{билиона}few{билиона}other{билиона})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: билијарде[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{билијарде}few{билијарде}other{билијарди})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-genitive
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+      - :type: spellout-cardinal-feminine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "<< зарез >>;"
+        - :value: Inf
+          :rule: бесконачне;
+        - :value: 0
+          :rule: нуле;
+        - :value: 1
+          :rule: једне;
+        - :value: 2
+          :rule: двију;
+        - :value: 3
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<десет[ >>];"
+        - :value: 100
+          :rule: сто[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сто})$[ >>];"
+        - :value: 1000
+          :rule: хиљаде[ >>];
+        - :value: 2000
+          :rule: "<< $(cardinal,one{хиљаде}few{хиљаде}other{хиљада})$[ >>];"
+        - :value: 1000000
+          :rule: милиона[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{милиона}few{милиона}other{милиона})$[
+            >>];"
+        - :value: 1000000000
+          :rule: милијарде[ >>];
+        - :value: 2000000000
+          :rule: "<< $(cardinal,one{милијарде}few{милијарде}other{милијарди})$[ >>];"
+        - :value: 1000000000000
+          :rule: билиона[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{билиона}few{билиона}other{билиона})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: билијарде[ >>];
+        - :value: 2000000000000000
+          :rule: "<< $(cardinal,one{билијарде}few{билијарде}other{билијарди})$[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-dative
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "<< зарез >>;"
+        - :value: Inf
+          :rule: бесконачном;
+        - :value: 0
+          :rule: нули;
+        - :value: 1
+          :rule: једном;
+        - :value: 2
+          :rule: двама;
+        - :value: 3
+          :rule: трима;
+        - :value: 4
+          :rule: четирима;
+        - :value: 5
+          :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<десет[ >>];"
+        - :value: 100
+          :rule: сто[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сто})$[ >>];"
+        - :value: 1000
+          :rule: хиљади[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{хиљади}few{хиљади}other{хиљадама})$[
+            >>];"
+        - :value: 1000000
+          :rule: милиону[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{милиону}few{милиону}other{милионима})$[
+            >>];"
+        - :value: 1000000000
+          :rule: милијарди[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{милијарди}few{милијарди}other{милијардама})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: билиону[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{билиону}few{билиону}other{билионима})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: билијарди[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{билијарди}few{билијарди}other{билијардама})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-dative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-dative=;"
+      - :type: spellout-cardinal-feminine-dative
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "<< зарез >>;"
+        - :value: Inf
+          :rule: бесконачној;
+        - :value: 0
+          :rule: нули;
+        - :value: 1
+          :rule: једној;
+        - :value: 2
+          :rule: двема;
+        - :value: 3
+          :rule: "=%spellout-cardinal-masculine-dative=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<десет[ >>];"
+        - :value: 100
+          :rule: сто[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сто})$[ >>];"
+        - :value: 1000
+          :rule: хиљади[ >>];
+        - :value: 2000
+          :rule: "<< $(cardinal,one{хиљади}few{хиљади}other{хиљадама})$[ >>];"
+        - :value: 1000000
+          :rule: милиону[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{милиону}few{милиону}other{милионима})$[
+            >>];"
+        - :value: 1000000000
+          :rule: милијарди[ >>];
+        - :value: 2000000000
+          :rule: "<< $(cardinal,one{милијарди}few{милијарди}other{милијардама})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: билиону[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{билиону}few{билиону}other{билионима})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: билијарди[ >>];
+        - :value: 2000000000000000
+          :rule: "<< $(cardinal,one{билијарди}few{билијарди}other{билијардама})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine=;"
+      - :type: spellout-cardinal-masculine-animate-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+      - :type: spellout-cardinal-neuter-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-neuter=;"
+      - :type: spellout-cardinal-feminine-accusative
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "<< зарез >>;"
+        - :value: Inf
+          :rule: бесконачну;
+        - :value: 0
+          :rule: нулу;
+        - :value: 1
+          :rule: једну;
+        - :value: 2
+          :rule: "=%spellout-cardinal-feminine=;"
+      - :type: spellout-cardinal-masculine-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-dative=;"
+      - :type: spellout-cardinal-neuter-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-neuter-dative=;"
+      - :type: spellout-cardinal-feminine-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-feminine-dative=;"
+      - :type: spellout-cardinal-masculine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "<< зарез >>;"
+        - :value: Inf
+          :rule: бесконачним;
+        - :value: 0
+          :rule: нулом;
+        - :value: 1
+          :rule: једним;
+        - :value: 2
+          :rule: двама;
+        - :value: 3
+          :rule: трима;
+        - :value: 4
+          :rule: четирима;
+        - :value: 5
+          :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<десет[ >>];"
+        - :value: 100
+          :rule: сто[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сто})$[ >>];"
+        - :value: 1000
+          :rule: хиљадом[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{хиљадом}few{хиљадом}other{хиљадама})$[
+            >>];"
+        - :value: 1000000
+          :rule: милионом[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{милионом}few{милионом}other{милионима})$[
+            >>];"
+        - :value: 1000000000
+          :rule: милијардом[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{милијардом}few{милијардом}other{милијардама})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: билионом[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{билионом}few{билионом}other{билионима})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: билијардом[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{билијардом}few{билијардом}other{билијардама})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-instrumental
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-instrumental=;"
+      - :type: spellout-cardinal-feminine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "<< зарез >>;"
+        - :value: Inf
+          :rule: бесконачном;
+        - :value: 0
+          :rule: нулом;
+        - :value: 1
+          :rule: једном;
+        - :value: 2
+          :rule: двема;
+        - :value: 3
+          :rule: "=%spellout-cardinal-masculine-instrumental=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<десет[ >>];"
+        - :value: 100
+          :rule: сто[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сто})$[ >>];"
+        - :value: 1000
+          :rule: хиљадом[ >>];
+        - :value: 2000
+          :rule: "<< $(cardinal,one{хиљадом}few{хиљадом}other{хиљадама})$[ >>];"
+        - :value: 1000000
+          :rule: милионом[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{милионом}few{милионом}other{милионима})$[
+            >>];"
+        - :value: 1000000000
+          :rule: милијардом[ >>];
+        - :value: 2000000000
+          :rule: "<< $(cardinal,one{милијардом}few{милијардом}other{милијардама})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: билионом[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{билионом}few{билионом}other{билионима})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: билијардом[ >>];
+        - :value: 2000000000000000
+          :rule: "<< $(cardinal,one{билијардом}few{билијардом}other{билијардама})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: stoti
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-masculine=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-masculine=;"
+        :access: private
+      - :type: stota
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-feminine=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-feminine=;"
+        :access: private
+      - :type: stoto
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-neuter=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-neuter=;"
+        :access: private
+      - :type: ord-prefix-masculine-hilj
+        :rules:
+        - :value: 1
+          :rule: један;
+        - :value: 2
+          :rule: "=%spellout-cardinal-feminine=;"
+        - :value: 10
+          :rule: "[=%spellout-cardinal-masculine=|десето];"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<десет[ >%spellout-cardinal-masculine> ];"
+        - :value: 100
+          :rule: "=%spellout-cardinal-masculine=[ ];"
+        - :value: 200
+          :rule: "=%spellout-cardinal-masculine=[ ];"
+        - :value: 300
+          :rule: "=%spellout-cardinal-masculine=[ ];"
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<сто[ >%spellout-cardinal-masculine>
+            ];"
+        :access: private
+      - :type: ord-prefix-feminine-hilj
+        :rules:
+        - :value: 1
+          :rule: једна;
+        - :value: 2
+          :rule: две;
+        - :value: 3
+          :rule: три;
+        - :value: 4
+          :rule: "=%%ord-prefix-masculine-hilj=;"
+        :access: private
+      - :type: ord-prefix-neuter-hilj
+        :rules:
+        - :value: 1
+          :rule: једно;
+        - :value: 2
+          :rule: две;
+        - :value: 3
+          :rule: "=%%ord-prefix-masculine-hilj=;"
+        :access: private
+      - :type: ord-prefix-mil
+        :rules:
+        - :value: 1
+          :rule: једно;
+        - :value: 2
+          :rule: дво;
+        - :value: 3
+          :rule: тро;
+        - :value: 4
+          :rule: "=%%ord-prefix-masculine-hilj=;"
+        :access: private
+      - :type: spellout-ordinal-masculine
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: бесконачни;
         - :value: 0
           :rule: нулти;
         - :value: 1
@@ -263,26 +718,1029 @@
         - :value: 19
           :rule: деветнаести;
         - :value: 20
-          :rule: двадесет>%%ordi>;
+          :rule: двадесет[ >>|и];
         - :value: 30
-          :rule: тридесет>%%ordi>;
+          :rule: тридесет[ >>|и];
         - :value: 40
-          :rule: четрдесет>%%ordi>;
+          :rule: четрдесет[ >>|и];
         - :value: 50
-          :rule: педесет>%%ordi>;
+          :rule: педесет[ >>|и];
         - :value: 60
-          :rule: шездесет>%%ordi>;
+          :rule: шездесет[ >>|и];
         - :value: 70
-          :rule: седамдесет>%%ordi>;
+          :rule: седамдесет[ >>|и];
         - :value: 80
-          :rule: осамдесет>%%ordi>;
+          :rule: осамдесет[ >>|и];
         - :value: 90
-          :rule: деведесет>%%ordi>;
+          :rule: деведесет[ >>|и];
         - :value: 100
-          :rule: сто>%%ordti>;
+          :rule: сто[ >>|ти];
         - :value: 200
-          :rule: двеста>%%ordti>;
+          :rule: двест[а >>|оти];
         - :value: 300
-          :rule: триста>%%ordti>;
+          :rule: трист[а >>|оти];
         - :value: 400
-          :rule: "<%spellout-cardinal-feminine<сто>%%ordti>;"
+          :rule: "<%spellout-cardinal-masculine<сто[ >>|ти];"
+        - :value: 1000
+          :rule: хиљад[у>%%stoti>|ити];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$
+            >>|<%%ord-prefix-masculine-hilj<хиљадити];"
+        - :value: 1000000
+          :rule: милион[ >>|ити];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$
+            >>|<%%ord-prefix-mil<милионити];"
+        - :value: 1000000000
+          :rule: милијард[у >>|ити];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$
+            >>|<%%ord-prefix-masculine-hilj<милијардити];"
+        - :value: 1000000000000
+          :rule: билион[ >>|ити];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$
+            >>|<%%ord-prefix-mil<билионити];"
+        - :value: 1000000000000000
+          :rule: билијард[у >>|ити];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$
+            >>|<%%ord-prefix-masculine-hilj<билијардити];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-feminine
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: бесконачна;
+        - :value: 0
+          :rule: нулта;
+        - :value: 1
+          :rule: прва;
+        - :value: 2
+          :rule: друга;
+        - :value: 3
+          :rule: трећа;
+        - :value: 4
+          :rule: четврта;
+        - :value: 5
+          :rule: пета;
+        - :value: 6
+          :rule: шеста;
+        - :value: 7
+          :rule: седма;
+        - :value: 8
+          :rule: осма;
+        - :value: 9
+          :rule: девета;
+        - :value: 10
+          :rule: десета;
+        - :value: 11
+          :rule: једанаеста;
+        - :value: 12
+          :rule: дванаеста;
+        - :value: 13
+          :rule: тринаеста;
+        - :value: 14
+          :rule: четрнаеста;
+        - :value: 15
+          :rule: петнаеста;
+        - :value: 16
+          :rule: шеснаеста;
+        - :value: 17
+          :rule: седамнаеста;
+        - :value: 18
+          :rule: осамнаеста;
+        - :value: 19
+          :rule: деветнаеста;
+        - :value: 20
+          :rule: двадесет[ >>|а];
+        - :value: 30
+          :rule: тридесет[ >>|а];
+        - :value: 40
+          :rule: четрдесет[ >>|а];
+        - :value: 50
+          :rule: педесет[ >>|а];
+        - :value: 60
+          :rule: шездесет[ >>|а];
+        - :value: 70
+          :rule: седамдесет[ >>|а];
+        - :value: 80
+          :rule: осамдесет[ >>|а];
+        - :value: 90
+          :rule: деведесет[ >>|а];
+        - :value: 100
+          :rule: сто[ >>|та];
+        - :value: 200
+          :rule: двест[а >>|ота];
+        - :value: 300
+          :rule: трист[а >>|ота];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<сто[ >>|та];"
+        - :value: 1000
+          :rule: хиљад[у>%%stota>|ита];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$
+            >>|<%%ord-prefix-feminine-hilj<хиљадита];"
+        - :value: 1000000
+          :rule: милион[ >>|ита];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$
+            >>|<%%ord-prefix-mil<милионита];"
+        - :value: 1000000000
+          :rule: милијард[у >>|ита];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$
+            >>|<%%ord-prefix-feminine-hilj<милијардита];"
+        - :value: 1000000000000
+          :rule: билион[ >>|ита];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$
+            >>|<%%ord-prefix-mil<билионита];"
+        - :value: 1000000000000000
+          :rule: билијард[у >>|ита];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$
+            >>|<%%ord-prefix-feminine-hilj<билијардита];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: бесконачно;
+        - :value: 0
+          :rule: нулто;
+        - :value: 1
+          :rule: прво;
+        - :value: 2
+          :rule: друго;
+        - :value: 3
+          :rule: треће;
+        - :value: 4
+          :rule: четврто;
+        - :value: 5
+          :rule: пето;
+        - :value: 6
+          :rule: шесто;
+        - :value: 7
+          :rule: седмо;
+        - :value: 8
+          :rule: осмо;
+        - :value: 9
+          :rule: девето;
+        - :value: 10
+          :rule: десето;
+        - :value: 11
+          :rule: једанаесто;
+        - :value: 12
+          :rule: дванаесто;
+        - :value: 13
+          :rule: тринаесто;
+        - :value: 14
+          :rule: четрнаесто;
+        - :value: 15
+          :rule: петнаесто;
+        - :value: 16
+          :rule: шеснаесто;
+        - :value: 17
+          :rule: седамнаесто;
+        - :value: 18
+          :rule: осамнаесто;
+        - :value: 19
+          :rule: деветнаесто;
+        - :value: 20
+          :rule: двадесет[ >>|о];
+        - :value: 30
+          :rule: тридесет[ >>|о];
+        - :value: 40
+          :rule: четрдесет[ >>|о];
+        - :value: 50
+          :rule: педесет[ >>|о];
+        - :value: 60
+          :rule: шездесет[ >>|о];
+        - :value: 70
+          :rule: седамдесет[ >>|о];
+        - :value: 80
+          :rule: осамдесет[ >>|о];
+        - :value: 90
+          :rule: деведесет[ >>|о];
+        - :value: 100
+          :rule: сто[ >>|то];
+        - :value: 200
+          :rule: двест[а >>|ото];
+        - :value: 300
+          :rule: трист[а >>|ото];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<сто[ >>|то];"
+        - :value: 1000
+          :rule: хиљад[у>%%stoto>|ито];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$
+            >>|<%%ord-prefix-neuter-hilj<хиљадито];"
+        - :value: 1000000
+          :rule: милион[ >>|ито];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$
+            >>|<%%ord-prefix-mil<милионито];"
+        - :value: 1000000000
+          :rule: милијард[у >>|ито];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$
+            >>|<%%ord-prefix-neuter-hilj<милијардито];"
+        - :value: 1000000000000
+          :rule: билион[ >>|ито];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$
+            >>|<%%ord-prefix-mil<билионито];"
+        - :value: 1000000000000000
+          :rule: билијард[у >>|ито];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$
+            >>|<%%ord-prefix-neuter-hilj<билијардито];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: stotig
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-masculine-genitive=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-masculine-genitive=;"
+        :access: private
+      - :type: stotag
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-feminine-genitive=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-feminine-genitive=;"
+        :access: private
+      - :type: spellout-ordinal-masculine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: бесконачног;
+        - :value: 0
+          :rule: нултог;
+        - :value: 1
+          :rule: првог;
+        - :value: 2
+          :rule: другог;
+        - :value: 3
+          :rule: трећег;
+        - :value: 4
+          :rule: четвртог;
+        - :value: 5
+          :rule: петог;
+        - :value: 6
+          :rule: шестог;
+        - :value: 7
+          :rule: седмог;
+        - :value: 8
+          :rule: осмог;
+        - :value: 9
+          :rule: деветог;
+        - :value: 10
+          :rule: десетог;
+        - :value: 11
+          :rule: једанаестог;
+        - :value: 12
+          :rule: дванаестог;
+        - :value: 13
+          :rule: тринаестог;
+        - :value: 14
+          :rule: четрнаестог;
+        - :value: 15
+          :rule: петнаестог;
+        - :value: 16
+          :rule: шеснаестог;
+        - :value: 17
+          :rule: седамнаестог;
+        - :value: 18
+          :rule: осамнаестог;
+        - :value: 19
+          :rule: деветнаестог;
+        - :value: 20
+          :rule: двадесет[ >>|ог];
+        - :value: 30
+          :rule: тридесет[ >>|ог];
+        - :value: 40
+          :rule: четрдесет[ >>|ог];
+        - :value: 50
+          :rule: педесет[ >>|ог];
+        - :value: 60
+          :rule: шездесет[ >>|ог];
+        - :value: 70
+          :rule: седамдесет[ >>|ог];
+        - :value: 80
+          :rule: осамдесет[ >>|ог];
+        - :value: 90
+          :rule: деведесет[ >>|ог];
+        - :value: 100
+          :rule: сто[ >>|тог];
+        - :value: 200
+          :rule: двест[а >>|отог];
+        - :value: 300
+          :rule: трист[а >>|отог];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<сто[ >>|тог];"
+        - :value: 1000
+          :rule: хиљад[у>%%stotig>|итог];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$
+            >>|<%%ord-prefix-masculine-hilj<хиљадитог];"
+        - :value: 1000000
+          :rule: милион[ >>|итог];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$
+            >>|<%%ord-prefix-mil<милионитог];"
+        - :value: 1000000000
+          :rule: милијард[у >>|итог];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$
+            >>|<%%ord-prefix-masculine-hilj<милијардитог];"
+        - :value: 1000000000000
+          :rule: билион[ >>|итог];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$
+            >>|<%%ord-prefix-mil<билионитог];"
+        - :value: 1000000000000000
+          :rule: билијард[у >>|итог];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$
+            >>|<%%ord-prefix-masculine-hilj<билијардитог];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter-genitive
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-genitive=;"
+      - :type: spellout-ordinal-feminine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: бесконачне;
+        - :value: 0
+          :rule: нулте;
+        - :value: 1
+          :rule: прве;
+        - :value: 2
+          :rule: друге;
+        - :value: 3
+          :rule: треће;
+        - :value: 4
+          :rule: четврте;
+        - :value: 5
+          :rule: пете;
+        - :value: 6
+          :rule: шесте;
+        - :value: 7
+          :rule: седме;
+        - :value: 8
+          :rule: осме;
+        - :value: 9
+          :rule: девете;
+        - :value: 10
+          :rule: десете;
+        - :value: 11
+          :rule: једанаесте;
+        - :value: 12
+          :rule: дванаесте;
+        - :value: 13
+          :rule: тринаесте;
+        - :value: 14
+          :rule: четрнаесте;
+        - :value: 15
+          :rule: петнаесте;
+        - :value: 16
+          :rule: шеснаесте;
+        - :value: 17
+          :rule: седамнаесте;
+        - :value: 18
+          :rule: осамнаесте;
+        - :value: 19
+          :rule: деветнаесте;
+        - :value: 20
+          :rule: двадесет[ >>|е];
+        - :value: 30
+          :rule: тридесет[ >>|е];
+        - :value: 40
+          :rule: четрдесет[ >>|е];
+        - :value: 50
+          :rule: педесет[ >>|е];
+        - :value: 60
+          :rule: шездесет[ >>|е];
+        - :value: 70
+          :rule: седамдесет[ >>|е];
+        - :value: 80
+          :rule: осамдесет[ >>|е];
+        - :value: 90
+          :rule: деведесет[ >>|е];
+        - :value: 100
+          :rule: сто[ >>|те];
+        - :value: 200
+          :rule: двест[а >>|оте];
+        - :value: 300
+          :rule: трист[а >>|оте];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<сто[ >>|те];"
+        - :value: 1000
+          :rule: хиљад[у>%%stotag>|ите];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$
+            >>|<%%ord-prefix-feminine-hilj<хиљадите];"
+        - :value: 1000000
+          :rule: милион[ >>|ите];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$
+            >>|<%%ord-prefix-mil<милионите];"
+        - :value: 1000000000
+          :rule: милијард[у >>|ите];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$
+            >>|<%%ord-prefix-feminine-hilj<милијардите];"
+        - :value: 1000000000000
+          :rule: билион[ >>|ите];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$
+            >>|<%%ord-prefix-mil<билионите];"
+        - :value: 1000000000000000
+          :rule: билијард[у >>|ите];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$
+            >>|<%%ord-prefix-feminine-hilj<билијардите];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: stotim
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-masculine-dative=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-masculine-dative=;"
+        :access: private
+      - :type: stotoj
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-feminine-dative=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-feminine-dative=;"
+        :access: private
+      - :type: spellout-ordinal-masculine-dative
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: бесконачном;
+        - :value: 0
+          :rule: нултом;
+        - :value: 1
+          :rule: првом;
+        - :value: 2
+          :rule: другом;
+        - :value: 3
+          :rule: трећем;
+        - :value: 4
+          :rule: четвртом;
+        - :value: 5
+          :rule: петом;
+        - :value: 6
+          :rule: шестом;
+        - :value: 7
+          :rule: седмом;
+        - :value: 8
+          :rule: осмом;
+        - :value: 9
+          :rule: деветом;
+        - :value: 10
+          :rule: десетом;
+        - :value: 11
+          :rule: једанаестом;
+        - :value: 12
+          :rule: дванаестом;
+        - :value: 13
+          :rule: тринаестом;
+        - :value: 14
+          :rule: четрнаестом;
+        - :value: 15
+          :rule: петнаестом;
+        - :value: 16
+          :rule: шеснаестом;
+        - :value: 17
+          :rule: седамнаестом;
+        - :value: 18
+          :rule: осамнаестом;
+        - :value: 19
+          :rule: деветнаестом;
+        - :value: 20
+          :rule: двадесет[ >>|ом];
+        - :value: 30
+          :rule: тридесет[ >>|ом];
+        - :value: 40
+          :rule: четрдесет[ >>|ом];
+        - :value: 50
+          :rule: педесет[ >>|ом];
+        - :value: 60
+          :rule: шездесет[ >>|ом];
+        - :value: 70
+          :rule: седамдесет[ >>|ом];
+        - :value: 80
+          :rule: осамдесет[ >>|ом];
+        - :value: 90
+          :rule: деведесет[ >>|ом];
+        - :value: 100
+          :rule: сто[ >>|том];
+        - :value: 200
+          :rule: двест[а >>|отом];
+        - :value: 300
+          :rule: трист[а >>|отом];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<сто[ >>|том];"
+        - :value: 1000
+          :rule: хиљад[у>%%stotim>|итом];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$
+            >>|<%%ord-prefix-masculine-hilj<хиљадитом];"
+        - :value: 1000000
+          :rule: милион[ >>|итом];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$
+            >>|<%%ord-prefix-mil<милионитом];"
+        - :value: 1000000000
+          :rule: милијард[у >>|итом];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$
+            >>|<%%ord-prefix-masculine-hilj<милијардитом];"
+        - :value: 1000000000000
+          :rule: билион[ >>|итом];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$
+            >>|<%%ord-prefix-mil<билионитом];"
+        - :value: 1000000000000000
+          :rule: билијард[у >>|итом];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$
+            >>|<%%ord-prefix-masculine-hilj<билијардитом];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter-dative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-dative=;"
+      - :type: spellout-ordinal-feminine-dative
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: бесконачној;
+        - :value: 0
+          :rule: нултој;
+        - :value: 1
+          :rule: првој;
+        - :value: 2
+          :rule: другој;
+        - :value: 3
+          :rule: трећој;
+        - :value: 4
+          :rule: четвртој;
+        - :value: 5
+          :rule: петој;
+        - :value: 6
+          :rule: шестој;
+        - :value: 7
+          :rule: седмој;
+        - :value: 8
+          :rule: осмој;
+        - :value: 9
+          :rule: деветој;
+        - :value: 10
+          :rule: десетој;
+        - :value: 11
+          :rule: једанаестој;
+        - :value: 12
+          :rule: дванаестој;
+        - :value: 13
+          :rule: тринаестој;
+        - :value: 14
+          :rule: четрнаестој;
+        - :value: 15
+          :rule: петнаестој;
+        - :value: 16
+          :rule: шеснаестој;
+        - :value: 17
+          :rule: седамнаестој;
+        - :value: 18
+          :rule: осамнаестој;
+        - :value: 19
+          :rule: деветнаестој;
+        - :value: 20
+          :rule: двадесет[ >>|ој];
+        - :value: 30
+          :rule: тридесет[ >>|ој];
+        - :value: 40
+          :rule: четрдесет[ >>|ој];
+        - :value: 50
+          :rule: педесет[ >>|ој];
+        - :value: 60
+          :rule: шездесет[ >>|ој];
+        - :value: 70
+          :rule: седамдесет[ >>|ој];
+        - :value: 80
+          :rule: осамдесет[ >>|ој];
+        - :value: 90
+          :rule: деведесет[ >>|ој];
+        - :value: 100
+          :rule: сто[ >>|тој];
+        - :value: 200
+          :rule: двест[а >>|отој];
+        - :value: 300
+          :rule: трист[а >>|отој];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<сто[ >>|тој];"
+        - :value: 1000
+          :rule: хиљад[у>%%stotoj>|итој];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$
+            >>|<%%ord-prefix-feminine-hilj<хиљадитој];"
+        - :value: 1000000
+          :rule: милион[ >>|итој];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$
+            >>|<%%ord-prefix-mil<милионитој];"
+        - :value: 1000000000
+          :rule: милијард[у >>|итој];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$
+            >>|<%%ord-prefix-feminine-hilj<милијардитој];"
+        - :value: 1000000000000
+          :rule: билион[ >>|итој];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$
+            >>|<%%ord-prefix-mil<билионитој];"
+        - :value: 1000000000000000
+          :rule: билијард[у >>|итој];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$
+            >>|<%%ord-prefix-feminine-hilj<билијардитој];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: stotau
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-feminine-accusative=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-feminine-accusative=;"
+        :access: private
+      - :type: spellout-ordinal-masculine-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine=;"
+      - :type: spellout-ordinal-masculine-animate-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-genitive=;"
+      - :type: spellout-ordinal-neuter-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter=;"
+      - :type: spellout-ordinal-feminine-accusative
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: бесконачну;
+        - :value: 0
+          :rule: нулту;
+        - :value: 1
+          :rule: прву;
+        - :value: 2
+          :rule: другу;
+        - :value: 3
+          :rule: трећу;
+        - :value: 4
+          :rule: четврту;
+        - :value: 5
+          :rule: пету;
+        - :value: 6
+          :rule: шесту;
+        - :value: 7
+          :rule: седму;
+        - :value: 8
+          :rule: осму;
+        - :value: 9
+          :rule: девету;
+        - :value: 10
+          :rule: десету;
+        - :value: 11
+          :rule: једанаесту;
+        - :value: 12
+          :rule: дванаесту;
+        - :value: 13
+          :rule: тринаесту;
+        - :value: 14
+          :rule: четрнаесту;
+        - :value: 15
+          :rule: петнаесту;
+        - :value: 16
+          :rule: шеснаесту;
+        - :value: 17
+          :rule: седамнаесту;
+        - :value: 18
+          :rule: осамнаесту;
+        - :value: 19
+          :rule: деветнаесту;
+        - :value: 20
+          :rule: двадесет[ >>|у];
+        - :value: 30
+          :rule: тридесет[ >>|у];
+        - :value: 40
+          :rule: четрдесет[ >>|у];
+        - :value: 50
+          :rule: педесет[ >>|у];
+        - :value: 60
+          :rule: шездесет[ >>|у];
+        - :value: 70
+          :rule: седамдесет[ >>|у];
+        - :value: 80
+          :rule: осамдесет[ >>|у];
+        - :value: 90
+          :rule: деведесет[ >>|у];
+        - :value: 100
+          :rule: сто[ >>|ту];
+        - :value: 200
+          :rule: двест[а >>|оту];
+        - :value: 300
+          :rule: трист[а >>|оту];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<сто[ >>|ту];"
+        - :value: 1000
+          :rule: хиљад[у>%%stotau>|иту];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$
+            >>|<%%ord-prefix-feminine-hilj<хиљадиту];"
+        - :value: 1000000
+          :rule: милион[ >>|иту];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$
+            >>|<%%ord-prefix-mil<милиониту];"
+        - :value: 1000000000
+          :rule: милијард[у >>|иту];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$
+            >>|<%%ord-prefix-feminine-hilj<милијардиту];"
+        - :value: 1000000000000
+          :rule: билион[ >>|иту];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$
+            >>|<%%ord-prefix-mil<билиониту];"
+        - :value: 1000000000000000
+          :rule: билијард[у >>|иту];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$
+            >>|<%%ord-prefix-feminine-hilj<билијардиту];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-masculine-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-dative=;"
+      - :type: spellout-ordinal-neuter-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter-dative=;"
+      - :type: spellout-ordinal-feminine-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-feminine-dative=;"
+      - :type: stoinm
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-masculine-instrumental=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-masculine-instrumental=;"
+        :access: private
+      - :type: stoinf
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-feminine-instrumental=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-feminine-instrumental=;"
+        :access: private
+      - :type: spellout-ordinal-masculine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: бесконачним;
+        - :value: 0
+          :rule: нултим;
+        - :value: 1
+          :rule: првим;
+        - :value: 2
+          :rule: другим;
+        - :value: 3
+          :rule: трећим;
+        - :value: 4
+          :rule: четвртим;
+        - :value: 5
+          :rule: петим;
+        - :value: 6
+          :rule: шестим;
+        - :value: 7
+          :rule: седмим;
+        - :value: 8
+          :rule: осмим;
+        - :value: 9
+          :rule: деветим;
+        - :value: 10
+          :rule: десетим;
+        - :value: 11
+          :rule: једанаестим;
+        - :value: 12
+          :rule: дванаестим;
+        - :value: 13
+          :rule: тринаестим;
+        - :value: 14
+          :rule: четрнаестим;
+        - :value: 15
+          :rule: петнаестим;
+        - :value: 16
+          :rule: шеснаестим;
+        - :value: 17
+          :rule: седамнаестим;
+        - :value: 18
+          :rule: осамнаестим;
+        - :value: 19
+          :rule: деветнаестим;
+        - :value: 20
+          :rule: двадесет[ >>|им];
+        - :value: 30
+          :rule: тридесет[ >>|им];
+        - :value: 40
+          :rule: четрдесет[ >>|им];
+        - :value: 50
+          :rule: педесет[ >>|им];
+        - :value: 60
+          :rule: шездесет[ >>|им];
+        - :value: 70
+          :rule: седамдесет[ >>|им];
+        - :value: 80
+          :rule: осамдесет[ >>|им];
+        - :value: 90
+          :rule: деведесет[ >>|им];
+        - :value: 100
+          :rule: сто[ >>|тим];
+        - :value: 200
+          :rule: двест[а >>|отим];
+        - :value: 300
+          :rule: трист[а >>|отим];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<сто[ >>|тим];"
+        - :value: 1000
+          :rule: хиљад[у>%%stoinm>|итим];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$
+            >>|<%%ord-prefix-masculine-hilj<хиљадитим];"
+        - :value: 1000000
+          :rule: милион[ >>|итим];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$
+            >>|<%%ord-prefix-mil<милионитим];"
+        - :value: 1000000000
+          :rule: милијард[у >>|итим];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$
+            >>|<%%ord-prefix-masculine-hilj<милијардитим];"
+        - :value: 1000000000000
+          :rule: билион[ >>|итим];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$
+            >>|<%%ord-prefix-mil<билионитим];"
+        - :value: 1000000000000000
+          :rule: билијард[у >>|итим];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$
+            >>|<%%ord-prefix-masculine-hilj<билијардитим];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter-instrumental
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-instrumental=;"
+      - :type: spellout-ordinal-feminine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: минус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: бесконачном;
+        - :value: 0
+          :rule: нултом;
+        - :value: 1
+          :rule: првом;
+        - :value: 2
+          :rule: другом;
+        - :value: 3
+          :rule: трећом;
+        - :value: 4
+          :rule: четвртом;
+        - :value: 5
+          :rule: петом;
+        - :value: 6
+          :rule: шестом;
+        - :value: 7
+          :rule: седмом;
+        - :value: 8
+          :rule: осмом;
+        - :value: 9
+          :rule: деветом;
+        - :value: 10
+          :rule: десетом;
+        - :value: 11
+          :rule: једанаестом;
+        - :value: 12
+          :rule: дванаестом;
+        - :value: 13
+          :rule: тринаестом;
+        - :value: 14
+          :rule: четрнаестом;
+        - :value: 15
+          :rule: петнаестом;
+        - :value: 16
+          :rule: шеснаестом;
+        - :value: 17
+          :rule: седамнаестом;
+        - :value: 18
+          :rule: осамнаестом;
+        - :value: 19
+          :rule: деветнаестом;
+        - :value: 20
+          :rule: двадесет[ >>|ом];
+        - :value: 30
+          :rule: тридесет[ >>|ом];
+        - :value: 40
+          :rule: четрдесет[ >>|ом];
+        - :value: 50
+          :rule: педесет[ >>|ом];
+        - :value: 60
+          :rule: шездесет[ >>|ом];
+        - :value: 70
+          :rule: седамдесет[ >>|ом];
+        - :value: 80
+          :rule: осамдесет[ >>|ом];
+        - :value: 90
+          :rule: деведесет[ >>|ом];
+        - :value: 100
+          :rule: сто[ >>|том];
+        - :value: 200
+          :rule: двест[а >>|отом];
+        - :value: 300
+          :rule: трист[а >>|отом];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<сто[ >>|том];"
+        - :value: 1000
+          :rule: хиљад[у>%%stoinf>|итом];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{хиљада}few{хиљаде}other{хиљада})$
+            >>|<%%ord-prefix-feminine-hilj<хиљадитом];"
+        - :value: 1000000
+          :rule: милион[ >>|итом];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{милион}few{милиона}other{милиона})$
+            >>|<%%ord-prefix-mil<милионитом];"
+        - :value: 1000000000
+          :rule: милијард[у >>|итом];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{милијарда}few{милијарде}other{милијарди})$
+            >>|<%%ord-prefix-feminine-hilj<милијардитом];"
+        - :value: 1000000000000
+          :rule: билион[ >>|итом];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{билион}few{билиона}other{билиона})$
+            >>|<%%ord-prefix-mil<билионитом];"
+        - :value: 1000000000000000
+          :rule: билијард[у >>|итом];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{билијарда}few{билијарде}other{билијарди})$
+            >>|<%%ord-prefix-feminine-hilj<билијардитом];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"

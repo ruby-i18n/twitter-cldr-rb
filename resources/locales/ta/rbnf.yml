@@ -10,16 +10,71 @@
           :rule: "=0.0=;"
         - :value: 0
           :rule: "=%spellout-numbering=;"
-      - :type: spellout-numbering
+      - :type: spellout-prefix
         :rules:
-        - :value: 0
-          :rule: "=%spellout-cardinal=;"
-      - :type: spellout-cardinal
+        - :value: 1
+          :rule: ஒன்ற;
+        - :value: 2
+          :rule: இரண்ட;
+        - :value: 3
+          :rule: மூன்ற;
+        - :value: 4
+          :rule: நான்க;
+        - :value: 5
+          :rule: ஐந்த;
+        - :value: 6
+          :rule: ஆற;
+        - :value: 7
+          :rule: ஏழ;
+        - :value: 8
+          :rule: எட்ட;
+        - :value: 9
+          :rule: ஒன்பத;
+        - :value: 10
+          :rule: பத்த;
+        - :value: 11
+          :rule: பதினொன்ற;
+        - :value: 12
+          :rule: பன்னிரண்ட;
+        - :value: 13
+          :rule: பதின்மூன்ற;
+        - :value: 14
+          :rule: பதினான்க;
+        - :value: 15
+          :rule: பதினைந்த;
+        - :value: 16
+          :rule: பதினாற;
+        - :value: 17
+          :rule: பதினேழ;
+        - :value: 18
+          :rule: பதினெட்ட;
+        - :value: 19
+          :rule: பத்தொன்பத;
+        - :value: 20
+          :rule: இருப[த்து >%%spellout-prefix>|த];
+        - :value: 30
+          :rule: முப்ப[த்து >%%spellout-prefix>|த];
+        - :value: 40
+          :rule: நாற்ப[த்து >%%spellout-prefix>|த];
+        - :value: 50
+          :rule: ஐம்ப[த்து >%%spellout-prefix>|த];
+        - :value: 60
+          :rule: அறுப[த்து >%%spellout-prefix>|த];
+        - :value: 70
+          :rule: எழுப[த்து >%%spellout-prefix>|த];
+        - :value: 80
+          :rule: எண்ப[த்து >%%spellout-prefix>|த];
+        - :value: 90
+          :rule: தொண்ணூ[ற்று >%%spellout-prefix>|ற];
+        :access: private
+      - :type: spellout-numbering
         :rules:
         - :value: "-x"
           :rule: எதிர்ம >>;
         - :value: x.x
           :rule: "<< புள்ளி >>;"
+        - :value: Inf
+          :rule: முடிவிலி;
         - :value: 0
           :rule: பூஜ்யம்;
         - :value: 1
@@ -61,53 +116,201 @@
         - :value: 19
           :rule: பத்தொன்பது;
         - :value: 20
-          :rule: இருபது[ >>];
+          :rule: இருபத[்து >>|ு];
         - :value: 30
-          :rule: முப்பது[ >>];
+          :rule: முப்பத[்து >>|ு];
         - :value: 40
-          :rule: நாற்பது[ >>];
+          :rule: நாற்பத[்து >>|ு];
         - :value: 50
-          :rule: ஐம்பது[ >>];
+          :rule: ஐம்பத[்து >>|ு];
         - :value: 60
-          :rule: அறுபது[ >>];
+          :rule: அறுபத[்து >>|ு];
         - :value: 70
-          :rule: எழுபது[ >>];
+          :rule: எழுபத[்து >>|ு];
         - :value: 80
-          :rule: எண்பது[ >>];
+          :rule: எண்பத[்து >>|ு];
         - :value: 90
-          :rule: தொண்ணூறு[ >>];
+          :rule: தொண்ணூற[்று >>|ு];
         - :value: 100
-          :rule: நூறு[ >>];
+          :rule: நூற[்று >>|ு];
         - :value: 200
-          :rule: இருநூறு[ >>];
+          :rule: இருநூற[்று >>|ு];
         - :value: 300
-          :rule: முந்நூறு[ >>];
+          :rule: முந்நூற[்று >>|ு];
         - :value: 400
-          :rule: நாநூறூ[ >>];
+          :rule: நானூற[்று >>|ு];
         - :value: 500
-          :rule: ஐநூறு[ >>];
+          :rule: ஐநூற[்று >>|ு];
         - :value: 600
-          :rule: அறுநூறு[ >>];
+          :rule: அறுநூற[்று >>|ு];
         - :value: 700
-          :rule: எழுநூறு[ >>];
+          :rule: எழுநூற[்று >>|ு];
         - :value: 800
-          :rule: எண்நூறு[ >>];
+          :rule: எண்நூற[்று >>|ு];
         - :value: 900
-          :rule: தொள்ளாயிரம்[ >>];
+          :rule: தொள்ளாயிர[த்து >>|ம்];
         - :value: 1000
-          :rule: "<< ஆயிரம்[ >>];"
+          :rule: ஆயிர[த்து >>|ம்];
+        - :value: 2000
+          :rule: "<%%spellout-prefix<ாயிர[த்து >>|ம்];"
         - :value: 100000
-          :rule: "<< லட்சம்[ >>];"
+          :rule: ஒரு லட்ச[த்து >>|ம்];
+        - :value: 200000
+          :rule: "<< லட்ச[த்து >>|ம்];"
         - :value: 10000000
-          :rule: "<< கோடி[ >>];"
+          :rule: ஒரு கோடி[யே >>];
+        - :value: 20000000
+          :rule: "<< கோடி[யே >>];"
+        - :value: 1000000000
+          :rule: ஒரு அரபம்[ >>];
+        - :value: 2000000000
+          :rule: "<< அரபம்[ >>];"
+        - :value: 100000000000
+          :rule: ஒரு கரபம்[ >>];
+        - :value: 200000000000
+          :rule: "<< கரபம்[ >>];"
         - :value: 1000000000000000000
           :rule: "=#,##,##0=;"
+      - :type: spellout-cardinal-tens-compound
+        :rules:
+        - :value: 1
+          :rule: ொரு;
+        - :value: 2
+          :rule: ு =%spellout-cardinal=;
+        :access: private
+      - :type: spellout-cardinal-hundreds-compound
+        :rules:
+        - :value: 1
+          :rule: ியொரு;
+        - :value: 2
+          :rule: ு =%spellout-cardinal=;
+        :access: private
+      - :type: spellout-cardinal-crore-compound
+        :rules:
+        - :value: 1
+          :rule: ஒரு;
+        - :value: 2
+          :rule: "=%spellout-cardinal=;"
+        :access: private
+      - :type: spellout-cardinal
+        :rules:
+        - :value: "-x"
+          :rule: எதிர்ம >>;
+        - :value: x.x
+          :rule: "<< புள்ளி >>;"
+        - :value: Inf
+          :rule: முடிவிலி;
+        - :value: 0
+          :rule: பூஜ்யம்;
+        - :value: 1
+          :rule: ஒரு;
+        - :value: 2
+          :rule: இரண்டு;
+        - :value: 3
+          :rule: மூன்று;
+        - :value: 4
+          :rule: நான்கு;
+        - :value: 5
+          :rule: ஐந்து;
+        - :value: 6
+          :rule: ஆறு;
+        - :value: 7
+          :rule: ஏழு;
+        - :value: 8
+          :rule: எட்டு;
+        - :value: 9
+          :rule: ஒன்பது;
+        - :value: 10
+          :rule: பத்து;
+        - :value: 11
+          :rule: பதினொரு;
+        - :value: 12
+          :rule: பன்னிரண்டு;
+        - :value: 13
+          :rule: பதின்மூன்று;
+        - :value: 14
+          :rule: பதினான்கு;
+        - :value: 15
+          :rule: பதினைந்து;
+        - :value: 16
+          :rule: பதினாறு;
+        - :value: 17
+          :rule: பதினேழு;
+        - :value: 18
+          :rule: பதினெட்டு;
+        - :value: 19
+          :rule: பத்தொன்பது;
+        - :value: 20
+          :rule: இருபத[்த>%%spellout-cardinal-tens-compound>|ு];
+        - :value: 30
+          :rule: முப்பத[்த>%%spellout-cardinal-tens-compound>|ு];
+        - :value: 40
+          :rule: நாற்பத[்த>%%spellout-cardinal-tens-compound>|ு];
+        - :value: 50
+          :rule: ஐம்பத[்த>%%spellout-cardinal-tens-compound>|ு];
+        - :value: 60
+          :rule: அறுபத[்த>%%spellout-cardinal-tens-compound>|ு];
+        - :value: 70
+          :rule: எழுபத[்த>%%spellout-cardinal-tens-compound>|ு];
+        - :value: 80
+          :rule: எண்பத[்த>%%spellout-cardinal-tens-compound>|ு];
+        - :value: 90
+          :rule: தொண்ணூற[்ற>%%spellout-cardinal-tens-compound>|ு];
+        - :value: 100
+          :rule: நூற[்ற>%%spellout-cardinal-hundreds-compound>|ு];
+        - :value: 200
+          :rule: இருநூற[்ற>%%spellout-cardinal-hundreds-compound>|ு];
+        - :value: 300
+          :rule: முந்நூற[்ற>%%spellout-cardinal-hundreds-compound>|ு];
+        - :value: 400
+          :rule: நானூற[்ற>%%spellout-cardinal-hundreds-compound>|ு];
+        - :value: 500
+          :rule: ஐநூற[்ற>%%spellout-cardinal-hundreds-compound>|ு];
+        - :value: 600
+          :rule: அறுநூற[்ற>%%spellout-cardinal-hundreds-compound>|ு];
+        - :value: 700
+          :rule: எழுநூற[்ற>%%spellout-cardinal-hundreds-compound>|ு];
+        - :value: 800
+          :rule: எண்நூற[்ற>%%spellout-cardinal-hundreds-compound>|ு];
+        - :value: 900
+          :rule: தொள்ளாயிர[த்த>%%spellout-cardinal-tens-compound>|ம்];
+        - :value: 1000
+          :rule: ஆயிர[த்த>%%spellout-cardinal-tens-compound>|ம்];
+        - :value: 2000
+          :rule: "<%%spellout-prefix<ாயிர[த்த>%%spellout-cardinal-tens-compound>|ம்];"
+        - :value: 100000
+          :rule: ஒரு லட்ச[த்த>%%spellout-cardinal-tens-compound>|ம்];
+        - :value: 200000
+          :rule: "<< லட்ச[த்த>%%spellout-cardinal-tens-compound>|ம்];"
+        - :value: 10000000
+          :rule: ஒரு கோடி[யே >%%spellout-cardinal-crore-compound>];
+        - :value: 20000000
+          :rule: "<< கோடி[யே >%%spellout-cardinal-crore-compound>];"
+        - :value: 1000000000
+          :rule: ஒரு அரபம்[ >%%spellout-cardinal-crore-compound>];
+        - :value: 2000000000
+          :rule: "<< அரபம்[ >%%spellout-cardinal-crore-compound>];"
+        - :value: 100000000000
+          :rule: ஒரு கரபம்[ >%%spellout-cardinal-crore-compound>];
+        - :value: 200000000000
+          :rule: "<< கரபம்[ >%%spellout-cardinal-crore-compound>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##,##0=;"
+      - :type: spellout-ordinal-compound
+        :rules:
+        - :value: 1
+          :rule: ஒன்றாவது;
+        - :value: 2
+          :rule: "=%spellout-ordinal=;"
+        :access: private
       - :type: spellout-ordinal
         :rules:
         - :value: "-x"
           :rule: எதிர்ம >>;
         - :value: x.x
           :rule: "=#,##,##0.#=;"
+        - :value: Inf
+          :rule: முடிவிலியாவது;
         - :value: 0
           :rule: பூஜ்யம்;
         - :value: 1
@@ -135,9 +338,9 @@
         - :value: 12
           :rule: பன்னிரண்டாவது;
         - :value: 13
-          :rule: பதிமூன்றாவது;
+          :rule: பதின்மூன்றாவது;
         - :value: 14
-          :rule: பதிநான்காவது;
+          :rule: பதினான்காவது;
         - :value: 15
           :rule: பதினைந்தாவது;
         - :value: 16
@@ -149,8 +352,60 @@
         - :value: 19
           :rule: பத்தொன்பதாவது;
         - :value: 20
-          :rule: இருபதாவது;
-        - :value: 21
+          :rule: இருபத[்து >%%spellout-ordinal-compound>|ாவது];
+        - :value: 30
+          :rule: முப்பத[்து >%%spellout-ordinal-compound>|ாவது];
+        - :value: 40
+          :rule: நாற்பத[்து >%%spellout-ordinal-compound>|ாவது];
+        - :value: 50
+          :rule: ஐம்பத[்து >%%spellout-ordinal-compound>|ாவது];
+        - :value: 60
+          :rule: அறுபத[்து >%%spellout-ordinal-compound>|ாவது];
+        - :value: 70
+          :rule: எழுபத[்து >%%spellout-ordinal-compound>|ாவது];
+        - :value: 80
+          :rule: எண்பத[்து >%%spellout-ordinal-compound>|ாவது];
+        - :value: 90
+          :rule: தொண்ணூற[்று >%%spellout-ordinal-compound>|ாவது];
+        - :value: 100
+          :rule: நூற[்று >%%spellout-ordinal-compound>|ாவது];
+        - :value: 200
+          :rule: இருநூற[்று >%%spellout-ordinal-compound>|ாவது];
+        - :value: 300
+          :rule: முந்நூற[்று >%%spellout-ordinal-compound>|ாவது];
+        - :value: 400
+          :rule: நானூற[்று >%%spellout-ordinal-compound>|ாவது];
+        - :value: 500
+          :rule: ஐநூற[்று >%%spellout-ordinal-compound>|ாவது];
+        - :value: 600
+          :rule: அறுநூற[்று >%%spellout-ordinal-compound>|ாவது];
+        - :value: 700
+          :rule: எழுநூற[்று >%%spellout-ordinal-compound>|ாவது];
+        - :value: 800
+          :rule: எண்நூற[்று >%%spellout-ordinal-compound>|ாவது];
+        - :value: 900
+          :rule: தொள்ளாயிரத்த[ு >%%spellout-ordinal-compound>|ாவது];
+        - :value: 1000
+          :rule: ஆயிரத்த[ு >%%spellout-ordinal-compound>|ாவது];
+        - :value: 2000
+          :rule: "<%%spellout-prefix<ாயிரத்த[ு >%%spellout-ordinal-compound>|ாவது];"
+        - :value: 100000
+          :rule: ஒரு லட்சத்த[ு >%%spellout-ordinal-compound>|ாவது];
+        - :value: 200000
+          :rule: "<%spellout-cardinal< லட்சத்த[ு >%%spellout-ordinal-compound>|ாவது];"
+        - :value: 10000000
+          :rule: ஒரு கோடி[யே >%%spellout-ordinal-compound>|யாவது];
+        - :value: 20000000
+          :rule: "<%spellout-cardinal< கோடி[யே >%%spellout-ordinal-compound>|யாவது];"
+        - :value: 1000000000
+          :rule: ஒரு அரபத்த[ு >>|ாவது];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal< அரபத்த[ு >>|ாவது];"
+        - :value: 100000000000
+          :rule: ஒரு கரபத்த[ு >>|ாவது];
+        - :value: 200000000000
+          :rule: "<%spellout-cardinal< கரபத்த[ு >>|ாவது];"
+        - :value: 1000000000000000000
           :rule: "=#,##,##0=ாவது;"
     - :type: OrdinalRules
       :ruleset:
@@ -158,5 +413,7 @@
         :rules:
         - :value: "-x"
           :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.###=ஆவது;"
         - :value: 0
-          :rule: "=#,##,##0=.;"
+          :rule: "=#,##,##0=ஆவது;"

@@ -1,15 +1,4227 @@
 ---
 SpelloutRules:
-  spellout-cardinal-feminine:
-    -1141: minus jedna tisíc sto čtyřicet jedna
-    -1142: minus jedna tisíc sto čtyřicet dvě
-    -1143: minus jedna tisíc sto čtyřicet tři
+  spellout-ordinal-plural-instrumental:
+    -1141: minus tisíc sto čtyřicátými prvními
+    -1142: minus tisíc sto čtyřicátými druhými
+    -1143: minus tisíc sto čtyřicátými třetími
+    -100: minus stými
+    -75: minus sedmdesátými pátými
+    -50: minus padesátými
+    -24: minus dvacátými čtvrtými
+    0: nultými
+    1: prvními
+    2: druhými
+    3: třetími
+    4: čtvrtými
+    5: pátými
+    6: šestými
+    7: sedmými
+    8: osmými
+    9: devátými
+    10: desátými
+    11: jedenáctými
+    12: dvanáctými
+    13: třináctými
+    14: čtrnáctými
+    15: patnáctými
+    16: šestnáctými
+    17: sedmnáctými
+    18: osmnáctými
+    19: devatenáctými
+    20: dvacátými
+    21: dvacátými prvními
+    22: dvacátými druhými
+    23: dvacátými třetími
+    24: dvacátými čtvrtými
+    25: dvacátými pátými
+    26: dvacátými šestými
+    27: dvacátými sedmými
+    28: dvacátými osmými
+    29: dvacátými devátými
+    30: třicátými
+    31: třicátými prvními
+    32: třicátými druhými
+    33: třicátými třetími
+    34: třicátými čtvrtými
+    35: třicátými pátými
+    36: třicátými šestými
+    37: třicátými sedmými
+    38: třicátými osmými
+    39: třicátými devátými
+    40: čtyřicátými
+    41: čtyřicátými prvními
+    42: čtyřicátými druhými
+    43: čtyřicátými třetími
+    44: čtyřicátými čtvrtými
+    45: čtyřicátými pátými
+    46: čtyřicátými šestými
+    47: čtyřicátými sedmými
+    48: čtyřicátými osmými
+    49: čtyřicátými devátými
+    50: padesátými
+    51: padesátými prvními
+    52: padesátými druhými
+    53: padesátými třetími
+    54: padesátými čtvrtými
+    55: padesátými pátými
+    56: padesátými šestými
+    57: padesátými sedmými
+    58: padesátými osmými
+    59: padesátými devátými
+    60: šedesátými
+    61: šedesátými prvními
+    62: šedesátými druhými
+    63: šedesátými třetími
+    64: šedesátými čtvrtými
+    65: šedesátými pátými
+    66: šedesátými šestými
+    67: šedesátými sedmými
+    68: šedesátými osmými
+    69: šedesátými devátými
+    70: sedmdesátými
+    71: sedmdesátými prvními
+    72: sedmdesátými druhými
+    73: sedmdesátými třetími
+    74: sedmdesátými čtvrtými
+    75: sedmdesátými pátými
+    76: sedmdesátými šestými
+    77: sedmdesátými sedmými
+    78: sedmdesátými osmými
+    79: sedmdesátými devátými
+    80: osmdesátými
+    81: osmdesátými prvními
+    82: osmdesátými druhými
+    83: osmdesátými třetími
+    84: osmdesátými čtvrtými
+    85: osmdesátými pátými
+    86: osmdesátými šestými
+    87: osmdesátými sedmými
+    88: osmdesátými osmými
+    89: osmdesátými devátými
+    90: devadesátými
+    91: devadesátými prvními
+    92: devadesátými druhými
+    93: devadesátými třetími
+    94: devadesátými čtvrtými
+    95: devadesátými pátými
+    96: devadesátými šestými
+    97: devadesátými sedmými
+    98: devadesátými osmými
+    99: devadesátými devátými
+    100: stými
+    321: tři sta dvacátými prvními
+    322: tři sta dvacátými druhými
+    323: tři sta dvacátými třetími
+    1141: tisíc sto čtyřicátými prvními
+    1142: tisíc sto čtyřicátými druhými
+    1143: tisíc sto čtyřicátými třetími
+    10311: deset tisíc tři sta jedenáctými
+    138400: sto třicet osm tisíc čtyřstými
+  spellout-ordinal-feminine-instrumental:
+    -1141: minus tisíc sto čtyřicátou první
+    -1142: minus tisíc sto čtyřicátou druhou
+    -1143: minus tisíc sto čtyřicátou třetí
+    -100: minus stou
+    -75: minus sedmdesátou pátou
+    -50: minus padesátou
+    -24: minus dvacátou čtvrtou
+    0: nultou
+    1: první
+    2: druhou
+    3: třetí
+    4: čtvrtou
+    5: pátou
+    6: šestou
+    7: sedmou
+    8: osmou
+    9: devátou
+    10: desátou
+    11: jedenáctou
+    12: dvanáctou
+    13: třináctou
+    14: čtrnáctou
+    15: patnáctou
+    16: šestnáctou
+    17: sedmnáctou
+    18: osmnáctou
+    19: devatenáctou
+    20: dvacátou
+    21: dvacátou první
+    22: dvacátou druhou
+    23: dvacátou třetí
+    24: dvacátou čtvrtou
+    25: dvacátou pátou
+    26: dvacátou šestou
+    27: dvacátou sedmou
+    28: dvacátou osmou
+    29: dvacátou devátou
+    30: třicátou
+    31: třicátou první
+    32: třicátou druhou
+    33: třicátou třetí
+    34: třicátou čtvrtou
+    35: třicátou pátou
+    36: třicátou šestou
+    37: třicátou sedmou
+    38: třicátou osmou
+    39: třicátou devátou
+    40: čtyřicátou
+    41: čtyřicátou první
+    42: čtyřicátou druhou
+    43: čtyřicátou třetí
+    44: čtyřicátou čtvrtou
+    45: čtyřicátou pátou
+    46: čtyřicátou šestou
+    47: čtyřicátou sedmou
+    48: čtyřicátou osmou
+    49: čtyřicátou devátou
+    50: padesátou
+    51: padesátou první
+    52: padesátou druhou
+    53: padesátou třetí
+    54: padesátou čtvrtou
+    55: padesátou pátou
+    56: padesátou šestou
+    57: padesátou sedmou
+    58: padesátou osmou
+    59: padesátou devátou
+    60: šedesátou
+    61: šedesátou první
+    62: šedesátou druhou
+    63: šedesátou třetí
+    64: šedesátou čtvrtou
+    65: šedesátou pátou
+    66: šedesátou šestou
+    67: šedesátou sedmou
+    68: šedesátou osmou
+    69: šedesátou devátou
+    70: sedmdesátou
+    71: sedmdesátou první
+    72: sedmdesátou druhou
+    73: sedmdesátou třetí
+    74: sedmdesátou čtvrtou
+    75: sedmdesátou pátou
+    76: sedmdesátou šestou
+    77: sedmdesátou sedmou
+    78: sedmdesátou osmou
+    79: sedmdesátou devátou
+    80: osmdesátou
+    81: osmdesátou první
+    82: osmdesátou druhou
+    83: osmdesátou třetí
+    84: osmdesátou čtvrtou
+    85: osmdesátou pátou
+    86: osmdesátou šestou
+    87: osmdesátou sedmou
+    88: osmdesátou osmou
+    89: osmdesátou devátou
+    90: devadesátou
+    91: devadesátou první
+    92: devadesátou druhou
+    93: devadesátou třetí
+    94: devadesátou čtvrtou
+    95: devadesátou pátou
+    96: devadesátou šestou
+    97: devadesátou sedmou
+    98: devadesátou osmou
+    99: devadesátou devátou
+    100: stou
+    321: tři sta dvacátou první
+    322: tři sta dvacátou druhou
+    323: tři sta dvacátou třetí
+    1141: tisíc sto čtyřicátou první
+    1142: tisíc sto čtyřicátou druhou
+    1143: tisíc sto čtyřicátou třetí
+    10311: deset tisíc tři sta jedenáctou
+    138400: sto třicet osm tisíc čtyřstou
+  spellout-ordinal-neuter-instrumental:
+    -1141: minus tisíc sto čtyřicátým prvním
+    -1142: minus tisíc sto čtyřicátým druhým
+    -1143: minus tisíc sto čtyřicátým třetím
+    -100: minus stým
+    -75: minus sedmdesátým pátým
+    -50: minus padesátým
+    -24: minus dvacátým čtvrtým
+    0: nultým
+    1: prvním
+    2: druhým
+    3: třetím
+    4: čtvrtým
+    5: pátým
+    6: šestým
+    7: sedmým
+    8: osmým
+    9: devátým
+    10: desátým
+    11: jedenáctým
+    12: dvanáctým
+    13: třináctým
+    14: čtrnáctým
+    15: patnáctým
+    16: šestnáctým
+    17: sedmnáctým
+    18: osmnáctým
+    19: devatenáctým
+    20: dvacátým
+    21: dvacátým prvním
+    22: dvacátým druhým
+    23: dvacátým třetím
+    24: dvacátým čtvrtým
+    25: dvacátým pátým
+    26: dvacátým šestým
+    27: dvacátým sedmým
+    28: dvacátým osmým
+    29: dvacátým devátým
+    30: třicátým
+    31: třicátým prvním
+    32: třicátým druhým
+    33: třicátým třetím
+    34: třicátým čtvrtým
+    35: třicátým pátým
+    36: třicátým šestým
+    37: třicátým sedmým
+    38: třicátým osmým
+    39: třicátým devátým
+    40: čtyřicátým
+    41: čtyřicátým prvním
+    42: čtyřicátým druhým
+    43: čtyřicátým třetím
+    44: čtyřicátým čtvrtým
+    45: čtyřicátým pátým
+    46: čtyřicátým šestým
+    47: čtyřicátým sedmým
+    48: čtyřicátým osmým
+    49: čtyřicátým devátým
+    50: padesátým
+    51: padesátým prvním
+    52: padesátým druhým
+    53: padesátým třetím
+    54: padesátým čtvrtým
+    55: padesátým pátým
+    56: padesátým šestým
+    57: padesátým sedmým
+    58: padesátým osmým
+    59: padesátým devátým
+    60: šedesátým
+    61: šedesátým prvním
+    62: šedesátým druhým
+    63: šedesátým třetím
+    64: šedesátým čtvrtým
+    65: šedesátým pátým
+    66: šedesátým šestým
+    67: šedesátým sedmým
+    68: šedesátým osmým
+    69: šedesátým devátým
+    70: sedmdesátým
+    71: sedmdesátým prvním
+    72: sedmdesátým druhým
+    73: sedmdesátým třetím
+    74: sedmdesátým čtvrtým
+    75: sedmdesátým pátým
+    76: sedmdesátým šestým
+    77: sedmdesátým sedmým
+    78: sedmdesátým osmým
+    79: sedmdesátým devátým
+    80: osmdesátým
+    81: osmdesátým prvním
+    82: osmdesátým druhým
+    83: osmdesátým třetím
+    84: osmdesátým čtvrtým
+    85: osmdesátým pátým
+    86: osmdesátým šestým
+    87: osmdesátým sedmým
+    88: osmdesátým osmým
+    89: osmdesátým devátým
+    90: devadesátým
+    91: devadesátým prvním
+    92: devadesátým druhým
+    93: devadesátým třetím
+    94: devadesátým čtvrtým
+    95: devadesátým pátým
+    96: devadesátým šestým
+    97: devadesátým sedmým
+    98: devadesátým osmým
+    99: devadesátým devátým
+    100: stým
+    321: tři sta dvacátým prvním
+    322: tři sta dvacátým druhým
+    323: tři sta dvacátým třetím
+    1141: tisíc sto čtyřicátým prvním
+    1142: tisíc sto čtyřicátým druhým
+    1143: tisíc sto čtyřicátým třetím
+    10311: deset tisíc tři sta jedenáctým
+    138400: sto třicet osm tisíc čtyřstým
+  spellout-ordinal-masculine-instrumental:
+    -1141: minus tisíc sto čtyřicátým prvním
+    -1142: minus tisíc sto čtyřicátým druhým
+    -1143: minus tisíc sto čtyřicátým třetím
+    -100: minus stým
+    -75: minus sedmdesátým pátým
+    -50: minus padesátým
+    -24: minus dvacátým čtvrtým
+    0: nultým
+    1: prvním
+    2: druhým
+    3: třetím
+    4: čtvrtým
+    5: pátým
+    6: šestým
+    7: sedmým
+    8: osmým
+    9: devátým
+    10: desátým
+    11: jedenáctým
+    12: dvanáctým
+    13: třináctým
+    14: čtrnáctým
+    15: patnáctým
+    16: šestnáctým
+    17: sedmnáctým
+    18: osmnáctým
+    19: devatenáctým
+    20: dvacátým
+    21: dvacátým prvním
+    22: dvacátým druhým
+    23: dvacátým třetím
+    24: dvacátým čtvrtým
+    25: dvacátým pátým
+    26: dvacátým šestým
+    27: dvacátým sedmým
+    28: dvacátým osmým
+    29: dvacátým devátým
+    30: třicátým
+    31: třicátým prvním
+    32: třicátým druhým
+    33: třicátým třetím
+    34: třicátým čtvrtým
+    35: třicátým pátým
+    36: třicátým šestým
+    37: třicátým sedmým
+    38: třicátým osmým
+    39: třicátým devátým
+    40: čtyřicátým
+    41: čtyřicátým prvním
+    42: čtyřicátým druhým
+    43: čtyřicátým třetím
+    44: čtyřicátým čtvrtým
+    45: čtyřicátým pátým
+    46: čtyřicátým šestým
+    47: čtyřicátým sedmým
+    48: čtyřicátým osmým
+    49: čtyřicátým devátým
+    50: padesátým
+    51: padesátým prvním
+    52: padesátým druhým
+    53: padesátým třetím
+    54: padesátým čtvrtým
+    55: padesátým pátým
+    56: padesátým šestým
+    57: padesátým sedmým
+    58: padesátým osmým
+    59: padesátým devátým
+    60: šedesátým
+    61: šedesátým prvním
+    62: šedesátým druhým
+    63: šedesátým třetím
+    64: šedesátým čtvrtým
+    65: šedesátým pátým
+    66: šedesátým šestým
+    67: šedesátým sedmým
+    68: šedesátým osmým
+    69: šedesátým devátým
+    70: sedmdesátým
+    71: sedmdesátým prvním
+    72: sedmdesátým druhým
+    73: sedmdesátým třetím
+    74: sedmdesátým čtvrtým
+    75: sedmdesátým pátým
+    76: sedmdesátým šestým
+    77: sedmdesátým sedmým
+    78: sedmdesátým osmým
+    79: sedmdesátým devátým
+    80: osmdesátým
+    81: osmdesátým prvním
+    82: osmdesátým druhým
+    83: osmdesátým třetím
+    84: osmdesátým čtvrtým
+    85: osmdesátým pátým
+    86: osmdesátým šestým
+    87: osmdesátým sedmým
+    88: osmdesátým osmým
+    89: osmdesátým devátým
+    90: devadesátým
+    91: devadesátým prvním
+    92: devadesátým druhým
+    93: devadesátým třetím
+    94: devadesátým čtvrtým
+    95: devadesátým pátým
+    96: devadesátým šestým
+    97: devadesátým sedmým
+    98: devadesátým osmým
+    99: devadesátým devátým
+    100: stým
+    321: tři sta dvacátým prvním
+    322: tři sta dvacátým druhým
+    323: tři sta dvacátým třetím
+    1141: tisíc sto čtyřicátým prvním
+    1142: tisíc sto čtyřicátým druhým
+    1143: tisíc sto čtyřicátým třetím
+    10311: deset tisíc tři sta jedenáctým
+    138400: sto třicet osm tisíc čtyřstým
+  spellout-ordinal-plural-locative:
+    -1141: minus tisíc sto čtyřicátých prvních
+    -1142: minus tisíc sto čtyřicátých druhých
+    -1143: minus tisíc sto čtyřicátých třetích
+    -100: minus stých
+    -75: minus sedmdesátých pátých
+    -50: minus padesátých
+    -24: minus dvacátých čtvrtých
+    0: nultých
+    1: prvních
+    2: druhých
+    3: třetích
+    4: čtvrtých
+    5: pátých
+    6: šestých
+    7: sedmých
+    8: osmých
+    9: devátých
+    10: desátých
+    11: jedenáctých
+    12: dvanáctých
+    13: třináctých
+    14: čtrnáctých
+    15: patnáctých
+    16: šestnáctých
+    17: sedmnáctých
+    18: osmnáctých
+    19: devatenáctých
+    20: dvacátých
+    21: dvacátých prvních
+    22: dvacátých druhých
+    23: dvacátých třetích
+    24: dvacátých čtvrtých
+    25: dvacátých pátých
+    26: dvacátých šestých
+    27: dvacátých sedmých
+    28: dvacátých osmých
+    29: dvacátých devátých
+    30: třicátých
+    31: třicátých prvních
+    32: třicátých druhých
+    33: třicátých třetích
+    34: třicátých čtvrtých
+    35: třicátých pátých
+    36: třicátých šestých
+    37: třicátých sedmých
+    38: třicátých osmých
+    39: třicátých devátých
+    40: čtyřicátých
+    41: čtyřicátých prvních
+    42: čtyřicátých druhých
+    43: čtyřicátých třetích
+    44: čtyřicátých čtvrtých
+    45: čtyřicátých pátých
+    46: čtyřicátých šestých
+    47: čtyřicátých sedmých
+    48: čtyřicátých osmých
+    49: čtyřicátých devátých
+    50: padesátých
+    51: padesátých prvních
+    52: padesátých druhých
+    53: padesátých třetích
+    54: padesátých čtvrtých
+    55: padesátých pátých
+    56: padesátých šestých
+    57: padesátých sedmých
+    58: padesátých osmých
+    59: padesátých devátých
+    60: šedesátých
+    61: šedesátých prvních
+    62: šedesátých druhých
+    63: šedesátých třetích
+    64: šedesátých čtvrtých
+    65: šedesátých pátých
+    66: šedesátých šestých
+    67: šedesátých sedmých
+    68: šedesátých osmých
+    69: šedesátých devátých
+    70: sedmdesátých
+    71: sedmdesátých prvních
+    72: sedmdesátých druhých
+    73: sedmdesátých třetích
+    74: sedmdesátých čtvrtých
+    75: sedmdesátých pátých
+    76: sedmdesátých šestých
+    77: sedmdesátých sedmých
+    78: sedmdesátých osmých
+    79: sedmdesátých devátých
+    80: osmdesátých
+    81: osmdesátých prvních
+    82: osmdesátých druhých
+    83: osmdesátých třetích
+    84: osmdesátých čtvrtých
+    85: osmdesátých pátých
+    86: osmdesátých šestých
+    87: osmdesátých sedmých
+    88: osmdesátých osmých
+    89: osmdesátých devátých
+    90: devadesátých
+    91: devadesátých prvních
+    92: devadesátých druhých
+    93: devadesátých třetích
+    94: devadesátých čtvrtých
+    95: devadesátých pátých
+    96: devadesátých šestých
+    97: devadesátých sedmých
+    98: devadesátých osmých
+    99: devadesátých devátých
+    100: stých
+    321: tři sta dvacátých prvních
+    322: tři sta dvacátých druhých
+    323: tři sta dvacátých třetích
+    1141: tisíc sto čtyřicátých prvních
+    1142: tisíc sto čtyřicátých druhých
+    1143: tisíc sto čtyřicátých třetích
+    10311: deset tisíc tři sta jedenáctých
+    138400: sto třicet osm tisíc čtyřstých
+  spellout-ordinal-feminine-locative:
+    -1141: minus tisíc sto čtyřicáté první
+    -1142: minus tisíc sto čtyřicáté druhé
+    -1143: minus tisíc sto čtyřicáté třetí
+    -100: minus sté
+    -75: minus sedmdesáté páté
+    -50: minus padesáté
+    -24: minus dvacáté čtvrté
+    0: nulté
+    1: první
+    2: druhé
+    3: třetí
+    4: čtvrté
+    5: páté
+    6: šesté
+    7: sedmé
+    8: osmé
+    9: deváté
+    10: desáté
+    11: jedenácté
+    12: dvanácté
+    13: třinácté
+    14: čtrnácté
+    15: patnácté
+    16: šestnácté
+    17: sedmnácté
+    18: osmnácté
+    19: devatenácté
+    20: dvacáté
+    21: dvacáté první
+    22: dvacáté druhé
+    23: dvacáté třetí
+    24: dvacáté čtvrté
+    25: dvacáté páté
+    26: dvacáté šesté
+    27: dvacáté sedmé
+    28: dvacáté osmé
+    29: dvacáté deváté
+    30: třicáté
+    31: třicáté první
+    32: třicáté druhé
+    33: třicáté třetí
+    34: třicáté čtvrté
+    35: třicáté páté
+    36: třicáté šesté
+    37: třicáté sedmé
+    38: třicáté osmé
+    39: třicáté deváté
+    40: čtyřicáté
+    41: čtyřicáté první
+    42: čtyřicáté druhé
+    43: čtyřicáté třetí
+    44: čtyřicáté čtvrté
+    45: čtyřicáté páté
+    46: čtyřicáté šesté
+    47: čtyřicáté sedmé
+    48: čtyřicáté osmé
+    49: čtyřicáté deváté
+    50: padesáté
+    51: padesáté první
+    52: padesáté druhé
+    53: padesáté třetí
+    54: padesáté čtvrté
+    55: padesáté páté
+    56: padesáté šesté
+    57: padesáté sedmé
+    58: padesáté osmé
+    59: padesáté deváté
+    60: šedesáté
+    61: šedesáté první
+    62: šedesáté druhé
+    63: šedesáté třetí
+    64: šedesáté čtvrté
+    65: šedesáté páté
+    66: šedesáté šesté
+    67: šedesáté sedmé
+    68: šedesáté osmé
+    69: šedesáté deváté
+    70: sedmdesáté
+    71: sedmdesáté první
+    72: sedmdesáté druhé
+    73: sedmdesáté třetí
+    74: sedmdesáté čtvrté
+    75: sedmdesáté páté
+    76: sedmdesáté šesté
+    77: sedmdesáté sedmé
+    78: sedmdesáté osmé
+    79: sedmdesáté deváté
+    80: osmdesáté
+    81: osmdesáté první
+    82: osmdesáté druhé
+    83: osmdesáté třetí
+    84: osmdesáté čtvrté
+    85: osmdesáté páté
+    86: osmdesáté šesté
+    87: osmdesáté sedmé
+    88: osmdesáté osmé
+    89: osmdesáté deváté
+    90: devadesáté
+    91: devadesáté první
+    92: devadesáté druhé
+    93: devadesáté třetí
+    94: devadesáté čtvrté
+    95: devadesáté páté
+    96: devadesáté šesté
+    97: devadesáté sedmé
+    98: devadesáté osmé
+    99: devadesáté deváté
+    100: sté
+    321: tři sta dvacáté první
+    322: tři sta dvacáté druhé
+    323: tři sta dvacáté třetí
+    1141: tisíc sto čtyřicáté první
+    1142: tisíc sto čtyřicáté druhé
+    1143: tisíc sto čtyřicáté třetí
+    10311: deset tisíc tři sta jedenácté
+    138400: sto třicet osm tisíc čtyřsté
+  spellout-ordinal-neuter-locative:
+    -1141: minus tisíc sto čtyřicátém prvním
+    -1142: minus tisíc sto čtyřicátém druhém
+    -1143: minus tisíc sto čtyřicátém třetím
+    -100: minus stém
+    -75: minus sedmdesátém pátém
+    -50: minus padesátém
+    -24: minus dvacátém čtvrtém
+    0: nultém
+    1: prvním
+    2: druhém
+    3: třetím
+    4: čtvrtém
+    5: pátém
+    6: šestém
+    7: sedmém
+    8: osmém
+    9: devátém
+    10: desátém
+    11: jedenáctém
+    12: dvanáctém
+    13: třináctém
+    14: čtrnáctém
+    15: patnáctém
+    16: šestnáctém
+    17: sedmnáctém
+    18: osmnáctém
+    19: devatenáctém
+    20: dvacátém
+    21: dvacátém prvním
+    22: dvacátém druhém
+    23: dvacátém třetím
+    24: dvacátém čtvrtém
+    25: dvacátém pátém
+    26: dvacátém šestém
+    27: dvacátém sedmém
+    28: dvacátém osmém
+    29: dvacátém devátém
+    30: třicátém
+    31: třicátém prvním
+    32: třicátém druhém
+    33: třicátém třetím
+    34: třicátém čtvrtém
+    35: třicátém pátém
+    36: třicátém šestém
+    37: třicátém sedmém
+    38: třicátém osmém
+    39: třicátém devátém
+    40: čtyřicátém
+    41: čtyřicátém prvním
+    42: čtyřicátém druhém
+    43: čtyřicátém třetím
+    44: čtyřicátém čtvrtém
+    45: čtyřicátém pátém
+    46: čtyřicátém šestém
+    47: čtyřicátém sedmém
+    48: čtyřicátém osmém
+    49: čtyřicátém devátém
+    50: padesátém
+    51: padesátém prvním
+    52: padesátém druhém
+    53: padesátém třetím
+    54: padesátém čtvrtém
+    55: padesátém pátém
+    56: padesátém šestém
+    57: padesátém sedmém
+    58: padesátém osmém
+    59: padesátém devátém
+    60: šedesátém
+    61: šedesátém prvním
+    62: šedesátém druhém
+    63: šedesátém třetím
+    64: šedesátém čtvrtém
+    65: šedesátém pátém
+    66: šedesátém šestém
+    67: šedesátém sedmém
+    68: šedesátém osmém
+    69: šedesátém devátém
+    70: sedmdesátém
+    71: sedmdesátém prvním
+    72: sedmdesátém druhém
+    73: sedmdesátém třetím
+    74: sedmdesátém čtvrtém
+    75: sedmdesátém pátém
+    76: sedmdesátém šestém
+    77: sedmdesátém sedmém
+    78: sedmdesátém osmém
+    79: sedmdesátém devátém
+    80: osmdesátém
+    81: osmdesátém prvním
+    82: osmdesátém druhém
+    83: osmdesátém třetím
+    84: osmdesátém čtvrtém
+    85: osmdesátém pátém
+    86: osmdesátém šestém
+    87: osmdesátém sedmém
+    88: osmdesátém osmém
+    89: osmdesátém devátém
+    90: devadesátém
+    91: devadesátém prvním
+    92: devadesátém druhém
+    93: devadesátém třetím
+    94: devadesátém čtvrtém
+    95: devadesátém pátém
+    96: devadesátém šestém
+    97: devadesátém sedmém
+    98: devadesátém osmém
+    99: devadesátém devátém
+    100: stém
+    321: tři sta dvacátém prvním
+    322: tři sta dvacátém druhém
+    323: tři sta dvacátém třetím
+    1141: tisíc sto čtyřicátém prvním
+    1142: tisíc sto čtyřicátém druhém
+    1143: tisíc sto čtyřicátém třetím
+    10311: deset tisíc tři sta jedenáctém
+    138400: sto třicet osm tisíc čtyřstém
+  spellout-ordinal-masculine-locative:
+    -1141: minus tisíc sto čtyřicátém prvním
+    -1142: minus tisíc sto čtyřicátém druhém
+    -1143: minus tisíc sto čtyřicátém třetím
+    -100: minus stém
+    -75: minus sedmdesátém pátém
+    -50: minus padesátém
+    -24: minus dvacátém čtvrtém
+    0: nultém
+    1: prvním
+    2: druhém
+    3: třetím
+    4: čtvrtém
+    5: pátém
+    6: šestém
+    7: sedmém
+    8: osmém
+    9: devátém
+    10: desátém
+    11: jedenáctém
+    12: dvanáctém
+    13: třináctém
+    14: čtrnáctém
+    15: patnáctém
+    16: šestnáctém
+    17: sedmnáctém
+    18: osmnáctém
+    19: devatenáctém
+    20: dvacátém
+    21: dvacátém prvním
+    22: dvacátém druhém
+    23: dvacátém třetím
+    24: dvacátém čtvrtém
+    25: dvacátém pátém
+    26: dvacátém šestém
+    27: dvacátém sedmém
+    28: dvacátém osmém
+    29: dvacátém devátém
+    30: třicátém
+    31: třicátém prvním
+    32: třicátém druhém
+    33: třicátém třetím
+    34: třicátém čtvrtém
+    35: třicátém pátém
+    36: třicátém šestém
+    37: třicátém sedmém
+    38: třicátém osmém
+    39: třicátém devátém
+    40: čtyřicátém
+    41: čtyřicátém prvním
+    42: čtyřicátém druhém
+    43: čtyřicátém třetím
+    44: čtyřicátém čtvrtém
+    45: čtyřicátém pátém
+    46: čtyřicátém šestém
+    47: čtyřicátém sedmém
+    48: čtyřicátém osmém
+    49: čtyřicátém devátém
+    50: padesátém
+    51: padesátém prvním
+    52: padesátém druhém
+    53: padesátém třetím
+    54: padesátém čtvrtém
+    55: padesátém pátém
+    56: padesátém šestém
+    57: padesátém sedmém
+    58: padesátém osmém
+    59: padesátém devátém
+    60: šedesátém
+    61: šedesátém prvním
+    62: šedesátém druhém
+    63: šedesátém třetím
+    64: šedesátém čtvrtém
+    65: šedesátém pátém
+    66: šedesátém šestém
+    67: šedesátém sedmém
+    68: šedesátém osmém
+    69: šedesátém devátém
+    70: sedmdesátém
+    71: sedmdesátém prvním
+    72: sedmdesátém druhém
+    73: sedmdesátém třetím
+    74: sedmdesátém čtvrtém
+    75: sedmdesátém pátém
+    76: sedmdesátém šestém
+    77: sedmdesátém sedmém
+    78: sedmdesátém osmém
+    79: sedmdesátém devátém
+    80: osmdesátém
+    81: osmdesátém prvním
+    82: osmdesátém druhém
+    83: osmdesátém třetím
+    84: osmdesátém čtvrtém
+    85: osmdesátém pátém
+    86: osmdesátém šestém
+    87: osmdesátém sedmém
+    88: osmdesátém osmém
+    89: osmdesátém devátém
+    90: devadesátém
+    91: devadesátém prvním
+    92: devadesátém druhém
+    93: devadesátém třetím
+    94: devadesátém čtvrtém
+    95: devadesátém pátém
+    96: devadesátém šestém
+    97: devadesátém sedmém
+    98: devadesátém osmém
+    99: devadesátém devátém
+    100: stém
+    321: tři sta dvacátém prvním
+    322: tři sta dvacátém druhém
+    323: tři sta dvacátém třetím
+    1141: tisíc sto čtyřicátém prvním
+    1142: tisíc sto čtyřicátém druhém
+    1143: tisíc sto čtyřicátém třetím
+    10311: deset tisíc tři sta jedenáctém
+    138400: sto třicet osm tisíc čtyřstém
+  spellout-ordinal-neuter-plural-accusative:
+    -1141: minus tisíc sto čtyřicátá první
+    -1142: minus tisíc sto čtyřicátá druhá
+    -1143: minus tisíc sto čtyřicátá třetí
+    -100: minus stá
+    -75: minus sedmdesátá pátá
+    -50: minus padesátá
+    -24: minus dvacátá čtvrtá
+    0: nultá
+    1: první
+    2: druhá
+    3: třetí
+    4: čtvrtá
+    5: pátá
+    6: šestá
+    7: sedmá
+    8: osmá
+    9: devátá
+    10: desátá
+    11: jedenáctá
+    12: dvanáctá
+    13: třináctá
+    14: čtrnáctá
+    15: patnáctá
+    16: šestnáctá
+    17: sedmnáctá
+    18: osmnáctá
+    19: devatenáctá
+    20: dvacátá
+    21: dvacátá první
+    22: dvacátá druhá
+    23: dvacátá třetí
+    24: dvacátá čtvrtá
+    25: dvacátá pátá
+    26: dvacátá šestá
+    27: dvacátá sedmá
+    28: dvacátá osmá
+    29: dvacátá devátá
+    30: třicátá
+    31: třicátá první
+    32: třicátá druhá
+    33: třicátá třetí
+    34: třicátá čtvrtá
+    35: třicátá pátá
+    36: třicátá šestá
+    37: třicátá sedmá
+    38: třicátá osmá
+    39: třicátá devátá
+    40: čtyřicátá
+    41: čtyřicátá první
+    42: čtyřicátá druhá
+    43: čtyřicátá třetí
+    44: čtyřicátá čtvrtá
+    45: čtyřicátá pátá
+    46: čtyřicátá šestá
+    47: čtyřicátá sedmá
+    48: čtyřicátá osmá
+    49: čtyřicátá devátá
+    50: padesátá
+    51: padesátá první
+    52: padesátá druhá
+    53: padesátá třetí
+    54: padesátá čtvrtá
+    55: padesátá pátá
+    56: padesátá šestá
+    57: padesátá sedmá
+    58: padesátá osmá
+    59: padesátá devátá
+    60: šedesátá
+    61: šedesátá první
+    62: šedesátá druhá
+    63: šedesátá třetí
+    64: šedesátá čtvrtá
+    65: šedesátá pátá
+    66: šedesátá šestá
+    67: šedesátá sedmá
+    68: šedesátá osmá
+    69: šedesátá devátá
+    70: sedmdesátá
+    71: sedmdesátá první
+    72: sedmdesátá druhá
+    73: sedmdesátá třetí
+    74: sedmdesátá čtvrtá
+    75: sedmdesátá pátá
+    76: sedmdesátá šestá
+    77: sedmdesátá sedmá
+    78: sedmdesátá osmá
+    79: sedmdesátá devátá
+    80: osmdesátá
+    81: osmdesátá první
+    82: osmdesátá druhá
+    83: osmdesátá třetí
+    84: osmdesátá čtvrtá
+    85: osmdesátá pátá
+    86: osmdesátá šestá
+    87: osmdesátá sedmá
+    88: osmdesátá osmá
+    89: osmdesátá devátá
+    90: devadesátá
+    91: devadesátá první
+    92: devadesátá druhá
+    93: devadesátá třetí
+    94: devadesátá čtvrtá
+    95: devadesátá pátá
+    96: devadesátá šestá
+    97: devadesátá sedmá
+    98: devadesátá osmá
+    99: devadesátá devátá
+    100: stá
+    321: tři sta dvacátá první
+    322: tři sta dvacátá druhá
+    323: tři sta dvacátá třetí
+    1141: tisíc sto čtyřicátá první
+    1142: tisíc sto čtyřicátá druhá
+    1143: tisíc sto čtyřicátá třetí
+    10311: deset tisíc tři sta jedenáctá
+    138400: sto třicet osm tisíc čtyřstá
+  spellout-ordinal-feminine-plural-accusative:
+    -1141: minus tisíc sto čtyřicáté první
+    -1142: minus tisíc sto čtyřicáté druhé
+    -1143: minus tisíc sto čtyřicáté třetí
+    -100: minus sté
+    -75: minus sedmdesáté páté
+    -50: minus padesáté
+    -24: minus dvacáté čtvrté
+    0: nulté
+    1: první
+    2: druhé
+    3: třetí
+    4: čtvrté
+    5: páté
+    6: šesté
+    7: sedmé
+    8: osmé
+    9: deváté
+    10: desáté
+    11: jedenácté
+    12: dvanácté
+    13: třinácté
+    14: čtrnácté
+    15: patnácté
+    16: šestnácté
+    17: sedmnácté
+    18: osmnácté
+    19: devatenácté
+    20: dvacáté
+    21: dvacáté první
+    22: dvacáté druhé
+    23: dvacáté třetí
+    24: dvacáté čtvrté
+    25: dvacáté páté
+    26: dvacáté šesté
+    27: dvacáté sedmé
+    28: dvacáté osmé
+    29: dvacáté deváté
+    30: třicáté
+    31: třicáté první
+    32: třicáté druhé
+    33: třicáté třetí
+    34: třicáté čtvrté
+    35: třicáté páté
+    36: třicáté šesté
+    37: třicáté sedmé
+    38: třicáté osmé
+    39: třicáté deváté
+    40: čtyřicáté
+    41: čtyřicáté první
+    42: čtyřicáté druhé
+    43: čtyřicáté třetí
+    44: čtyřicáté čtvrté
+    45: čtyřicáté páté
+    46: čtyřicáté šesté
+    47: čtyřicáté sedmé
+    48: čtyřicáté osmé
+    49: čtyřicáté deváté
+    50: padesáté
+    51: padesáté první
+    52: padesáté druhé
+    53: padesáté třetí
+    54: padesáté čtvrté
+    55: padesáté páté
+    56: padesáté šesté
+    57: padesáté sedmé
+    58: padesáté osmé
+    59: padesáté deváté
+    60: šedesáté
+    61: šedesáté první
+    62: šedesáté druhé
+    63: šedesáté třetí
+    64: šedesáté čtvrté
+    65: šedesáté páté
+    66: šedesáté šesté
+    67: šedesáté sedmé
+    68: šedesáté osmé
+    69: šedesáté deváté
+    70: sedmdesáté
+    71: sedmdesáté první
+    72: sedmdesáté druhé
+    73: sedmdesáté třetí
+    74: sedmdesáté čtvrté
+    75: sedmdesáté páté
+    76: sedmdesáté šesté
+    77: sedmdesáté sedmé
+    78: sedmdesáté osmé
+    79: sedmdesáté deváté
+    80: osmdesáté
+    81: osmdesáté první
+    82: osmdesáté druhé
+    83: osmdesáté třetí
+    84: osmdesáté čtvrté
+    85: osmdesáté páté
+    86: osmdesáté šesté
+    87: osmdesáté sedmé
+    88: osmdesáté osmé
+    89: osmdesáté deváté
+    90: devadesáté
+    91: devadesáté první
+    92: devadesáté druhé
+    93: devadesáté třetí
+    94: devadesáté čtvrté
+    95: devadesáté páté
+    96: devadesáté šesté
+    97: devadesáté sedmé
+    98: devadesáté osmé
+    99: devadesáté deváté
+    100: sté
+    321: tři sta dvacáté první
+    322: tři sta dvacáté druhé
+    323: tři sta dvacáté třetí
+    1141: tisíc sto čtyřicáté první
+    1142: tisíc sto čtyřicáté druhé
+    1143: tisíc sto čtyřicáté třetí
+    10311: deset tisíc tři sta jedenácté
+    138400: sto třicet osm tisíc čtyřsté
+  spellout-ordinal-masculine-plural-accusative:
+    -1141: minus tisíc sto čtyřicáté první
+    -1142: minus tisíc sto čtyřicáté druhé
+    -1143: minus tisíc sto čtyřicáté třetí
+    -100: minus sté
+    -75: minus sedmdesáté páté
+    -50: minus padesáté
+    -24: minus dvacáté čtvrté
+    0: nulté
+    1: první
+    2: druhé
+    3: třetí
+    4: čtvrté
+    5: páté
+    6: šesté
+    7: sedmé
+    8: osmé
+    9: deváté
+    10: desáté
+    11: jedenácté
+    12: dvanácté
+    13: třinácté
+    14: čtrnácté
+    15: patnácté
+    16: šestnácté
+    17: sedmnácté
+    18: osmnácté
+    19: devatenácté
+    20: dvacáté
+    21: dvacáté první
+    22: dvacáté druhé
+    23: dvacáté třetí
+    24: dvacáté čtvrté
+    25: dvacáté páté
+    26: dvacáté šesté
+    27: dvacáté sedmé
+    28: dvacáté osmé
+    29: dvacáté deváté
+    30: třicáté
+    31: třicáté první
+    32: třicáté druhé
+    33: třicáté třetí
+    34: třicáté čtvrté
+    35: třicáté páté
+    36: třicáté šesté
+    37: třicáté sedmé
+    38: třicáté osmé
+    39: třicáté deváté
+    40: čtyřicáté
+    41: čtyřicáté první
+    42: čtyřicáté druhé
+    43: čtyřicáté třetí
+    44: čtyřicáté čtvrté
+    45: čtyřicáté páté
+    46: čtyřicáté šesté
+    47: čtyřicáté sedmé
+    48: čtyřicáté osmé
+    49: čtyřicáté deváté
+    50: padesáté
+    51: padesáté první
+    52: padesáté druhé
+    53: padesáté třetí
+    54: padesáté čtvrté
+    55: padesáté páté
+    56: padesáté šesté
+    57: padesáté sedmé
+    58: padesáté osmé
+    59: padesáté deváté
+    60: šedesáté
+    61: šedesáté první
+    62: šedesáté druhé
+    63: šedesáté třetí
+    64: šedesáté čtvrté
+    65: šedesáté páté
+    66: šedesáté šesté
+    67: šedesáté sedmé
+    68: šedesáté osmé
+    69: šedesáté deváté
+    70: sedmdesáté
+    71: sedmdesáté první
+    72: sedmdesáté druhé
+    73: sedmdesáté třetí
+    74: sedmdesáté čtvrté
+    75: sedmdesáté páté
+    76: sedmdesáté šesté
+    77: sedmdesáté sedmé
+    78: sedmdesáté osmé
+    79: sedmdesáté deváté
+    80: osmdesáté
+    81: osmdesáté první
+    82: osmdesáté druhé
+    83: osmdesáté třetí
+    84: osmdesáté čtvrté
+    85: osmdesáté páté
+    86: osmdesáté šesté
+    87: osmdesáté sedmé
+    88: osmdesáté osmé
+    89: osmdesáté deváté
+    90: devadesáté
+    91: devadesáté první
+    92: devadesáté druhé
+    93: devadesáté třetí
+    94: devadesáté čtvrté
+    95: devadesáté páté
+    96: devadesáté šesté
+    97: devadesáté sedmé
+    98: devadesáté osmé
+    99: devadesáté deváté
+    100: sté
+    321: tři sta dvacáté první
+    322: tři sta dvacáté druhé
+    323: tři sta dvacáté třetí
+    1141: tisíc sto čtyřicáté první
+    1142: tisíc sto čtyřicáté druhé
+    1143: tisíc sto čtyřicáté třetí
+    10311: deset tisíc tři sta jedenácté
+    138400: sto třicet osm tisíc čtyřsté
+  spellout-ordinal-feminine-accusative:
+    -1141: minus tisíc sto čtyřicátou první
+    -1142: minus tisíc sto čtyřicátou druhou
+    -1143: minus tisíc sto čtyřicátou třetí
+    -100: minus stou
+    -75: minus sedmdesátou pátou
+    -50: minus padesátou
+    -24: minus dvacátou čtvrtou
+    0: nultou
+    1: první
+    2: druhou
+    3: třetí
+    4: čtvrtou
+    5: pátou
+    6: šestou
+    7: sedmou
+    8: osmou
+    9: devátou
+    10: desátou
+    11: jedenáctou
+    12: dvanáctou
+    13: třináctou
+    14: čtrnáctou
+    15: patnáctou
+    16: šestnáctou
+    17: sedmnáctou
+    18: osmnáctou
+    19: devatenáctou
+    20: dvacátou
+    21: dvacátou první
+    22: dvacátou druhou
+    23: dvacátou třetí
+    24: dvacátou čtvrtou
+    25: dvacátou pátou
+    26: dvacátou šestou
+    27: dvacátou sedmou
+    28: dvacátou osmou
+    29: dvacátou devátou
+    30: třicátou
+    31: třicátou první
+    32: třicátou druhou
+    33: třicátou třetí
+    34: třicátou čtvrtou
+    35: třicátou pátou
+    36: třicátou šestou
+    37: třicátou sedmou
+    38: třicátou osmou
+    39: třicátou devátou
+    40: čtyřicátou
+    41: čtyřicátou první
+    42: čtyřicátou druhou
+    43: čtyřicátou třetí
+    44: čtyřicátou čtvrtou
+    45: čtyřicátou pátou
+    46: čtyřicátou šestou
+    47: čtyřicátou sedmou
+    48: čtyřicátou osmou
+    49: čtyřicátou devátou
+    50: padesátou
+    51: padesátou první
+    52: padesátou druhou
+    53: padesátou třetí
+    54: padesátou čtvrtou
+    55: padesátou pátou
+    56: padesátou šestou
+    57: padesátou sedmou
+    58: padesátou osmou
+    59: padesátou devátou
+    60: šedesátou
+    61: šedesátou první
+    62: šedesátou druhou
+    63: šedesátou třetí
+    64: šedesátou čtvrtou
+    65: šedesátou pátou
+    66: šedesátou šestou
+    67: šedesátou sedmou
+    68: šedesátou osmou
+    69: šedesátou devátou
+    70: sedmdesátou
+    71: sedmdesátou první
+    72: sedmdesátou druhou
+    73: sedmdesátou třetí
+    74: sedmdesátou čtvrtou
+    75: sedmdesátou pátou
+    76: sedmdesátou šestou
+    77: sedmdesátou sedmou
+    78: sedmdesátou osmou
+    79: sedmdesátou devátou
+    80: osmdesátou
+    81: osmdesátou první
+    82: osmdesátou druhou
+    83: osmdesátou třetí
+    84: osmdesátou čtvrtou
+    85: osmdesátou pátou
+    86: osmdesátou šestou
+    87: osmdesátou sedmou
+    88: osmdesátou osmou
+    89: osmdesátou devátou
+    90: devadesátou
+    91: devadesátou první
+    92: devadesátou druhou
+    93: devadesátou třetí
+    94: devadesátou čtvrtou
+    95: devadesátou pátou
+    96: devadesátou šestou
+    97: devadesátou sedmou
+    98: devadesátou osmou
+    99: devadesátou devátou
+    100: stou
+    321: tři sta dvacátou první
+    322: tři sta dvacátou druhou
+    323: tři sta dvacátou třetí
+    1141: tisíc sto čtyřicátou první
+    1142: tisíc sto čtyřicátou druhou
+    1143: tisíc sto čtyřicátou třetí
+    10311: deset tisíc tři sta jedenáctou
+    138400: sto třicet osm tisíc čtyřstou
+  spellout-ordinal-neuter-accusative:
+    -1141: minus tisíc sto čtyřicáté první
+    -1142: minus tisíc sto čtyřicáté druhé
+    -1143: minus tisíc sto čtyřicáté třetí
+    -100: minus sté
+    -75: minus sedmdesáté páté
+    -50: minus padesáté
+    -24: minus dvacáté čtvrté
+    0: nulté
+    1: první
+    2: druhé
+    3: třetí
+    4: čtvrté
+    5: páté
+    6: šesté
+    7: sedmé
+    8: osmé
+    9: deváté
+    10: desáté
+    11: jedenácté
+    12: dvanácté
+    13: třinácté
+    14: čtrnácté
+    15: patnácté
+    16: šestnácté
+    17: sedmnácté
+    18: osmnácté
+    19: devatenácté
+    20: dvacáté
+    21: dvacáté první
+    22: dvacáté druhé
+    23: dvacáté třetí
+    24: dvacáté čtvrté
+    25: dvacáté páté
+    26: dvacáté šesté
+    27: dvacáté sedmé
+    28: dvacáté osmé
+    29: dvacáté deváté
+    30: třicáté
+    31: třicáté první
+    32: třicáté druhé
+    33: třicáté třetí
+    34: třicáté čtvrté
+    35: třicáté páté
+    36: třicáté šesté
+    37: třicáté sedmé
+    38: třicáté osmé
+    39: třicáté deváté
+    40: čtyřicáté
+    41: čtyřicáté první
+    42: čtyřicáté druhé
+    43: čtyřicáté třetí
+    44: čtyřicáté čtvrté
+    45: čtyřicáté páté
+    46: čtyřicáté šesté
+    47: čtyřicáté sedmé
+    48: čtyřicáté osmé
+    49: čtyřicáté deváté
+    50: padesáté
+    51: padesáté první
+    52: padesáté druhé
+    53: padesáté třetí
+    54: padesáté čtvrté
+    55: padesáté páté
+    56: padesáté šesté
+    57: padesáté sedmé
+    58: padesáté osmé
+    59: padesáté deváté
+    60: šedesáté
+    61: šedesáté první
+    62: šedesáté druhé
+    63: šedesáté třetí
+    64: šedesáté čtvrté
+    65: šedesáté páté
+    66: šedesáté šesté
+    67: šedesáté sedmé
+    68: šedesáté osmé
+    69: šedesáté deváté
+    70: sedmdesáté
+    71: sedmdesáté první
+    72: sedmdesáté druhé
+    73: sedmdesáté třetí
+    74: sedmdesáté čtvrté
+    75: sedmdesáté páté
+    76: sedmdesáté šesté
+    77: sedmdesáté sedmé
+    78: sedmdesáté osmé
+    79: sedmdesáté deváté
+    80: osmdesáté
+    81: osmdesáté první
+    82: osmdesáté druhé
+    83: osmdesáté třetí
+    84: osmdesáté čtvrté
+    85: osmdesáté páté
+    86: osmdesáté šesté
+    87: osmdesáté sedmé
+    88: osmdesáté osmé
+    89: osmdesáté deváté
+    90: devadesáté
+    91: devadesáté první
+    92: devadesáté druhé
+    93: devadesáté třetí
+    94: devadesáté čtvrté
+    95: devadesáté páté
+    96: devadesáté šesté
+    97: devadesáté sedmé
+    98: devadesáté osmé
+    99: devadesáté deváté
+    100: sté
+    321: tři sta dvacáté první
+    322: tři sta dvacáté druhé
+    323: tři sta dvacáté třetí
+    1141: tisíc sto čtyřicáté první
+    1142: tisíc sto čtyřicáté druhé
+    1143: tisíc sto čtyřicáté třetí
+    10311: deset tisíc tři sta jedenácté
+    138400: sto třicet osm tisíc čtyřsté
+  spellout-ordinal-masculine-animate-accusative:
+    -1141: minus tisíc sto čtyřicátého prvního
+    -1142: minus tisíc sto čtyřicátého druhého
+    -1143: minus tisíc sto čtyřicátého třetího
+    -100: minus stého
+    -75: minus sedmdesátého pátého
+    -50: minus padesátého
+    -24: minus dvacátého čtvrtého
+    0: nultého
+    1: prvního
+    2: druhého
+    3: třetího
+    4: čtvrtého
+    5: pátého
+    6: šestého
+    7: sedmého
+    8: osmého
+    9: devátého
+    10: desátého
+    11: jedenáctého
+    12: dvanáctého
+    13: třináctého
+    14: čtrnáctého
+    15: patnáctého
+    16: šestnáctého
+    17: sedmnáctého
+    18: osmnáctého
+    19: devatenáctého
+    20: dvacátého
+    21: dvacátého prvního
+    22: dvacátého druhého
+    23: dvacátého třetího
+    24: dvacátého čtvrtého
+    25: dvacátého pátého
+    26: dvacátého šestého
+    27: dvacátého sedmého
+    28: dvacátého osmého
+    29: dvacátého devátého
+    30: třicátého
+    31: třicátého prvního
+    32: třicátého druhého
+    33: třicátého třetího
+    34: třicátého čtvrtého
+    35: třicátého pátého
+    36: třicátého šestého
+    37: třicátého sedmého
+    38: třicátého osmého
+    39: třicátého devátého
+    40: čtyřicátého
+    41: čtyřicátého prvního
+    42: čtyřicátého druhého
+    43: čtyřicátého třetího
+    44: čtyřicátého čtvrtého
+    45: čtyřicátého pátého
+    46: čtyřicátého šestého
+    47: čtyřicátého sedmého
+    48: čtyřicátého osmého
+    49: čtyřicátého devátého
+    50: padesátého
+    51: padesátého prvního
+    52: padesátého druhého
+    53: padesátého třetího
+    54: padesátého čtvrtého
+    55: padesátého pátého
+    56: padesátého šestého
+    57: padesátého sedmého
+    58: padesátého osmého
+    59: padesátého devátého
+    60: šedesátého
+    61: šedesátého prvního
+    62: šedesátého druhého
+    63: šedesátého třetího
+    64: šedesátého čtvrtého
+    65: šedesátého pátého
+    66: šedesátého šestého
+    67: šedesátého sedmého
+    68: šedesátého osmého
+    69: šedesátého devátého
+    70: sedmdesátého
+    71: sedmdesátého prvního
+    72: sedmdesátého druhého
+    73: sedmdesátého třetího
+    74: sedmdesátého čtvrtého
+    75: sedmdesátého pátého
+    76: sedmdesátého šestého
+    77: sedmdesátého sedmého
+    78: sedmdesátého osmého
+    79: sedmdesátého devátého
+    80: osmdesátého
+    81: osmdesátého prvního
+    82: osmdesátého druhého
+    83: osmdesátého třetího
+    84: osmdesátého čtvrtého
+    85: osmdesátého pátého
+    86: osmdesátého šestého
+    87: osmdesátého sedmého
+    88: osmdesátého osmého
+    89: osmdesátého devátého
+    90: devadesátého
+    91: devadesátého prvního
+    92: devadesátého druhého
+    93: devadesátého třetího
+    94: devadesátého čtvrtého
+    95: devadesátého pátého
+    96: devadesátého šestého
+    97: devadesátého sedmého
+    98: devadesátého osmého
+    99: devadesátého devátého
+    100: stého
+    321: tři sta dvacátého prvního
+    322: tři sta dvacátého druhého
+    323: tři sta dvacátého třetího
+    1141: tisíc sto čtyřicátého prvního
+    1142: tisíc sto čtyřicátého druhého
+    1143: tisíc sto čtyřicátého třetího
+    10311: deset tisíc tři sta jedenáctého
+    138400: sto třicet osm tisíc čtyřstého
+  spellout-ordinal-masculine-accusative:
+    -1141: minus tisíc sto čtyřicátý první
+    -1142: minus tisíc sto čtyřicátý druhý
+    -1143: minus tisíc sto čtyřicátý třetí
+    -100: minus stý
+    -75: minus sedmdesátý pátý
+    -50: minus padesátý
+    -24: minus dvacátý čtvrtý
+    0: nultý
+    1: první
+    2: druhý
+    3: třetí
+    4: čtvrtý
+    5: pátý
+    6: šestý
+    7: sedmý
+    8: osmý
+    9: devátý
+    10: desátý
+    11: jedenáctý
+    12: dvanáctý
+    13: třináctý
+    14: čtrnáctý
+    15: patnáctý
+    16: šestnáctý
+    17: sedmnáctý
+    18: osmnáctý
+    19: devatenáctý
+    20: dvacátý
+    21: dvacátý první
+    22: dvacátý druhý
+    23: dvacátý třetí
+    24: dvacátý čtvrtý
+    25: dvacátý pátý
+    26: dvacátý šestý
+    27: dvacátý sedmý
+    28: dvacátý osmý
+    29: dvacátý devátý
+    30: třicátý
+    31: třicátý první
+    32: třicátý druhý
+    33: třicátý třetí
+    34: třicátý čtvrtý
+    35: třicátý pátý
+    36: třicátý šestý
+    37: třicátý sedmý
+    38: třicátý osmý
+    39: třicátý devátý
+    40: čtyřicátý
+    41: čtyřicátý první
+    42: čtyřicátý druhý
+    43: čtyřicátý třetí
+    44: čtyřicátý čtvrtý
+    45: čtyřicátý pátý
+    46: čtyřicátý šestý
+    47: čtyřicátý sedmý
+    48: čtyřicátý osmý
+    49: čtyřicátý devátý
+    50: padesátý
+    51: padesátý první
+    52: padesátý druhý
+    53: padesátý třetí
+    54: padesátý čtvrtý
+    55: padesátý pátý
+    56: padesátý šestý
+    57: padesátý sedmý
+    58: padesátý osmý
+    59: padesátý devátý
+    60: šedesátý
+    61: šedesátý první
+    62: šedesátý druhý
+    63: šedesátý třetí
+    64: šedesátý čtvrtý
+    65: šedesátý pátý
+    66: šedesátý šestý
+    67: šedesátý sedmý
+    68: šedesátý osmý
+    69: šedesátý devátý
+    70: sedmdesátý
+    71: sedmdesátý první
+    72: sedmdesátý druhý
+    73: sedmdesátý třetí
+    74: sedmdesátý čtvrtý
+    75: sedmdesátý pátý
+    76: sedmdesátý šestý
+    77: sedmdesátý sedmý
+    78: sedmdesátý osmý
+    79: sedmdesátý devátý
+    80: osmdesátý
+    81: osmdesátý první
+    82: osmdesátý druhý
+    83: osmdesátý třetí
+    84: osmdesátý čtvrtý
+    85: osmdesátý pátý
+    86: osmdesátý šestý
+    87: osmdesátý sedmý
+    88: osmdesátý osmý
+    89: osmdesátý devátý
+    90: devadesátý
+    91: devadesátý první
+    92: devadesátý druhý
+    93: devadesátý třetí
+    94: devadesátý čtvrtý
+    95: devadesátý pátý
+    96: devadesátý šestý
+    97: devadesátý sedmý
+    98: devadesátý osmý
+    99: devadesátý devátý
+    100: stý
+    321: tři sta dvacátý první
+    322: tři sta dvacátý druhý
+    323: tři sta dvacátý třetí
+    1141: tisíc sto čtyřicátý první
+    1142: tisíc sto čtyřicátý druhý
+    1143: tisíc sto čtyřicátý třetí
+    10311: deset tisíc tři sta jedenáctý
+    138400: sto třicet osm tisíc čtyřstý
+  spellout-ordinal-plural-dative:
+    -1141: minus tisíc sto čtyřicátým prvním
+    -1142: minus tisíc sto čtyřicátým druhým
+    -1143: minus tisíc sto čtyřicátým třetím
+    -100: minus stým
+    -75: minus sedmdesátým pátým
+    -50: minus padesátým
+    -24: minus dvacátým čtvrtým
+    0: nultým
+    1: prvním
+    2: druhým
+    3: třetím
+    4: čtvrtým
+    5: pátým
+    6: šestým
+    7: sedmým
+    8: osmým
+    9: devátým
+    10: desátým
+    11: jedenáctým
+    12: dvanáctým
+    13: třináctým
+    14: čtrnáctým
+    15: patnáctým
+    16: šestnáctým
+    17: sedmnáctým
+    18: osmnáctým
+    19: devatenáctým
+    20: dvacátým
+    21: dvacátým prvním
+    22: dvacátým druhým
+    23: dvacátým třetím
+    24: dvacátým čtvrtým
+    25: dvacátým pátým
+    26: dvacátým šestým
+    27: dvacátým sedmým
+    28: dvacátým osmým
+    29: dvacátým devátým
+    30: třicátým
+    31: třicátým prvním
+    32: třicátým druhým
+    33: třicátým třetím
+    34: třicátým čtvrtým
+    35: třicátým pátým
+    36: třicátým šestým
+    37: třicátým sedmým
+    38: třicátým osmým
+    39: třicátým devátým
+    40: čtyřicátým
+    41: čtyřicátým prvním
+    42: čtyřicátým druhým
+    43: čtyřicátým třetím
+    44: čtyřicátým čtvrtým
+    45: čtyřicátým pátým
+    46: čtyřicátým šestým
+    47: čtyřicátým sedmým
+    48: čtyřicátým osmým
+    49: čtyřicátým devátým
+    50: padesátým
+    51: padesátým prvním
+    52: padesátým druhým
+    53: padesátým třetím
+    54: padesátým čtvrtým
+    55: padesátým pátým
+    56: padesátým šestým
+    57: padesátým sedmým
+    58: padesátým osmým
+    59: padesátým devátým
+    60: šedesátým
+    61: šedesátým prvním
+    62: šedesátým druhým
+    63: šedesátým třetím
+    64: šedesátým čtvrtým
+    65: šedesátým pátým
+    66: šedesátým šestým
+    67: šedesátým sedmým
+    68: šedesátým osmým
+    69: šedesátým devátým
+    70: sedmdesátým
+    71: sedmdesátým prvním
+    72: sedmdesátým druhým
+    73: sedmdesátým třetím
+    74: sedmdesátým čtvrtým
+    75: sedmdesátým pátým
+    76: sedmdesátým šestým
+    77: sedmdesátým sedmým
+    78: sedmdesátým osmým
+    79: sedmdesátým devátým
+    80: osmdesátým
+    81: osmdesátým prvním
+    82: osmdesátým druhým
+    83: osmdesátým třetím
+    84: osmdesátým čtvrtým
+    85: osmdesátým pátým
+    86: osmdesátým šestým
+    87: osmdesátým sedmým
+    88: osmdesátým osmým
+    89: osmdesátým devátým
+    90: devadesátým
+    91: devadesátým prvním
+    92: devadesátým druhým
+    93: devadesátým třetím
+    94: devadesátým čtvrtým
+    95: devadesátým pátým
+    96: devadesátým šestým
+    97: devadesátým sedmým
+    98: devadesátým osmým
+    99: devadesátým devátým
+    100: stým
+    321: tři sta dvacátým prvním
+    322: tři sta dvacátým druhým
+    323: tři sta dvacátým třetím
+    1141: tisíc sto čtyřicátým prvním
+    1142: tisíc sto čtyřicátým druhým
+    1143: tisíc sto čtyřicátým třetím
+    10311: deset tisíc tři sta jedenáctým
+    138400: sto třicet osm tisíc čtyřstým
+  spellout-ordinal-feminine-dative:
+    -1141: minus tisíc sto čtyřicáté první
+    -1142: minus tisíc sto čtyřicáté druhé
+    -1143: minus tisíc sto čtyřicáté třetí
+    -100: minus sté
+    -75: minus sedmdesáté páté
+    -50: minus padesáté
+    -24: minus dvacáté čtvrté
+    0: nulté
+    1: první
+    2: druhé
+    3: třetí
+    4: čtvrté
+    5: páté
+    6: šesté
+    7: sedmé
+    8: osmé
+    9: deváté
+    10: desáté
+    11: jedenácté
+    12: dvanácté
+    13: třinácté
+    14: čtrnácté
+    15: patnácté
+    16: šestnácté
+    17: sedmnácté
+    18: osmnácté
+    19: devatenácté
+    20: dvacáté
+    21: dvacáté první
+    22: dvacáté druhé
+    23: dvacáté třetí
+    24: dvacáté čtvrté
+    25: dvacáté páté
+    26: dvacáté šesté
+    27: dvacáté sedmé
+    28: dvacáté osmé
+    29: dvacáté deváté
+    30: třicáté
+    31: třicáté první
+    32: třicáté druhé
+    33: třicáté třetí
+    34: třicáté čtvrté
+    35: třicáté páté
+    36: třicáté šesté
+    37: třicáté sedmé
+    38: třicáté osmé
+    39: třicáté deváté
+    40: čtyřicáté
+    41: čtyřicáté první
+    42: čtyřicáté druhé
+    43: čtyřicáté třetí
+    44: čtyřicáté čtvrté
+    45: čtyřicáté páté
+    46: čtyřicáté šesté
+    47: čtyřicáté sedmé
+    48: čtyřicáté osmé
+    49: čtyřicáté deváté
+    50: padesáté
+    51: padesáté první
+    52: padesáté druhé
+    53: padesáté třetí
+    54: padesáté čtvrté
+    55: padesáté páté
+    56: padesáté šesté
+    57: padesáté sedmé
+    58: padesáté osmé
+    59: padesáté deváté
+    60: šedesáté
+    61: šedesáté první
+    62: šedesáté druhé
+    63: šedesáté třetí
+    64: šedesáté čtvrté
+    65: šedesáté páté
+    66: šedesáté šesté
+    67: šedesáté sedmé
+    68: šedesáté osmé
+    69: šedesáté deváté
+    70: sedmdesáté
+    71: sedmdesáté první
+    72: sedmdesáté druhé
+    73: sedmdesáté třetí
+    74: sedmdesáté čtvrté
+    75: sedmdesáté páté
+    76: sedmdesáté šesté
+    77: sedmdesáté sedmé
+    78: sedmdesáté osmé
+    79: sedmdesáté deváté
+    80: osmdesáté
+    81: osmdesáté první
+    82: osmdesáté druhé
+    83: osmdesáté třetí
+    84: osmdesáté čtvrté
+    85: osmdesáté páté
+    86: osmdesáté šesté
+    87: osmdesáté sedmé
+    88: osmdesáté osmé
+    89: osmdesáté deváté
+    90: devadesáté
+    91: devadesáté první
+    92: devadesáté druhé
+    93: devadesáté třetí
+    94: devadesáté čtvrté
+    95: devadesáté páté
+    96: devadesáté šesté
+    97: devadesáté sedmé
+    98: devadesáté osmé
+    99: devadesáté deváté
+    100: sté
+    321: tři sta dvacáté první
+    322: tři sta dvacáté druhé
+    323: tři sta dvacáté třetí
+    1141: tisíc sto čtyřicáté první
+    1142: tisíc sto čtyřicáté druhé
+    1143: tisíc sto čtyřicáté třetí
+    10311: deset tisíc tři sta jedenácté
+    138400: sto třicet osm tisíc čtyřsté
+  spellout-ordinal-neuter-dative:
+    -1141: minus tisíc sto čtyřicátému prvnímu
+    -1142: minus tisíc sto čtyřicátému druhému
+    -1143: minus tisíc sto čtyřicátému třetímu
+    -100: minus stému
+    -75: minus sedmdesátému pátému
+    -50: minus padesátému
+    -24: minus dvacátému čtvrtému
+    0: nultému
+    1: prvnímu
+    2: druhému
+    3: třetímu
+    4: čtvrtému
+    5: pátému
+    6: šestému
+    7: sedmému
+    8: osmému
+    9: devátému
+    10: desátému
+    11: jedenáctému
+    12: dvanáctému
+    13: třináctému
+    14: čtrnáctému
+    15: patnáctému
+    16: šestnáctému
+    17: sedmnáctému
+    18: osmnáctému
+    19: devatenáctému
+    20: dvacátému
+    21: dvacátému prvnímu
+    22: dvacátému druhému
+    23: dvacátému třetímu
+    24: dvacátému čtvrtému
+    25: dvacátému pátému
+    26: dvacátému šestému
+    27: dvacátému sedmému
+    28: dvacátému osmému
+    29: dvacátému devátému
+    30: třicátému
+    31: třicátému prvnímu
+    32: třicátému druhému
+    33: třicátému třetímu
+    34: třicátému čtvrtému
+    35: třicátému pátému
+    36: třicátému šestému
+    37: třicátému sedmému
+    38: třicátému osmému
+    39: třicátému devátému
+    40: čtyřicátému
+    41: čtyřicátému prvnímu
+    42: čtyřicátému druhému
+    43: čtyřicátému třetímu
+    44: čtyřicátému čtvrtému
+    45: čtyřicátému pátému
+    46: čtyřicátému šestému
+    47: čtyřicátému sedmému
+    48: čtyřicátému osmému
+    49: čtyřicátému devátému
+    50: padesátému
+    51: padesátému prvnímu
+    52: padesátému druhému
+    53: padesátému třetímu
+    54: padesátému čtvrtému
+    55: padesátému pátému
+    56: padesátému šestému
+    57: padesátému sedmému
+    58: padesátému osmému
+    59: padesátému devátému
+    60: šedesátému
+    61: šedesátému prvnímu
+    62: šedesátému druhému
+    63: šedesátému třetímu
+    64: šedesátému čtvrtému
+    65: šedesátému pátému
+    66: šedesátému šestému
+    67: šedesátému sedmému
+    68: šedesátému osmému
+    69: šedesátému devátému
+    70: sedmdesátému
+    71: sedmdesátému prvnímu
+    72: sedmdesátému druhému
+    73: sedmdesátému třetímu
+    74: sedmdesátému čtvrtému
+    75: sedmdesátému pátému
+    76: sedmdesátému šestému
+    77: sedmdesátému sedmému
+    78: sedmdesátému osmému
+    79: sedmdesátému devátému
+    80: osmdesátému
+    81: osmdesátému prvnímu
+    82: osmdesátému druhému
+    83: osmdesátému třetímu
+    84: osmdesátému čtvrtému
+    85: osmdesátému pátému
+    86: osmdesátému šestému
+    87: osmdesátému sedmému
+    88: osmdesátému osmému
+    89: osmdesátému devátému
+    90: devadesátému
+    91: devadesátému prvnímu
+    92: devadesátému druhému
+    93: devadesátému třetímu
+    94: devadesátému čtvrtému
+    95: devadesátému pátému
+    96: devadesátému šestému
+    97: devadesátému sedmému
+    98: devadesátému osmému
+    99: devadesátému devátému
+    100: stému
+    321: tři sta dvacátému prvnímu
+    322: tři sta dvacátému druhému
+    323: tři sta dvacátému třetímu
+    1141: tisíc sto čtyřicátému prvnímu
+    1142: tisíc sto čtyřicátému druhému
+    1143: tisíc sto čtyřicátému třetímu
+    10311: deset tisíc tři sta jedenáctému
+    138400: sto třicet osm tisíc čtyřstému
+  spellout-ordinal-masculine-dative:
+    -1141: minus tisíc sto čtyřicátému prvnímu
+    -1142: minus tisíc sto čtyřicátému druhému
+    -1143: minus tisíc sto čtyřicátému třetímu
+    -100: minus stému
+    -75: minus sedmdesátému pátému
+    -50: minus padesátému
+    -24: minus dvacátému čtvrtému
+    0: nultému
+    1: prvnímu
+    2: druhému
+    3: třetímu
+    4: čtvrtému
+    5: pátému
+    6: šestému
+    7: sedmému
+    8: osmému
+    9: devátému
+    10: desátému
+    11: jedenáctému
+    12: dvanáctému
+    13: třináctému
+    14: čtrnáctému
+    15: patnáctému
+    16: šestnáctému
+    17: sedmnáctému
+    18: osmnáctému
+    19: devatenáctému
+    20: dvacátému
+    21: dvacátému prvnímu
+    22: dvacátému druhému
+    23: dvacátému třetímu
+    24: dvacátému čtvrtému
+    25: dvacátému pátému
+    26: dvacátému šestému
+    27: dvacátému sedmému
+    28: dvacátému osmému
+    29: dvacátému devátému
+    30: třicátému
+    31: třicátému prvnímu
+    32: třicátému druhému
+    33: třicátému třetímu
+    34: třicátému čtvrtému
+    35: třicátému pátému
+    36: třicátému šestému
+    37: třicátému sedmému
+    38: třicátému osmému
+    39: třicátému devátému
+    40: čtyřicátému
+    41: čtyřicátému prvnímu
+    42: čtyřicátému druhému
+    43: čtyřicátému třetímu
+    44: čtyřicátému čtvrtému
+    45: čtyřicátému pátému
+    46: čtyřicátému šestému
+    47: čtyřicátému sedmému
+    48: čtyřicátému osmému
+    49: čtyřicátému devátému
+    50: padesátému
+    51: padesátému prvnímu
+    52: padesátému druhému
+    53: padesátému třetímu
+    54: padesátému čtvrtému
+    55: padesátému pátému
+    56: padesátému šestému
+    57: padesátému sedmému
+    58: padesátému osmému
+    59: padesátému devátému
+    60: šedesátému
+    61: šedesátému prvnímu
+    62: šedesátému druhému
+    63: šedesátému třetímu
+    64: šedesátému čtvrtému
+    65: šedesátému pátému
+    66: šedesátému šestému
+    67: šedesátému sedmému
+    68: šedesátému osmému
+    69: šedesátému devátému
+    70: sedmdesátému
+    71: sedmdesátému prvnímu
+    72: sedmdesátému druhému
+    73: sedmdesátému třetímu
+    74: sedmdesátému čtvrtému
+    75: sedmdesátému pátému
+    76: sedmdesátému šestému
+    77: sedmdesátému sedmému
+    78: sedmdesátému osmému
+    79: sedmdesátému devátému
+    80: osmdesátému
+    81: osmdesátému prvnímu
+    82: osmdesátému druhému
+    83: osmdesátému třetímu
+    84: osmdesátému čtvrtému
+    85: osmdesátému pátému
+    86: osmdesátému šestému
+    87: osmdesátému sedmému
+    88: osmdesátému osmému
+    89: osmdesátému devátému
+    90: devadesátému
+    91: devadesátému prvnímu
+    92: devadesátému druhému
+    93: devadesátému třetímu
+    94: devadesátému čtvrtému
+    95: devadesátému pátému
+    96: devadesátému šestému
+    97: devadesátému sedmému
+    98: devadesátému osmému
+    99: devadesátému devátému
+    100: stému
+    321: tři sta dvacátému prvnímu
+    322: tři sta dvacátému druhému
+    323: tři sta dvacátému třetímu
+    1141: tisíc sto čtyřicátému prvnímu
+    1142: tisíc sto čtyřicátému druhému
+    1143: tisíc sto čtyřicátému třetímu
+    10311: deset tisíc tři sta jedenáctému
+    138400: sto třicet osm tisíc čtyřstému
+  spellout-ordinal-plural-genitive:
+    -1141: minus tisíc sto čtyřicátých prvních
+    -1142: minus tisíc sto čtyřicátých druhých
+    -1143: minus tisíc sto čtyřicátých třetích
+    -100: minus stých
+    -75: minus sedmdesátých pátých
+    -50: minus padesátých
+    -24: minus dvacátých čtvrtých
+    0: nultých
+    1: prvních
+    2: druhých
+    3: třetích
+    4: čtvrtých
+    5: pátých
+    6: šestých
+    7: sedmých
+    8: osmých
+    9: devátých
+    10: desátých
+    11: jedenáctých
+    12: dvanáctých
+    13: třináctých
+    14: čtrnáctých
+    15: patnáctých
+    16: šestnáctých
+    17: sedmnáctých
+    18: osmnáctých
+    19: devatenáctých
+    20: dvacátých
+    21: dvacátých prvních
+    22: dvacátých druhých
+    23: dvacátých třetích
+    24: dvacátých čtvrtých
+    25: dvacátých pátých
+    26: dvacátých šestých
+    27: dvacátých sedmých
+    28: dvacátých osmých
+    29: dvacátých devátých
+    30: třicátých
+    31: třicátých prvních
+    32: třicátých druhých
+    33: třicátých třetích
+    34: třicátých čtvrtých
+    35: třicátých pátých
+    36: třicátých šestých
+    37: třicátých sedmých
+    38: třicátých osmých
+    39: třicátých devátých
+    40: čtyřicátých
+    41: čtyřicátých prvních
+    42: čtyřicátých druhých
+    43: čtyřicátých třetích
+    44: čtyřicátých čtvrtých
+    45: čtyřicátých pátých
+    46: čtyřicátých šestých
+    47: čtyřicátých sedmých
+    48: čtyřicátých osmých
+    49: čtyřicátých devátých
+    50: padesátých
+    51: padesátých prvních
+    52: padesátých druhých
+    53: padesátých třetích
+    54: padesátých čtvrtých
+    55: padesátých pátých
+    56: padesátých šestých
+    57: padesátých sedmých
+    58: padesátých osmých
+    59: padesátých devátých
+    60: šedesátých
+    61: šedesátých prvních
+    62: šedesátých druhých
+    63: šedesátých třetích
+    64: šedesátých čtvrtých
+    65: šedesátých pátých
+    66: šedesátých šestých
+    67: šedesátých sedmých
+    68: šedesátých osmých
+    69: šedesátých devátých
+    70: sedmdesátých
+    71: sedmdesátých prvních
+    72: sedmdesátých druhých
+    73: sedmdesátých třetích
+    74: sedmdesátých čtvrtých
+    75: sedmdesátých pátých
+    76: sedmdesátých šestých
+    77: sedmdesátých sedmých
+    78: sedmdesátých osmých
+    79: sedmdesátých devátých
+    80: osmdesátých
+    81: osmdesátých prvních
+    82: osmdesátých druhých
+    83: osmdesátých třetích
+    84: osmdesátých čtvrtých
+    85: osmdesátých pátých
+    86: osmdesátých šestých
+    87: osmdesátých sedmých
+    88: osmdesátých osmých
+    89: osmdesátých devátých
+    90: devadesátých
+    91: devadesátých prvních
+    92: devadesátých druhých
+    93: devadesátých třetích
+    94: devadesátých čtvrtých
+    95: devadesátých pátých
+    96: devadesátých šestých
+    97: devadesátých sedmých
+    98: devadesátých osmých
+    99: devadesátých devátých
+    100: stých
+    321: tři sta dvacátých prvních
+    322: tři sta dvacátých druhých
+    323: tři sta dvacátých třetích
+    1141: tisíc sto čtyřicátých prvních
+    1142: tisíc sto čtyřicátých druhých
+    1143: tisíc sto čtyřicátých třetích
+    10311: deset tisíc tři sta jedenáctých
+    138400: sto třicet osm tisíc čtyřstých
+  spellout-ordinal-feminine-genitive:
+    -1141: minus tisíc sto čtyřicáté první
+    -1142: minus tisíc sto čtyřicáté druhé
+    -1143: minus tisíc sto čtyřicáté třetí
+    -100: minus sté
+    -75: minus sedmdesáté páté
+    -50: minus padesáté
+    -24: minus dvacáté čtvrté
+    0: nulté
+    1: první
+    2: druhé
+    3: třetí
+    4: čtvrté
+    5: páté
+    6: šesté
+    7: sedmé
+    8: osmé
+    9: deváté
+    10: desáté
+    11: jedenácté
+    12: dvanácté
+    13: třinácté
+    14: čtrnácté
+    15: patnácté
+    16: šestnácté
+    17: sedmnácté
+    18: osmnácté
+    19: devatenácté
+    20: dvacáté
+    21: dvacáté první
+    22: dvacáté druhé
+    23: dvacáté třetí
+    24: dvacáté čtvrté
+    25: dvacáté páté
+    26: dvacáté šesté
+    27: dvacáté sedmé
+    28: dvacáté osmé
+    29: dvacáté deváté
+    30: třicáté
+    31: třicáté první
+    32: třicáté druhé
+    33: třicáté třetí
+    34: třicáté čtvrté
+    35: třicáté páté
+    36: třicáté šesté
+    37: třicáté sedmé
+    38: třicáté osmé
+    39: třicáté deváté
+    40: čtyřicáté
+    41: čtyřicáté první
+    42: čtyřicáté druhé
+    43: čtyřicáté třetí
+    44: čtyřicáté čtvrté
+    45: čtyřicáté páté
+    46: čtyřicáté šesté
+    47: čtyřicáté sedmé
+    48: čtyřicáté osmé
+    49: čtyřicáté deváté
+    50: padesáté
+    51: padesáté první
+    52: padesáté druhé
+    53: padesáté třetí
+    54: padesáté čtvrté
+    55: padesáté páté
+    56: padesáté šesté
+    57: padesáté sedmé
+    58: padesáté osmé
+    59: padesáté deváté
+    60: šedesáté
+    61: šedesáté první
+    62: šedesáté druhé
+    63: šedesáté třetí
+    64: šedesáté čtvrté
+    65: šedesáté páté
+    66: šedesáté šesté
+    67: šedesáté sedmé
+    68: šedesáté osmé
+    69: šedesáté deváté
+    70: sedmdesáté
+    71: sedmdesáté první
+    72: sedmdesáté druhé
+    73: sedmdesáté třetí
+    74: sedmdesáté čtvrté
+    75: sedmdesáté páté
+    76: sedmdesáté šesté
+    77: sedmdesáté sedmé
+    78: sedmdesáté osmé
+    79: sedmdesáté deváté
+    80: osmdesáté
+    81: osmdesáté první
+    82: osmdesáté druhé
+    83: osmdesáté třetí
+    84: osmdesáté čtvrté
+    85: osmdesáté páté
+    86: osmdesáté šesté
+    87: osmdesáté sedmé
+    88: osmdesáté osmé
+    89: osmdesáté deváté
+    90: devadesáté
+    91: devadesáté první
+    92: devadesáté druhé
+    93: devadesáté třetí
+    94: devadesáté čtvrté
+    95: devadesáté páté
+    96: devadesáté šesté
+    97: devadesáté sedmé
+    98: devadesáté osmé
+    99: devadesáté deváté
+    100: sté
+    321: tři sta dvacáté první
+    322: tři sta dvacáté druhé
+    323: tři sta dvacáté třetí
+    1141: tisíc sto čtyřicáté první
+    1142: tisíc sto čtyřicáté druhé
+    1143: tisíc sto čtyřicáté třetí
+    10311: deset tisíc tři sta jedenácté
+    138400: sto třicet osm tisíc čtyřsté
+  spellout-ordinal-neuter-genitive:
+    -1141: minus tisíc sto čtyřicátého prvního
+    -1142: minus tisíc sto čtyřicátého druhého
+    -1143: minus tisíc sto čtyřicátého třetího
+    -100: minus stého
+    -75: minus sedmdesátého pátého
+    -50: minus padesátého
+    -24: minus dvacátého čtvrtého
+    0: nultého
+    1: prvního
+    2: druhého
+    3: třetího
+    4: čtvrtého
+    5: pátého
+    6: šestého
+    7: sedmého
+    8: osmého
+    9: devátého
+    10: desátého
+    11: jedenáctého
+    12: dvanáctého
+    13: třináctého
+    14: čtrnáctého
+    15: patnáctého
+    16: šestnáctého
+    17: sedmnáctého
+    18: osmnáctého
+    19: devatenáctého
+    20: dvacátého
+    21: dvacátého prvního
+    22: dvacátého druhého
+    23: dvacátého třetího
+    24: dvacátého čtvrtého
+    25: dvacátého pátého
+    26: dvacátého šestého
+    27: dvacátého sedmého
+    28: dvacátého osmého
+    29: dvacátého devátého
+    30: třicátého
+    31: třicátého prvního
+    32: třicátého druhého
+    33: třicátého třetího
+    34: třicátého čtvrtého
+    35: třicátého pátého
+    36: třicátého šestého
+    37: třicátého sedmého
+    38: třicátého osmého
+    39: třicátého devátého
+    40: čtyřicátého
+    41: čtyřicátého prvního
+    42: čtyřicátého druhého
+    43: čtyřicátého třetího
+    44: čtyřicátého čtvrtého
+    45: čtyřicátého pátého
+    46: čtyřicátého šestého
+    47: čtyřicátého sedmého
+    48: čtyřicátého osmého
+    49: čtyřicátého devátého
+    50: padesátého
+    51: padesátého prvního
+    52: padesátého druhého
+    53: padesátého třetího
+    54: padesátého čtvrtého
+    55: padesátého pátého
+    56: padesátého šestého
+    57: padesátého sedmého
+    58: padesátého osmého
+    59: padesátého devátého
+    60: šedesátého
+    61: šedesátého prvního
+    62: šedesátého druhého
+    63: šedesátého třetího
+    64: šedesátého čtvrtého
+    65: šedesátého pátého
+    66: šedesátého šestého
+    67: šedesátého sedmého
+    68: šedesátého osmého
+    69: šedesátého devátého
+    70: sedmdesátého
+    71: sedmdesátého prvního
+    72: sedmdesátého druhého
+    73: sedmdesátého třetího
+    74: sedmdesátého čtvrtého
+    75: sedmdesátého pátého
+    76: sedmdesátého šestého
+    77: sedmdesátého sedmého
+    78: sedmdesátého osmého
+    79: sedmdesátého devátého
+    80: osmdesátého
+    81: osmdesátého prvního
+    82: osmdesátého druhého
+    83: osmdesátého třetího
+    84: osmdesátého čtvrtého
+    85: osmdesátého pátého
+    86: osmdesátého šestého
+    87: osmdesátého sedmého
+    88: osmdesátého osmého
+    89: osmdesátého devátého
+    90: devadesátého
+    91: devadesátého prvního
+    92: devadesátého druhého
+    93: devadesátého třetího
+    94: devadesátého čtvrtého
+    95: devadesátého pátého
+    96: devadesátého šestého
+    97: devadesátého sedmého
+    98: devadesátého osmého
+    99: devadesátého devátého
+    100: stého
+    321: tři sta dvacátého prvního
+    322: tři sta dvacátého druhého
+    323: tři sta dvacátého třetího
+    1141: tisíc sto čtyřicátého prvního
+    1142: tisíc sto čtyřicátého druhého
+    1143: tisíc sto čtyřicátého třetího
+    10311: deset tisíc tři sta jedenáctého
+    138400: sto třicet osm tisíc čtyřstého
+  spellout-ordinal-masculine-genitive:
+    -1141: minus tisíc sto čtyřicátého prvního
+    -1142: minus tisíc sto čtyřicátého druhého
+    -1143: minus tisíc sto čtyřicátého třetího
+    -100: minus stého
+    -75: minus sedmdesátého pátého
+    -50: minus padesátého
+    -24: minus dvacátého čtvrtého
+    0: nultého
+    1: prvního
+    2: druhého
+    3: třetího
+    4: čtvrtého
+    5: pátého
+    6: šestého
+    7: sedmého
+    8: osmého
+    9: devátého
+    10: desátého
+    11: jedenáctého
+    12: dvanáctého
+    13: třináctého
+    14: čtrnáctého
+    15: patnáctého
+    16: šestnáctého
+    17: sedmnáctého
+    18: osmnáctého
+    19: devatenáctého
+    20: dvacátého
+    21: dvacátého prvního
+    22: dvacátého druhého
+    23: dvacátého třetího
+    24: dvacátého čtvrtého
+    25: dvacátého pátého
+    26: dvacátého šestého
+    27: dvacátého sedmého
+    28: dvacátého osmého
+    29: dvacátého devátého
+    30: třicátého
+    31: třicátého prvního
+    32: třicátého druhého
+    33: třicátého třetího
+    34: třicátého čtvrtého
+    35: třicátého pátého
+    36: třicátého šestého
+    37: třicátého sedmého
+    38: třicátého osmého
+    39: třicátého devátého
+    40: čtyřicátého
+    41: čtyřicátého prvního
+    42: čtyřicátého druhého
+    43: čtyřicátého třetího
+    44: čtyřicátého čtvrtého
+    45: čtyřicátého pátého
+    46: čtyřicátého šestého
+    47: čtyřicátého sedmého
+    48: čtyřicátého osmého
+    49: čtyřicátého devátého
+    50: padesátého
+    51: padesátého prvního
+    52: padesátého druhého
+    53: padesátého třetího
+    54: padesátého čtvrtého
+    55: padesátého pátého
+    56: padesátého šestého
+    57: padesátého sedmého
+    58: padesátého osmého
+    59: padesátého devátého
+    60: šedesátého
+    61: šedesátého prvního
+    62: šedesátého druhého
+    63: šedesátého třetího
+    64: šedesátého čtvrtého
+    65: šedesátého pátého
+    66: šedesátého šestého
+    67: šedesátého sedmého
+    68: šedesátého osmého
+    69: šedesátého devátého
+    70: sedmdesátého
+    71: sedmdesátého prvního
+    72: sedmdesátého druhého
+    73: sedmdesátého třetího
+    74: sedmdesátého čtvrtého
+    75: sedmdesátého pátého
+    76: sedmdesátého šestého
+    77: sedmdesátého sedmého
+    78: sedmdesátého osmého
+    79: sedmdesátého devátého
+    80: osmdesátého
+    81: osmdesátého prvního
+    82: osmdesátého druhého
+    83: osmdesátého třetího
+    84: osmdesátého čtvrtého
+    85: osmdesátého pátého
+    86: osmdesátého šestého
+    87: osmdesátého sedmého
+    88: osmdesátého osmého
+    89: osmdesátého devátého
+    90: devadesátého
+    91: devadesátého prvního
+    92: devadesátého druhého
+    93: devadesátého třetího
+    94: devadesátého čtvrtého
+    95: devadesátého pátého
+    96: devadesátého šestého
+    97: devadesátého sedmého
+    98: devadesátého osmého
+    99: devadesátého devátého
+    100: stého
+    321: tři sta dvacátého prvního
+    322: tři sta dvacátého druhého
+    323: tři sta dvacátého třetího
+    1141: tisíc sto čtyřicátého prvního
+    1142: tisíc sto čtyřicátého druhého
+    1143: tisíc sto čtyřicátého třetího
+    10311: deset tisíc tři sta jedenáctého
+    138400: sto třicet osm tisíc čtyřstého
+  spellout-ordinal-neuter-plural:
+    -1141: minus tisíc sto čtyřicátá první
+    -1142: minus tisíc sto čtyřicátá druhá
+    -1143: minus tisíc sto čtyřicátá třetí
+    -100: minus stá
+    -75: minus sedmdesátá pátá
+    -50: minus padesátá
+    -24: minus dvacátá čtvrtá
+    0: nultá
+    1: první
+    2: druhá
+    3: třetí
+    4: čtvrtá
+    5: pátá
+    6: šestá
+    7: sedmá
+    8: osmá
+    9: devátá
+    10: desátá
+    11: jedenáctá
+    12: dvanáctá
+    13: třináctá
+    14: čtrnáctá
+    15: patnáctá
+    16: šestnáctá
+    17: sedmnáctá
+    18: osmnáctá
+    19: devatenáctá
+    20: dvacátá
+    21: dvacátá první
+    22: dvacátá druhá
+    23: dvacátá třetí
+    24: dvacátá čtvrtá
+    25: dvacátá pátá
+    26: dvacátá šestá
+    27: dvacátá sedmá
+    28: dvacátá osmá
+    29: dvacátá devátá
+    30: třicátá
+    31: třicátá první
+    32: třicátá druhá
+    33: třicátá třetí
+    34: třicátá čtvrtá
+    35: třicátá pátá
+    36: třicátá šestá
+    37: třicátá sedmá
+    38: třicátá osmá
+    39: třicátá devátá
+    40: čtyřicátá
+    41: čtyřicátá první
+    42: čtyřicátá druhá
+    43: čtyřicátá třetí
+    44: čtyřicátá čtvrtá
+    45: čtyřicátá pátá
+    46: čtyřicátá šestá
+    47: čtyřicátá sedmá
+    48: čtyřicátá osmá
+    49: čtyřicátá devátá
+    50: padesátá
+    51: padesátá první
+    52: padesátá druhá
+    53: padesátá třetí
+    54: padesátá čtvrtá
+    55: padesátá pátá
+    56: padesátá šestá
+    57: padesátá sedmá
+    58: padesátá osmá
+    59: padesátá devátá
+    60: šedesátá
+    61: šedesátá první
+    62: šedesátá druhá
+    63: šedesátá třetí
+    64: šedesátá čtvrtá
+    65: šedesátá pátá
+    66: šedesátá šestá
+    67: šedesátá sedmá
+    68: šedesátá osmá
+    69: šedesátá devátá
+    70: sedmdesátá
+    71: sedmdesátá první
+    72: sedmdesátá druhá
+    73: sedmdesátá třetí
+    74: sedmdesátá čtvrtá
+    75: sedmdesátá pátá
+    76: sedmdesátá šestá
+    77: sedmdesátá sedmá
+    78: sedmdesátá osmá
+    79: sedmdesátá devátá
+    80: osmdesátá
+    81: osmdesátá první
+    82: osmdesátá druhá
+    83: osmdesátá třetí
+    84: osmdesátá čtvrtá
+    85: osmdesátá pátá
+    86: osmdesátá šestá
+    87: osmdesátá sedmá
+    88: osmdesátá osmá
+    89: osmdesátá devátá
+    90: devadesátá
+    91: devadesátá první
+    92: devadesátá druhá
+    93: devadesátá třetí
+    94: devadesátá čtvrtá
+    95: devadesátá pátá
+    96: devadesátá šestá
+    97: devadesátá sedmá
+    98: devadesátá osmá
+    99: devadesátá devátá
+    100: stá
+    321: tři sta dvacátá první
+    322: tři sta dvacátá druhá
+    323: tři sta dvacátá třetí
+    1141: tisíc sto čtyřicátá první
+    1142: tisíc sto čtyřicátá druhá
+    1143: tisíc sto čtyřicátá třetí
+    10311: deset tisíc tři sta jedenáctá
+    138400: sto třicet osm tisíc čtyřstá
+  spellout-ordinal-feminine-plural:
+    -1141: minus tisíc sto čtyřicáté první
+    -1142: minus tisíc sto čtyřicáté druhé
+    -1143: minus tisíc sto čtyřicáté třetí
+    -100: minus sté
+    -75: minus sedmdesáté páté
+    -50: minus padesáté
+    -24: minus dvacáté čtvrté
+    0: nulté
+    1: první
+    2: druhé
+    3: třetí
+    4: čtvrté
+    5: páté
+    6: šesté
+    7: sedmé
+    8: osmé
+    9: deváté
+    10: desáté
+    11: jedenácté
+    12: dvanácté
+    13: třinácté
+    14: čtrnácté
+    15: patnácté
+    16: šestnácté
+    17: sedmnácté
+    18: osmnácté
+    19: devatenácté
+    20: dvacáté
+    21: dvacáté první
+    22: dvacáté druhé
+    23: dvacáté třetí
+    24: dvacáté čtvrté
+    25: dvacáté páté
+    26: dvacáté šesté
+    27: dvacáté sedmé
+    28: dvacáté osmé
+    29: dvacáté deváté
+    30: třicáté
+    31: třicáté první
+    32: třicáté druhé
+    33: třicáté třetí
+    34: třicáté čtvrté
+    35: třicáté páté
+    36: třicáté šesté
+    37: třicáté sedmé
+    38: třicáté osmé
+    39: třicáté deváté
+    40: čtyřicáté
+    41: čtyřicáté první
+    42: čtyřicáté druhé
+    43: čtyřicáté třetí
+    44: čtyřicáté čtvrté
+    45: čtyřicáté páté
+    46: čtyřicáté šesté
+    47: čtyřicáté sedmé
+    48: čtyřicáté osmé
+    49: čtyřicáté deváté
+    50: padesáté
+    51: padesáté první
+    52: padesáté druhé
+    53: padesáté třetí
+    54: padesáté čtvrté
+    55: padesáté páté
+    56: padesáté šesté
+    57: padesáté sedmé
+    58: padesáté osmé
+    59: padesáté deváté
+    60: šedesáté
+    61: šedesáté první
+    62: šedesáté druhé
+    63: šedesáté třetí
+    64: šedesáté čtvrté
+    65: šedesáté páté
+    66: šedesáté šesté
+    67: šedesáté sedmé
+    68: šedesáté osmé
+    69: šedesáté deváté
+    70: sedmdesáté
+    71: sedmdesáté první
+    72: sedmdesáté druhé
+    73: sedmdesáté třetí
+    74: sedmdesáté čtvrté
+    75: sedmdesáté páté
+    76: sedmdesáté šesté
+    77: sedmdesáté sedmé
+    78: sedmdesáté osmé
+    79: sedmdesáté deváté
+    80: osmdesáté
+    81: osmdesáté první
+    82: osmdesáté druhé
+    83: osmdesáté třetí
+    84: osmdesáté čtvrté
+    85: osmdesáté páté
+    86: osmdesáté šesté
+    87: osmdesáté sedmé
+    88: osmdesáté osmé
+    89: osmdesáté deváté
+    90: devadesáté
+    91: devadesáté první
+    92: devadesáté druhé
+    93: devadesáté třetí
+    94: devadesáté čtvrté
+    95: devadesáté páté
+    96: devadesáté šesté
+    97: devadesáté sedmé
+    98: devadesáté osmé
+    99: devadesáté deváté
+    100: sté
+    321: tři sta dvacáté první
+    322: tři sta dvacáté druhé
+    323: tři sta dvacáté třetí
+    1141: tisíc sto čtyřicáté první
+    1142: tisíc sto čtyřicáté druhé
+    1143: tisíc sto čtyřicáté třetí
+    10311: deset tisíc tři sta jedenácté
+    138400: sto třicet osm tisíc čtyřsté
+  spellout-ordinal-masculine-plural:
+    -1141: minus tisíc sto čtyřicáté první
+    -1142: minus tisíc sto čtyřicáté druhé
+    -1143: minus tisíc sto čtyřicáté třetí
+    -100: minus sté
+    -75: minus sedmdesáté páté
+    -50: minus padesáté
+    -24: minus dvacáté čtvrté
+    0: nulté
+    1: první
+    2: druhé
+    3: třetí
+    4: čtvrté
+    5: páté
+    6: šesté
+    7: sedmé
+    8: osmé
+    9: deváté
+    10: desáté
+    11: jedenácté
+    12: dvanácté
+    13: třinácté
+    14: čtrnácté
+    15: patnácté
+    16: šestnácté
+    17: sedmnácté
+    18: osmnácté
+    19: devatenácté
+    20: dvacáté
+    21: dvacáté první
+    22: dvacáté druhé
+    23: dvacáté třetí
+    24: dvacáté čtvrté
+    25: dvacáté páté
+    26: dvacáté šesté
+    27: dvacáté sedmé
+    28: dvacáté osmé
+    29: dvacáté deváté
+    30: třicáté
+    31: třicáté první
+    32: třicáté druhé
+    33: třicáté třetí
+    34: třicáté čtvrté
+    35: třicáté páté
+    36: třicáté šesté
+    37: třicáté sedmé
+    38: třicáté osmé
+    39: třicáté deváté
+    40: čtyřicáté
+    41: čtyřicáté první
+    42: čtyřicáté druhé
+    43: čtyřicáté třetí
+    44: čtyřicáté čtvrté
+    45: čtyřicáté páté
+    46: čtyřicáté šesté
+    47: čtyřicáté sedmé
+    48: čtyřicáté osmé
+    49: čtyřicáté deváté
+    50: padesáté
+    51: padesáté první
+    52: padesáté druhé
+    53: padesáté třetí
+    54: padesáté čtvrté
+    55: padesáté páté
+    56: padesáté šesté
+    57: padesáté sedmé
+    58: padesáté osmé
+    59: padesáté deváté
+    60: šedesáté
+    61: šedesáté první
+    62: šedesáté druhé
+    63: šedesáté třetí
+    64: šedesáté čtvrté
+    65: šedesáté páté
+    66: šedesáté šesté
+    67: šedesáté sedmé
+    68: šedesáté osmé
+    69: šedesáté deváté
+    70: sedmdesáté
+    71: sedmdesáté první
+    72: sedmdesáté druhé
+    73: sedmdesáté třetí
+    74: sedmdesáté čtvrté
+    75: sedmdesáté páté
+    76: sedmdesáté šesté
+    77: sedmdesáté sedmé
+    78: sedmdesáté osmé
+    79: sedmdesáté deváté
+    80: osmdesáté
+    81: osmdesáté první
+    82: osmdesáté druhé
+    83: osmdesáté třetí
+    84: osmdesáté čtvrté
+    85: osmdesáté páté
+    86: osmdesáté šesté
+    87: osmdesáté sedmé
+    88: osmdesáté osmé
+    89: osmdesáté deváté
+    90: devadesáté
+    91: devadesáté první
+    92: devadesáté druhé
+    93: devadesáté třetí
+    94: devadesáté čtvrté
+    95: devadesáté páté
+    96: devadesáté šesté
+    97: devadesáté sedmé
+    98: devadesáté osmé
+    99: devadesáté deváté
+    100: sté
+    321: tři sta dvacáté první
+    322: tři sta dvacáté druhé
+    323: tři sta dvacáté třetí
+    1141: tisíc sto čtyřicáté první
+    1142: tisíc sto čtyřicáté druhé
+    1143: tisíc sto čtyřicáté třetí
+    10311: deset tisíc tři sta jedenácté
+    138400: sto třicet osm tisíc čtyřsté
+  spellout-ordinal-masculine-animate-plural:
+    -1141: minus tisíc sto čtyřicátí první
+    -1142: minus tisíc sto čtyřicátí druzí
+    -1143: minus tisíc sto čtyřicátí třetí
+    -100: minus stí
+    -75: minus sedmdesátí pátí
+    -50: minus padesátí
+    -24: minus dvacátí čtvrtí
+    0: nultí
+    1: první
+    2: druzí
+    3: třetí
+    4: čtvrtí
+    5: pátí
+    6: šestí
+    7: sedmí
+    8: osmí
+    9: devátí
+    10: desátí
+    11: jedenáctí
+    12: dvanáctí
+    13: třináctí
+    14: čtrnáctí
+    15: patnáctí
+    16: šestnáctí
+    17: sedmnáctí
+    18: osmnáctí
+    19: devatenáctí
+    20: dvacátí
+    21: dvacátí první
+    22: dvacátí druzí
+    23: dvacátí třetí
+    24: dvacátí čtvrtí
+    25: dvacátí pátí
+    26: dvacátí šestí
+    27: dvacátí sedmí
+    28: dvacátí osmí
+    29: dvacátí devátí
+    30: třicátí
+    31: třicátí první
+    32: třicátí druzí
+    33: třicátí třetí
+    34: třicátí čtvrtí
+    35: třicátí pátí
+    36: třicátí šestí
+    37: třicátí sedmí
+    38: třicátí osmí
+    39: třicátí devátí
+    40: čtyřicátí
+    41: čtyřicátí první
+    42: čtyřicátí druzí
+    43: čtyřicátí třetí
+    44: čtyřicátí čtvrtí
+    45: čtyřicátí pátí
+    46: čtyřicátí šestí
+    47: čtyřicátí sedmí
+    48: čtyřicátí osmí
+    49: čtyřicátí devátí
+    50: padesátí
+    51: padesátí první
+    52: padesátí druzí
+    53: padesátí třetí
+    54: padesátí čtvrtí
+    55: padesátí pátí
+    56: padesátí šestí
+    57: padesátí sedmí
+    58: padesátí osmí
+    59: padesátí devátí
+    60: šedesátí
+    61: šedesátí první
+    62: šedesátí druzí
+    63: šedesátí třetí
+    64: šedesátí čtvrtí
+    65: šedesátí pátí
+    66: šedesátí šestí
+    67: šedesátí sedmí
+    68: šedesátí osmí
+    69: šedesátí devátí
+    70: sedmdesátí
+    71: sedmdesátí první
+    72: sedmdesátí druzí
+    73: sedmdesátí třetí
+    74: sedmdesátí čtvrtí
+    75: sedmdesátí pátí
+    76: sedmdesátí šestí
+    77: sedmdesátí sedmí
+    78: sedmdesátí osmí
+    79: sedmdesátí devátí
+    80: osmdesátí
+    81: osmdesátí první
+    82: osmdesátí druzí
+    83: osmdesátí třetí
+    84: osmdesátí čtvrtí
+    85: osmdesátí pátí
+    86: osmdesátí šestí
+    87: osmdesátí sedmí
+    88: osmdesátí osmí
+    89: osmdesátí devátí
+    90: devadesátí
+    91: devadesátí první
+    92: devadesátí druzí
+    93: devadesátí třetí
+    94: devadesátí čtvrtí
+    95: devadesátí pátí
+    96: devadesátí šestí
+    97: devadesátí sedmí
+    98: devadesátí osmí
+    99: devadesátí devátí
+    100: stí
+    321: tři sta dvacátí první
+    322: tři sta dvacátí druzí
+    323: tři sta dvacátí třetí
+    1141: tisíc sto čtyřicátí první
+    1142: tisíc sto čtyřicátí druzí
+    1143: tisíc sto čtyřicátí třetí
+    10311: deset tisíc tři sta jedenáctí
+    138400: sto třicet osm tisíc čtyřstí
+  spellout-ordinal-neuter:
+    -1141: minus tisíc sto čtyřicáté první
+    -1142: minus tisíc sto čtyřicáté druhé
+    -1143: minus tisíc sto čtyřicáté třetí
+    -100: minus sté
+    -75: minus sedmdesáté páté
+    -50: minus padesáté
+    -24: minus dvacáté čtvrté
+    0: nulté
+    1: první
+    2: druhé
+    3: třetí
+    4: čtvrté
+    5: páté
+    6: šesté
+    7: sedmé
+    8: osmé
+    9: deváté
+    10: desáté
+    11: jedenácté
+    12: dvanácté
+    13: třinácté
+    14: čtrnácté
+    15: patnácté
+    16: šestnácté
+    17: sedmnácté
+    18: osmnácté
+    19: devatenácté
+    20: dvacáté
+    21: dvacáté první
+    22: dvacáté druhé
+    23: dvacáté třetí
+    24: dvacáté čtvrté
+    25: dvacáté páté
+    26: dvacáté šesté
+    27: dvacáté sedmé
+    28: dvacáté osmé
+    29: dvacáté deváté
+    30: třicáté
+    31: třicáté první
+    32: třicáté druhé
+    33: třicáté třetí
+    34: třicáté čtvrté
+    35: třicáté páté
+    36: třicáté šesté
+    37: třicáté sedmé
+    38: třicáté osmé
+    39: třicáté deváté
+    40: čtyřicáté
+    41: čtyřicáté první
+    42: čtyřicáté druhé
+    43: čtyřicáté třetí
+    44: čtyřicáté čtvrté
+    45: čtyřicáté páté
+    46: čtyřicáté šesté
+    47: čtyřicáté sedmé
+    48: čtyřicáté osmé
+    49: čtyřicáté deváté
+    50: padesáté
+    51: padesáté první
+    52: padesáté druhé
+    53: padesáté třetí
+    54: padesáté čtvrté
+    55: padesáté páté
+    56: padesáté šesté
+    57: padesáté sedmé
+    58: padesáté osmé
+    59: padesáté deváté
+    60: šedesáté
+    61: šedesáté první
+    62: šedesáté druhé
+    63: šedesáté třetí
+    64: šedesáté čtvrté
+    65: šedesáté páté
+    66: šedesáté šesté
+    67: šedesáté sedmé
+    68: šedesáté osmé
+    69: šedesáté deváté
+    70: sedmdesáté
+    71: sedmdesáté první
+    72: sedmdesáté druhé
+    73: sedmdesáté třetí
+    74: sedmdesáté čtvrté
+    75: sedmdesáté páté
+    76: sedmdesáté šesté
+    77: sedmdesáté sedmé
+    78: sedmdesáté osmé
+    79: sedmdesáté deváté
+    80: osmdesáté
+    81: osmdesáté první
+    82: osmdesáté druhé
+    83: osmdesáté třetí
+    84: osmdesáté čtvrté
+    85: osmdesáté páté
+    86: osmdesáté šesté
+    87: osmdesáté sedmé
+    88: osmdesáté osmé
+    89: osmdesáté deváté
+    90: devadesáté
+    91: devadesáté první
+    92: devadesáté druhé
+    93: devadesáté třetí
+    94: devadesáté čtvrté
+    95: devadesáté páté
+    96: devadesáté šesté
+    97: devadesáté sedmé
+    98: devadesáté osmé
+    99: devadesáté deváté
+    100: sté
+    321: tři sta dvacáté první
+    322: tři sta dvacáté druhé
+    323: tři sta dvacáté třetí
+    1141: tisíc sto čtyřicáté první
+    1142: tisíc sto čtyřicáté druhé
+    1143: tisíc sto čtyřicáté třetí
+    10311: deset tisíc tři sta jedenácté
+    138400: sto třicet osm tisíc čtyřsté
+  spellout-ordinal-feminine:
+    -1141: minus tisíc sto čtyřicátá první
+    -1142: minus tisíc sto čtyřicátá druhá
+    -1143: minus tisíc sto čtyřicátá třetí
+    -100: minus stá
+    -75: minus sedmdesátá pátá
+    -50: minus padesátá
+    -24: minus dvacátá čtvrtá
+    0: nultá
+    1: první
+    2: druhá
+    3: třetí
+    4: čtvrtá
+    5: pátá
+    6: šestá
+    7: sedmá
+    8: osmá
+    9: devátá
+    10: desátá
+    11: jedenáctá
+    12: dvanáctá
+    13: třináctá
+    14: čtrnáctá
+    15: patnáctá
+    16: šestnáctá
+    17: sedmnáctá
+    18: osmnáctá
+    19: devatenáctá
+    20: dvacátá
+    21: dvacátá první
+    22: dvacátá druhá
+    23: dvacátá třetí
+    24: dvacátá čtvrtá
+    25: dvacátá pátá
+    26: dvacátá šestá
+    27: dvacátá sedmá
+    28: dvacátá osmá
+    29: dvacátá devátá
+    30: třicátá
+    31: třicátá první
+    32: třicátá druhá
+    33: třicátá třetí
+    34: třicátá čtvrtá
+    35: třicátá pátá
+    36: třicátá šestá
+    37: třicátá sedmá
+    38: třicátá osmá
+    39: třicátá devátá
+    40: čtyřicátá
+    41: čtyřicátá první
+    42: čtyřicátá druhá
+    43: čtyřicátá třetí
+    44: čtyřicátá čtvrtá
+    45: čtyřicátá pátá
+    46: čtyřicátá šestá
+    47: čtyřicátá sedmá
+    48: čtyřicátá osmá
+    49: čtyřicátá devátá
+    50: padesátá
+    51: padesátá první
+    52: padesátá druhá
+    53: padesátá třetí
+    54: padesátá čtvrtá
+    55: padesátá pátá
+    56: padesátá šestá
+    57: padesátá sedmá
+    58: padesátá osmá
+    59: padesátá devátá
+    60: šedesátá
+    61: šedesátá první
+    62: šedesátá druhá
+    63: šedesátá třetí
+    64: šedesátá čtvrtá
+    65: šedesátá pátá
+    66: šedesátá šestá
+    67: šedesátá sedmá
+    68: šedesátá osmá
+    69: šedesátá devátá
+    70: sedmdesátá
+    71: sedmdesátá první
+    72: sedmdesátá druhá
+    73: sedmdesátá třetí
+    74: sedmdesátá čtvrtá
+    75: sedmdesátá pátá
+    76: sedmdesátá šestá
+    77: sedmdesátá sedmá
+    78: sedmdesátá osmá
+    79: sedmdesátá devátá
+    80: osmdesátá
+    81: osmdesátá první
+    82: osmdesátá druhá
+    83: osmdesátá třetí
+    84: osmdesátá čtvrtá
+    85: osmdesátá pátá
+    86: osmdesátá šestá
+    87: osmdesátá sedmá
+    88: osmdesátá osmá
+    89: osmdesátá devátá
+    90: devadesátá
+    91: devadesátá první
+    92: devadesátá druhá
+    93: devadesátá třetí
+    94: devadesátá čtvrtá
+    95: devadesátá pátá
+    96: devadesátá šestá
+    97: devadesátá sedmá
+    98: devadesátá osmá
+    99: devadesátá devátá
+    100: stá
+    321: tři sta dvacátá první
+    322: tři sta dvacátá druhá
+    323: tři sta dvacátá třetí
+    1141: tisíc sto čtyřicátá první
+    1142: tisíc sto čtyřicátá druhá
+    1143: tisíc sto čtyřicátá třetí
+    10311: deset tisíc tři sta jedenáctá
+    138400: sto třicet osm tisíc čtyřstá
+  spellout-ordinal-masculine:
+    -1141: minus tisíc sto čtyřicátý první
+    -1142: minus tisíc sto čtyřicátý druhý
+    -1143: minus tisíc sto čtyřicátý třetí
+    -100: minus stý
+    -75: minus sedmdesátý pátý
+    -50: minus padesátý
+    -24: minus dvacátý čtvrtý
+    0: nultý
+    1: první
+    2: druhý
+    3: třetí
+    4: čtvrtý
+    5: pátý
+    6: šestý
+    7: sedmý
+    8: osmý
+    9: devátý
+    10: desátý
+    11: jedenáctý
+    12: dvanáctý
+    13: třináctý
+    14: čtrnáctý
+    15: patnáctý
+    16: šestnáctý
+    17: sedmnáctý
+    18: osmnáctý
+    19: devatenáctý
+    20: dvacátý
+    21: dvacátý první
+    22: dvacátý druhý
+    23: dvacátý třetí
+    24: dvacátý čtvrtý
+    25: dvacátý pátý
+    26: dvacátý šestý
+    27: dvacátý sedmý
+    28: dvacátý osmý
+    29: dvacátý devátý
+    30: třicátý
+    31: třicátý první
+    32: třicátý druhý
+    33: třicátý třetí
+    34: třicátý čtvrtý
+    35: třicátý pátý
+    36: třicátý šestý
+    37: třicátý sedmý
+    38: třicátý osmý
+    39: třicátý devátý
+    40: čtyřicátý
+    41: čtyřicátý první
+    42: čtyřicátý druhý
+    43: čtyřicátý třetí
+    44: čtyřicátý čtvrtý
+    45: čtyřicátý pátý
+    46: čtyřicátý šestý
+    47: čtyřicátý sedmý
+    48: čtyřicátý osmý
+    49: čtyřicátý devátý
+    50: padesátý
+    51: padesátý první
+    52: padesátý druhý
+    53: padesátý třetí
+    54: padesátý čtvrtý
+    55: padesátý pátý
+    56: padesátý šestý
+    57: padesátý sedmý
+    58: padesátý osmý
+    59: padesátý devátý
+    60: šedesátý
+    61: šedesátý první
+    62: šedesátý druhý
+    63: šedesátý třetí
+    64: šedesátý čtvrtý
+    65: šedesátý pátý
+    66: šedesátý šestý
+    67: šedesátý sedmý
+    68: šedesátý osmý
+    69: šedesátý devátý
+    70: sedmdesátý
+    71: sedmdesátý první
+    72: sedmdesátý druhý
+    73: sedmdesátý třetí
+    74: sedmdesátý čtvrtý
+    75: sedmdesátý pátý
+    76: sedmdesátý šestý
+    77: sedmdesátý sedmý
+    78: sedmdesátý osmý
+    79: sedmdesátý devátý
+    80: osmdesátý
+    81: osmdesátý první
+    82: osmdesátý druhý
+    83: osmdesátý třetí
+    84: osmdesátý čtvrtý
+    85: osmdesátý pátý
+    86: osmdesátý šestý
+    87: osmdesátý sedmý
+    88: osmdesátý osmý
+    89: osmdesátý devátý
+    90: devadesátý
+    91: devadesátý první
+    92: devadesátý druhý
+    93: devadesátý třetí
+    94: devadesátý čtvrtý
+    95: devadesátý pátý
+    96: devadesátý šestý
+    97: devadesátý sedmý
+    98: devadesátý osmý
+    99: devadesátý devátý
+    100: stý
+    321: tři sta dvacátý první
+    322: tři sta dvacátý druhý
+    323: tři sta dvacátý třetí
+    1141: tisíc sto čtyřicátý první
+    1142: tisíc sto čtyřicátý druhý
+    1143: tisíc sto čtyřicátý třetí
+    10311: deset tisíc tři sta jedenáctý
+    138400: sto třicet osm tisíc čtyřstý
+  spellout-cardinal-feminine-instrumental:
+    -1141: minus tisícem stem čtyřiceti jednou
+    -1142: minus tisícem stem čtyřiceti dvěma
+    -1143: minus tisícem stem čtyřiceti třemi
+    -100: minus stem
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyřmi
+    0: žádnou
+    1: jednou
+    2: dvěma
+    3: třemi
+    4: čtyřmi
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jednou
+    22: dvaceti dvěma
+    23: dvaceti třemi
+    24: dvaceti čtyřmi
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jednou
+    32: třiceti dvěma
+    33: třiceti třemi
+    34: třiceti čtyřmi
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jednou
+    42: čtyřiceti dvěma
+    43: čtyřiceti třemi
+    44: čtyřiceti čtyřmi
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jednou
+    52: padesáti dvěma
+    53: padesáti třemi
+    54: padesáti čtyřmi
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jednou
+    62: šedesáti dvěma
+    63: šedesáti třemi
+    64: šedesáti čtyřmi
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jednou
+    72: sedmdesáti dvěma
+    73: sedmdesáti třemi
+    74: sedmdesáti čtyřmi
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jednou
+    82: osmdesáti dvěma
+    83: osmdesáti třemi
+    84: osmdesáti čtyřmi
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jednou
+    92: devadesáti dvěma
+    93: devadesáti třemi
+    94: devadesáti čtyřmi
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: stem
+    321: třemi sty dvaceti jednou
+    322: třemi sty dvaceti dvěma
+    323: třemi sty dvaceti třemi
+    1141: tisícem stem čtyřiceti jednou
+    1142: tisícem stem čtyřiceti dvěma
+    1143: tisícem stem čtyřiceti třemi
+    10311: deseti tisíci třemi sty jedenácti
+    138400: stem třiceti osmi tisíci čtyřmi sty
+  spellout-cardinal-neuter-instrumental:
+    -1141: minus tisícem stem čtyřiceti jedním
+    -1142: minus tisícem stem čtyřiceti dvěma
+    -1143: minus tisícem stem čtyřiceti třemi
+    -100: minus stem
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyřmi
+    0: žádným
+    1: jedním
+    2: dvěma
+    3: třemi
+    4: čtyřmi
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jedním
+    22: dvaceti dvěma
+    23: dvaceti třemi
+    24: dvaceti čtyřmi
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jedním
+    32: třiceti dvěma
+    33: třiceti třemi
+    34: třiceti čtyřmi
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jedním
+    42: čtyřiceti dvěma
+    43: čtyřiceti třemi
+    44: čtyřiceti čtyřmi
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jedním
+    52: padesáti dvěma
+    53: padesáti třemi
+    54: padesáti čtyřmi
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jedním
+    62: šedesáti dvěma
+    63: šedesáti třemi
+    64: šedesáti čtyřmi
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jedním
+    72: sedmdesáti dvěma
+    73: sedmdesáti třemi
+    74: sedmdesáti čtyřmi
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jedním
+    82: osmdesáti dvěma
+    83: osmdesáti třemi
+    84: osmdesáti čtyřmi
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jedním
+    92: devadesáti dvěma
+    93: devadesáti třemi
+    94: devadesáti čtyřmi
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: stem
+    321: třemi sty dvaceti jedním
+    322: třemi sty dvaceti dvěma
+    323: třemi sty dvaceti třemi
+    1141: tisícem stem čtyřiceti jedním
+    1142: tisícem stem čtyřiceti dvěma
+    1143: tisícem stem čtyřiceti třemi
+    10311: deseti tisíci třemi sty jedenácti
+    138400: stem třiceti osmi tisíci čtyřmi sty
+  spellout-cardinal-masculine-instrumental:
+    -1141: minus tisícem stem čtyřiceti jedním
+    -1142: minus tisícem stem čtyřiceti dvěma
+    -1143: minus tisícem stem čtyřiceti třemi
+    -100: minus stem
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyřmi
+    0: žádným
+    1: jedním
+    2: dvěma
+    3: třemi
+    4: čtyřmi
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jedním
+    22: dvaceti dvěma
+    23: dvaceti třemi
+    24: dvaceti čtyřmi
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jedním
+    32: třiceti dvěma
+    33: třiceti třemi
+    34: třiceti čtyřmi
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jedním
+    42: čtyřiceti dvěma
+    43: čtyřiceti třemi
+    44: čtyřiceti čtyřmi
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jedním
+    52: padesáti dvěma
+    53: padesáti třemi
+    54: padesáti čtyřmi
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jedním
+    62: šedesáti dvěma
+    63: šedesáti třemi
+    64: šedesáti čtyřmi
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jedním
+    72: sedmdesáti dvěma
+    73: sedmdesáti třemi
+    74: sedmdesáti čtyřmi
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jedním
+    82: osmdesáti dvěma
+    83: osmdesáti třemi
+    84: osmdesáti čtyřmi
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jedním
+    92: devadesáti dvěma
+    93: devadesáti třemi
+    94: devadesáti čtyřmi
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: stem
+    321: třemi sty dvaceti jedním
+    322: třemi sty dvaceti dvěma
+    323: třemi sty dvaceti třemi
+    1141: tisícem stem čtyřiceti jedním
+    1142: tisícem stem čtyřiceti dvěma
+    1143: tisícem stem čtyřiceti třemi
+    10311: deseti tisíci třemi sty jedenácti
+    138400: stem třiceti osmi tisíci čtyřmi sty
+  spellout-cardinal-feminine-locative:
+    -1141: minus tisíci stu čtyřiceti jedné
+    -1142: minus tisíci stu čtyřiceti dvou
+    -1143: minus tisíci stu čtyřiceti třech
+    -100: minus stu
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyřech
+    0: žádné
+    1: jedné
+    2: dvou
+    3: třech
+    4: čtyřech
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jedné
+    22: dvaceti dvou
+    23: dvaceti třech
+    24: dvaceti čtyřech
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jedné
+    32: třiceti dvou
+    33: třiceti třech
+    34: třiceti čtyřech
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jedné
+    42: čtyřiceti dvou
+    43: čtyřiceti třech
+    44: čtyřiceti čtyřech
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jedné
+    52: padesáti dvou
+    53: padesáti třech
+    54: padesáti čtyřech
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jedné
+    62: šedesáti dvou
+    63: šedesáti třech
+    64: šedesáti čtyřech
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jedné
+    72: sedmdesáti dvou
+    73: sedmdesáti třech
+    74: sedmdesáti čtyřech
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jedné
+    82: osmdesáti dvou
+    83: osmdesáti třech
+    84: osmdesáti čtyřech
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jedné
+    92: devadesáti dvou
+    93: devadesáti třech
+    94: devadesáti čtyřech
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: stu
+    321: třech stech dvaceti jedné
+    322: třech stech dvaceti dvou
+    323: třech stech dvaceti třech
+    1141: tisíci stu čtyřiceti jedné
+    1142: tisíci stu čtyřiceti dvou
+    1143: tisíci stu čtyřiceti třech
+    10311: deseti tisících třech stech jedenácti
+    138400: stu třiceti osmi tisících čtyřech stech
+  spellout-cardinal-neuter-locative:
+    -1141: minus tisíci stu čtyřiceti jednom
+    -1142: minus tisíci stu čtyřiceti dvou
+    -1143: minus tisíci stu čtyřiceti třech
+    -100: minus stu
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyřech
+    0: žádném
+    1: jednom
+    2: dvou
+    3: třech
+    4: čtyřech
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jednom
+    22: dvaceti dvou
+    23: dvaceti třech
+    24: dvaceti čtyřech
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jednom
+    32: třiceti dvou
+    33: třiceti třech
+    34: třiceti čtyřech
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jednom
+    42: čtyřiceti dvou
+    43: čtyřiceti třech
+    44: čtyřiceti čtyřech
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jednom
+    52: padesáti dvou
+    53: padesáti třech
+    54: padesáti čtyřech
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jednom
+    62: šedesáti dvou
+    63: šedesáti třech
+    64: šedesáti čtyřech
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jednom
+    72: sedmdesáti dvou
+    73: sedmdesáti třech
+    74: sedmdesáti čtyřech
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jednom
+    82: osmdesáti dvou
+    83: osmdesáti třech
+    84: osmdesáti čtyřech
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jednom
+    92: devadesáti dvou
+    93: devadesáti třech
+    94: devadesáti čtyřech
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: stu
+    321: třech stech dvaceti jednom
+    322: třech stech dvaceti dvou
+    323: třech stech dvaceti třech
+    1141: tisíci stu čtyřiceti jednom
+    1142: tisíci stu čtyřiceti dvou
+    1143: tisíci stu čtyřiceti třech
+    10311: deseti tisících třech stech jedenácti
+    138400: stu třiceti osmi tisících čtyřech stech
+  spellout-cardinal-masculine-locative:
+    -1141: minus tisíci stu čtyřiceti jednom
+    -1142: minus tisíci stu čtyřiceti dvou
+    -1143: minus tisíci stu čtyřiceti třech
+    -100: minus stu
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyřech
+    0: žádném
+    1: jednom
+    2: dvou
+    3: třech
+    4: čtyřech
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jednom
+    22: dvaceti dvou
+    23: dvaceti třech
+    24: dvaceti čtyřech
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jednom
+    32: třiceti dvou
+    33: třiceti třech
+    34: třiceti čtyřech
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jednom
+    42: čtyřiceti dvou
+    43: čtyřiceti třech
+    44: čtyřiceti čtyřech
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jednom
+    52: padesáti dvou
+    53: padesáti třech
+    54: padesáti čtyřech
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jednom
+    62: šedesáti dvou
+    63: šedesáti třech
+    64: šedesáti čtyřech
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jednom
+    72: sedmdesáti dvou
+    73: sedmdesáti třech
+    74: sedmdesáti čtyřech
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jednom
+    82: osmdesáti dvou
+    83: osmdesáti třech
+    84: osmdesáti čtyřech
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jednom
+    92: devadesáti dvou
+    93: devadesáti třech
+    94: devadesáti čtyřech
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: stu
+    321: třech stech dvaceti jednom
+    322: třech stech dvaceti dvou
+    323: třech stech dvaceti třech
+    1141: tisíci stu čtyřiceti jednom
+    1142: tisíci stu čtyřiceti dvou
+    1143: tisíci stu čtyřiceti třech
+    10311: deseti tisících třech stech jedenácti
+    138400: stu třiceti osmi tisících čtyřech stech
+  spellout-cardinal-feminine-accusative:
+    -1141: minus tisíc sto čtyřicet jednu
+    -1142: minus tisíc sto čtyřicet dvě
+    -1143: minus tisíc sto čtyřicet tři
     -100: minus sto
     -75: minus sedmdesát pět
     -50: minus padesát
     -24: minus dvacet čtyři
-    0: nula
-    1: jedna
+    0: žádnou
+    1: jednu
     2: dvě
     3: tři
     4: čtyři
@@ -29,7 +4241,7 @@ SpelloutRules:
     18: osmnáct
     19: devatenáct
     20: dvacet
-    21: dvacet jedna
+    21: dvacet jednu
     22: dvacet dvě
     23: dvacet tři
     24: dvacet čtyři
@@ -39,7 +4251,7 @@ SpelloutRules:
     28: dvacet osm
     29: dvacet devět
     30: třicet
-    31: třicet jedna
+    31: třicet jednu
     32: třicet dvě
     33: třicet tři
     34: třicet čtyři
@@ -49,7 +4261,7 @@ SpelloutRules:
     38: třicet osm
     39: třicet devět
     40: čtyřicet
-    41: čtyřicet jedna
+    41: čtyřicet jednu
     42: čtyřicet dvě
     43: čtyřicet tři
     44: čtyřicet čtyři
@@ -59,7 +4271,7 @@ SpelloutRules:
     48: čtyřicet osm
     49: čtyřicet devět
     50: padesát
-    51: padesát jedna
+    51: padesát jednu
     52: padesát dvě
     53: padesát tři
     54: padesát čtyři
@@ -69,7 +4281,7 @@ SpelloutRules:
     58: padesát osm
     59: padesát devět
     60: šedesát
-    61: šedesát jedna
+    61: šedesát jednu
     62: šedesát dvě
     63: šedesát tři
     64: šedesát čtyři
@@ -79,7 +4291,7 @@ SpelloutRules:
     68: šedesát osm
     69: šedesát devět
     70: sedmdesát
-    71: sedmdesát jedna
+    71: sedmdesát jednu
     72: sedmdesát dvě
     73: sedmdesát tři
     74: sedmdesát čtyři
@@ -89,7 +4301,7 @@ SpelloutRules:
     78: sedmdesát osm
     79: sedmdesát devět
     80: osmdesát
-    81: osmdesát jedna
+    81: osmdesát jednu
     82: osmdesát dvě
     83: osmdesát tři
     84: osmdesát čtyři
@@ -99,7 +4311,7 @@ SpelloutRules:
     88: osmdesát osm
     89: osmdesát devět
     90: devadesát
-    91: devadesát jedna
+    91: devadesát jednu
     92: devadesát dvě
     93: devadesát tři
     94: devadesát čtyři
@@ -109,23 +4321,23 @@ SpelloutRules:
     98: devadesát osm
     99: devadesát devět
     100: sto
-    321: tři sta dvacet jedna
+    321: tři sta dvacet jednu
     322: tři sta dvacet dvě
     323: tři sta dvacet tři
-    1141: jedna tisíc sto čtyřicet jedna
-    1142: jedna tisíc sto čtyřicet dvě
-    1143: jedna tisíc sto čtyřicet tři
+    1141: tisíc sto čtyřicet jednu
+    1142: tisíc sto čtyřicet dvě
+    1143: tisíc sto čtyřicet tři
     10311: deset tisíc tři sta jedenáct
     138400: sto třicet osm tisíc čtyři sta
-  spellout-cardinal-neuter:
-    -1141: minus jedna tisíc sto čtyřicet jedno
-    -1142: minus jedna tisíc sto čtyřicet dvě
-    -1143: minus jedna tisíc sto čtyřicet tři
+  spellout-cardinal-neuter-accusative:
+    -1141: minus tisíc sto čtyřicet jedno
+    -1142: minus tisíc sto čtyřicet dvě
+    -1143: minus tisíc sto čtyřicet tři
     -100: minus sto
     -75: minus sedmdesát pět
     -50: minus padesát
     -24: minus dvacet čtyři
-    0: nula
+    0: žádné
     1: jedno
     2: dvě
     3: tři
@@ -229,20 +4441,1190 @@ SpelloutRules:
     321: tři sta dvacet jedno
     322: tři sta dvacet dvě
     323: tři sta dvacet tři
-    1141: jedna tisíc sto čtyřicet jedno
-    1142: jedna tisíc sto čtyřicet dvě
-    1143: jedna tisíc sto čtyřicet tři
+    1141: tisíc sto čtyřicet jedno
+    1142: tisíc sto čtyřicet dvě
+    1143: tisíc sto čtyřicet tři
+    10311: deset tisíc tři sta jedenáct
+    138400: sto třicet osm tisíc čtyři sta
+  spellout-cardinal-masculine-animate-accusative:
+    -1141: minus tisíc sto čtyřicet jeden
+    -1142: minus tisíc sto čtyřicet dva
+    -1143: minus tisíc sto čtyřicet tři
+    -100: minus sto
+    -75: minus sedmdesát pět
+    -50: minus padesát
+    -24: minus dvacet čtyři
+    0: žádného
+    1: jednoho
+    2: dva
+    3: tři
+    4: čtyři
+    5: pět
+    6: šest
+    7: sedm
+    8: osm
+    9: devět
+    10: deset
+    11: jedenáct
+    12: dvanáct
+    13: třináct
+    14: čtrnáct
+    15: patnáct
+    16: šestnáct
+    17: sedmnáct
+    18: osmnáct
+    19: devatenáct
+    20: dvacet
+    21: dvacet jeden
+    22: dvacet dva
+    23: dvacet tři
+    24: dvacet čtyři
+    25: dvacet pět
+    26: dvacet šest
+    27: dvacet sedm
+    28: dvacet osm
+    29: dvacet devět
+    30: třicet
+    31: třicet jeden
+    32: třicet dva
+    33: třicet tři
+    34: třicet čtyři
+    35: třicet pět
+    36: třicet šest
+    37: třicet sedm
+    38: třicet osm
+    39: třicet devět
+    40: čtyřicet
+    41: čtyřicet jeden
+    42: čtyřicet dva
+    43: čtyřicet tři
+    44: čtyřicet čtyři
+    45: čtyřicet pět
+    46: čtyřicet šest
+    47: čtyřicet sedm
+    48: čtyřicet osm
+    49: čtyřicet devět
+    50: padesát
+    51: padesát jeden
+    52: padesát dva
+    53: padesát tři
+    54: padesát čtyři
+    55: padesát pět
+    56: padesát šest
+    57: padesát sedm
+    58: padesát osm
+    59: padesát devět
+    60: šedesát
+    61: šedesát jeden
+    62: šedesát dva
+    63: šedesát tři
+    64: šedesát čtyři
+    65: šedesát pět
+    66: šedesát šest
+    67: šedesát sedm
+    68: šedesát osm
+    69: šedesát devět
+    70: sedmdesát
+    71: sedmdesát jeden
+    72: sedmdesát dva
+    73: sedmdesát tři
+    74: sedmdesát čtyři
+    75: sedmdesát pět
+    76: sedmdesát šest
+    77: sedmdesát sedm
+    78: sedmdesát osm
+    79: sedmdesát devět
+    80: osmdesát
+    81: osmdesát jeden
+    82: osmdesát dva
+    83: osmdesát tři
+    84: osmdesát čtyři
+    85: osmdesát pět
+    86: osmdesát šest
+    87: osmdesát sedm
+    88: osmdesát osm
+    89: osmdesát devět
+    90: devadesát
+    91: devadesát jeden
+    92: devadesát dva
+    93: devadesát tři
+    94: devadesát čtyři
+    95: devadesát pět
+    96: devadesát šest
+    97: devadesát sedm
+    98: devadesát osm
+    99: devadesát devět
+    100: sto
+    321: tři sta dvacet jeden
+    322: tři sta dvacet dva
+    323: tři sta dvacet tři
+    1141: tisíc sto čtyřicet jeden
+    1142: tisíc sto čtyřicet dva
+    1143: tisíc sto čtyřicet tři
+    10311: deset tisíc tři sta jedenáct
+    138400: sto třicet osm tisíc čtyři sta
+  spellout-cardinal-masculine-accusative:
+    -1141: minus tisíc sto čtyřicet jeden
+    -1142: minus tisíc sto čtyřicet dva
+    -1143: minus tisíc sto čtyřicet tři
+    -100: minus sto
+    -75: minus sedmdesát pět
+    -50: minus padesát
+    -24: minus dvacet čtyři
+    0: žádný
+    1: jeden
+    2: dva
+    3: tři
+    4: čtyři
+    5: pět
+    6: šest
+    7: sedm
+    8: osm
+    9: devět
+    10: deset
+    11: jedenáct
+    12: dvanáct
+    13: třináct
+    14: čtrnáct
+    15: patnáct
+    16: šestnáct
+    17: sedmnáct
+    18: osmnáct
+    19: devatenáct
+    20: dvacet
+    21: dvacet jeden
+    22: dvacet dva
+    23: dvacet tři
+    24: dvacet čtyři
+    25: dvacet pět
+    26: dvacet šest
+    27: dvacet sedm
+    28: dvacet osm
+    29: dvacet devět
+    30: třicet
+    31: třicet jeden
+    32: třicet dva
+    33: třicet tři
+    34: třicet čtyři
+    35: třicet pět
+    36: třicet šest
+    37: třicet sedm
+    38: třicet osm
+    39: třicet devět
+    40: čtyřicet
+    41: čtyřicet jeden
+    42: čtyřicet dva
+    43: čtyřicet tři
+    44: čtyřicet čtyři
+    45: čtyřicet pět
+    46: čtyřicet šest
+    47: čtyřicet sedm
+    48: čtyřicet osm
+    49: čtyřicet devět
+    50: padesát
+    51: padesát jeden
+    52: padesát dva
+    53: padesát tři
+    54: padesát čtyři
+    55: padesát pět
+    56: padesát šest
+    57: padesát sedm
+    58: padesát osm
+    59: padesát devět
+    60: šedesát
+    61: šedesát jeden
+    62: šedesát dva
+    63: šedesát tři
+    64: šedesát čtyři
+    65: šedesát pět
+    66: šedesát šest
+    67: šedesát sedm
+    68: šedesát osm
+    69: šedesát devět
+    70: sedmdesát
+    71: sedmdesát jeden
+    72: sedmdesát dva
+    73: sedmdesát tři
+    74: sedmdesát čtyři
+    75: sedmdesát pět
+    76: sedmdesát šest
+    77: sedmdesát sedm
+    78: sedmdesát osm
+    79: sedmdesát devět
+    80: osmdesát
+    81: osmdesát jeden
+    82: osmdesát dva
+    83: osmdesát tři
+    84: osmdesát čtyři
+    85: osmdesát pět
+    86: osmdesát šest
+    87: osmdesát sedm
+    88: osmdesát osm
+    89: osmdesát devět
+    90: devadesát
+    91: devadesát jeden
+    92: devadesát dva
+    93: devadesát tři
+    94: devadesát čtyři
+    95: devadesát pět
+    96: devadesát šest
+    97: devadesát sedm
+    98: devadesát osm
+    99: devadesát devět
+    100: sto
+    321: tři sta dvacet jeden
+    322: tři sta dvacet dva
+    323: tři sta dvacet tři
+    1141: tisíc sto čtyřicet jeden
+    1142: tisíc sto čtyřicet dva
+    1143: tisíc sto čtyřicet tři
+    10311: deset tisíc tři sta jedenáct
+    138400: sto třicet osm tisíc čtyři sta
+  spellout-cardinal-feminine-dative:
+    -1141: minus tisíci stu čtyřiceti jedné
+    -1142: minus tisíci stu čtyřiceti dvěma
+    -1143: minus tisíci stu čtyřiceti třem
+    -100: minus stu
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyřem
+    0: žádné
+    1: jedné
+    2: dvěma
+    3: třem
+    4: čtyřem
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jedné
+    22: dvaceti dvěma
+    23: dvaceti třem
+    24: dvaceti čtyřem
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jedné
+    32: třiceti dvěma
+    33: třiceti třem
+    34: třiceti čtyřem
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jedné
+    42: čtyřiceti dvěma
+    43: čtyřiceti třem
+    44: čtyřiceti čtyřem
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jedné
+    52: padesáti dvěma
+    53: padesáti třem
+    54: padesáti čtyřem
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jedné
+    62: šedesáti dvěma
+    63: šedesáti třem
+    64: šedesáti čtyřem
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jedné
+    72: sedmdesáti dvěma
+    73: sedmdesáti třem
+    74: sedmdesáti čtyřem
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jedné
+    82: osmdesáti dvěma
+    83: osmdesáti třem
+    84: osmdesáti čtyřem
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jedné
+    92: devadesáti dvěma
+    93: devadesáti třem
+    94: devadesáti čtyřem
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: stu
+    321: třem stům dvaceti jedné
+    322: třem stům dvaceti dvěma
+    323: třem stům dvaceti třem
+    1141: tisíci stu čtyřiceti jedné
+    1142: tisíci stu čtyřiceti dvěma
+    1143: tisíci stu čtyřiceti třem
+    10311: deseti tisícům třem stům jedenácti
+    138400: stu třiceti osmi tisícům čtyřem stům
+  spellout-cardinal-neuter-dative:
+    -1141: minus tisíci stu čtyřiceti jednomu
+    -1142: minus tisíci stu čtyřiceti dvěma
+    -1143: minus tisíci stu čtyřiceti třem
+    -100: minus stu
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyřem
+    0: žádnému
+    1: jednomu
+    2: dvěma
+    3: třem
+    4: čtyřem
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jednomu
+    22: dvaceti dvěma
+    23: dvaceti třem
+    24: dvaceti čtyřem
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jednomu
+    32: třiceti dvěma
+    33: třiceti třem
+    34: třiceti čtyřem
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jednomu
+    42: čtyřiceti dvěma
+    43: čtyřiceti třem
+    44: čtyřiceti čtyřem
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jednomu
+    52: padesáti dvěma
+    53: padesáti třem
+    54: padesáti čtyřem
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jednomu
+    62: šedesáti dvěma
+    63: šedesáti třem
+    64: šedesáti čtyřem
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jednomu
+    72: sedmdesáti dvěma
+    73: sedmdesáti třem
+    74: sedmdesáti čtyřem
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jednomu
+    82: osmdesáti dvěma
+    83: osmdesáti třem
+    84: osmdesáti čtyřem
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jednomu
+    92: devadesáti dvěma
+    93: devadesáti třem
+    94: devadesáti čtyřem
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: stu
+    321: třem stům dvaceti jednomu
+    322: třem stům dvaceti dvěma
+    323: třem stům dvaceti třem
+    1141: tisíci stu čtyřiceti jednomu
+    1142: tisíci stu čtyřiceti dvěma
+    1143: tisíci stu čtyřiceti třem
+    10311: deseti tisícům třem stům jedenácti
+    138400: stu třiceti osmi tisícům čtyřem stům
+  spellout-cardinal-masculine-dative:
+    -1141: minus tisíci stu čtyřiceti jednomu
+    -1142: minus tisíci stu čtyřiceti dvěma
+    -1143: minus tisíci stu čtyřiceti třem
+    -100: minus stu
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyřem
+    0: žádnému
+    1: jednomu
+    2: dvěma
+    3: třem
+    4: čtyřem
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jednomu
+    22: dvaceti dvěma
+    23: dvaceti třem
+    24: dvaceti čtyřem
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jednomu
+    32: třiceti dvěma
+    33: třiceti třem
+    34: třiceti čtyřem
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jednomu
+    42: čtyřiceti dvěma
+    43: čtyřiceti třem
+    44: čtyřiceti čtyřem
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jednomu
+    52: padesáti dvěma
+    53: padesáti třem
+    54: padesáti čtyřem
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jednomu
+    62: šedesáti dvěma
+    63: šedesáti třem
+    64: šedesáti čtyřem
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jednomu
+    72: sedmdesáti dvěma
+    73: sedmdesáti třem
+    74: sedmdesáti čtyřem
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jednomu
+    82: osmdesáti dvěma
+    83: osmdesáti třem
+    84: osmdesáti čtyřem
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jednomu
+    92: devadesáti dvěma
+    93: devadesáti třem
+    94: devadesáti čtyřem
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: stu
+    321: třem stům dvaceti jednomu
+    322: třem stům dvaceti dvěma
+    323: třem stům dvaceti třem
+    1141: tisíci stu čtyřiceti jednomu
+    1142: tisíci stu čtyřiceti dvěma
+    1143: tisíci stu čtyřiceti třem
+    10311: deseti tisícům třem stům jedenácti
+    138400: stu třiceti osmi tisícům čtyřem stům
+  spellout-cardinal-feminine-genitive:
+    -1141: minus tisíce sta čtyřiceti jedné
+    -1142: minus tisíce sta čtyřiceti dvou
+    -1143: minus tisíce sta čtyřiceti tří
+    -100: minus sta
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyř
+    0: žádné
+    1: jedné
+    2: dvou
+    3: tří
+    4: čtyř
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jedné
+    22: dvaceti dvou
+    23: dvaceti tří
+    24: dvaceti čtyř
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jedné
+    32: třiceti dvou
+    33: třiceti tří
+    34: třiceti čtyř
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jedné
+    42: čtyřiceti dvou
+    43: čtyřiceti tří
+    44: čtyřiceti čtyř
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jedné
+    52: padesáti dvou
+    53: padesáti tří
+    54: padesáti čtyř
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jedné
+    62: šedesáti dvou
+    63: šedesáti tří
+    64: šedesáti čtyř
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jedné
+    72: sedmdesáti dvou
+    73: sedmdesáti tří
+    74: sedmdesáti čtyř
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jedné
+    82: osmdesáti dvou
+    83: osmdesáti tří
+    84: osmdesáti čtyř
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jedné
+    92: devadesáti dvou
+    93: devadesáti tří
+    94: devadesáti čtyř
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: sta
+    321: tří set dvaceti jedné
+    322: tří set dvaceti dvou
+    323: tří set dvaceti tří
+    1141: tisíce sta čtyřiceti jedné
+    1142: tisíce sta čtyřiceti dvou
+    1143: tisíce sta čtyřiceti tří
+    10311: deseti tisíc tří set jedenácti
+    138400: sta třiceti osmi tisíc čtyř set
+  spellout-cardinal-neuter-genitive:
+    -1141: minus tisíce sta čtyřiceti jednoho
+    -1142: minus tisíce sta čtyřiceti dvou
+    -1143: minus tisíce sta čtyřiceti tří
+    -100: minus sta
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyř
+    0: žádného
+    1: jednoho
+    2: dvou
+    3: tří
+    4: čtyř
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jednoho
+    22: dvaceti dvou
+    23: dvaceti tří
+    24: dvaceti čtyř
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jednoho
+    32: třiceti dvou
+    33: třiceti tří
+    34: třiceti čtyř
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jednoho
+    42: čtyřiceti dvou
+    43: čtyřiceti tří
+    44: čtyřiceti čtyř
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jednoho
+    52: padesáti dvou
+    53: padesáti tří
+    54: padesáti čtyř
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jednoho
+    62: šedesáti dvou
+    63: šedesáti tří
+    64: šedesáti čtyř
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jednoho
+    72: sedmdesáti dvou
+    73: sedmdesáti tří
+    74: sedmdesáti čtyř
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jednoho
+    82: osmdesáti dvou
+    83: osmdesáti tří
+    84: osmdesáti čtyř
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jednoho
+    92: devadesáti dvou
+    93: devadesáti tří
+    94: devadesáti čtyř
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: sta
+    321: tří set dvaceti jednoho
+    322: tří set dvaceti dvou
+    323: tří set dvaceti tří
+    1141: tisíce sta čtyřiceti jednoho
+    1142: tisíce sta čtyřiceti dvou
+    1143: tisíce sta čtyřiceti tří
+    10311: deseti tisíc tří set jedenácti
+    138400: sta třiceti osmi tisíc čtyř set
+  spellout-cardinal-masculine-genitive:
+    -1141: minus tisíce sta čtyřiceti jednoho
+    -1142: minus tisíce sta čtyřiceti dvou
+    -1143: minus tisíce sta čtyřiceti tří
+    -100: minus sta
+    -75: minus sedmdesáti pěti
+    -50: minus padesáti
+    -24: minus dvaceti čtyř
+    0: žádného
+    1: jednoho
+    2: dvou
+    3: tří
+    4: čtyř
+    5: pěti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: devíti
+    10: deseti
+    11: jedenácti
+    12: dvanácti
+    13: třinácti
+    14: čtrnácti
+    15: patnácti
+    16: šestnácti
+    17: sedmnácti
+    18: osmnácti
+    19: devatenácti
+    20: dvaceti
+    21: dvaceti jednoho
+    22: dvaceti dvou
+    23: dvaceti tří
+    24: dvaceti čtyř
+    25: dvaceti pěti
+    26: dvaceti šesti
+    27: dvaceti sedmi
+    28: dvaceti osmi
+    29: dvaceti devíti
+    30: třiceti
+    31: třiceti jednoho
+    32: třiceti dvou
+    33: třiceti tří
+    34: třiceti čtyř
+    35: třiceti pěti
+    36: třiceti šesti
+    37: třiceti sedmi
+    38: třiceti osmi
+    39: třiceti devíti
+    40: čtyřiceti
+    41: čtyřiceti jednoho
+    42: čtyřiceti dvou
+    43: čtyřiceti tří
+    44: čtyřiceti čtyř
+    45: čtyřiceti pěti
+    46: čtyřiceti šesti
+    47: čtyřiceti sedmi
+    48: čtyřiceti osmi
+    49: čtyřiceti devíti
+    50: padesáti
+    51: padesáti jednoho
+    52: padesáti dvou
+    53: padesáti tří
+    54: padesáti čtyř
+    55: padesáti pěti
+    56: padesáti šesti
+    57: padesáti sedmi
+    58: padesáti osmi
+    59: padesáti devíti
+    60: šedesáti
+    61: šedesáti jednoho
+    62: šedesáti dvou
+    63: šedesáti tří
+    64: šedesáti čtyř
+    65: šedesáti pěti
+    66: šedesáti šesti
+    67: šedesáti sedmi
+    68: šedesáti osmi
+    69: šedesáti devíti
+    70: sedmdesáti
+    71: sedmdesáti jednoho
+    72: sedmdesáti dvou
+    73: sedmdesáti tří
+    74: sedmdesáti čtyř
+    75: sedmdesáti pěti
+    76: sedmdesáti šesti
+    77: sedmdesáti sedmi
+    78: sedmdesáti osmi
+    79: sedmdesáti devíti
+    80: osmdesáti
+    81: osmdesáti jednoho
+    82: osmdesáti dvou
+    83: osmdesáti tří
+    84: osmdesáti čtyř
+    85: osmdesáti pěti
+    86: osmdesáti šesti
+    87: osmdesáti sedmi
+    88: osmdesáti osmi
+    89: osmdesáti devíti
+    90: devadesáti
+    91: devadesáti jednoho
+    92: devadesáti dvou
+    93: devadesáti tří
+    94: devadesáti čtyř
+    95: devadesáti pěti
+    96: devadesáti šesti
+    97: devadesáti sedmi
+    98: devadesáti osmi
+    99: devadesáti devíti
+    100: sta
+    321: tří set dvaceti jednoho
+    322: tří set dvaceti dvou
+    323: tří set dvaceti tří
+    1141: tisíce sta čtyřiceti jednoho
+    1142: tisíce sta čtyřiceti dvou
+    1143: tisíce sta čtyřiceti tří
+    10311: deseti tisíc tří set jedenácti
+    138400: sta třiceti osmi tisíc čtyř set
+  spellout-cardinal-feminine:
+    -1141: minus tisíc sto čtyřicet jedna
+    -1142: minus tisíc sto čtyřicet dvě
+    -1143: minus tisíc sto čtyřicet tři
+    -100: minus sto
+    -75: minus sedmdesát pět
+    -50: minus padesát
+    -24: minus dvacet čtyři
+    0: žádná
+    1: jedna
+    2: dvě
+    3: tři
+    4: čtyři
+    5: pět
+    6: šest
+    7: sedm
+    8: osm
+    9: devět
+    10: deset
+    11: jedenáct
+    12: dvanáct
+    13: třináct
+    14: čtrnáct
+    15: patnáct
+    16: šestnáct
+    17: sedmnáct
+    18: osmnáct
+    19: devatenáct
+    20: dvacet
+    21: dvacet jedna
+    22: dvacet dvě
+    23: dvacet tři
+    24: dvacet čtyři
+    25: dvacet pět
+    26: dvacet šest
+    27: dvacet sedm
+    28: dvacet osm
+    29: dvacet devět
+    30: třicet
+    31: třicet jedna
+    32: třicet dvě
+    33: třicet tři
+    34: třicet čtyři
+    35: třicet pět
+    36: třicet šest
+    37: třicet sedm
+    38: třicet osm
+    39: třicet devět
+    40: čtyřicet
+    41: čtyřicet jedna
+    42: čtyřicet dvě
+    43: čtyřicet tři
+    44: čtyřicet čtyři
+    45: čtyřicet pět
+    46: čtyřicet šest
+    47: čtyřicet sedm
+    48: čtyřicet osm
+    49: čtyřicet devět
+    50: padesát
+    51: padesát jedna
+    52: padesát dvě
+    53: padesát tři
+    54: padesát čtyři
+    55: padesát pět
+    56: padesát šest
+    57: padesát sedm
+    58: padesát osm
+    59: padesát devět
+    60: šedesát
+    61: šedesát jedna
+    62: šedesát dvě
+    63: šedesát tři
+    64: šedesát čtyři
+    65: šedesát pět
+    66: šedesát šest
+    67: šedesát sedm
+    68: šedesát osm
+    69: šedesát devět
+    70: sedmdesát
+    71: sedmdesát jedna
+    72: sedmdesát dvě
+    73: sedmdesát tři
+    74: sedmdesát čtyři
+    75: sedmdesát pět
+    76: sedmdesát šest
+    77: sedmdesát sedm
+    78: sedmdesát osm
+    79: sedmdesát devět
+    80: osmdesát
+    81: osmdesát jedna
+    82: osmdesát dvě
+    83: osmdesát tři
+    84: osmdesát čtyři
+    85: osmdesát pět
+    86: osmdesát šest
+    87: osmdesát sedm
+    88: osmdesát osm
+    89: osmdesát devět
+    90: devadesát
+    91: devadesát jedna
+    92: devadesát dvě
+    93: devadesát tři
+    94: devadesát čtyři
+    95: devadesát pět
+    96: devadesát šest
+    97: devadesát sedm
+    98: devadesát osm
+    99: devadesát devět
+    100: sto
+    321: tři sta dvacet jedna
+    322: tři sta dvacet dvě
+    323: tři sta dvacet tři
+    1141: tisíc sto čtyřicet jedna
+    1142: tisíc sto čtyřicet dvě
+    1143: tisíc sto čtyřicet tři
+    10311: deset tisíc tři sta jedenáct
+    138400: sto třicet osm tisíc čtyři sta
+  spellout-cardinal-neuter:
+    -1141: minus tisíc sto čtyřicet jedno
+    -1142: minus tisíc sto čtyřicet dvě
+    -1143: minus tisíc sto čtyřicet tři
+    -100: minus sto
+    -75: minus sedmdesát pět
+    -50: minus padesát
+    -24: minus dvacet čtyři
+    0: žádné
+    1: jedno
+    2: dvě
+    3: tři
+    4: čtyři
+    5: pět
+    6: šest
+    7: sedm
+    8: osm
+    9: devět
+    10: deset
+    11: jedenáct
+    12: dvanáct
+    13: třináct
+    14: čtrnáct
+    15: patnáct
+    16: šestnáct
+    17: sedmnáct
+    18: osmnáct
+    19: devatenáct
+    20: dvacet
+    21: dvacet jedno
+    22: dvacet dvě
+    23: dvacet tři
+    24: dvacet čtyři
+    25: dvacet pět
+    26: dvacet šest
+    27: dvacet sedm
+    28: dvacet osm
+    29: dvacet devět
+    30: třicet
+    31: třicet jedno
+    32: třicet dvě
+    33: třicet tři
+    34: třicet čtyři
+    35: třicet pět
+    36: třicet šest
+    37: třicet sedm
+    38: třicet osm
+    39: třicet devět
+    40: čtyřicet
+    41: čtyřicet jedno
+    42: čtyřicet dvě
+    43: čtyřicet tři
+    44: čtyřicet čtyři
+    45: čtyřicet pět
+    46: čtyřicet šest
+    47: čtyřicet sedm
+    48: čtyřicet osm
+    49: čtyřicet devět
+    50: padesát
+    51: padesát jedno
+    52: padesát dvě
+    53: padesát tři
+    54: padesát čtyři
+    55: padesát pět
+    56: padesát šest
+    57: padesát sedm
+    58: padesát osm
+    59: padesát devět
+    60: šedesát
+    61: šedesát jedno
+    62: šedesát dvě
+    63: šedesát tři
+    64: šedesát čtyři
+    65: šedesát pět
+    66: šedesát šest
+    67: šedesát sedm
+    68: šedesát osm
+    69: šedesát devět
+    70: sedmdesát
+    71: sedmdesát jedno
+    72: sedmdesát dvě
+    73: sedmdesát tři
+    74: sedmdesát čtyři
+    75: sedmdesát pět
+    76: sedmdesát šest
+    77: sedmdesát sedm
+    78: sedmdesát osm
+    79: sedmdesát devět
+    80: osmdesát
+    81: osmdesát jedno
+    82: osmdesát dvě
+    83: osmdesát tři
+    84: osmdesát čtyři
+    85: osmdesát pět
+    86: osmdesát šest
+    87: osmdesát sedm
+    88: osmdesát osm
+    89: osmdesát devět
+    90: devadesát
+    91: devadesát jedno
+    92: devadesát dvě
+    93: devadesát tři
+    94: devadesát čtyři
+    95: devadesát pět
+    96: devadesát šest
+    97: devadesát sedm
+    98: devadesát osm
+    99: devadesát devět
+    100: sto
+    321: tři sta dvacet jedno
+    322: tři sta dvacet dvě
+    323: tři sta dvacet tři
+    1141: tisíc sto čtyřicet jedno
+    1142: tisíc sto čtyřicet dvě
+    1143: tisíc sto čtyřicet tři
     10311: deset tisíc tři sta jedenáct
     138400: sto třicet osm tisíc čtyři sta
   spellout-cardinal-masculine:
-    -1141: minus jedna tisíc sto čtyřicet jeden
-    -1142: minus jedna tisíc sto čtyřicet dva
-    -1143: minus jedna tisíc sto čtyřicet tři
+    -1141: minus tisíc sto čtyřicet jeden
+    -1142: minus tisíc sto čtyřicet dva
+    -1143: minus tisíc sto čtyřicet tři
     -100: minus sto
     -75: minus sedmdesát pět
     -50: minus padesát
     -24: minus dvacet čtyři
-    0: nula
+    0: žádný
     1: jeden
     2: dva
     3: tři
@@ -346,21 +5728,21 @@ SpelloutRules:
     321: tři sta dvacet jeden
     322: tři sta dvacet dva
     323: tři sta dvacet tři
-    1141: jedna tisíc sto čtyřicet jeden
-    1142: jedna tisíc sto čtyřicet dva
-    1143: jedna tisíc sto čtyřicet tři
+    1141: tisíc sto čtyřicet jeden
+    1142: tisíc sto čtyřicet dva
+    1143: tisíc sto čtyřicet tři
     10311: deset tisíc tři sta jedenáct
     138400: sto třicet osm tisíc čtyři sta
   spellout-numbering:
-    -1141: minus jedna tisíc sto čtyřicet jeden
-    -1142: minus jedna tisíc sto čtyřicet dva
-    -1143: minus jedna tisíc sto čtyřicet tři
+    -1141: minus tisíc sto čtyřicet jeden
+    -1142: minus tisíc sto čtyřicet dva
+    -1143: minus tisíc sto čtyřicet tři
     -100: minus sto
     -75: minus sedmdesát pět
     -50: minus padesát
     -24: minus dvacet čtyři
     0: nula
-    1: jeden
+    1: jedna
     2: dva
     3: tři
     4: čtyři
@@ -463,21 +5845,21 @@ SpelloutRules:
     321: tři sta dvacet jeden
     322: tři sta dvacet dva
     323: tři sta dvacet tři
-    1141: jedna tisíc sto čtyřicet jeden
-    1142: jedna tisíc sto čtyřicet dva
-    1143: jedna tisíc sto čtyřicet tři
+    1141: tisíc sto čtyřicet jeden
+    1142: tisíc sto čtyřicet dva
+    1143: tisíc sto čtyřicet tři
     10311: deset tisíc tři sta jedenáct
     138400: sto třicet osm tisíc čtyři sta
   spellout-numbering-year:
-    -1141: minus jedna tisíc sto čtyřicet jeden
-    -1142: minus jedna tisíc sto čtyřicet dva
-    -1143: minus jedna tisíc sto čtyřicet tři
+    -1141: minus tisíc sto čtyřicet jeden
+    -1142: minus tisíc sto čtyřicet dva
+    -1143: minus tisíc sto čtyřicet tři
     -100: minus sto
     -75: minus sedmdesát pět
     -50: minus padesát
     -24: minus dvacet čtyři
     0: nula
-    1: jeden
+    1: jedna
     2: dva
     3: tři
     4: čtyři
@@ -580,9 +5962,9 @@ SpelloutRules:
     321: tři sta dvacet jeden
     322: tři sta dvacet dva
     323: tři sta dvacet tři
-    1141: jedna tisíc sto čtyřicet jeden
-    1142: jedna tisíc sto čtyřicet dva
-    1143: jedna tisíc sto čtyřicet tři
+    1141: tisíc sto čtyřicet jeden
+    1142: tisíc sto čtyřicet dva
+    1143: tisíc sto čtyřicet tři
     10311: deset tisíc tři sta jedenáct
     138400: sto třicet osm tisíc čtyři sta
 OrdinalRules:

@@ -1,0 +1,438 @@
+---
+:mr:
+  :rbnf:
+    :grouping:
+    - :type: SpelloutRules
+      :ruleset:
+      - :type: spellout-numbering-year
+        :rules:
+        - :value: x.x
+          :rule: "=0.0=;"
+        - :value: 0
+          :rule: "=%spellout-numbering=;"
+      - :type: spellout-numbering
+        :rules:
+        - :value: Inf
+          :rule: अनंत;
+        - :value: 0
+          :rule: "=%spellout-cardinal=;"
+      - :type: spellout-cardinal
+        :rules:
+        - :value: "-x"
+          :rule: उणे >>;
+        - :value: x.x
+          :rule: "<< दशांश >>;"
+        - :value: Inf
+          :rule: अनंत;
+        - :value: 0
+          :rule: शून्य;
+        - :value: 1
+          :rule: एक;
+        - :value: 2
+          :rule: दोन;
+        - :value: 3
+          :rule: तीन;
+        - :value: 4
+          :rule: चार;
+        - :value: 5
+          :rule: पाच;
+        - :value: 6
+          :rule: सहा;
+        - :value: 7
+          :rule: सात;
+        - :value: 8
+          :rule: आठ;
+        - :value: 9
+          :rule: नऊ;
+        - :value: 10
+          :rule: दहा;
+        - :value: 11
+          :rule: अकरा;
+        - :value: 12
+          :rule: बारा;
+        - :value: 13
+          :rule: तेरा;
+        - :value: 14
+          :rule: चौदा;
+        - :value: 15
+          :rule: पंधरा;
+        - :value: 16
+          :rule: सोळा;
+        - :value: 17
+          :rule: सतरा;
+        - :value: 18
+          :rule: अठरा;
+        - :value: 19
+          :rule: एकोणीस;
+        - :value: 20
+          :rule: वीस;
+        - :value: 21
+          :rule: एकवीस;
+        - :value: 22
+          :rule: बावीस;
+        - :value: 23
+          :rule: तेवीस;
+        - :value: 24
+          :rule: चोवीस;
+        - :value: 25
+          :rule: पंचवीस;
+        - :value: 26
+          :rule: सव्वीस;
+        - :value: 27
+          :rule: सत्तावीस;
+        - :value: 28
+          :rule: अठ्ठावीस;
+        - :value: 29
+          :rule: एकोणतीस;
+        - :value: 30
+          :rule: तीस;
+        - :value: 31
+          :rule: एकतीस;
+        - :value: 32
+          :rule: बत्तीस;
+        - :value: 33
+          :rule: तेहतीस;
+        - :value: 34
+          :rule: चौतीस;
+        - :value: 35
+          :rule: पस्तीस;
+        - :value: 36
+          :rule: छत्तीस;
+        - :value: 37
+          :rule: सदतीस;
+        - :value: 38
+          :rule: अडतीस;
+        - :value: 39
+          :rule: एकोणचाळीस;
+        - :value: 40
+          :rule: चाळीस;
+        - :value: 41
+          :rule: एक्केचाळीस;
+        - :value: 42
+          :rule: बेचाळीस;
+        - :value: 43
+          :rule: त्रेचाळीस;
+        - :value: 44
+          :rule: चव्वेचाळीस;
+        - :value: 45
+          :rule: पंचेचाळीस;
+        - :value: 46
+          :rule: सेहेचाळीस;
+        - :value: 47
+          :rule: सत्तेचाळीस;
+        - :value: 48
+          :rule: अठ्ठेचाळीस;
+        - :value: 49
+          :rule: एकोणपन्नास;
+        - :value: 50
+          :rule: पन्नास;
+        - :value: 51
+          :rule: एक्कावन्न;
+        - :value: 52
+          :rule: बावन्न;
+        - :value: 53
+          :rule: त्रेपन्न;
+        - :value: 54
+          :rule: चौपन्न;
+        - :value: 55
+          :rule: पंचावन्न;
+        - :value: 56
+          :rule: छप्पन्न;
+        - :value: 57
+          :rule: सत्तावन्न;
+        - :value: 58
+          :rule: अठ्ठावन्न;
+        - :value: 59
+          :rule: एकोणसाठ;
+        - :value: 60
+          :rule: साठ;
+        - :value: 61
+          :rule: एकसष्ट;
+        - :value: 62
+          :rule: बासष्ट;
+        - :value: 63
+          :rule: त्रेसष्ट;
+        - :value: 64
+          :rule: चौसष्ट;
+        - :value: 65
+          :rule: पासष्ट;
+        - :value: 66
+          :rule: सहासष्ट;
+        - :value: 67
+          :rule: सदुसष्ट;
+        - :value: 68
+          :rule: अडुसष्ट;
+        - :value: 69
+          :rule: एकोणसत्तर;
+        - :value: 70
+          :rule: सत्तर;
+        - :value: 71
+          :rule: एकाहत्तर;
+        - :value: 72
+          :rule: बाहत्तर;
+        - :value: 73
+          :rule: त्र्याहत्तर;
+        - :value: 74
+          :rule: चौर्‍याहत्तर;
+        - :value: 75
+          :rule: पंच्याहत्तर;
+        - :value: 76
+          :rule: शहात्तर;
+        - :value: 77
+          :rule: सत्त्याहत्तर;
+        - :value: 78
+          :rule: अठ्ठ्याहत्तर;
+        - :value: 79
+          :rule: एकोणऐंशी;
+        - :value: 80
+          :rule: ऐंशी;
+        - :value: 81
+          :rule: एक्क्याऐंशी;
+        - :value: 82
+          :rule: ब्याऐंशी;
+        - :value: 83
+          :rule: त्र्याऐंशी;
+        - :value: 84
+          :rule: चौर्‍याऐंशी;
+        - :value: 85
+          :rule: पंच्याऐंशी;
+        - :value: 86
+          :rule: शहाऐंशी;
+        - :value: 87
+          :rule: सत्त्याऐंशी;
+        - :value: 88
+          :rule: अठ्ठ्याऐंशी;
+        - :value: 89
+          :rule: एकोणनव्वद;
+        - :value: 90
+          :rule: नव्वद;
+        - :value: 91
+          :rule: एक्याण्णव;
+        - :value: 92
+          :rule: ब्याण्णव;
+        - :value: 93
+          :rule: त्र्याण्णव;
+        - :value: 94
+          :rule: चौर्‍याण्णव;
+        - :value: 95
+          :rule: पंच्याण्णव;
+        - :value: 96
+          :rule: शहाण्णव;
+        - :value: 97
+          :rule: सत्त्याण्णव;
+        - :value: 98
+          :rule: अठ्ठ्याण्णव;
+        - :value: 99
+          :rule: नव्व्याण्णव;
+        - :value: 100
+          :rule: शंभर;
+        - :value: 101
+          :rule: एकशे >>;
+        - :value: 200
+          :rule: दोनशे[ >>];
+        - :value: 300
+          :rule: तीनशे[ >>];
+        - :value: 400
+          :rule: चारशे[ >>];
+        - :value: 500
+          :rule: पाचशे[ >>];
+        - :value: 600
+          :rule: सहाशे[ >>];
+        - :value: 700
+          :rule: सातशे[ >>];
+        - :value: 800
+          :rule: आठशे[ >>];
+        - :value: 900
+          :rule: नऊशे[ >>];
+        - :value: 1000
+          :rule: "<< हजार[ >>];"
+        - :value: 100000
+          :rule: "<< लाख[ >>];"
+        - :value: 10000000
+          :rule: "<< कोटी[ >>];"
+        - :value: 1000000000
+          :rule: "<< अब्ज[ >>];"
+        - :value: 100000000000
+          :rule: "<< खर्व[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##,##0=;"
+      - :type: spellout-ordinal-masculine
+        :rules:
+        - :value: "-x"
+          :rule: उणे >>;
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: Inf
+          :rule: अनंतवा;
+        - :value: 0
+          :rule: शून्यवा;
+        - :value: 1
+          :rule: पहिला;
+        - :value: 2
+          :rule: दुसरा;
+        - :value: 3
+          :rule: तिसरा;
+        - :value: 4
+          :rule: चौथा;
+        - :value: 5
+          :rule: पाचवा;
+        - :value: 6
+          :rule: सहावा;
+        - :value: 7
+          :rule: सातवा;
+        - :value: 8
+          :rule: आठवा;
+        - :value: 9
+          :rule: नववा;
+        - :value: 10
+          :rule: दहावा;
+        - :value: 11
+          :rule: "=%spellout-cardinal=वा;"
+        - :value: 19
+          :rule: "=%spellout-cardinal=ावा;"
+        - :value: 50
+          :rule: "=%spellout-cardinal=वा;"
+        - :value: 51
+          :rule: "=%spellout-cardinal=ावा;"
+        - :value: 79
+          :rule: "=%spellout-cardinal=वा;"
+        - :value: 89
+          :rule: "=%spellout-cardinal=ावा;"
+        - :value: 10000000
+          :rule: "=%spellout-cardinal=वा;"
+        - :value: 10000001
+          :rule: "=%spellout-cardinal=ावा;"
+        - :value: 100000000
+          :rule: "=%spellout-cardinal=वा;"
+        - :value: 100000001
+          :rule: "=%spellout-cardinal=ावा;"
+      - :type: spellout-ordinal-feminine
+        :rules:
+        - :value: "-x"
+          :rule: उणे >>;
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: Inf
+          :rule: अनंतवी;
+        - :value: 0
+          :rule: शून्यवी;
+        - :value: 1
+          :rule: पहिली;
+        - :value: 2
+          :rule: दुसरी;
+        - :value: 3
+          :rule: तिसरी;
+        - :value: 4
+          :rule: चौथी;
+        - :value: 5
+          :rule: पाचवी;
+        - :value: 6
+          :rule: सहावी;
+        - :value: 7
+          :rule: सातवी;
+        - :value: 8
+          :rule: आठवी;
+        - :value: 9
+          :rule: नववी;
+        - :value: 10
+          :rule: दहावी;
+        - :value: 11
+          :rule: "=%spellout-cardinal=वी;"
+        - :value: 19
+          :rule: "=%spellout-cardinal=ावी;"
+        - :value: 50
+          :rule: "=%spellout-cardinal=वी;"
+        - :value: 51
+          :rule: "=%spellout-cardinal=ावी;"
+        - :value: 79
+          :rule: "=%spellout-cardinal=वी;"
+        - :value: 89
+          :rule: "=%spellout-cardinal=ावी;"
+        - :value: 10000000
+          :rule: "=%spellout-cardinal=वी;"
+        - :value: 10000001
+          :rule: "=%spellout-cardinal=ावी;"
+        - :value: 100000000
+          :rule: "=%spellout-cardinal=वी;"
+        - :value: 100000001
+          :rule: "=%spellout-cardinal=ावी;"
+      - :type: spellout-ordinal-neuter
+        :rules:
+        - :value: "-x"
+          :rule: उणे >>;
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: Inf
+          :rule: अनंतवे;
+        - :value: 0
+          :rule: शून्यवे;
+        - :value: 1
+          :rule: पहिले;
+        - :value: 2
+          :rule: दुसरे;
+        - :value: 3
+          :rule: तिसरे;
+        - :value: 4
+          :rule: चौथे;
+        - :value: 5
+          :rule: पाचवे;
+        - :value: 6
+          :rule: सहावे;
+        - :value: 7
+          :rule: सातवे;
+        - :value: 8
+          :rule: आठवे;
+        - :value: 9
+          :rule: नववे;
+        - :value: 10
+          :rule: दहावे;
+        - :value: 11
+          :rule: "=%spellout-cardinal=वे;"
+        - :value: 19
+          :rule: "=%spellout-cardinal=ावे;"
+        - :value: 50
+          :rule: "=%spellout-cardinal=वे;"
+        - :value: 51
+          :rule: "=%spellout-cardinal=ावे;"
+        - :value: 79
+          :rule: "=%spellout-cardinal=वे;"
+        - :value: 89
+          :rule: "=%spellout-cardinal=ावे;"
+        - :value: 10000000
+          :rule: "=%spellout-cardinal=वे;"
+        - :value: 10000001
+          :rule: "=%spellout-cardinal=ावे;"
+        - :value: 100000000
+          :rule: "=%spellout-cardinal=वे;"
+        - :value: 100000001
+          :rule: "=%spellout-cardinal=ावे;"
+    - :type: OrdinalRules
+      :ruleset:
+      - :type: digits-ordinal-masculine
+        :rules:
+        - :value: "-x"
+          :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: 0
+          :rule: "=#,##,##0=$(ordinal,one{ला}two{रा}few{था}other{वा})$;"
+      - :type: digits-ordinal-feminine
+        :rules:
+        - :value: "-x"
+          :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: 0
+          :rule: "=#,##,##0=$(ordinal,one{ली}two{री}few{थी}other{वी})$;"
+      - :type: digits-ordinal-neuter
+        :rules:
+        - :value: "-x"
+          :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: 0
+          :rule: "=#,##,##0=$(ordinal,one{ले}two{रे}few{थे}other{वे})$;"
+      - :type: digits-ordinal
+        :rules:
+        - :value: 0
+          :rule: "=%digits-ordinal-masculine=;"

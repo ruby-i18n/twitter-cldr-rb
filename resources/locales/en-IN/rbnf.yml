@@ -18,7 +18,7 @@
         - :value: "-x"
           :rule: minus >>;
         - :value: x.x
-          :rule: "=#,##0.#=;"
+          :rule: "=0.#=;"
         - :value: 0
           :rule: "=%spellout-numbering=;"
         - :value: 1010
@@ -237,26 +237,17 @@
           :rule: "<< quadrillion[>%%commas>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
-      - :type: tieth
+      - :type: digits-ordinal
         :rules:
         - :value: 0
-          :rule: tieth;
-        - :value: 1
-          :rule: ty-=%spellout-ordinal=;
-        :access: private
-      - :type: th
-        :rules:
-        - :value: 0
-          :rule: th;
-        - :value: 1
-          :rule: " =%spellout-ordinal=;"
+          :rule: "=#,##0=$(ordinal,one{st}two{nd}few{rd}other{th})$;"
         :access: private
       - :type: spellout-ordinal
         :rules:
         - :value: "-x"
           :rule: minus >>;
         - :value: x.x
-          :rule: "=#,##0.#=;"
+          :rule: "=0.#=;"
         - :value: Inf
           :rule: infinitieth;
         - :value: 0
@@ -288,35 +279,35 @@
         - :value: 13
           :rule: "=%spellout-numbering=th;"
         - :value: 20
-          :rule: twen>%%tieth>;
+          :rule: twent[y->>|ieth];
         - :value: 30
-          :rule: thir>%%tieth>;
+          :rule: thirt[y->>|ieth];
         - :value: 40
-          :rule: for>%%tieth>;
+          :rule: fort[y->>|ieth];
         - :value: 50
-          :rule: fif>%%tieth>;
+          :rule: fift[y->>|ieth];
         - :value: 60
-          :rule: six>%%tieth>;
+          :rule: sixt[y->>|ieth];
         - :value: 70
-          :rule: seven>%%tieth>;
+          :rule: sevent[y->>|ieth];
         - :value: 80
-          :rule: eigh>%%tieth>;
+          :rule: eight[y->>|ieth];
         - :value: 90
-          :rule: nine>%%tieth>;
+          :rule: ninet[y->>|ieth];
         - :value: 100
-          :rule: "<%spellout-numbering< hundred>%%th>;"
+          :rule: "<%spellout-numbering< hundred[ >>|th];"
         - :value: 1000
-          :rule: "<%spellout-numbering< thousand>%%th>;"
+          :rule: "<%spellout-numbering< thousand[ >>|th];"
         - :value: 1000000
-          :rule: "<%spellout-numbering< million>%%th>;"
+          :rule: "<%spellout-numbering< million[ >>|th];"
         - :value: 1000000000
-          :rule: "<%spellout-numbering< billion>%%th>;"
+          :rule: "<%spellout-numbering< billion[ >>|th];"
         - :value: 1000000000000
-          :rule: "<%spellout-numbering< trillion>%%th>;"
+          :rule: "<%spellout-numbering< trillion[ >>|th];"
         - :value: 1000000000000000
-          :rule: "<%spellout-numbering< quadrillion>%%th>;"
+          :rule: "<%spellout-numbering< quadrillion[ >>|th];"
         - :value: 1000000000000000000
-          :rule: "=#,##0=$(ordinal,one{st}two{nd}few{rd}other{th})$;"
+          :rule: "=%%digits-ordinal=;"
       - :type: and-o
         :rules:
         - :value: 0
@@ -344,7 +335,7 @@
         - :value: "-x"
           :rule: minus >>;
         - :value: x.x
-          :rule: "=#,##0.#=;"
+          :rule: "=0.#=;"
         - :value: Inf
           :rule: infinitieth;
         - :value: 0
@@ -365,4 +356,4 @@
         - :value: 1000000000000000
           :rule: "<%spellout-numbering-verbose< quadrillion>%%commas-o>;"
         - :value: 1000000000000000000
-          :rule: "=#,##0=$(ordinal,one{st}two{nd}few{rd}other{th})$;"
+          :rule: "=%%digits-ordinal=;"

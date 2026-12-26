@@ -10,12 +10,35 @@
           :rule: "=0.0=;"
         - :value: 0
           :rule: "=%spellout-numbering=;"
+      - :type: tens-prefix
+        :rules:
+        - :value: 2
+          :rule: vint;
+        - :value: 3
+          :rule: trent;
+        - :value: 4
+          :rule: quarant;
+        - :value: 5
+          :rule: cinquant;
+        - :value: 6
+          :rule: seixant;
+        - :value: 7
+          :rule: setant;
+        - :value: 8
+          :rule: vuitant;
+        - :value: 9
+          :rule: norant;
+        :access: private
       - :type: spellout-numbering
         :rules:
         - :value: "-x"
           :rule: menys >>;
         - :value: x.x
+          :rule: "<< punt >>;"
+        - :value: x,x
           :rule: "<< coma >>;"
+        - :value: Inf
+          :rule: infinitat;
         - :value: 0
           :rule: zero;
         - :value: 1
@@ -25,19 +48,7 @@
         - :value: 20
           :rule: vint[-i->>];
         - :value: 30
-          :rule: trenta[->>];
-        - :value: 40
-          :rule: quaranta[->>];
-        - :value: 50
-          :rule: cinquanta[->>];
-        - :value: 60
-          :rule: seixanta[->>];
-        - :value: 70
-          :rule: setanta[->>];
-        - :value: 80
-          :rule: vuitanta[->>];
-        - :value: 90
-          :rule: noranta[->>];
+          :rule: "<%%tens-prefix<a[->>];"
         - :value: 100
           :rule: cent[ >>];
         - :value: 200
@@ -61,7 +72,11 @@
         - :value: "-x"
           :rule: menys >>;
         - :value: x.x
+          :rule: "<< punt >>;"
+        - :value: x,x
           :rule: "<< coma >>;"
+        - :value: Inf
+          :rule: infinit;
         - :value: 0
           :rule: zero;
         - :value: 1
@@ -105,19 +120,7 @@
         - :value: 20
           :rule: vint[-i->>];
         - :value: 30
-          :rule: trenta[->>];
-        - :value: 40
-          :rule: quaranta[->>];
-        - :value: 50
-          :rule: cinquanta[->>];
-        - :value: 60
-          :rule: seixanta[->>];
-        - :value: 70
-          :rule: setanta[->>];
-        - :value: 80
-          :rule: vuitanta[->>];
-        - :value: 90
-          :rule: noranta[->>];
+          :rule: "<%%tens-prefix<a[->>];"
         - :value: 100
           :rule: cent[ >>];
         - :value: 200
@@ -141,7 +144,11 @@
         - :value: "-x"
           :rule: menys >>;
         - :value: x.x
+          :rule: "<< punt >>;"
+        - :value: x,x
           :rule: "<< coma >>;"
+        - :value: Inf
+          :rule: infinita;
         - :value: 0
           :rule: zero;
         - :value: 1
@@ -153,19 +160,7 @@
         - :value: 20
           :rule: vint[-i->>];
         - :value: 30
-          :rule: trenta[->>];
-        - :value: 40
-          :rule: quaranta[->>];
-        - :value: 50
-          :rule: cinquanta[->>];
-        - :value: 60
-          :rule: seixanta[->>];
-        - :value: 70
-          :rule: setanta[->>];
-        - :value: 80
-          :rule: vuitanta[->>];
-        - :value: 90
-          :rule: noranta[->>];
+          :rule: "<%%tens-prefix<a[->>];"
         - :value: 100
           :rule: cent[ >>];
         - :value: 200
@@ -186,8 +181,6 @@
           :rule: "=#,##0=;"
       - :type: spellout-ordinal-masculine-large
         :rules:
-        - :value: 0
-          :rule: ";"
         - :value: 1
           :rule: unè;
         - :value: 2
@@ -218,7 +211,7 @@
         - :value: "-x"
           :rule: menys >>;
         - :value: x.x
-          :rule: "=#,##0.#=;"
+          :rule: "=0.#=;"
         - :value: 0
           :rule: zeroè;
         - :value: 1
@@ -260,37 +253,9 @@
         - :value: 19
           :rule: dinovè;
         - :value: 20
-          :rule: vintè;
-        - :value: 21
-          :rule: vint-i->>;
+          :rule: "[vint-i->%%spellout-ordinal-masculine-large>|vintè];"
         - :value: 30
-          :rule: trentè;
-        - :value: 31
-          :rule: trenta->>;
-        - :value: 40
-          :rule: quarantè;
-        - :value: 41
-          :rule: quaranta->>;
-        - :value: 50
-          :rule: cinquantè;
-        - :value: 51
-          :rule: cinquanta->>;
-        - :value: 60
-          :rule: seixantè;
-        - :value: 61
-          :rule: seixanta->>;
-        - :value: 70
-          :rule: setantè;
-        - :value: 71
-          :rule: setanta->>;
-        - :value: 80
-          :rule: vuitantè;
-        - :value: 81
-          :rule: vuitanta->>;
-        - :value: 90
-          :rule: norantè;
-        - :value: 91
-          :rule: noranta->>;
+          :rule: "[<%%tens-prefix<a->%%spellout-ordinal-masculine-large>|<%%tens-prefix<è];"
         - :value: 100
           :rule: cent>%%spellout-ordinal-masculine-cont>;
         - :value: 200
@@ -300,7 +265,9 @@
         - :value: 2000
           :rule: "<%spellout-cardinal-masculine< mil>%%spellout-ordinal-masculine-cont>;"
         - :value: 1000000
-          :rule: un milion>%%spellout-ordinal-masculine-cont>;
+          :rule: milion>%%spellout-ordinal-masculine-cont>;
+        - :value: 1000001
+          :rule: un milió>%%spellout-ordinal-masculine-cont>;
         - :value: 2000000
           :rule: "<%spellout-cardinal-masculine< milion>%%spellout-ordinal-masculine-conts>;"
         - :value: 1000000000000
@@ -311,8 +278,6 @@
           :rule: "=#,##0=è;"
       - :type: spellout-ordinal-feminine-large
         :rules:
-        - :value: 0
-          :rule: ";"
         - :value: 1
           :rule: unena;
         - :value: 2
@@ -343,7 +308,7 @@
         - :value: "-x"
           :rule: menys >>;
         - :value: x.x
-          :rule: "=#,##0.#=;"
+          :rule: "=0.#=;"
         - :value: 0
           :rule: zerona;
         - :value: 1
@@ -385,37 +350,9 @@
         - :value: 19
           :rule: dinovena;
         - :value: 20
-          :rule: vintena;
-        - :value: 21
-          :rule: vint-i->>;
+          :rule: "[vint-i->%%spellout-ordinal-feminine-large>|vintena];"
         - :value: 30
-          :rule: trentena;
-        - :value: 31
-          :rule: trenta->>;
-        - :value: 40
-          :rule: quarantena;
-        - :value: 41
-          :rule: quaranta->>;
-        - :value: 50
-          :rule: cinquantena;
-        - :value: 51
-          :rule: cinquanta->>;
-        - :value: 60
-          :rule: seixantena;
-        - :value: 61
-          :rule: seixanta->>;
-        - :value: 70
-          :rule: setantena;
-        - :value: 71
-          :rule: setanta->>;
-        - :value: 80
-          :rule: vuitantena;
-        - :value: 81
-          :rule: vuitanta->>;
-        - :value: 90
-          :rule: norantena;
-        - :value: 91
-          :rule: noranta->>;
+          :rule: "[<%%tens-prefix<a->%%spellout-ordinal-feminine-large>|<%%tens-prefix<ena];"
         - :value: 100
           :rule: cent>%%spellout-ordinal-feminine-cont>;
         - :value: 200
@@ -423,9 +360,11 @@
         - :value: 1000
           :rule: mil>%%spellout-ordinal-feminine-cont>;
         - :value: 2000
-          :rule: "<%spellout-cardinal-masculine< mil>%%spellout-ordinal-feminine-conts>;"
+          :rule: "<%spellout-cardinal-masculine< mil>%%spellout-ordinal-feminine-cont>;"
         - :value: 1000000
-          :rule: un milion>%%spellout-ordinal-feminine-cont>;
+          :rule: milion>%%spellout-ordinal-feminine-cont>;
+        - :value: 1000001
+          :rule: un milió>%%spellout-ordinal-feminine-cont>;
         - :value: 2000000
           :rule: "<%spellout-cardinal-masculine< milion>%%spellout-ordinal-feminine-conts>;"
         - :value: 1000000000000
@@ -434,14 +373,99 @@
           :rule: "<%spellout-cardinal-masculine< bilion>%%spellout-ordinal-feminine-conts>;"
         - :value: 1000000000000000000
           :rule: "=#,##0=a;"
+      - :type: spellout-ordinal-masculine-large-plural
+        :rules:
+        - :value: 1
+          :rule: unens;
+        - :value: 2
+          :rule: dosens;
+        - :value: 3
+          :rule: tresens;
+        - :value: 4
+          :rule: quatrens;
+        - :value: 5
+          :rule: "=%spellout-ordinal-masculine-plural=;"
+        :access: private
+      - :type: spellout-ordinal-masculine-cont-plural
+        :rules:
+        - :value: 0
+          :rule: ens;
+        - :value: 1
+          :rule: " =%%spellout-ordinal-masculine-large-plural=;"
+        :access: private
+      - :type: spellout-ordinal-masculine-conts-plural
+        :rules:
+        - :value: 0
+          :rule: ens;
+        - :value: 1
+          :rule: s =%%spellout-ordinal-masculine-large-plural=;
+        :access: private
       - :type: spellout-ordinal-masculine-plural
         :rules:
+        - :value: "-x"
+          :rule: menys >>;
+        - :value: x.x
+          :rule: "=0.#=;"
         - :value: 0
           :rule: "=%spellout-ordinal-masculine=s;"
+        - :value: 5
+          :rule: cinquens;
+        - :value: 6
+          :rule: sisens;
+        - :value: 7
+          :rule: setens;
+        - :value: 8
+          :rule: vuitens;
+        - :value: 9
+          :rule: novens;
+        - :value: 10
+          :rule: desens;
+        - :value: 11
+          :rule: onzens;
+        - :value: 12
+          :rule: dotzens;
+        - :value: 13
+          :rule: tretzens;
+        - :value: 14
+          :rule: catorzens;
+        - :value: 15
+          :rule: quinzens;
+        - :value: 16
+          :rule: setzens;
+        - :value: 17
+          :rule: dissetens;
+        - :value: 18
+          :rule: divuitens;
+        - :value: 19
+          :rule: dinovens;
+        - :value: 20
+          :rule: "[vint-i->%%spellout-ordinal-masculine-large-plural>|vintens];"
+        - :value: 30
+          :rule: "[<%%tens-prefix<a->%%spellout-ordinal-masculine-large-plural>|<%%tens-prefix<ens];"
+        - :value: 100
+          :rule: cent>%%spellout-ordinal-masculine-cont-plural>;
+        - :value: 200
+          :rule: "<%spellout-cardinal-masculine<-cent>%%spellout-ordinal-masculine-conts-plural>;"
+        - :value: 1000
+          :rule: mil>%%spellout-ordinal-masculine-cont-plural>;
+        - :value: 2000
+          :rule: "<%spellout-cardinal-masculine< mil>%%spellout-ordinal-masculine-cont-plural>;"
+        - :value: 1000000
+          :rule: milionens;
+        - :value: 1000001
+          :rule: un milió>%%spellout-ordinal-masculine-cont-plural>;
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milion>%%spellout-ordinal-masculine-conts-plural>;"
+        - :value: 1000000000000
+          :rule: bilionens;
+        - :value: 1000000000001
+          :rule: un bilió>%%spellout-ordinal-masculine-cont-plural>;
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilion>%%spellout-ordinal-masculine-conts-plural>;"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=ens;"
       - :type: spellout-ordinal-feminine-large-plural
         :rules:
-        - :value: 0
-          :rule: ";"
         - :value: 1
           :rule: unenes;
         - :value: 2
@@ -472,7 +496,7 @@
         - :value: "-x"
           :rule: menys >>;
         - :value: x.x
-          :rule: "=#,##0.#=;"
+          :rule: "=0.#=;"
         - :value: 0
           :rule: zeroenes;
         - :value: 1
@@ -514,37 +538,9 @@
         - :value: 19
           :rule: dinovenes;
         - :value: 20
-          :rule: vintenes;
-        - :value: 21
-          :rule: vint-i->%%spellout-ordinal-feminine-large-plural>;
+          :rule: "[vint-i->%%spellout-ordinal-feminine-large-plural>|vintenes];"
         - :value: 30
-          :rule: trentenes;
-        - :value: 31
-          :rule: trenta->%%spellout-ordinal-feminine-large-plural>;
-        - :value: 40
-          :rule: quarantenes;
-        - :value: 41
-          :rule: quaranta->%%spellout-ordinal-feminine-large-plural>;
-        - :value: 50
-          :rule: cinquantenes;
-        - :value: 51
-          :rule: cinquanta->%%spellout-ordinal-feminine-large-plural>;
-        - :value: 60
-          :rule: seixantenes;
-        - :value: 61
-          :rule: seixanta->%%spellout-ordinal-feminine-large-plural>;
-        - :value: 70
-          :rule: setantenes;
-        - :value: 71
-          :rule: setanta->%%spellout-ordinal-feminine-large-plural>;
-        - :value: 80
-          :rule: vuitantenes;
-        - :value: 81
-          :rule: vuitanta->%%spellout-ordinal-feminine-large-plural>;
-        - :value: 90
-          :rule: norantenes;
-        - :value: 91
-          :rule: noranta->%%spellout-ordinal-feminine-large-plural>;
+          :rule: "[<%%tens-prefix<a->%%spellout-ordinal-feminine-large-plural>|<%%tens-prefix<enes];"
         - :value: 100
           :rule: cent>%%spellout-ordinal-feminine-cont-plural>;
         - :value: 200

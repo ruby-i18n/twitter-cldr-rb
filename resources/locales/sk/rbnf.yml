@@ -12,6 +12,8 @@
           :rule: "=%spellout-numbering=;"
       - :type: spellout-numbering
         :rules:
+        - :value: Inf
+          :rule: nekonečno;
         - :value: 0
           :rule: "=%spellout-cardinal-masculine=;"
       - :type: spellout-cardinal-masculine
@@ -20,6 +22,8 @@
           :rule: mínus >>;
         - :value: x.x
           :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečný;
         - :value: 0
           :rule: nula;
         - :value: 1
@@ -69,20 +73,25 @@
         - :value: 50
           :rule: "<<desiat[­>>];"
         - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
           :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
         - :value: 1000
-          :rule: "<%spellout-cardinal-feminine< tisíc[ >>];"
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{tisíc}few{tisíce}other{tisíc})$[
+            >>];"
         - :value: 1000000
           :rule: "<%spellout-cardinal-masculine< $(cardinal,one{milión}few{milióny}other{miliónov})$[
             >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{miliarda}few{miliardy}other{miliardov})$[
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{miliarda}few{miliardy}other{miliárd})$[
             >>];"
         - :value: 1000000000000
           :rule: "<%spellout-cardinal-masculine< $(cardinal,one{bilión}few{bilióny}other{biliónov})$[
             >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{biliarda}few{biliardy}other{biliardov})$[
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{biliarda}few{biliardy}other{biliárd})$[
             >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
@@ -92,6 +101,8 @@
           :rule: mínus >>;
         - :value: x.x
           :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečné;
         - :value: 0
           :rule: nula;
         - :value: 1
@@ -109,20 +120,25 @@
         - :value: 50
           :rule: "<<desiat[­>>];"
         - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
           :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
         - :value: 1000
-          :rule: "<%spellout-cardinal-feminine< tisíc[ >>];"
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{tisíc}few{tisíce}other{tisíc})$[
+            >>];"
         - :value: 1000000
           :rule: "<%spellout-cardinal-masculine< $(cardinal,one{milión}few{milióny}other{miliónov})$[
             >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{miliarda}few{miliardy}other{miliardov})$[
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{miliarda}few{miliardy}other{miliárd})$[
             >>];"
         - :value: 1000000000000
           :rule: "<%spellout-cardinal-masculine< $(cardinal,one{bilión}few{bilióny}other{biliónov})$[
             >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{biliarda}few{biliardy}other{biliardov})$[
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{biliarda}few{biliardy}other{biliárd})$[
             >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
@@ -132,6 +148,8 @@
           :rule: mínus >>;
         - :value: x.x
           :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečná;
         - :value: 0
           :rule: nula;
         - :value: 1
@@ -149,20 +167,1556 @@
         - :value: 50
           :rule: "<<desiat[­>>];"
         - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
           :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
         - :value: 1000
-          :rule: "<%spellout-cardinal-feminine< tisíc[ >>];"
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{tisíc}few{tisíce}other{tisíc})$[
+            >>];"
         - :value: 1000000
           :rule: "<%spellout-cardinal-masculine< $(cardinal,one{milión}few{milióny}other{miliónov})$[
             >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{miliarda}few{miliardy}other{miliardov})$[
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{miliarda}few{miliardy}other{miliárd})$[
             >>];"
         - :value: 1000000000000
           :rule: "<%spellout-cardinal-masculine< $(cardinal,one{bilión}few{bilióny}other{biliónov})$[
             >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{biliarda}few{biliardy}other{biliardov})$[
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{biliarda}few{biliardy}other{biliárd})$[
             >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečného;
+        - :value: 0
+          :rule: nuly;
+        - :value: 1
+          :rule: jedného;
+        - :value: 2
+          :rule: dvoch;
+        - :value: 3
+          :rule: troch;
+        - :value: 4
+          :rule: štyroch;
+        - :value: 5
+          :rule: piatich;
+        - :value: 6
+          :rule: šiestich;
+        - :value: 7
+          :rule: siedmich;
+        - :value: 8
+          :rule: ôsmich;
+        - :value: 9
+          :rule: deviatich;
+        - :value: 10
+          :rule: desiatich;
+        - :value: 11
+          :rule: jedenástich;
+        - :value: 12
+          :rule: dvanástich;
+        - :value: 13
+          :rule: trinástich;
+        - :value: 14
+          :rule: štrnástich;
+        - :value: 15
+          :rule: pätnástich;
+        - :value: 16
+          :rule: šestnástich;
+        - :value: 17
+          :rule: sedemnástich;
+        - :value: 18
+          :rule: osemnástich;
+        - :value: 19
+          :rule: devätnástich;
+        - :value: 20
+          :rule: "[dvadsať­>>|dvadsiatich];"
+        - :value: 30
+          :rule: "[tridsať­>>|tridsiatich];"
+        - :value: 40
+          :rule: "[štyridsať­>>|štyridsiatich];"
+        - :value: 50
+          :rule: "[päťdesiat­>>|päťdesiatich];"
+        - :value: 60
+          :rule: "[šesťdesiat­>>|šesťdesiatich];"
+        - :value: 70
+          :rule: "[sedemdesiat­>>|sedemdesiatich];"
+        - :value: 80
+          :rule: "[osemdesiat­>>|osemdesiatich];"
+        - :value: 90
+          :rule: "[deväťdesiat­>>|deväťdesiatich];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
+        - :value: 1000
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{tisíc}few{tisícov}other{tisíc})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{milióna}few{miliónov}other{miliónov})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{miliardy}few{miliárd}other{miliárd})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{bilióna}few{biliónov}other{biliónov})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{biliardy}few{biliárd}other{biliárd})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-genitive
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+      - :type: spellout-cardinal-feminine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečnej;
+        - :value: 0
+          :rule: nuly;
+        - :value: 1
+          :rule: jednej;
+        - :value: 2
+          :rule: dvoch;
+        - :value: 3
+          :rule: troch;
+        - :value: 4
+          :rule: štyroch;
+        - :value: 5
+          :rule: piatich;
+        - :value: 6
+          :rule: šiestich;
+        - :value: 7
+          :rule: siedmich;
+        - :value: 8
+          :rule: ôsmich;
+        - :value: 9
+          :rule: deviatich;
+        - :value: 10
+          :rule: desiatich;
+        - :value: 11
+          :rule: jedenástich;
+        - :value: 12
+          :rule: dvanástich;
+        - :value: 13
+          :rule: trinástich;
+        - :value: 14
+          :rule: štrnástich;
+        - :value: 15
+          :rule: pätnástich;
+        - :value: 16
+          :rule: šestnástich;
+        - :value: 17
+          :rule: sedemnástich;
+        - :value: 18
+          :rule: osemnástich;
+        - :value: 19
+          :rule: devätnástich;
+        - :value: 20
+          :rule: "[dvadsať­>>|dvadsiatich];"
+        - :value: 30
+          :rule: "[tridsať­>>|tridsiatich];"
+        - :value: 40
+          :rule: "[štyridsať­>>|štyridsiatich];"
+        - :value: 50
+          :rule: "[päťdesiat­>>|päťdesiatich];"
+        - :value: 60
+          :rule: "[šesťdesiat­>>|šesťdesiatich];"
+        - :value: 70
+          :rule: "[sedemdesiat­>>|sedemdesiatich];"
+        - :value: 80
+          :rule: "[osemdesiat­>>|osemdesiatich];"
+        - :value: 90
+          :rule: "[deväťdesiat­>>|deväťdesiatich];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
+        - :value: 1000
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{tisíc}few{tisícov}other{tisíc})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{milióna}few{miliónov}other{miliónov})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{miliardy}few{miliárd}other{miliárd})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{bilióna}few{biliónov}other{biliónov})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{biliardy}few{biliárd}other{biliárd})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-dative
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečnému;
+        - :value: 0
+          :rule: nule;
+        - :value: 1
+          :rule: jednému;
+        - :value: 2
+          :rule: dvom;
+        - :value: 3
+          :rule: trom;
+        - :value: 4
+          :rule: štyrom;
+        - :value: 5
+          :rule: piatim;
+        - :value: 6
+          :rule: šiestim;
+        - :value: 7
+          :rule: siedmim;
+        - :value: 8
+          :rule: ôsmim;
+        - :value: 9
+          :rule: deviatim;
+        - :value: 10
+          :rule: desiatim;
+        - :value: 11
+          :rule: jedenástim;
+        - :value: 12
+          :rule: dvanástim;
+        - :value: 13
+          :rule: trinástim;
+        - :value: 14
+          :rule: štrnástim;
+        - :value: 15
+          :rule: pätnástim;
+        - :value: 16
+          :rule: šestnástim;
+        - :value: 17
+          :rule: sedemnástim;
+        - :value: 18
+          :rule: osemnástim;
+        - :value: 19
+          :rule: devätnástim;
+        - :value: 20
+          :rule: "[dvadsať­>>|dvadsiatim];"
+        - :value: 30
+          :rule: "[tridsať­>>|tridsiatim];"
+        - :value: 40
+          :rule: "[štyridsať­>>|štyridsiatim];"
+        - :value: 50
+          :rule: "[päťdesiat­>>|päťdesiatim];"
+        - :value: 60
+          :rule: "[šesťdesiat­>>|šesťdesiatim];"
+        - :value: 70
+          :rule: "[sedemdesiat­>>|sedemdesiatim];"
+        - :value: 80
+          :rule: "[osemdesiat­>>|osemdesiatim];"
+        - :value: 90
+          :rule: "[deväťdesiat­>>|deväťdesiatim];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
+        - :value: 1000
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{tisíc}few{tisícom}other{tisíc})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{miliónu}few{miliónom}other{miliónom})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{miliarde}few{miliardám}other{miliardám})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{biliónu}few{biliónom}other{biliónom})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{biliarde}few{biliardám}other{biliardám})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-dative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-dative=;"
+      - :type: spellout-cardinal-feminine-dative
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečnej;
+        - :value: 0
+          :rule: nule;
+        - :value: 1
+          :rule: jednej;
+        - :value: 2
+          :rule: dvom;
+        - :value: 3
+          :rule: trom;
+        - :value: 4
+          :rule: štyrom;
+        - :value: 5
+          :rule: piatim;
+        - :value: 6
+          :rule: šiestim;
+        - :value: 7
+          :rule: siedmim;
+        - :value: 8
+          :rule: ôsmim;
+        - :value: 9
+          :rule: deviatim;
+        - :value: 10
+          :rule: desiatim;
+        - :value: 11
+          :rule: jedenástim;
+        - :value: 12
+          :rule: dvanástim;
+        - :value: 13
+          :rule: trinástim;
+        - :value: 14
+          :rule: štrnástim;
+        - :value: 15
+          :rule: pätnástim;
+        - :value: 16
+          :rule: šestnástim;
+        - :value: 17
+          :rule: sedemnástim;
+        - :value: 18
+          :rule: osemnástim;
+        - :value: 19
+          :rule: devätnástim;
+        - :value: 20
+          :rule: "[dvadsať­>>|dvadsiatim];"
+        - :value: 30
+          :rule: "[tridsať­>>|tridsiatim];"
+        - :value: 40
+          :rule: "[štyridsať­>>|štyridsiatim];"
+        - :value: 50
+          :rule: "[päťdesiat­>>|päťdesiatim];"
+        - :value: 60
+          :rule: "[šesťdesiat­>>|šesťdesiatim];"
+        - :value: 70
+          :rule: "[sedemdesiat­>>|sedemdesiatim];"
+        - :value: 80
+          :rule: "[osemdesiat­>>|osemdesiatim];"
+        - :value: 90
+          :rule: "[deväťdesiat­>>|deväťdesiatim];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
+        - :value: 1000
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{tisíc}few{tisícom}other{tisíc})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{miliónu}few{miliónom}other{miliónom})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{miliarde}few{miliardám}other{miliardám})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{biliónu}few{biliónom}other{biliónom})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{biliarde}few{biliardám}other{biliardám})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine=;"
+      - :type: spellout-cardinal-masculine-animate-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+      - :type: spellout-cardinal-neuter-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-neuter=;"
+      - :type: spellout-cardinal-feminine-accusative
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečnú;
+        - :value: 0
+          :rule: nulu;
+        - :value: 1
+          :rule: jednu;
+        - :value: 2
+          :rule: dve;
+        - :value: 3
+          :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 20
+          :rule: dvadsať[­>>];
+        - :value: 30
+          :rule: tridsať[­>>];
+        - :value: 40
+          :rule: štyridsať[­>>];
+        - :value: 50
+          :rule: "<<desiat[­>>];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
+        - :value: 1000
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{tisíc}few{tisíce}other{tisíc})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{milión}few{milióny}other{miliónov})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{miliarda}few{miliardy}other{miliárd})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{bilión}few{bilióny}other{biliónov})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{biliarda}few{biliardy}other{biliárd})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-locative
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečnom;
+        - :value: 0
+          :rule: nule;
+        - :value: 1
+          :rule: jednom;
+        - :value: 2
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+        - :value: 20
+          :rule: "[dvadsať­>>|dvadsiatich];"
+        - :value: 30
+          :rule: "[tridsať­>>|tridsiatich];"
+        - :value: 40
+          :rule: "[štyridsať­>>|štyridsiatich];"
+        - :value: 50
+          :rule: "[päťdesiat­>>|päťdesiatich];"
+        - :value: 60
+          :rule: "[šesťdesiat­>>|šesťdesiatich];"
+        - :value: 70
+          :rule: "[sedemdesiat­>>|sedemdesiatich];"
+        - :value: 80
+          :rule: "[osemdesiat­>>|osemdesiatich];"
+        - :value: 90
+          :rule: "[deväťdesiat­>>|deväťdesiatich];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
+        - :value: 1000
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{tisíc}few{tisícoch}other{tisícoch})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{milióne}few{miliónoch}other{miliónoch})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{miliarde}few{miliardách}other{miliardách})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{bilióne}few{biliónoch}other{biliónoch})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{biliarde}few{biliardách}other{biliardách})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-locative=;"
+      - :type: spellout-cardinal-feminine-locative
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečnej;
+        - :value: 0
+          :rule: nule;
+        - :value: 1
+          :rule: jednej;
+        - :value: 2
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+        - :value: 20
+          :rule: "[dvadsať­>>|dvadsiatich];"
+        - :value: 30
+          :rule: "[tridsať­>>|tridsiatich];"
+        - :value: 40
+          :rule: "[štyridsať­>>|štyridsiatich];"
+        - :value: 50
+          :rule: "[päťdesiat­>>|päťdesiatich];"
+        - :value: 60
+          :rule: "[šesťdesiat­>>|šesťdesiatich];"
+        - :value: 70
+          :rule: "[sedemdesiat­>>|sedemdesiatich];"
+        - :value: 80
+          :rule: "[osemdesiat­>>|osemdesiatich];"
+        - :value: 90
+          :rule: "[deväťdesiat­>>|deväťdesiatich];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
+        - :value: 1000
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{tisíc}few{tisícoch}other{tisícoch})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{milióne}few{miliónoch}other{miliónoch})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{miliarde}few{miliardách}other{miliardách})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{bilióne}few{biliónoch}other{biliónoch})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{biliarde}few{biliardách}other{biliardách})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečným;
+        - :value: 0
+          :rule: nulou;
+        - :value: 1
+          :rule: jedným;
+        - :value: 2
+          :rule: dvoma;
+        - :value: 3
+          :rule: troma;
+        - :value: 4
+          :rule: štyrmi;
+        - :value: 5
+          :rule: piatimi;
+        - :value: 6
+          :rule: šiestimi;
+        - :value: 7
+          :rule: siedmimi;
+        - :value: 8
+          :rule: ôsmimi;
+        - :value: 9
+          :rule: deviatimi;
+        - :value: 10
+          :rule: desiatimi;
+        - :value: 11
+          :rule: jedenástimi;
+        - :value: 12
+          :rule: dvanástimi;
+        - :value: 13
+          :rule: trinástimi;
+        - :value: 14
+          :rule: štrnástimi;
+        - :value: 15
+          :rule: pätnástimi;
+        - :value: 16
+          :rule: šestnástimi;
+        - :value: 17
+          :rule: sedemnástimi;
+        - :value: 18
+          :rule: osemnástimi;
+        - :value: 19
+          :rule: devätnástimi;
+        - :value: 20
+          :rule: "[dvadsať­>>|dvadsiatimi];"
+        - :value: 30
+          :rule: "[tridsať­>>|tridsiatimi];"
+        - :value: 40
+          :rule: "[štyridsať­>>|štyridsiatimi];"
+        - :value: 50
+          :rule: "[päťdesiat­>>|päťdesiatimi];"
+        - :value: 60
+          :rule: "[šesťdesiat­>>|šesťdesiatimi];"
+        - :value: 70
+          :rule: "[sedemdesiat­>>|sedemdesiatimi];"
+        - :value: 80
+          :rule: "[osemdesiat­>>|osemdesiatimi];"
+        - :value: 90
+          :rule: "[deväťdesiat­>>|deväťdesiatimi];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
+        - :value: 1000
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{tisícom}few{tisícmi}other{tisícmi})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{miliónom}few{miliónmi}other{miliónmi})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{miliardou}few{miliardami}other{miliardami})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{biliónom}few{biliónmi}other{biliónmi})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{biliardou}few{biliardami}other{biliardami})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-instrumental
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-instrumental=;"
+      - :type: spellout-cardinal-feminine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "<< čiarka >>;"
+        - :value: Inf
+          :rule: nekonečnou;
+        - :value: 0
+          :rule: nulou;
+        - :value: 1
+          :rule: jednou;
+        - :value: 2
+          :rule: "=%spellout-cardinal-masculine-instrumental=;"
+        - :value: 20
+          :rule: "[dvadsať­>>|dvadsiatimi];"
+        - :value: 30
+          :rule: "[tridsať­>>|tridsiatimi];"
+        - :value: 40
+          :rule: "[štyridsať­>>|štyridsiatimi];"
+        - :value: 50
+          :rule: "[päťdesiat­>>|päťdesiatimi];"
+        - :value: 60
+          :rule: "[šesťdesiat­>>|šesťdesiatimi];"
+        - :value: 70
+          :rule: "[sedemdesiat­>>|sedemdesiatimi];"
+        - :value: 80
+          :rule: "[osemdesiat­>>|osemdesiatimi];"
+        - :value: 90
+          :rule: "[deväťdesiat­>>|deväťdesiatimi];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­sto[ >>];"
+        - :value: 1000
+          :rule: tisíc[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{tisícom}few{tisícmi}other{tisícmi})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{miliónom}few{miliónmi}other{miliónmi})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{miliardou}few{miliardami}other{miliardami})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{biliónom}few{biliónmi}other{biliónmi})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{biliardou}few{biliardami}other{biliardami})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: ordinal-teens-stem
+        :rules:
+        - :value: 0
+          :rule: desia;
+        - :value: 1
+          :rule: jedenás;
+        - :value: 2
+          :rule: dvanás;
+        - :value: 3
+          :rule: trinás;
+        - :value: 4
+          :rule: štrnás;
+        - :value: 5
+          :rule: pätnás;
+        - :value: 6
+          :rule: šestnás;
+        - :value: 7
+          :rule: sedemnás;
+        - :value: 8
+          :rule: osemnás;
+        - :value: 9
+          :rule: devätnás;
+        :access: private
+      - :type: ordinal-tens-stem
+        :rules:
+        - :value: 1
+          :rule: desiat;
+        - :value: 2
+          :rule: dvadsiat;
+        - :value: 3
+          :rule: tridsiat;
+        - :value: 4
+          :rule: štyridsiat;
+        - :value: 5
+          :rule: päťdesiat;
+        - :value: 6
+          :rule: šesťdesiat;
+        - :value: 7
+          :rule: sedemdesiat;
+        - :value: 8
+          :rule: osemdesiat;
+        - :value: 9
+          :rule: deväťdesiat;
+        :access: private
+      - :type: spellout-ordinal-masculine
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečný;
+        - :value: 0
+          :rule: nultý;
+        - :value: 1
+          :rule: prvý;
+        - :value: 2
+          :rule: druhý;
+        - :value: 3
+          :rule: tretí;
+        - :value: 4
+          :rule: štvrtý;
+        - :value: 5
+          :rule: piaty;
+        - :value: 6
+          :rule: šiesty;
+        - :value: 7
+          :rule: siedmy;
+        - :value: 8
+          :rule: ôsmy;
+        - :value: 9
+          :rule: deviaty;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>ty;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<y[ >>];"
+        - :value: 100
+          :rule: stý[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stý[ >>];"
+        - :value: 1000
+          :rule: tisíci[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisíci[ >>];"
+        - :value: 1000000
+          :rule: milióntý[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milióntý[ >>];"
+        - :value: 1000000000
+          :rule: miliardtý[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtý[ >>];"
+        - :value: 1000000000000
+          :rule: bilióntý[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilióntý[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtý[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtý[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečné;
+        - :value: 0
+          :rule: nulté;
+        - :value: 1
+          :rule: prvé;
+        - :value: 2
+          :rule: druhé;
+        - :value: 3
+          :rule: tretie;
+        - :value: 4
+          :rule: štvrté;
+        - :value: 5
+          :rule: piate;
+        - :value: 6
+          :rule: šieste;
+        - :value: 7
+          :rule: siedme;
+        - :value: 8
+          :rule: ôsme;
+        - :value: 9
+          :rule: deviate;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>te;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<e[ >>];"
+        - :value: 100
+          :rule: sté[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­sté[ >>];"
+        - :value: 1000
+          :rule: tisície[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisície[ >>];"
+        - :value: 1000000
+          :rule: miliónte[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< miliónte[ >>];"
+        - :value: 1000000000
+          :rule: miliardté[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardté[ >>];"
+        - :value: 1000000000000
+          :rule: biliónte[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< biliónte[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardté[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardté[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-feminine
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečná;
+        - :value: 0
+          :rule: nultá;
+        - :value: 1
+          :rule: prvá;
+        - :value: 2
+          :rule: druhá;
+        - :value: 3
+          :rule: tretia;
+        - :value: 4
+          :rule: štvrtá;
+        - :value: 5
+          :rule: piata;
+        - :value: 6
+          :rule: šiesta;
+        - :value: 7
+          :rule: siedma;
+        - :value: 8
+          :rule: ôsma;
+        - :value: 9
+          :rule: deviata;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>ta;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<a[ >>];"
+        - :value: 100
+          :rule: stá[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stá[ >>];"
+        - :value: 1000
+          :rule: tisícia[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisícia[ >>];"
+        - :value: 1000000
+          :rule: miliónta[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< miliónta[ >>];"
+        - :value: 1000000000
+          :rule: miliardtá[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtá[ >>];"
+        - :value: 1000000000000
+          :rule: biliónta[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< biliónta[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtá[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtá[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-masculine-human-plural
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekoneční;
+        - :value: 0
+          :rule: nultí;
+        - :value: 1
+          :rule: prví;
+        - :value: 2
+          :rule: druhí;
+        - :value: 3
+          :rule: tretí;
+        - :value: 4
+          :rule: štvrtí;
+        - :value: 5
+          :rule: piati;
+        - :value: 6
+          :rule: šiesti;
+        - :value: 7
+          :rule: siedmi;
+        - :value: 8
+          :rule: ôsmi;
+        - :value: 9
+          :rule: deviati;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>ti;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<i[ >>];"
+        - :value: 100
+          :rule: stí[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stí[ >>];"
+        - :value: 1000
+          :rule: tisíci[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisíci[ >>];"
+        - :value: 1000000
+          :rule: milióntí[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milióntí[ >>];"
+        - :value: 1000000000
+          :rule: miliardtí[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtí[ >>];"
+        - :value: 1000000000000
+          :rule: bilióntí[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilióntí[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtí[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtí[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-masculine-plural
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter=;"
+      - :type: spellout-ordinal-neuter-plural
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter=;"
+      - :type: spellout-ordinal-feminine-plural
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter=;"
+      - :type: spellout-ordinal-masculine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečného;
+        - :value: 0
+          :rule: nultého;
+        - :value: 1
+          :rule: prvého;
+        - :value: 2
+          :rule: druhého;
+        - :value: 3
+          :rule: tretieho;
+        - :value: 4
+          :rule: štvrtého;
+        - :value: 5
+          :rule: piateho;
+        - :value: 6
+          :rule: šiesteho;
+        - :value: 7
+          :rule: siedmeho;
+        - :value: 8
+          :rule: ôsmeho;
+        - :value: 9
+          :rule: deviateho;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>teho;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<eho[ >>];"
+        - :value: 100
+          :rule: stého[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stého[ >>];"
+        - :value: 1000
+          :rule: tisícieho[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisícieho[ >>];"
+        - :value: 1000000
+          :rule: milióntého[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milióntého[ >>];"
+        - :value: 1000000000
+          :rule: miliardtého[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtého[ >>];"
+        - :value: 1000000000000
+          :rule: bilióntého[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilióntého[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtého[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtého[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter-genitive
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-genitive=;"
+      - :type: spellout-ordinal-feminine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečnej;
+        - :value: 0
+          :rule: nultej;
+        - :value: 1
+          :rule: prvej;
+        - :value: 2
+          :rule: druhej;
+        - :value: 3
+          :rule: tretej;
+        - :value: 4
+          :rule: štvrtej;
+        - :value: 5
+          :rule: piatej;
+        - :value: 6
+          :rule: šiestej;
+        - :value: 7
+          :rule: siedmej;
+        - :value: 8
+          :rule: ôsmej;
+        - :value: 9
+          :rule: deviatej;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>tej;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<ej[ >>];"
+        - :value: 100
+          :rule: stej[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stej[ >>];"
+        - :value: 1000
+          :rule: tisícej[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisícej[ >>];"
+        - :value: 1000000
+          :rule: milióntej[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milióntej[ >>];"
+        - :value: 1000000000
+          :rule: miliardtej[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtej[ >>];"
+        - :value: 1000000000000
+          :rule: bilióntej[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilióntej[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtej[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtej[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-plural-genitive
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečných;
+        - :value: 0
+          :rule: nultých;
+        - :value: 1
+          :rule: prvých;
+        - :value: 2
+          :rule: druhých;
+        - :value: 3
+          :rule: tretích;
+        - :value: 4
+          :rule: štvrtých;
+        - :value: 5
+          :rule: piatych;
+        - :value: 6
+          :rule: šiestych;
+        - :value: 7
+          :rule: siedmych;
+        - :value: 8
+          :rule: ôsmych;
+        - :value: 9
+          :rule: deviatych;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>tych;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<ych[ >>];"
+        - :value: 100
+          :rule: stých[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stých[ >>];"
+        - :value: 1000
+          :rule: tisícich[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisícich[ >>];"
+        - :value: 1000000
+          :rule: milióntých[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milióntých[ >>];"
+        - :value: 1000000000
+          :rule: miliardtých[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtých[ >>];"
+        - :value: 1000000000000
+          :rule: bilióntých[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilióntých[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtých[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtých[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-masculine-dative
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečnému;
+        - :value: 0
+          :rule: nultému;
+        - :value: 1
+          :rule: prvému;
+        - :value: 2
+          :rule: druhému;
+        - :value: 3
+          :rule: tretiemu;
+        - :value: 4
+          :rule: štvrtému;
+        - :value: 5
+          :rule: piatemu;
+        - :value: 6
+          :rule: šiestemu;
+        - :value: 7
+          :rule: siedmemu;
+        - :value: 8
+          :rule: ôsmemu;
+        - :value: 9
+          :rule: deviatemu;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>temu;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<emu[ >>];"
+        - :value: 100
+          :rule: stému[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stému[ >>];"
+        - :value: 1000
+          :rule: tisíciemu[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisíciemu[ >>];"
+        - :value: 1000000
+          :rule: milióntému[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milióntému[ >>];"
+        - :value: 1000000000
+          :rule: miliardtému[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtému[ >>];"
+        - :value: 1000000000000
+          :rule: bilióntému[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilióntému[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtému[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtému[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter-dative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-dative=;"
+      - :type: spellout-ordinal-feminine-dative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-feminine-genitive=;"
+      - :type: spellout-ordinal-plural-dative
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečným;
+        - :value: 0
+          :rule: nultým;
+        - :value: 1
+          :rule: prvým;
+        - :value: 2
+          :rule: druhým;
+        - :value: 3
+          :rule: tretím;
+        - :value: 4
+          :rule: štvrtým;
+        - :value: 5
+          :rule: piatym;
+        - :value: 6
+          :rule: šiestym;
+        - :value: 7
+          :rule: siedmym;
+        - :value: 8
+          :rule: ôsmym;
+        - :value: 9
+          :rule: deviatym;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>tym;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<ym[ >>];"
+        - :value: 100
+          :rule: stým[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stým[ >>];"
+        - :value: 1000
+          :rule: tisícim[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisícim[ >>];"
+        - :value: 1000000
+          :rule: milióntým[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milióntým[ >>];"
+        - :value: 1000000000
+          :rule: miliardtým[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtým[ >>];"
+        - :value: 1000000000000
+          :rule: bilióntým[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilióntým[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtým[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtým[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-masculine-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine=;"
+      - :type: spellout-ordinal-masculine-animate-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-genitive=;"
+      - :type: spellout-ordinal-neuter-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter=;"
+      - :type: spellout-ordinal-feminine-accusative
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečnú;
+        - :value: 0
+          :rule: nultú;
+        - :value: 1
+          :rule: prvú;
+        - :value: 2
+          :rule: druhú;
+        - :value: 3
+          :rule: tretiu;
+        - :value: 4
+          :rule: štvrtú;
+        - :value: 5
+          :rule: piatu;
+        - :value: 6
+          :rule: šiestu;
+        - :value: 7
+          :rule: siedmu;
+        - :value: 8
+          :rule: ôsmu;
+        - :value: 9
+          :rule: deviatu;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>tu;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<u[ >>];"
+        - :value: 100
+          :rule: stú[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stú[ >>];"
+        - :value: 1000
+          :rule: tisíciu[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisíciu[ >>];"
+        - :value: 1000000
+          :rule: milióntú[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milióntú[ >>];"
+        - :value: 1000000000
+          :rule: miliardtú[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtú[ >>];"
+        - :value: 1000000000000
+          :rule: bilióntú[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilióntú[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtú[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtú[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-masculine-human-plural-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-plural-genitive=;"
+      - :type: spellout-ordinal-plural-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter=;"
+      - :type: spellout-ordinal-masculine-locative
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečnom;
+        - :value: 0
+          :rule: nultom;
+        - :value: 1
+          :rule: prvom;
+        - :value: 2
+          :rule: druhom;
+        - :value: 3
+          :rule: tretom;
+        - :value: 4
+          :rule: štvrtom;
+        - :value: 5
+          :rule: piatom;
+        - :value: 6
+          :rule: šiestom;
+        - :value: 7
+          :rule: siedmom;
+        - :value: 8
+          :rule: ôsmom;
+        - :value: 9
+          :rule: deviatom;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>tom;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<om[ >>];"
+        - :value: 100
+          :rule: stom[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stom[ >>];"
+        - :value: 1000
+          :rule: tisícom[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisícom[ >>];"
+        - :value: 1000000
+          :rule: milióntom[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milióntom[ >>];"
+        - :value: 1000000000
+          :rule: miliardtom[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtom[ >>];"
+        - :value: 1000000000000
+          :rule: bilióntom[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilióntom[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtom[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtom[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-locative=;"
+      - :type: spellout-ordinal-feminine-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-feminine-genitive=;"
+      - :type: spellout-ordinal-plural-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-plural-genitive=;"
+      - :type: spellout-ordinal-masculine-instrumental
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-plural-dative=;"
+      - :type: spellout-ordinal-neuter-instrumental
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-plural-dative=;"
+      - :type: spellout-ordinal-feminine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečnou;
+        - :value: 0
+          :rule: nultou;
+        - :value: 1
+          :rule: prvou;
+        - :value: 2
+          :rule: druhou;
+        - :value: 3
+          :rule: tretou;
+        - :value: 4
+          :rule: štvrtou;
+        - :value: 5
+          :rule: piatou;
+        - :value: 6
+          :rule: šiestou;
+        - :value: 7
+          :rule: siedmou;
+        - :value: 8
+          :rule: ôsmou;
+        - :value: 9
+          :rule: deviatou;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>tou;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<ou[ >>];"
+        - :value: 100
+          :rule: stou[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stou[ >>];"
+        - :value: 1000
+          :rule: tisícou[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisícou[ >>];"
+        - :value: 1000000
+          :rule: milióntou[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milióntou[ >>];"
+        - :value: 1000000000
+          :rule: miliardtou[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtou[ >>];"
+        - :value: 1000000000000
+          :rule: bilióntou[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilióntou[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtou[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtou[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-plural-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: mínus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: Inf
+          :rule: nekonečnými;
+        - :value: 0
+          :rule: nultými;
+        - :value: 1
+          :rule: prvými;
+        - :value: 2
+          :rule: druhými;
+        - :value: 3
+          :rule: tretími;
+        - :value: 4
+          :rule: štvrtými;
+        - :value: 5
+          :rule: piatymi;
+        - :value: 6
+          :rule: šiestymi;
+        - :value: 7
+          :rule: siedmymi;
+        - :value: 8
+          :rule: ôsmymi;
+        - :value: 9
+          :rule: deviatymi;
+        - :value: 10
+          :rule: ">%%ordinal-teens-stem>tymi;"
+        - :value: 20
+          :rule: "<%%ordinal-tens-stem<ymi[ >>];"
+        - :value: 100
+          :rule: stými[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<­stými[ >>];"
+        - :value: 1000
+          :rule: tisícimi[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine<­tisícimi[ >>];"
+        - :value: 1000000
+          :rule: milióntými[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< milióntými[ >>];"
+        - :value: 1000000000
+          :rule: miliardtými[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< miliardtými[ >>];"
+        - :value: 1000000000000
+          :rule: bilióntými[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< bilióntými[ >>];"
+        - :value: 1000000000000000
+          :rule: biliardtými[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< biliardtými[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"

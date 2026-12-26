@@ -4,11 +4,6 @@
     :grouping:
     - :type: SpelloutRules
       :ruleset:
-      - :type: lenient-parse
-        :rules:
-        - :value: 0
-          :rule: "&[last primary ignorable ] << ' ' << ',' << '-' << '­';"
-        :access: private
       - :type: spellout-numbering-year
         :rules:
         - :value: "-x"
@@ -18,7 +13,7 @@
         - :value: 0
           :rule: "=%spellout-numbering=;"
         - :value: 1100
-          :rule: "<%spellout-cardinal-masculine<-cent>%%cents-m>;"
+          :rule: "<%spellout-cardinal-masculine<-cent[ >>|s];"
           :radix: 100
         - :value: 2000
           :rule: "=%spellout-numbering=;"
@@ -36,13 +31,6 @@
           :rule: et-onze;
         - :value: 12
           :rule: "=%spellout-cardinal-masculine=;"
-        :access: private
-      - :type: cents-m
-        :rules:
-        - :value: 0
-          :rule: s;
-        - :value: 1
-          :rule: " =%spellout-cardinal-masculine=;"
         :access: private
       - :type: spellout-leading
         :rules:
@@ -110,33 +98,27 @@
         - :value: 70
           :rule: septante[->%%et-un>];
         - :value: 80
-          :rule: quatre-vingt>%%cents-m>;
+          :rule: quatre-vingt[->>|s];
         - :value: 90
           :rule: nonante[->%%et-un>];
         - :value: 100
           :rule: cent[ >>];
         - :value: 200
-          :rule: "<< cent>%%cents-m>;"
+          :rule: "<< cent[ >>|s];"
         - :value: 1000
           :rule: mille[ >>];
         - :value: 2000
           :rule: "<%%spellout-leading< mille[ >>];"
         - :value: 1000000
-          :rule: un million[ >>];
-        - :value: 2000000
-          :rule: "<%%spellout-leading< millions[ >>];"
+          :rule: "<%%spellout-leading< $(cardinal,one{million}other{millions})$[ >>];"
         - :value: 1000000000
-          :rule: un milliard[ >>];
-        - :value: 2000000000
-          :rule: "<%%spellout-leading< milliards[ >>];"
+          :rule: "<%%spellout-leading< $(cardinal,one{milliard}other{milliards})$[
+            >>];"
         - :value: 1000000000000
-          :rule: un billion[ >>];
-        - :value: 2000000000000
-          :rule: "<%%spellout-leading< billions[ >>];"
+          :rule: "<%%spellout-leading< $(cardinal,one{billion}other{billions})$[ >>];"
         - :value: 1000000000000000
-          :rule: un billiard[ >>];
-        - :value: 2000000000000000
-          :rule: "<%%spellout-leading< billiards[ >>];"
+          :rule: "<%%spellout-leading< $(cardinal,one{billiard}other{billiards})$[
+            >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: et-une
@@ -149,13 +131,6 @@
           :rule: et-onze;
         - :value: 12
           :rule: "=%spellout-cardinal-feminine=;"
-        :access: private
-      - :type: cents-f
-        :rules:
-        - :value: 0
-          :rule: s;
-        - :value: 1
-          :rule: " =%spellout-cardinal-feminine=;"
         :access: private
       - :type: spellout-cardinal-feminine
         :rules:
@@ -182,33 +157,27 @@
         - :value: 70
           :rule: septante[->%%et-une>];
         - :value: 80
-          :rule: quatre-vingt>%%cents-f>;
+          :rule: quatre-vingt[->>|s];
         - :value: 90
           :rule: nonante[->%%et-une>];
         - :value: 100
           :rule: cent[ >>];
         - :value: 200
-          :rule: "<%spellout-cardinal-masculine< cent>%%cents-f>;"
+          :rule: "<%spellout-cardinal-masculine< cent[ >>|s];"
         - :value: 1000
           :rule: mille[ >>];
         - :value: 2000
           :rule: "<%%spellout-leading< mille[ >>];"
         - :value: 1000000
-          :rule: un million[ >>];
-        - :value: 2000000
-          :rule: "<%%spellout-leading< millions[ >>];"
+          :rule: "<%%spellout-leading< $(cardinal,one{million}other{millions})$[ >>];"
         - :value: 1000000000
-          :rule: un milliard[ >>];
-        - :value: 2000000000
-          :rule: "<%%spellout-leading< milliards[ >>];"
+          :rule: "<%%spellout-leading< $(cardinal,one{milliard}other{milliards})$[
+            >>];"
         - :value: 1000000000000
-          :rule: un billion[ >>];
-        - :value: 2000000000000
-          :rule: "<%%spellout-leading< billions[ >>];"
+          :rule: "<%%spellout-leading< $(cardinal,one{billion}other{billions})$[ >>];"
         - :value: 1000000000000000
-          :rule: un billiard[ >>];
-        - :value: 2000000000000000
-          :rule: "<%%spellout-leading< billiards[ >>];"
+          :rule: "<%%spellout-leading< $(cardinal,one{billiard}other{billiards})$[
+            >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: et-unieme
@@ -222,31 +191,12 @@
         - :value: 12
           :rule: "=%%spellout-ordinal=;"
         :access: private
-      - :type: cents-o
+      - :type: mille-ordinal
         :rules:
-        - :value: 0
-          :rule: ième;
         - :value: 1
-          :rule: "-=%%et-unieme=;"
+          :rule: et unième;
         - :value: 2
-          :rule: " =%%spellout-ordinal=;"
-        - :value: 11
-          :rule: "-et-onzième;"
-        - :value: 12
-          :rule: " =%%spellout-ordinal=;"
-        :access: private
-      - :type: mille-o
-        :rules:
-        - :value: 0
-          :rule: ième;
-        - :value: 1
-          :rule: e-=%%et-unieme=;
-        - :value: 2
-          :rule: e =%%spellout-ordinal=;
-        - :value: 11
-          :rule: e-et-onzième;
-        - :value: 12
-          :rule: e =%%spellout-ordinal=;
+          :rule: "=%%spellout-ordinal=;"
         :access: private
       - :type: spellout-ordinal
         :rules:
@@ -285,51 +235,45 @@
         - :value: 17
           :rule: dix->>;
         - :value: 20
-          :rule: vingtième;
-        - :value: 21
-          :rule: vingt->%%et-unieme>;
+          :rule: vingt[->%%et-unieme>|ième];
         - :value: 30
-          :rule: trentième;
-        - :value: 31
-          :rule: trente->%%et-unieme>;
+          :rule: trent[e->%%et-unieme>|ième];
         - :value: 40
-          :rule: quarantième;
-        - :value: 41
-          :rule: quarante->%%et-unieme>;
+          :rule: quarant[e->%%et-unieme>|ième];
         - :value: 50
-          :rule: cinquantième;
-        - :value: 51
-          :rule: cinquante->%%et-unieme>;
+          :rule: cinquant[e->%%et-unieme>|ième];
         - :value: 60
-          :rule: soixantième;
-        - :value: 61
-          :rule: soixante->%%et-unieme>;
+          :rule: soixant[e->%%et-unieme>|ième];
         - :value: 70
-          :rule: septantième;
-        - :value: 71
-          :rule: septante->%%et-unieme>;
+          :rule: septant[e->%%et-unieme>|ième];
         - :value: 80
-          :rule: quatre-vingt>%%cents-o>;
+          :rule: quatre-vingt[->>|ième];
         - :value: 90
-          :rule: nonantième;
-        - :value: 91
-          :rule: nonante->%%et-unieme>;
+          :rule: nonant[e->%%et-unieme>|ième];
         - :value: 100
-          :rule: cent>%%cents-o>;
+          :rule: cent[ >>|ième];
         - :value: 200
-          :rule: "<%spellout-cardinal-masculine< cent>%%cents-o>;"
+          :rule: "<%spellout-cardinal-masculine< cent[ >>|ième];"
         - :value: 1000
-          :rule: mill>%%mille-o>;
+          :rule: mill[e >%%mille-ordinal>|ième];
         - :value: 2000
-          :rule: "<%%spellout-leading< mill>%%mille-o>;"
+          :rule: "<%%spellout-leading< mill[e >%%mille-ordinal>|ième];"
         - :value: 1000000
-          :rule: "<%%spellout-leading< million>%%cents-o>;"
+          :rule: "[un million >>|un millionième];"
+        - :value: 2000000
+          :rule: "<%%spellout-leading< million[s >>|ième];"
         - :value: 1000000000
-          :rule: "<%%spellout-leading< milliard>%%cents-o>;"
+          :rule: "[un milliard >>|un milliardième];"
+        - :value: 2000000000
+          :rule: "<%%spellout-leading< milliard[s >>|ième];"
         - :value: 1000000000000
-          :rule: "<%%spellout-leading< billion>%%cents-o>;"
+          :rule: "[un billion >>|un billionième];"
+        - :value: 2000000000000
+          :rule: "<%%spellout-leading< billion[s >>|ième];"
         - :value: 1000000000000000
-          :rule: "<%%spellout-leading< billiard>%%cents-o>;"
+          :rule: "[un billiard >>|un billiardième];"
+        - :value: 2000000000000000
+          :rule: "<%%spellout-leading< billiard[s >>|ième];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
         :access: private
@@ -349,6 +293,22 @@
           :rule: premier;
         - :value: 2
           :rule: "=%%spellout-ordinal=;"
+        - :value: 1000000
+          :rule: millionième;
+        - :value: 1000001
+          :rule: "=%%spellout-ordinal=;"
+        - :value: 1000000000
+          :rule: milliardième;
+        - :value: 1000000001
+          :rule: "=%%spellout-ordinal=;"
+        - :value: 1000000000000
+          :rule: billionième;
+        - :value: 1000000000001
+          :rule: "=%%spellout-ordinal=;"
+        - :value: 1000000000000000
+          :rule: billiardième;
+        - :value: 1000000000000001
+          :rule: "=%%spellout-ordinal=;"
       - :type: spellout-ordinal-feminine-plural
         :rules:
         - :value: 0
@@ -364,4 +324,20 @@
         - :value: 1
           :rule: première;
         - :value: 2
+          :rule: "=%%spellout-ordinal=;"
+        - :value: 1000000
+          :rule: millionième;
+        - :value: 1000001
+          :rule: "=%%spellout-ordinal=;"
+        - :value: 1000000000
+          :rule: milliardième;
+        - :value: 1000000001
+          :rule: "=%%spellout-ordinal=;"
+        - :value: 1000000000000
+          :rule: billionième;
+        - :value: 1000000000001
+          :rule: "=%%spellout-ordinal=;"
+        - :value: 1000000000000000
+          :rule: billiardième;
+        - :value: 1000000000000001
           :rule: "=%%spellout-ordinal=;"

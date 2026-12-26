@@ -1,0 +1,278 @@
+---
+:kn:
+  :rbnf:
+    :grouping:
+    - :type: SpelloutRules
+      :ruleset:
+      - :type: spellout-numbering-year
+        :rules:
+        - :value: x.x
+          :rule: "=0.0=;"
+        - :value: 0
+          :rule: "=%spellout-numbering=;"
+      - :type: spellout-numbering
+        :rules:
+        - :value: Inf
+          :rule: ಅನಂತ;
+        - :value: 0
+          :rule: "=%spellout-cardinal=;"
+      - :type: spellout-cardinal
+        :rules:
+        - :value: "-x"
+          :rule: ಋಣ >>;
+        - :value: x.x
+          :rule: "<< ದಶಮಾಂಶ >>;"
+        - :value: Inf
+          :rule: ಅನಂತ;
+        - :value: 0
+          :rule: ಸೊನ್ನೆ;
+        - :value: 1
+          :rule: ಒಂದು;
+        - :value: 2
+          :rule: ಎರಡು;
+        - :value: 3
+          :rule: ಮೂರು;
+        - :value: 4
+          :rule: ನಾಲ್ಕು;
+        - :value: 5
+          :rule: ಐದು;
+        - :value: 6
+          :rule: ಆರು;
+        - :value: 7
+          :rule: ಏಳು;
+        - :value: 8
+          :rule: ಎಂಟು;
+        - :value: 9
+          :rule: ಒಂಬತ್ತು;
+        - :value: 10
+          :rule: ಹತ್ತು;
+        - :value: 11
+          :rule: ಹನ್ನೊಂದು;
+        - :value: 12
+          :rule: ಹನ್ನೆರಡು;
+        - :value: 13
+          :rule: ಹದಿಮೂರು;
+        - :value: 14
+          :rule: ಹದಿನಾಲ್ಕು;
+        - :value: 15
+          :rule: ಹದಿನೈದು;
+        - :value: 16
+          :rule: ಹದಿನಾರು;
+        - :value: 17
+          :rule: ಹದಿನೇಳು;
+        - :value: 18
+          :rule: ಹದಿನೆಂಟು;
+        - :value: 19
+          :rule: ಹತ್ತೊಂಬತ್ತು;
+        - :value: 20
+          :rule: ಇಪ್ಪತ್ತ[>%%unit-suffix>|ು];
+        - :value: 30
+          :rule: ಮೂವತ್ತ[>%%unit-suffix>|ು];
+        - :value: 40
+          :rule: ನಲವತ್ತ[>%%unit-suffix>|ು];
+        - :value: 50
+          :rule: ಐವತ್ತ[>%%unit-suffix>|ು];
+        - :value: 60
+          :rule: ಅರವತ್ತ[>%%unit-suffix>|ು];
+        - :value: 70
+          :rule: ಎಪ್ಪತ್ತ[>%%unit-suffix>|ು];
+        - :value: 80
+          :rule: ಎಂಬತ್ತ[>%%unit-suffix>|ು];
+        - :value: 90
+          :rule: ತೊಂಬತ್ತ[>%%unit-suffix>|ು];
+        - :value: 100
+          :rule: ನೂರ[ >>|ು];
+        - :value: 200
+          :rule: ಇನ್ನೂರ[ >>|ು];
+        - :value: 300
+          :rule: ಮುನ್ನೂರ[ >>|ು];
+        - :value: 400
+          :rule: ನಾನೂರ[ >>|ು];
+        - :value: 500
+          :rule: ಐನೂರ[ >>|ು];
+        - :value: 600
+          :rule: ಆರುನೂರ[ >>|ು];
+        - :value: 700
+          :rule: ಏಳುನೂರ[ >>|ು];
+        - :value: 800
+          :rule: ಎಂಟುನೂರ[ >>|ು];
+        - :value: 900
+          :rule: ಒಂಬೈನೂರ[ >>|ು];
+        - :value: 1000
+          :rule: ಸಾವಿರ[ದ >>];
+        - :value: 2000
+          :rule: "<< ಸಾವಿರ[ದ >>];"
+        - :value: 100000
+          :rule: ಒಂದು ಲಕ್ಷ[ದ >>];
+        - :value: 200000
+          :rule: "<< ಲಕ್ಷ[ದ >>];"
+        - :value: 10000000
+          :rule: ಒಂದು ಕೋಟಿ[ಯ >>];
+        - :value: 20000000
+          :rule: "<< ಕೋಟಿ[ಯ >>];"
+        - :value: 1000000000
+          :rule: ಒಂದು ಅರಬ್[ >>];
+        - :value: 2000000000
+          :rule: "<< ಅರಬ್[ >>];"
+        - :value: 100000000000
+          :rule: ಒಂದು ಖರಬ್[ >>];
+        - :value: 200000000000
+          :rule: "<< ಖರಬ್[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##,##0=;"
+      - :type: unit-suffix
+        :rules:
+        - :value: 1
+          :rule: ೊಂದು;
+        - :value: 2
+          :rule: ೆರಡು;
+        - :value: 3
+          :rule: ಮೂರು;
+        - :value: 4
+          :rule: ನಾಲ್ಕು;
+        - :value: 5
+          :rule: ೈದು;
+        - :value: 6
+          :rule: ಾರು;
+        - :value: 7
+          :rule: ೇಳು;
+        - :value: 8
+          :rule: ೆಂಟು;
+        - :value: 9
+          :rule: ೊಂಬತ್ತು;
+        :access: private
+      - :type: spellout-ordinal
+        :rules:
+        - :value: "-x"
+          :rule: ಋಣ >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: ಅನಂತನೇ;
+        - :value: 0
+          :rule: ಸೊನ್ನೆಯನೇ;
+        - :value: 1
+          :rule: ಒಂದನೇ;
+        - :value: 2
+          :rule: ಎರಡನೇ;
+        - :value: 3
+          :rule: ಮೂರನೇ;
+        - :value: 4
+          :rule: ನಾಲ್ಕನೇ;
+        - :value: 5
+          :rule: ಐದನೇ;
+        - :value: 6
+          :rule: ಆರನೇ;
+        - :value: 7
+          :rule: ಏಳನೇ;
+        - :value: 8
+          :rule: ಎಂಟನೇ;
+        - :value: 9
+          :rule: ಒಂಬತ್ತನೇ;
+        - :value: 10
+          :rule: ಹತ್ತನೇ;
+        - :value: 11
+          :rule: ಹನ್ನೊಂದನೇ;
+        - :value: 12
+          :rule: ಹನ್ನೆರಡನೇ;
+        - :value: 13
+          :rule: ಹದಿಮೂರನೇ;
+        - :value: 14
+          :rule: ಹದಿನಾಲ್ಕನೇ;
+        - :value: 15
+          :rule: ಹದಿನೈದನೇ;
+        - :value: 16
+          :rule: ಹದಿನಾರನೇ;
+        - :value: 17
+          :rule: ಹದಿನೇಳನೇ;
+        - :value: 18
+          :rule: ಹದಿನೆಂಟನೇ;
+        - :value: 19
+          :rule: ಹತ್ತೊಂಬತ್ತನೇ;
+        - :value: 20
+          :rule: ಇಪ್ಪತ್ತ[>%%unit-ordinal-suffix>|ನೇ];
+        - :value: 30
+          :rule: ಮೂವತ್ತ[>%%unit-ordinal-suffix>|ನೇ];
+        - :value: 40
+          :rule: ನಲವತ್ತ[>%%unit-ordinal-suffix>|ನೇ];
+        - :value: 50
+          :rule: ಐವತ್ತ[>%%unit-ordinal-suffix>|ನೇ];
+        - :value: 60
+          :rule: ಅರವತ್ತ[>%%unit-ordinal-suffix>|ನೇ];
+        - :value: 70
+          :rule: ಎಪ್ಪತ್ತ[>%%unit-ordinal-suffix>|ನೇ];
+        - :value: 80
+          :rule: ಎಂಬತ್ತ[>%%unit-ordinal-suffix>|ನೇ];
+        - :value: 90
+          :rule: ತೊಂಬತ್ತ[>%%unit-ordinal-suffix>|ನೇ];
+        - :value: 100
+          :rule: ನೂರ[ >>|ನೇ];
+        - :value: 200
+          :rule: ಇನ್ನೂರ[ >>|ನೇ];
+        - :value: 300
+          :rule: ಮುನ್ನೂರ[ >>|ನೇ];
+        - :value: 400
+          :rule: ನಾನೂರ[ >>|ನೇ];
+        - :value: 500
+          :rule: ಐನೂರ[ >>|ನೇ];
+        - :value: 600
+          :rule: ಆರುನೂರ[ >>|ನೇ];
+        - :value: 700
+          :rule: ಏಳುನೂರ[ >>|ನೇ];
+        - :value: 800
+          :rule: ಎಂಟುನೂರ[ >>|ನೇ];
+        - :value: 900
+          :rule: ಒಂಬೈನೂರ[ >>|ನೇ];
+        - :value: 1000
+          :rule: ಸಾವಿರ[ದ >>|ನೇ];
+        - :value: 2000
+          :rule: "<%spellout-cardinal< ಸಾವಿರ[ದ >>|ನೇ];"
+        - :value: 100000
+          :rule: ಒಂದು ಲಕ್ಷ[ದ >>|ನೇ];
+        - :value: 200000
+          :rule: "<%spellout-cardinal< ಲಕ್ಷ[ದ >>|ನೇ];"
+        - :value: 10000000
+          :rule: ಒಂದು ಕೋಟಿ[ಯ >>|ಯನೇ];
+        - :value: 20000000
+          :rule: "<%spellout-cardinal< ಕೋಟಿ[ಯ >>|ಯನೇ];"
+        - :value: 1000000000
+          :rule: ಒಂದು ಅರಬ್[ >>|ನೇ];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal< ಅರಬ್[ >>|ನೇ];"
+        - :value: 100000000000
+          :rule: ಒಂದು ಖರಬ್[ >>|ನೇ];
+        - :value: 200000000000
+          :rule: "<%spellout-cardinal< ಖರಬ್[ >>|ನೇ];"
+        - :value: 1000000000000000000
+          :rule: "=#,##,##0=ನೇ;"
+      - :type: unit-ordinal-suffix
+        :rules:
+        - :value: 1
+          :rule: ೊಂದನೇ;
+        - :value: 2
+          :rule: ೆರಡನೇ;
+        - :value: 3
+          :rule: ಮೂರನೇ;
+        - :value: 4
+          :rule: ನಾಲ್ಕನೇ;
+        - :value: 5
+          :rule: ೈದನೇ;
+        - :value: 6
+          :rule: ಾರನೇ;
+        - :value: 7
+          :rule: ೇಳನೇ;
+        - :value: 8
+          :rule: ೆಂಟನೇ;
+        - :value: 9
+          :rule: ೊಂಬತ್ತನೇ;
+        :access: private
+    - :type: OrdinalRules
+      :ruleset:
+      - :type: digits-ordinal
+        :rules:
+        - :value: "-x"
+          :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.0=ನೇ;"
+        - :value: 0
+          :rule: "=#,##,##0=ನೇ;"

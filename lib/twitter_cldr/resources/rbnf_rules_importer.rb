@@ -90,36 +90,60 @@ module TwitterCldr
         doc.xpath("//ldml/rbnf/rulesetGrouping").map do |grouping_node|
           {
             type: grouping_node.attribute("type").value,
-            ruleset: (grouping_node / "ruleset").map do |ruleset_node|
-              rule_set(ruleset_node)
-            end
+            ruleset: parse_rbnf_rules((grouping_node / "rbnfRules").first.inner_text),
           }
         end
       end
 
-      def rule_set(ruleset_node)
-        attrs = {
-          type: ruleset_node.attribute("type").value,
-          rules: (ruleset_node / "rbnfrule").map do |rule_node|
-            radix = if radix_attr = rule_node.attribute("radix")
-              cast_value(radix_attr.value)
-            else
-              nil
-            end
+      def parse_rbnf_rules(text)
+        lines = text.split(/\r?\n/)
+        groups = []
+        cur_group = nil
 
-            attrs = {
-              value: cast_value(rule_node.attribute("value").value),
-              rule: fix_rule(rule_node.text)
+        lines.each do |line|
+          next if line.strip.empty?
+
+          if line.start_with?("%")
+            groups << cur_group if cur_group
+
+            cur_group = {
+              type: line
+                .strip
+                .delete_prefix("%")
+                .delete_prefix("%")
+                .delete_suffix(":"),
+
+              rules: [],
             }
 
-            attrs[:radix] = radix if radix
-            attrs
-          end
-        }
+            if line.start_with?("%%")
+              cur_group[:access] = "private"
+            end
+          else
+            value_text, rule_text = line.split(":", 2)
 
-        access = ruleset_node.attribute("access")
-        attrs[:access] = access.value if access
-        attrs
+            if value_text =~ /\A\d+\/\d+\z/
+              value_text, radix_text = value_text.split("/")
+            end
+
+            rule = {
+              value: cast_value(value_text),
+              rule: fix_rule(rule_text)
+            }
+
+            if radix_text
+              rule[:radix] = cast_value(radix_text)
+            end
+
+            cur_group[:rules] << rule
+          end
+        end
+
+        if cur_group && !cur_group[:rules].empty?
+          groups << cur_group
+        end
+
+        groups
       end
 
       def cast_value(val)
@@ -131,7 +155,7 @@ module TwitterCldr
       end
 
       def fix_rule(rule)
-        rule.gsub(/\A'/, '').gsub(/\A‘/, '').gsub("←", '<').gsub("→", '>')
+        rule.strip.gsub(/\A'/, '').gsub(/\A‘/, '').gsub("←", '<').gsub("→", '>')
       end
 
       def doc

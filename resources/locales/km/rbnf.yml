@@ -4,11 +4,6 @@
     :grouping:
     - :type: SpelloutRules
       :ruleset:
-      - :type: lenient-parse
-        :rules:
-        - :value: 0
-          :rule: "&[last primary ignorable ] << ' ' << '​' << '­';"
-        :access: private
       - :type: spellout-numbering-year
         :rules:
         - :value: 0

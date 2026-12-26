@@ -4,11 +4,6 @@
     :grouping:
     - :type: SpelloutRules
       :ruleset:
-      - :type: lenient-parse
-        :rules:
-        - :value: 0
-          :rule: "&[last primary ignorable ] << ' ' << ',' << '-' << '­';"
-        :access: private
       - :type: spellout-numbering-year
         :rules:
         - :value: x.x
@@ -21,6 +16,8 @@
           :rule: meno >>;
         - :value: x.x
           :rule: "<< virgola >>;"
+        - :value: Inf
+          :rule: infinito;
         - :value: 0
           :rule: zero;
         - :value: 1
@@ -86,21 +83,17 @@
         - :value: 2000
           :rule: "<%%msc-no-final<­mila[­>>];"
         - :value: 1000000
-          :rule: un milione[ >>];
-        - :value: 2000000
-          :rule: "<%spellout-cardinal-masculine< milioni[ >>];"
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{milione}other{milioni})$[
+            >>];"
         - :value: 1000000000
-          :rule: un miliardo[ >>];
-        - :value: 2000000000
-          :rule: "<%spellout-cardinal-masculine< miliardi[ >>];"
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{miliardo}other{miliardi})$[
+            >>];"
         - :value: 1000000000000
-          :rule: un bilione[ >>];
-        - :value: 2000000000000
-          :rule: "<%spellout-cardinal-masculine< bilioni[ >>];"
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{bilione}other{bilioni})$[
+            >>];"
         - :value: 1000000000000000
-          :rule: un biliardo[ >>];
-        - :value: 2000000000000000
-          :rule: "<%spellout-cardinal-masculine< biliardi[ >>];"
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{biliardo}other{biliardi})$[
+            >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: msco-with-i
@@ -164,6 +157,8 @@
           :rule: meno >>;
         - :value: x.x
           :rule: "<< virgola >>;"
+        - :value: Inf
+          :rule: infinito;
         - :value: 0
           :rule: zero;
         - :value: 1
@@ -187,29 +182,21 @@
         - :value: 90
           :rule: novant>%%msc-with-a>;
         - :value: 100
-          :rule: cent>%%msc-with-o>;
+          :rule: cent>%%msco-with-o>;
         - :value: 200
-          :rule: "<<­cent>%%msc-with-o>;"
+          :rule: "<<­cent>%%msco-with-o>;"
         - :value: 1000
           :rule: mille[­>>];
         - :value: 2000
           :rule: "<%%msc-no-final<­mila[­>>];"
         - :value: 1000000
-          :rule: un milione[ >>];
-        - :value: 2000000
-          :rule: "<%spellout-cardinal-masculine< milioni[ >>];"
+          :rule: "<< $(cardinal,one{milione}other{milioni})$[ >>];"
         - :value: 1000000000
-          :rule: un miliardo[ >>];
-        - :value: 2000000000
-          :rule: "<%spellout-cardinal-masculine< miliardi[ >>];"
+          :rule: "<< $(cardinal,one{miliardo}other{miliardi})$[ >>];"
         - :value: 1000000000000
-          :rule: un bilione[ >>];
-        - :value: 2000000000000
-          :rule: "<%spellout-cardinal-masculine< bilioni[ >>];"
+          :rule: "<< $(cardinal,one{bilione}other{bilioni})$[ >>];"
         - :value: 1000000000000000
-          :rule: un biliardo[ >>];
-        - :value: 2000000000000000
-          :rule: "<%spellout-cardinal-masculine< biliardi[ >>];"
+          :rule: "<< $(cardinal,one{biliardo}other{biliardi})$[ >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: msc-with-i
@@ -229,27 +216,6 @@
           :rule: "­un;"
         - :value: 2
           :rule: "=%%msco-with-a=;"
-        :access: private
-      - :type: msc-with-o
-        :rules:
-        - :value: 0
-          :rule: o;
-        - :value: 1
-          :rule: o­uno;
-        - :value: 2
-          :rule: o­due;
-        - :value: 3
-          :rule: o­tré;
-        - :value: 4
-          :rule: o­=%spellout-numbering=;
-        - :value: 8
-          :rule: "­otto;"
-        - :value: 9
-          :rule: o­=%spellout-numbering=;
-        - :value: 80
-          :rule: "­=%spellout-numbering=;"
-        - :value: 90
-          :rule: o­=%spellout-numbering=;
         :access: private
       - :type: msc-no-final
         :rules:
@@ -297,11 +263,11 @@
       - :type: msc-with-o-nofinal
         :rules:
         - :value: 0
-          :rule: "=%%msc-with-o=;"
+          :rule: "=%%msco-with-o=;"
         - :value: 3
           :rule: o­tre;
         - :value: 4
-          :rule: "=%%msc-with-o=;"
+          :rule: "=%%msco-with-o=;"
         :access: private
       - :type: spellout-cardinal-feminine
         :rules:
@@ -309,81 +275,14 @@
           :rule: meno >>;
         - :value: x.x
           :rule: "<< virgola >>;"
+        - :value: Inf
+          :rule: infinita;
         - :value: 0
           :rule: zero;
         - :value: 1
           :rule: una;
         - :value: 2
           :rule: "=%spellout-numbering=;"
-        - :value: 20
-          :rule: vent>%%fem-with-i>;
-        - :value: 30
-          :rule: trent>%%fem-with-a>;
-        - :value: 40
-          :rule: quarant>%%fem-with-a>;
-        - :value: 50
-          :rule: cinquant>%%fem-with-a>;
-        - :value: 60
-          :rule: sessant>%%fem-with-a>;
-        - :value: 70
-          :rule: settant>%%fem-with-a>;
-        - :value: 80
-          :rule: ottant>%%fem-with-a>;
-        - :value: 90
-          :rule: novant>%%fem-with-a>;
-        - :value: 100
-          :rule: cent>%%fem-with-o>;
-        - :value: 200
-          :rule: "<<­cent>%%fem-with-o>;"
-        - :value: 1000
-          :rule: mille[­>>];
-        - :value: 2000
-          :rule: "<%%msc-no-final<­mila[­>>];"
-        - :value: 1000000
-          :rule: un milione[ >>];
-        - :value: 2000000
-          :rule: "<%spellout-cardinal-masculine< milioni[ >>];"
-        - :value: 1000000000
-          :rule: un miliardo[ >>];
-        - :value: 2000000000
-          :rule: "<%spellout-cardinal-masculine< miliardi[ >>];"
-        - :value: 1000000000000
-          :rule: un bilione[ >>];
-        - :value: 2000000000000
-          :rule: "<%spellout-cardinal-masculine< bilioni[ >>];"
-        - :value: 1000000000000000
-          :rule: un biliardo[ >>];
-        - :value: 2000000000000000
-          :rule: "<%spellout-cardinal-masculine< biliardi[ >>];"
-        - :value: 1000000000000000000
-          :rule: "=#,##0=;"
-      - :type: fem-with-i
-        :rules:
-        - :value: 0
-          :rule: i;
-        - :value: 1
-          :rule: "­una;"
-        - :value: 2
-          :rule: "=%%msco-with-i=;"
-        :access: private
-      - :type: fem-with-a
-        :rules:
-        - :value: 0
-          :rule: a;
-        - :value: 1
-          :rule: "­una;"
-        - :value: 2
-          :rule: "=%%msco-with-a=;"
-        :access: private
-      - :type: fem-with-o
-        :rules:
-        - :value: 0
-          :rule: o;
-        - :value: 1
-          :rule: o­una;
-        - :value: 2
-          :rule: "=%%msco-with-o=;"
-        :access: private
       - :type: spellout-ordinal-masculine
         :rules:
         - :value: "-x"
@@ -451,27 +350,25 @@
         - :value: 200
           :rule: "<%spellout-cardinal-masculine<­cent>%%ordinal-esimo-with-o>;"
         - :value: 1000
-          :rule: mille­>%%ordinal-esimo>;
+          :rule: mille>%%ordinal-esimo>;
         - :value: 2000
-          :rule: "<%spellout-cardinal-masculine<­mille­>%%ordinal-esimo>;"
-        - :value: 2001
-          :rule: "<%spellout-cardinal-masculine<­mila­>%%ordinal-esimo>;"
+          :rule: "<%spellout-cardinal-masculine<[­mila>%%ordinal-esimo>|­millesimo];"
         - :value: 1000000
-          :rule: milione­>%%ordinal-esimo>;
+          :rule: milione>%%ordinal-esimo>;
         - :value: 2000000
-          :rule: "<%spellout-cardinal-masculine<milione­>%%ordinal-esimo>;"
+          :rule: "<%spellout-cardinal-masculine<­milione>%%ordinal-esimo>;"
         - :value: 1000000000
-          :rule: miliard­>%%ordinal-esimo-with-o>;
+          :rule: miliard>%%ordinal-esimo-with-o>;
         - :value: 2000000000
-          :rule: "<%spellout-cardinal-masculine<miliard­>%%ordinal-esimo-with-o>;"
+          :rule: "<%spellout-cardinal-masculine<­miliard>%%ordinal-esimo-with-o>;"
         - :value: 1000000000000
-          :rule: bilione­>%%ordinal-esimo>;
+          :rule: bilione>%%ordinal-esimo>;
         - :value: 2000000000000
-          :rule: "<%spellout-cardinal-masculine<bilion­>%%ordinal-esimo>;"
+          :rule: "<%spellout-cardinal-masculine<­bilion>%%ordinal-esimo>;"
         - :value: 1000000000000000
-          :rule: biliard­>%%ordinal-esimo-with-o>;
+          :rule: biliard>%%ordinal-esimo-with-o>;
         - :value: 2000000000000000
-          :rule: "<%spellout-cardinal-masculine<biliard­>%%ordinal-esimo-with-o>;"
+          :rule: "<%spellout-cardinal-masculine<­biliard>%%ordinal-esimo-with-o>;"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: ordinal-esimo
@@ -497,7 +394,7 @@
         - :value: 9
           :rule: "­novesimo;"
         - :value: 10
-          :rule: "=%spellout-ordinal-masculine=;"
+          :rule: "­=%spellout-ordinal-masculine=;"
         :access: private
       - :type: ordinal-esimo-with-i
         :rules:
@@ -522,7 +419,7 @@
         - :value: 9
           :rule: i­novesimo;
         - :value: 10
-          :rule: "=%spellout-ordinal-masculine=;"
+          :rule: "­=%spellout-ordinal-masculine=;"
         :access: private
       - :type: ordinal-esimo-with-a
         :rules:
@@ -547,7 +444,7 @@
         - :value: 9
           :rule: a­novesimo;
         - :value: 10
-          :rule: "=%spellout-ordinal-masculine=;"
+          :rule: "­=%spellout-ordinal-masculine=;"
         :access: private
       - :type: ordinal-esimo-with-o
         :rules:
@@ -639,29 +536,27 @@
         - :value: 100
           :rule: cent>%%ordinal-esima-with-o>;
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<­cent>%%ordinal-esima-with-o>;"
+          :rule: "<%spellout-cardinal-masculine<­cent>%%ordinal-esima-with-o>;"
         - :value: 1000
-          :rule: mille­>%%ordinal-esima>;
+          :rule: mille>%%ordinal-esima>;
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine<­mille­>%%ordinal-esima>;"
-        - :value: 2001
-          :rule: "<%spellout-cardinal-feminine<­mila­>%%ordinal-esima>;"
+          :rule: "<%spellout-cardinal-masculine<[­mila>%%ordinal-esima>|­millesima];"
         - :value: 1000000
-          :rule: milione­>%%ordinal-esima>;
+          :rule: milione>%%ordinal-esima>;
         - :value: 2000000
-          :rule: "<%spellout-cardinal-feminine<milione­>%%ordinal-esima>;"
+          :rule: "<%spellout-cardinal-masculine<­milione>%%ordinal-esima>;"
         - :value: 1000000000
-          :rule: miliard­>%%ordinal-esima-with-o>;
+          :rule: miliard>%%ordinal-esima-with-o>;
         - :value: 2000000000
-          :rule: "<%spellout-cardinal-feminine<miliard­>%%ordinal-esima-with-o>;"
+          :rule: "<%spellout-cardinal-masculine<­miliard>%%ordinal-esima-with-o>;"
         - :value: 1000000000000
-          :rule: bilione­>%%ordinal-esima>;
+          :rule: bilione>%%ordinal-esima>;
         - :value: 2000000000000
-          :rule: "<%spellout-cardinal-feminine<bilion­>%%ordinal-esima>;"
+          :rule: "<%spellout-cardinal-masculine<­bilion>%%ordinal-esima>;"
         - :value: 1000000000000000
-          :rule: biliard­>%%ordinal-esima-with-o>;
+          :rule: biliard>%%ordinal-esima-with-o>;
         - :value: 2000000000000000
-          :rule: "<%spellout-cardinal-feminine<biliard­>%%ordinal-esima-with-o>;"
+          :rule: "<%spellout-cardinal-masculine<­biliard>%%ordinal-esima-with-o>;"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: ordinal-esima
@@ -687,7 +582,7 @@
         - :value: 9
           :rule: "­novesima;"
         - :value: 10
-          :rule: "=%spellout-ordinal-feminine=;"
+          :rule: "­=%spellout-ordinal-feminine=;"
         :access: private
       - :type: ordinal-esima-with-i
         :rules:
@@ -712,7 +607,7 @@
         - :value: 9
           :rule: i­novesima;
         - :value: 10
-          :rule: "=%spellout-ordinal-feminine=;"
+          :rule: "­=%spellout-ordinal-feminine=;"
         :access: private
       - :type: ordinal-esima-with-a
         :rules:
@@ -737,7 +632,7 @@
         - :value: 9
           :rule: a­novesima;
         - :value: 10
-          :rule: "=%spellout-ordinal-feminine=;"
+          :rule: "­=%spellout-ordinal-feminine=;"
         :access: private
       - :type: ordinal-esima-with-o
         :rules:
@@ -831,27 +726,25 @@
         - :value: 200
           :rule: "<%spellout-cardinal-masculine<­cent>%%ordinal-esimi-with-o>;"
         - :value: 1000
-          :rule: mille­>%%ordinal-esimi>;
+          :rule: mille>%%ordinal-esimi>;
         - :value: 2000
-          :rule: "<%spellout-cardinal-masculine<­mille­>%%ordinal-esimi>;"
-        - :value: 2001
-          :rule: "<%spellout-cardinal-masculine<­mila­>%%ordinal-esimi>;"
+          :rule: "<%spellout-cardinal-masculine<[­mila>%%ordinal-esimi>|­millesimi];"
         - :value: 1000000
-          :rule: milione­>%%ordinal-esimi>;
+          :rule: milione>%%ordinal-esimi>;
         - :value: 2000000
-          :rule: "<%spellout-cardinal-masculine<milione­>%%ordinal-esimi>;"
+          :rule: "<%spellout-cardinal-masculine<­milione>%%ordinal-esimi>;"
         - :value: 1000000000
-          :rule: miliard­>%%ordinal-esimi-with-o>;
+          :rule: miliard>%%ordinal-esimi-with-o>;
         - :value: 2000000000
-          :rule: "<%spellout-cardinal-masculine<miliard­>%%ordinal-esimi-with-o>;"
+          :rule: "<%spellout-cardinal-masculine<­miliard>%%ordinal-esimi-with-o>;"
         - :value: 1000000000000
-          :rule: bilione­>%%ordinal-esimi>;
+          :rule: bilione>%%ordinal-esimi>;
         - :value: 2000000000000
-          :rule: "<%spellout-cardinal-masculine<bilion­>%%ordinal-esimi>;"
+          :rule: "<%spellout-cardinal-masculine<­bilion>%%ordinal-esimi>;"
         - :value: 1000000000000000
-          :rule: biliard­>%%ordinal-esimi-with-o>;
+          :rule: biliard>%%ordinal-esimi-with-o>;
         - :value: 2000000000000000
-          :rule: "<%spellout-cardinal-masculine<biliard­>%%ordinal-esimi-with-o>;"
+          :rule: "<%spellout-cardinal-masculine<­biliard>%%ordinal-esimi-with-o>;"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: ordinal-esimi
@@ -877,7 +770,7 @@
         - :value: 9
           :rule: "­novesimi;"
         - :value: 10
-          :rule: "=%spellout-ordinal-masculine=;"
+          :rule: "­=%spellout-ordinal-masculine-plural=;"
         :access: private
       - :type: ordinal-esimi-with-i
         :rules:
@@ -902,7 +795,7 @@
         - :value: 9
           :rule: i­novesimi;
         - :value: 10
-          :rule: "=%spellout-ordinal-masculine=;"
+          :rule: "­=%spellout-ordinal-masculine-plural=;"
         :access: private
       - :type: ordinal-esimi-with-a
         :rules:
@@ -927,7 +820,7 @@
         - :value: 9
           :rule: a­novesimi;
         - :value: 10
-          :rule: "=%spellout-ordinal-masculine=;"
+          :rule: "­=%spellout-ordinal-masculine-plural=;"
         :access: private
       - :type: ordinal-esimi-with-o
         :rules:
@@ -952,7 +845,7 @@
         - :value: 9
           :rule: o­novesimi;
         - :value: 10
-          :rule: o­=%spellout-ordinal-masculine=;
+          :rule: o­=%spellout-ordinal-masculine-plural=;
         :access: private
       - :type: spellout-ordinal-feminine-plural
         :rules:
@@ -1019,29 +912,27 @@
         - :value: 100
           :rule: cent>%%ordinal-esime-with-o>;
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<­cent>%%ordinal-esime-with-o>;"
+          :rule: "<%spellout-cardinal-masculine<­cent>%%ordinal-esime-with-o>;"
         - :value: 1000
-          :rule: mille­>%%ordinal-esime>;
+          :rule: mille>%%ordinal-esime>;
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine<­mille­>%%ordinal-esime>;"
-        - :value: 2001
-          :rule: "<%spellout-cardinal-feminine<­mila­>%%ordinal-esime>;"
+          :rule: "<%spellout-cardinal-masculine<[­mila>%%ordinal-esime>|­millesime];"
         - :value: 1000000
-          :rule: milione­>%%ordinal-esime>;
+          :rule: milione>%%ordinal-esime>;
         - :value: 2000000
-          :rule: "<%spellout-cardinal-feminine<milione­>%%ordinal-esime>;"
+          :rule: "<%spellout-cardinal-masculine<­milione>%%ordinal-esime>;"
         - :value: 1000000000
-          :rule: miliard­>%%ordinal-esime-with-o>;
+          :rule: miliard>%%ordinal-esime-with-o>;
         - :value: 2000000000
-          :rule: "<%spellout-cardinal-feminine<miliard­>%%ordinal-esime-with-o>;"
+          :rule: "<%spellout-cardinal-masculine<­miliard>%%ordinal-esime-with-o>;"
         - :value: 1000000000000
-          :rule: bilione­>%%ordinal-esime>;
+          :rule: bilione>%%ordinal-esime>;
         - :value: 2000000000000
-          :rule: "<%spellout-cardinal-feminine<bilion­>%%ordinal-esime>;"
+          :rule: "<%spellout-cardinal-masculine<­bilion>%%ordinal-esime>;"
         - :value: 1000000000000000
-          :rule: biliard­>%%ordinal-esime-with-o>;
+          :rule: biliard>%%ordinal-esime-with-o>;
         - :value: 2000000000000000
-          :rule: "<%spellout-cardinal-feminine<biliard­>%%ordinal-esime-with-o>;"
+          :rule: "<%spellout-cardinal-masculine<­biliard>%%ordinal-esime-with-o>;"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: ordinal-esime
@@ -1067,7 +958,7 @@
         - :value: 9
           :rule: "­novesime;"
         - :value: 10
-          :rule: "=%spellout-ordinal-feminine=;"
+          :rule: "­=%spellout-ordinal-feminine-plural=;"
         :access: private
       - :type: ordinal-esime-with-i
         :rules:
@@ -1092,7 +983,7 @@
         - :value: 9
           :rule: i­novesime;
         - :value: 10
-          :rule: "=%spellout-ordinal-feminine=;"
+          :rule: "­=%spellout-ordinal-feminine-plural=;"
         :access: private
       - :type: ordinal-esime-with-a
         :rules:
@@ -1117,7 +1008,7 @@
         - :value: 9
           :rule: a­novesime;
         - :value: 10
-          :rule: "=%spellout-ordinal-feminine=;"
+          :rule: "­=%spellout-ordinal-feminine-plural=;"
         :access: private
       - :type: ordinal-esime-with-o
         :rules:
@@ -1142,32 +1033,22 @@
         - :value: 9
           :rule: o­novesime;
         - :value: 10
-          :rule: o­=%spellout-ordinal-feminine=;
+          :rule: o­=%spellout-ordinal-feminine-plural=;
         :access: private
     - :type: OrdinalRules
       :ruleset:
-      - :type: dord-mascabbrev
-        :rules:
-        - :value: 0
-          :rule: º;
-        :access: private
       - :type: digits-ordinal-masculine
         :rules:
         - :value: "-x"
           :rule: "−>>;"
         - :value: 0
-          :rule: "=#,##0==%%dord-mascabbrev=;"
-      - :type: dord-femabbrev
-        :rules:
-        - :value: 0
-          :rule: ª;
-        :access: private
+          :rule: "=#,##0=º;"
       - :type: digits-ordinal-feminine
         :rules:
         - :value: "-x"
           :rule: "−>>;"
         - :value: 0
-          :rule: "=#,##0==%%dord-femabbrev=;"
+          :rule: "=#,##0=ª;"
       - :type: digits-ordinal
         :rules:
         - :value: 0

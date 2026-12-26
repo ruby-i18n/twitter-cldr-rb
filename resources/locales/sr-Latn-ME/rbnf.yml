@@ -9,17 +9,75 @@
         - :value: x.x
           :rule: "=0.0=;"
         - :value: 0
-          :rule: "=%spellout-numbering=;"
+          :rule: "=%spellout-ordinal-feminine=;"
       - :type: spellout-numbering
         :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "<< zarez >>;"
+        - :value: Inf
+          :rule: beskonačnost;
         - :value: 0
           :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 1000
+          :rule: hiljada[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$[
+            >>];"
+        - :value: 1000000
+          :rule: milion[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$[
+            >>];"
+        - :value: 1000000000
+          :rule: milijarda[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: bilion[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: bilijarda[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: cardinal-prefix-tens
+        :rules:
+        - :value: 1
+          :rule: jedan;
+        - :value: 2
+          :rule: dva;
+        - :value: 3
+          :rule: tri;
+        - :value: 4
+          :rule: četr;
+        - :value: 5
+          :rule: pe;
+        - :value: 6
+          :rule: šez;
+        - :value: 7
+          :rule: sedam;
+        - :value: 8
+          :rule: osam;
+        - :value: 9
+          :rule: deve;
+        - :value: 10
+          :rule: "=%spellout-cardinal-masculine=;"
+        :access: private
       - :type: spellout-cardinal-masculine
         :rules:
         - :value: "-x"
           :rule: minus >>;
         - :value: x.x
-          :rule: "<< koma >>;"
+          :rule: "<< zarez >>;"
+        - :value: Inf
+          :rule: beskonačan;
         - :value: 0
           :rule: nula;
         - :value: 1
@@ -61,41 +119,36 @@
         - :value: 19
           :rule: devetnaest;
         - :value: 20
-          :rule: dvadeset[ i >>];
-        - :value: 30
-          :rule: trideset[ i >>];
-        - :value: 40
-          :rule: četrdeset[ i >>];
-        - :value: 50
-          :rule: pedeset[ i >>];
-        - :value: 60
-          :rule: šezdeset[ i >>];
-        - :value: 70
-          :rule: sedamdeset[ i >>];
-        - :value: 80
-          :rule: osamdeset[ i >>];
-        - :value: 90
-          :rule: devedeset[ i >>];
+          :rule: "<%%cardinal-prefix-tens<deset[ >>];"
         - :value: 100
           :rule: sto[ >>];
         - :value: 200
-          :rule: dvesta[ >>];
-        - :value: 300
-          :rule: trista[ >>];
-        - :value: 400
-          :rule: "<%spellout-cardinal-feminine<sto[ >>];"
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{sta}other{sto})$[ >>];"
         - :value: 1000
-          :rule: "<%spellout-cardinal-feminine< hiljadu[ >>];"
+          :rule: hiljadu[ >>];
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine< hiljada[ >>];"
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$[
+            >>];"
         - :value: 1000000
-          :rule: "<%spellout-cardinal-masculine< milion[ >>];"
+          :rule: milion[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$[
+            >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-masculine< milijarda[ >>];"
+          :rule: milijardu[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$[
+            >>];"
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-masculine< bilion[ >>];"
+          :rule: bilion[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$[
+            >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-masculine< bilijarda[ >>];"
+          :rule: bilijardu[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$[
+            >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: spellout-cardinal-neuter
@@ -103,7 +156,9 @@
         - :value: "-x"
           :rule: minus >>;
         - :value: x.x
-          :rule: "<< koma >>;"
+          :rule: "<< zarez >>;"
+        - :value: Inf
+          :rule: beskonačno;
         - :value: 0
           :rule: nula;
         - :value: 1
@@ -113,41 +168,36 @@
         - :value: 3
           :rule: "=%spellout-cardinal-masculine=;"
         - :value: 20
-          :rule: dvadeset[ i >>];
-        - :value: 30
-          :rule: trideset[ i >>];
-        - :value: 40
-          :rule: četrdeset[ i >>];
-        - :value: 50
-          :rule: pedeset[ i >>];
-        - :value: 60
-          :rule: šezdeset[ i >>];
-        - :value: 70
-          :rule: sedamdeset[ i >>];
-        - :value: 80
-          :rule: osamdeset[ i >>];
-        - :value: 90
-          :rule: devedeset[ i >>];
+          :rule: "<%%cardinal-prefix-tens<deset[ >>];"
         - :value: 100
           :rule: sto[ >>];
         - :value: 200
-          :rule: dvesta[ >>];
-        - :value: 300
-          :rule: trista[ >>];
-        - :value: 400
-          :rule: "<%spellout-cardinal-feminine<sto[ >>];"
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{sta}other{sto})$[ >>];"
         - :value: 1000
-          :rule: "<%spellout-cardinal-feminine< hiljadu[ >>];"
+          :rule: hiljadu[ >>];
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine< hiljada[ >>];"
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$[
+            >>];"
         - :value: 1000000
-          :rule: "<%spellout-cardinal-masculine< milion[ >>];"
+          :rule: milion[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$[
+            >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-masculine< milijarda[ >>];"
+          :rule: milijardu[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$[
+            >>];"
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-masculine< bilion[ >>];"
+          :rule: bilion[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$[
+            >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-masculine< bilijarda[ >>];"
+          :rule: bilijardu[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$[
+            >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: spellout-cardinal-feminine
@@ -155,7 +205,9 @@
         - :value: "-x"
           :rule: minus >>;
         - :value: x.x
-          :rule: "<< koma >>;"
+          :rule: "<< zarez >>;"
+        - :value: Inf
+          :rule: beskonačna;
         - :value: 0
           :rule: nula;
         - :value: 1
@@ -165,63 +217,466 @@
         - :value: 3
           :rule: "=%spellout-cardinal-masculine=;"
         - :value: 20
-          :rule: dvadeset[ i >>];
-        - :value: 30
-          :rule: trideset[ i >>];
-        - :value: 40
-          :rule: četrdeset[ i >>];
-        - :value: 50
-          :rule: pedeset[ i >>];
-        - :value: 60
-          :rule: šezdeset[ i >>];
-        - :value: 70
-          :rule: sedamdeset[ i >>];
-        - :value: 80
-          :rule: osamdeset[ i >>];
-        - :value: 90
-          :rule: devedeset[ i >>];
+          :rule: "<%%cardinal-prefix-tens<deset[ >>];"
         - :value: 100
           :rule: sto[ >>];
         - :value: 200
-          :rule: dvesta[ >>];
-        - :value: 300
-          :rule: trista[ >>];
-        - :value: 400
-          :rule: "<%spellout-cardinal-feminine<sto[ >>];"
+          :rule: "<<$(cardinal,few{sta}other{sto})$[ >>];"
         - :value: 1000
-          :rule: "<%spellout-cardinal-feminine< hiljadu[ >>];"
+          :rule: hiljadu[ >>];
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine< hiljada[ >>];"
+          :rule: "<< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$[ >>];"
         - :value: 1000000
-          :rule: "<%spellout-cardinal-masculine< milion[ >>];"
+          :rule: milion[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$[
+            >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-masculine< milijarda[ >>];"
+          :rule: milijardu[ >>];
+        - :value: 2000000000
+          :rule: "<< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$[ >>];"
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-masculine< bilion[ >>];"
+          :rule: bilion[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$[
+            >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-masculine< bilijarda[ >>];"
+          :rule: bilijardu[ >>];
+        - :value: 2000000000000000
+          :rule: "<< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$[ >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
-      - :type: ordi
-        :rules:
-        - :value: 0
-          :rule: i;
-        - :value: 1
-          :rule: " i =%spellout-ordinal=;"
-        :access: private
-      - :type: ordti
-        :rules:
-        - :value: 0
-          :rule: ti;
-        - :value: 1
-          :rule: " =%spellout-ordinal=;"
-        :access: private
-      - :type: spellout-ordinal
+      - :type: spellout-cardinal-masculine-genitive
         :rules:
         - :value: "-x"
           :rule: minus >>;
         - :value: x.x
-          :rule: "=#,##0.#=;"
+          :rule: "<< zarez >>;"
+        - :value: Inf
+          :rule: beskonačnog;
+        - :value: 0
+          :rule: nule;
+        - :value: 1
+          :rule: jednog;
+        - :value: 2
+          :rule: dvaju;
+        - :value: 3
+          :rule: triju;
+        - :value: 4
+          :rule: četiriju;
+        - :value: 5
+          :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<deset[ >>];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{sta}other{sto})$[ >>];"
+        - :value: 1000
+          :rule: hiljade[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{hiljade}few{hiljade}other{hiljada})$[
+            >>];"
+        - :value: 1000000
+          :rule: miliona[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{miliona}few{miliona}other{miliona})$[
+            >>];"
+        - :value: 1000000000
+          :rule: milijarde[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{milijarde}few{milijarde}other{milijardi})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: biliona[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{biliona}few{biliona}other{biliona})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: bilijarde[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{bilijarde}few{bilijarde}other{bilijardi})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-genitive
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+      - :type: spellout-cardinal-feminine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "<< zarez >>;"
+        - :value: Inf
+          :rule: beskonačne;
+        - :value: 0
+          :rule: nule;
+        - :value: 1
+          :rule: jedne;
+        - :value: 2
+          :rule: dviju;
+        - :value: 3
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<deset[ >>];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{sta}other{sto})$[ >>];"
+        - :value: 1000
+          :rule: hiljade[ >>];
+        - :value: 2000
+          :rule: "<< $(cardinal,one{hiljade}few{hiljade}other{hiljada})$[ >>];"
+        - :value: 1000000
+          :rule: miliona[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{miliona}few{miliona}other{miliona})$[
+            >>];"
+        - :value: 1000000000
+          :rule: milijarde[ >>];
+        - :value: 2000000000
+          :rule: "<< $(cardinal,one{milijarde}few{milijarde}other{milijardi})$[ >>];"
+        - :value: 1000000000000
+          :rule: biliona[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{biliona}few{biliona}other{biliona})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: bilijarde[ >>];
+        - :value: 2000000000000000
+          :rule: "<< $(cardinal,one{bilijarde}few{bilijarde}other{bilijardi})$[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-dative
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "<< zarez >>;"
+        - :value: Inf
+          :rule: beskonačnom;
+        - :value: 0
+          :rule: nuli;
+        - :value: 1
+          :rule: jednom;
+        - :value: 2
+          :rule: dvama;
+        - :value: 3
+          :rule: trima;
+        - :value: 4
+          :rule: četirima;
+        - :value: 5
+          :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<deset[ >>];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{sta}other{sto})$[ >>];"
+        - :value: 1000
+          :rule: hiljadi[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{hiljadi}few{hiljadi}other{hiljadama})$[
+            >>];"
+        - :value: 1000000
+          :rule: milionu[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{milionu}few{milionu}other{milionima})$[
+            >>];"
+        - :value: 1000000000
+          :rule: milijardi[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{milijardi}few{milijardi}other{milijardama})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: bilionu[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{bilionu}few{bilionu}other{bilionima})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: bilijardi[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{bilijardi}few{bilijardi}other{bilijardama})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-dative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-dative=;"
+      - :type: spellout-cardinal-feminine-dative
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "<< zarez >>;"
+        - :value: Inf
+          :rule: beskonačnoj;
+        - :value: 0
+          :rule: nuli;
+        - :value: 1
+          :rule: jednoj;
+        - :value: 2
+          :rule: dvema;
+        - :value: 3
+          :rule: "=%spellout-cardinal-masculine-dative=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<deset[ >>];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{sta}other{sto})$[ >>];"
+        - :value: 1000
+          :rule: hiljadi[ >>];
+        - :value: 2000
+          :rule: "<< $(cardinal,one{hiljadi}few{hiljadi}other{hiljadama})$[ >>];"
+        - :value: 1000000
+          :rule: milionu[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{milionu}few{milionu}other{milionima})$[
+            >>];"
+        - :value: 1000000000
+          :rule: milijardi[ >>];
+        - :value: 2000000000
+          :rule: "<< $(cardinal,one{milijardi}few{milijardi}other{milijardama})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: bilionu[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{bilionu}few{bilionu}other{bilionima})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: bilijardi[ >>];
+        - :value: 2000000000000000
+          :rule: "<< $(cardinal,one{bilijardi}few{bilijardi}other{bilijardama})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine=;"
+      - :type: spellout-cardinal-masculine-animate-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+      - :type: spellout-cardinal-neuter-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-neuter=;"
+      - :type: spellout-cardinal-feminine-accusative
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "<< zarez >>;"
+        - :value: Inf
+          :rule: beskonačnu;
+        - :value: 0
+          :rule: nulu;
+        - :value: 1
+          :rule: jednu;
+        - :value: 2
+          :rule: "=%spellout-cardinal-feminine=;"
+      - :type: spellout-cardinal-masculine-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-dative=;"
+      - :type: spellout-cardinal-neuter-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-neuter-dative=;"
+      - :type: spellout-cardinal-feminine-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-feminine-dative=;"
+      - :type: spellout-cardinal-masculine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "<< zarez >>;"
+        - :value: Inf
+          :rule: beskonačnim;
+        - :value: 0
+          :rule: nulom;
+        - :value: 1
+          :rule: jednim;
+        - :value: 2
+          :rule: dvama;
+        - :value: 3
+          :rule: trima;
+        - :value: 4
+          :rule: četirima;
+        - :value: 5
+          :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<deset[ >>];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{sta}other{sto})$[ >>];"
+        - :value: 1000
+          :rule: hiljadom[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{hiljadom}few{hiljadom}other{hiljadama})$[
+            >>];"
+        - :value: 1000000
+          :rule: milionom[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{milionom}few{milionom}other{milionima})$[
+            >>];"
+        - :value: 1000000000
+          :rule: milijardom[ >>];
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{milijardom}few{milijardom}other{milijardama})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: bilionom[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{bilionom}few{bilionom}other{bilionima})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: bilijardom[ >>];
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{bilijardom}few{bilijardom}other{bilijardama})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-instrumental
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-instrumental=;"
+      - :type: spellout-cardinal-feminine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "<< zarez >>;"
+        - :value: Inf
+          :rule: beskonačnom;
+        - :value: 0
+          :rule: nulom;
+        - :value: 1
+          :rule: jednom;
+        - :value: 2
+          :rule: dvema;
+        - :value: 3
+          :rule: "=%spellout-cardinal-masculine-instrumental=;"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<deset[ >>];"
+        - :value: 100
+          :rule: sto[ >>];
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine<$(cardinal,few{sta}other{sto})$[ >>];"
+        - :value: 1000
+          :rule: hiljadom[ >>];
+        - :value: 2000
+          :rule: "<< $(cardinal,one{hiljadom}few{hiljadom}other{hiljadama})$[ >>];"
+        - :value: 1000000
+          :rule: milionom[ >>];
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{milionom}few{milionom}other{milionima})$[
+            >>];"
+        - :value: 1000000000
+          :rule: milijardom[ >>];
+        - :value: 2000000000
+          :rule: "<< $(cardinal,one{milijardom}few{milijardom}other{milijardama})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: bilionom[ >>];
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{bilionom}few{bilionom}other{bilionima})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: bilijardom[ >>];
+        - :value: 2000000000000000
+          :rule: "<< $(cardinal,one{bilijardom}few{bilijardom}other{bilijardama})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: stoti
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-masculine=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-masculine=;"
+        :access: private
+      - :type: stota
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-feminine=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-feminine=;"
+        :access: private
+      - :type: stoto
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-neuter=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-neuter=;"
+        :access: private
+      - :type: ord-prefix-masculine-hilj
+        :rules:
+        - :value: 1
+          :rule: jedan;
+        - :value: 2
+          :rule: "=%spellout-cardinal-feminine=;"
+        - :value: 10
+          :rule: "[=%spellout-cardinal-masculine=|deseto];"
+        - :value: 20
+          :rule: "<%%cardinal-prefix-tens<deset[ >%spellout-cardinal-masculine> ];"
+        - :value: 100
+          :rule: "=%spellout-cardinal-masculine=[ ];"
+        - :value: 200
+          :rule: "=%spellout-cardinal-masculine=[ ];"
+        - :value: 300
+          :rule: "=%spellout-cardinal-masculine=[ ];"
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<sto[ >%spellout-cardinal-masculine>
+            ];"
+        :access: private
+      - :type: ord-prefix-feminine-hilj
+        :rules:
+        - :value: 1
+          :rule: jedna;
+        - :value: 2
+          :rule: dve;
+        - :value: 3
+          :rule: tri;
+        - :value: 4
+          :rule: "=%%ord-prefix-masculine-hilj=;"
+        :access: private
+      - :type: ord-prefix-neuter-hilj
+        :rules:
+        - :value: 1
+          :rule: jedno;
+        - :value: 2
+          :rule: dve;
+        - :value: 3
+          :rule: "=%%ord-prefix-masculine-hilj=;"
+        :access: private
+      - :type: ord-prefix-mil
+        :rules:
+        - :value: 1
+          :rule: jedno;
+        - :value: 2
+          :rule: dvo;
+        - :value: 3
+          :rule: tro;
+        - :value: 4
+          :rule: "=%%ord-prefix-masculine-hilj=;"
+        :access: private
+      - :type: spellout-ordinal-masculine
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: beskonačni;
         - :value: 0
           :rule: nulti;
         - :value: 1
@@ -263,26 +718,1029 @@
         - :value: 19
           :rule: devetnaesti;
         - :value: 20
-          :rule: dvadeset>%%ordi>;
+          :rule: dvadeset[ >>|i];
         - :value: 30
-          :rule: trideset>%%ordi>;
+          :rule: trideset[ >>|i];
         - :value: 40
-          :rule: četrdeset>%%ordi>;
+          :rule: četrdeset[ >>|i];
         - :value: 50
-          :rule: pedeset>%%ordi>;
+          :rule: pedeset[ >>|i];
         - :value: 60
-          :rule: šezdeset>%%ordi>;
+          :rule: šezdeset[ >>|i];
         - :value: 70
-          :rule: sedamdeset>%%ordi>;
+          :rule: sedamdeset[ >>|i];
         - :value: 80
-          :rule: osamdeset>%%ordi>;
+          :rule: osamdeset[ >>|i];
         - :value: 90
-          :rule: devedeset>%%ordi>;
+          :rule: devedeset[ >>|i];
         - :value: 100
-          :rule: sto>%%ordti>;
+          :rule: sto[ >>|ti];
         - :value: 200
-          :rule: dvesta>%%ordti>;
+          :rule: dvest[a >>|oti];
         - :value: 300
-          :rule: trista>%%ordti>;
+          :rule: trist[a >>|oti];
         - :value: 400
-          :rule: "<%spellout-cardinal-feminine<sto>%%ordti>;"
+          :rule: "<%spellout-cardinal-masculine<sto[ >>|ti];"
+        - :value: 1000
+          :rule: hiljad[u>%%stoti>|iti];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$
+            >>|<%%ord-prefix-masculine-hilj<hiljaditi];"
+        - :value: 1000000
+          :rule: milion[ >>|iti];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$
+            >>|<%%ord-prefix-mil<milioniti];"
+        - :value: 1000000000
+          :rule: milijard[u >>|iti];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$
+            >>|<%%ord-prefix-masculine-hilj<milijarditi];"
+        - :value: 1000000000000
+          :rule: bilion[ >>|iti];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$
+            >>|<%%ord-prefix-mil<bilioniti];"
+        - :value: 1000000000000000
+          :rule: bilijard[u >>|iti];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$
+            >>|<%%ord-prefix-masculine-hilj<bilijarditi];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-feminine
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: beskonačna;
+        - :value: 0
+          :rule: nulta;
+        - :value: 1
+          :rule: prva;
+        - :value: 2
+          :rule: druga;
+        - :value: 3
+          :rule: treća;
+        - :value: 4
+          :rule: četvrta;
+        - :value: 5
+          :rule: peta;
+        - :value: 6
+          :rule: šesta;
+        - :value: 7
+          :rule: sedma;
+        - :value: 8
+          :rule: osma;
+        - :value: 9
+          :rule: deveta;
+        - :value: 10
+          :rule: deseta;
+        - :value: 11
+          :rule: jedanaesta;
+        - :value: 12
+          :rule: dvanaesta;
+        - :value: 13
+          :rule: trinaesta;
+        - :value: 14
+          :rule: četrnaesta;
+        - :value: 15
+          :rule: petnaesta;
+        - :value: 16
+          :rule: šesnaesta;
+        - :value: 17
+          :rule: sedamnaesta;
+        - :value: 18
+          :rule: osamnaesta;
+        - :value: 19
+          :rule: devetnaesta;
+        - :value: 20
+          :rule: dvadeset[ >>|a];
+        - :value: 30
+          :rule: trideset[ >>|a];
+        - :value: 40
+          :rule: četrdeset[ >>|a];
+        - :value: 50
+          :rule: pedeset[ >>|a];
+        - :value: 60
+          :rule: šezdeset[ >>|a];
+        - :value: 70
+          :rule: sedamdeset[ >>|a];
+        - :value: 80
+          :rule: osamdeset[ >>|a];
+        - :value: 90
+          :rule: devedeset[ >>|a];
+        - :value: 100
+          :rule: sto[ >>|ta];
+        - :value: 200
+          :rule: dvest[a >>|ota];
+        - :value: 300
+          :rule: trist[a >>|ota];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<sto[ >>|ta];"
+        - :value: 1000
+          :rule: hiljad[u>%%stota>|ita];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$
+            >>|<%%ord-prefix-feminine-hilj<hiljadita];"
+        - :value: 1000000
+          :rule: milion[ >>|ita];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$
+            >>|<%%ord-prefix-mil<milionita];"
+        - :value: 1000000000
+          :rule: milijard[u >>|ita];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$
+            >>|<%%ord-prefix-feminine-hilj<milijardita];"
+        - :value: 1000000000000
+          :rule: bilion[ >>|ita];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$
+            >>|<%%ord-prefix-mil<bilionita];"
+        - :value: 1000000000000000
+          :rule: bilijard[u >>|ita];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$
+            >>|<%%ord-prefix-feminine-hilj<bilijardita];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: beskonačno;
+        - :value: 0
+          :rule: nulto;
+        - :value: 1
+          :rule: prvo;
+        - :value: 2
+          :rule: drugo;
+        - :value: 3
+          :rule: treće;
+        - :value: 4
+          :rule: četvrto;
+        - :value: 5
+          :rule: peto;
+        - :value: 6
+          :rule: šesto;
+        - :value: 7
+          :rule: sedmo;
+        - :value: 8
+          :rule: osmo;
+        - :value: 9
+          :rule: deveto;
+        - :value: 10
+          :rule: deseto;
+        - :value: 11
+          :rule: jedanaesto;
+        - :value: 12
+          :rule: dvanaesto;
+        - :value: 13
+          :rule: trinaesto;
+        - :value: 14
+          :rule: četrnaesto;
+        - :value: 15
+          :rule: petnaesto;
+        - :value: 16
+          :rule: šesnaesto;
+        - :value: 17
+          :rule: sedamnaesto;
+        - :value: 18
+          :rule: osamnaesto;
+        - :value: 19
+          :rule: devetnaesto;
+        - :value: 20
+          :rule: dvadeset[ >>|o];
+        - :value: 30
+          :rule: trideset[ >>|o];
+        - :value: 40
+          :rule: četrdeset[ >>|o];
+        - :value: 50
+          :rule: pedeset[ >>|o];
+        - :value: 60
+          :rule: šezdeset[ >>|o];
+        - :value: 70
+          :rule: sedamdeset[ >>|o];
+        - :value: 80
+          :rule: osamdeset[ >>|o];
+        - :value: 90
+          :rule: devedeset[ >>|o];
+        - :value: 100
+          :rule: sto[ >>|to];
+        - :value: 200
+          :rule: dvest[a >>|oto];
+        - :value: 300
+          :rule: trist[a >>|oto];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<sto[ >>|to];"
+        - :value: 1000
+          :rule: hiljad[u>%%stoto>|ito];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$
+            >>|<%%ord-prefix-neuter-hilj<hiljadito];"
+        - :value: 1000000
+          :rule: milion[ >>|ito];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$
+            >>|<%%ord-prefix-mil<milionito];"
+        - :value: 1000000000
+          :rule: milijard[u >>|ito];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$
+            >>|<%%ord-prefix-neuter-hilj<milijardito];"
+        - :value: 1000000000000
+          :rule: bilion[ >>|ito];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$
+            >>|<%%ord-prefix-mil<bilionito];"
+        - :value: 1000000000000000
+          :rule: bilijard[u >>|ito];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$
+            >>|<%%ord-prefix-neuter-hilj<bilijardito];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: stotig
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-masculine-genitive=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-masculine-genitive=;"
+        :access: private
+      - :type: stotag
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-feminine-genitive=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-feminine-genitive=;"
+        :access: private
+      - :type: spellout-ordinal-masculine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: beskonačnog;
+        - :value: 0
+          :rule: nultog;
+        - :value: 1
+          :rule: prvog;
+        - :value: 2
+          :rule: drugog;
+        - :value: 3
+          :rule: trećeg;
+        - :value: 4
+          :rule: četvrtog;
+        - :value: 5
+          :rule: petog;
+        - :value: 6
+          :rule: šestog;
+        - :value: 7
+          :rule: sedmog;
+        - :value: 8
+          :rule: osmog;
+        - :value: 9
+          :rule: devetog;
+        - :value: 10
+          :rule: desetog;
+        - :value: 11
+          :rule: jedanaestog;
+        - :value: 12
+          :rule: dvanaestog;
+        - :value: 13
+          :rule: trinaestog;
+        - :value: 14
+          :rule: četrnaestog;
+        - :value: 15
+          :rule: petnaestog;
+        - :value: 16
+          :rule: šesnaestog;
+        - :value: 17
+          :rule: sedamnaestog;
+        - :value: 18
+          :rule: osamnaestog;
+        - :value: 19
+          :rule: devetnaestog;
+        - :value: 20
+          :rule: dvadeset[ >>|og];
+        - :value: 30
+          :rule: trideset[ >>|og];
+        - :value: 40
+          :rule: četrdeset[ >>|og];
+        - :value: 50
+          :rule: pedeset[ >>|og];
+        - :value: 60
+          :rule: šezdeset[ >>|og];
+        - :value: 70
+          :rule: sedamdeset[ >>|og];
+        - :value: 80
+          :rule: osamdeset[ >>|og];
+        - :value: 90
+          :rule: devedeset[ >>|og];
+        - :value: 100
+          :rule: sto[ >>|tog];
+        - :value: 200
+          :rule: dvest[a >>|otog];
+        - :value: 300
+          :rule: trist[a >>|otog];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<sto[ >>|tog];"
+        - :value: 1000
+          :rule: hiljad[u>%%stotig>|itog];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$
+            >>|<%%ord-prefix-masculine-hilj<hiljaditog];"
+        - :value: 1000000
+          :rule: milion[ >>|itog];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$
+            >>|<%%ord-prefix-mil<milionitog];"
+        - :value: 1000000000
+          :rule: milijard[u >>|itog];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$
+            >>|<%%ord-prefix-masculine-hilj<milijarditog];"
+        - :value: 1000000000000
+          :rule: bilion[ >>|itog];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$
+            >>|<%%ord-prefix-mil<bilionitog];"
+        - :value: 1000000000000000
+          :rule: bilijard[u >>|itog];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$
+            >>|<%%ord-prefix-masculine-hilj<bilijarditog];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter-genitive
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-genitive=;"
+      - :type: spellout-ordinal-feminine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: beskonačne;
+        - :value: 0
+          :rule: nulte;
+        - :value: 1
+          :rule: prve;
+        - :value: 2
+          :rule: druge;
+        - :value: 3
+          :rule: treće;
+        - :value: 4
+          :rule: četvrte;
+        - :value: 5
+          :rule: pete;
+        - :value: 6
+          :rule: šeste;
+        - :value: 7
+          :rule: sedme;
+        - :value: 8
+          :rule: osme;
+        - :value: 9
+          :rule: devete;
+        - :value: 10
+          :rule: desete;
+        - :value: 11
+          :rule: jedanaeste;
+        - :value: 12
+          :rule: dvanaeste;
+        - :value: 13
+          :rule: trinaeste;
+        - :value: 14
+          :rule: četrnaeste;
+        - :value: 15
+          :rule: petnaeste;
+        - :value: 16
+          :rule: šesnaeste;
+        - :value: 17
+          :rule: sedamnaeste;
+        - :value: 18
+          :rule: osamnaeste;
+        - :value: 19
+          :rule: devetnaeste;
+        - :value: 20
+          :rule: dvadeset[ >>|e];
+        - :value: 30
+          :rule: trideset[ >>|e];
+        - :value: 40
+          :rule: četrdeset[ >>|e];
+        - :value: 50
+          :rule: pedeset[ >>|e];
+        - :value: 60
+          :rule: šezdeset[ >>|e];
+        - :value: 70
+          :rule: sedamdeset[ >>|e];
+        - :value: 80
+          :rule: osamdeset[ >>|e];
+        - :value: 90
+          :rule: devedeset[ >>|e];
+        - :value: 100
+          :rule: sto[ >>|te];
+        - :value: 200
+          :rule: dvest[a >>|ote];
+        - :value: 300
+          :rule: trist[a >>|ote];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<sto[ >>|te];"
+        - :value: 1000
+          :rule: hiljad[u>%%stotag>|ite];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$
+            >>|<%%ord-prefix-feminine-hilj<hiljadite];"
+        - :value: 1000000
+          :rule: milion[ >>|ite];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$
+            >>|<%%ord-prefix-mil<milionite];"
+        - :value: 1000000000
+          :rule: milijard[u >>|ite];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$
+            >>|<%%ord-prefix-feminine-hilj<milijardite];"
+        - :value: 1000000000000
+          :rule: bilion[ >>|ite];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$
+            >>|<%%ord-prefix-mil<bilionite];"
+        - :value: 1000000000000000
+          :rule: bilijard[u >>|ite];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$
+            >>|<%%ord-prefix-feminine-hilj<bilijardite];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: stotim
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-masculine-dative=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-masculine-dative=;"
+        :access: private
+      - :type: stotoj
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-feminine-dative=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-feminine-dative=;"
+        :access: private
+      - :type: spellout-ordinal-masculine-dative
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: beskonačnom;
+        - :value: 0
+          :rule: nultom;
+        - :value: 1
+          :rule: prvom;
+        - :value: 2
+          :rule: drugom;
+        - :value: 3
+          :rule: trećem;
+        - :value: 4
+          :rule: četvrtom;
+        - :value: 5
+          :rule: petom;
+        - :value: 6
+          :rule: šestom;
+        - :value: 7
+          :rule: sedmom;
+        - :value: 8
+          :rule: osmom;
+        - :value: 9
+          :rule: devetom;
+        - :value: 10
+          :rule: desetom;
+        - :value: 11
+          :rule: jedanaestom;
+        - :value: 12
+          :rule: dvanaestom;
+        - :value: 13
+          :rule: trinaestom;
+        - :value: 14
+          :rule: četrnaestom;
+        - :value: 15
+          :rule: petnaestom;
+        - :value: 16
+          :rule: šesnaestom;
+        - :value: 17
+          :rule: sedamnaestom;
+        - :value: 18
+          :rule: osamnaestom;
+        - :value: 19
+          :rule: devetnaestom;
+        - :value: 20
+          :rule: dvadeset[ >>|om];
+        - :value: 30
+          :rule: trideset[ >>|om];
+        - :value: 40
+          :rule: četrdeset[ >>|om];
+        - :value: 50
+          :rule: pedeset[ >>|om];
+        - :value: 60
+          :rule: šezdeset[ >>|om];
+        - :value: 70
+          :rule: sedamdeset[ >>|om];
+        - :value: 80
+          :rule: osamdeset[ >>|om];
+        - :value: 90
+          :rule: devedeset[ >>|om];
+        - :value: 100
+          :rule: sto[ >>|tom];
+        - :value: 200
+          :rule: dvest[a >>|otom];
+        - :value: 300
+          :rule: trist[a >>|otom];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<sto[ >>|tom];"
+        - :value: 1000
+          :rule: hiljad[u>%%stotim>|itom];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$
+            >>|<%%ord-prefix-masculine-hilj<hiljaditom];"
+        - :value: 1000000
+          :rule: milion[ >>|itom];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$
+            >>|<%%ord-prefix-mil<milionitom];"
+        - :value: 1000000000
+          :rule: milijard[u >>|itom];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$
+            >>|<%%ord-prefix-masculine-hilj<milijarditom];"
+        - :value: 1000000000000
+          :rule: bilion[ >>|itom];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$
+            >>|<%%ord-prefix-mil<bilionitom];"
+        - :value: 1000000000000000
+          :rule: bilijard[u >>|itom];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$
+            >>|<%%ord-prefix-masculine-hilj<bilijarditom];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter-dative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-dative=;"
+      - :type: spellout-ordinal-feminine-dative
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: beskonačnoj;
+        - :value: 0
+          :rule: nultoj;
+        - :value: 1
+          :rule: prvoj;
+        - :value: 2
+          :rule: drugoj;
+        - :value: 3
+          :rule: trećoj;
+        - :value: 4
+          :rule: četvrtoj;
+        - :value: 5
+          :rule: petoj;
+        - :value: 6
+          :rule: šestoj;
+        - :value: 7
+          :rule: sedmoj;
+        - :value: 8
+          :rule: osmoj;
+        - :value: 9
+          :rule: devetoj;
+        - :value: 10
+          :rule: desetoj;
+        - :value: 11
+          :rule: jedanaestoj;
+        - :value: 12
+          :rule: dvanaestoj;
+        - :value: 13
+          :rule: trinaestoj;
+        - :value: 14
+          :rule: četrnaestoj;
+        - :value: 15
+          :rule: petnaestoj;
+        - :value: 16
+          :rule: šesnaestoj;
+        - :value: 17
+          :rule: sedamnaestoj;
+        - :value: 18
+          :rule: osamnaestoj;
+        - :value: 19
+          :rule: devetnaestoj;
+        - :value: 20
+          :rule: dvadeset[ >>|oj];
+        - :value: 30
+          :rule: trideset[ >>|oj];
+        - :value: 40
+          :rule: četrdeset[ >>|oj];
+        - :value: 50
+          :rule: pedeset[ >>|oj];
+        - :value: 60
+          :rule: šezdeset[ >>|oj];
+        - :value: 70
+          :rule: sedamdeset[ >>|oj];
+        - :value: 80
+          :rule: osamdeset[ >>|oj];
+        - :value: 90
+          :rule: devedeset[ >>|oj];
+        - :value: 100
+          :rule: sto[ >>|toj];
+        - :value: 200
+          :rule: dvest[a >>|otoj];
+        - :value: 300
+          :rule: trist[a >>|otoj];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<sto[ >>|toj];"
+        - :value: 1000
+          :rule: hiljad[u>%%stotoj>|itoj];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$
+            >>|<%%ord-prefix-feminine-hilj<hiljaditoj];"
+        - :value: 1000000
+          :rule: milion[ >>|itoj];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$
+            >>|<%%ord-prefix-mil<milionitoj];"
+        - :value: 1000000000
+          :rule: milijard[u >>|itoj];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$
+            >>|<%%ord-prefix-feminine-hilj<milijarditoj];"
+        - :value: 1000000000000
+          :rule: bilion[ >>|itoj];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$
+            >>|<%%ord-prefix-mil<bilionitoj];"
+        - :value: 1000000000000000
+          :rule: bilijard[u >>|itoj];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$
+            >>|<%%ord-prefix-feminine-hilj<bilijarditoj];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: stotau
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-feminine-accusative=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-feminine-accusative=;"
+        :access: private
+      - :type: spellout-ordinal-masculine-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine=;"
+      - :type: spellout-ordinal-masculine-animate-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-genitive=;"
+      - :type: spellout-ordinal-neuter-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter=;"
+      - :type: spellout-ordinal-feminine-accusative
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: beskonačnu;
+        - :value: 0
+          :rule: nultu;
+        - :value: 1
+          :rule: prvu;
+        - :value: 2
+          :rule: drugu;
+        - :value: 3
+          :rule: treću;
+        - :value: 4
+          :rule: četvrtu;
+        - :value: 5
+          :rule: petu;
+        - :value: 6
+          :rule: šestu;
+        - :value: 7
+          :rule: sedmu;
+        - :value: 8
+          :rule: osmu;
+        - :value: 9
+          :rule: devetu;
+        - :value: 10
+          :rule: desetu;
+        - :value: 11
+          :rule: jedanaestu;
+        - :value: 12
+          :rule: dvanaestu;
+        - :value: 13
+          :rule: trinaestu;
+        - :value: 14
+          :rule: četrnaestu;
+        - :value: 15
+          :rule: petnaestu;
+        - :value: 16
+          :rule: šesnaestu;
+        - :value: 17
+          :rule: sedamnaestu;
+        - :value: 18
+          :rule: osamnaestu;
+        - :value: 19
+          :rule: devetnaestu;
+        - :value: 20
+          :rule: dvadeset[ >>|u];
+        - :value: 30
+          :rule: trideset[ >>|u];
+        - :value: 40
+          :rule: četrdeset[ >>|u];
+        - :value: 50
+          :rule: pedeset[ >>|u];
+        - :value: 60
+          :rule: šezdeset[ >>|u];
+        - :value: 70
+          :rule: sedamdeset[ >>|u];
+        - :value: 80
+          :rule: osamdeset[ >>|u];
+        - :value: 90
+          :rule: devedeset[ >>|u];
+        - :value: 100
+          :rule: sto[ >>|tu];
+        - :value: 200
+          :rule: dvest[a >>|otu];
+        - :value: 300
+          :rule: trist[a >>|otu];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<sto[ >>|tu];"
+        - :value: 1000
+          :rule: hiljad[u>%%stotau>|itu];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$
+            >>|<%%ord-prefix-feminine-hilj<hiljaditu];"
+        - :value: 1000000
+          :rule: milion[ >>|itu];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$
+            >>|<%%ord-prefix-mil<milionitu];"
+        - :value: 1000000000
+          :rule: milijard[u >>|itu];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$
+            >>|<%%ord-prefix-feminine-hilj<milijarditu];"
+        - :value: 1000000000000
+          :rule: bilion[ >>|itu];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$
+            >>|<%%ord-prefix-mil<bilionitu];"
+        - :value: 1000000000000000
+          :rule: bilijard[u >>|itu];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$
+            >>|<%%ord-prefix-feminine-hilj<bilijarditu];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-masculine-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-dative=;"
+      - :type: spellout-ordinal-neuter-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter-dative=;"
+      - :type: spellout-ordinal-feminine-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-feminine-dative=;"
+      - :type: stoinm
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-masculine-instrumental=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-masculine-instrumental=;"
+        :access: private
+      - :type: stoinf
+        :rules:
+        - :value: 1
+          :rule: " =%spellout-ordinal-feminine-instrumental=;"
+        - :value: 100
+          :rule: "[ ]=%spellout-ordinal-feminine-instrumental=;"
+        :access: private
+      - :type: spellout-ordinal-masculine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: beskonačnim;
+        - :value: 0
+          :rule: nultim;
+        - :value: 1
+          :rule: prvim;
+        - :value: 2
+          :rule: drugim;
+        - :value: 3
+          :rule: trećim;
+        - :value: 4
+          :rule: četvrtim;
+        - :value: 5
+          :rule: petim;
+        - :value: 6
+          :rule: šestim;
+        - :value: 7
+          :rule: sedmim;
+        - :value: 8
+          :rule: osmim;
+        - :value: 9
+          :rule: devetim;
+        - :value: 10
+          :rule: desetim;
+        - :value: 11
+          :rule: jedanaestim;
+        - :value: 12
+          :rule: dvanaestim;
+        - :value: 13
+          :rule: trinaestim;
+        - :value: 14
+          :rule: četrnaestim;
+        - :value: 15
+          :rule: petnaestim;
+        - :value: 16
+          :rule: šesnaestim;
+        - :value: 17
+          :rule: sedamnaestim;
+        - :value: 18
+          :rule: osamnaestim;
+        - :value: 19
+          :rule: devetnaestim;
+        - :value: 20
+          :rule: dvadeset[ >>|im];
+        - :value: 30
+          :rule: trideset[ >>|im];
+        - :value: 40
+          :rule: četrdeset[ >>|im];
+        - :value: 50
+          :rule: pedeset[ >>|im];
+        - :value: 60
+          :rule: šezdeset[ >>|im];
+        - :value: 70
+          :rule: sedamdeset[ >>|im];
+        - :value: 80
+          :rule: osamdeset[ >>|im];
+        - :value: 90
+          :rule: devedeset[ >>|im];
+        - :value: 100
+          :rule: sto[ >>|tim];
+        - :value: 200
+          :rule: dvest[a >>|otim];
+        - :value: 300
+          :rule: trist[a >>|otim];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<sto[ >>|tim];"
+        - :value: 1000
+          :rule: hiljad[u>%%stoinm>|itim];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$
+            >>|<%%ord-prefix-masculine-hilj<hiljaditim];"
+        - :value: 1000000
+          :rule: milion[ >>|itim];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$
+            >>|<%%ord-prefix-mil<milionitim];"
+        - :value: 1000000000
+          :rule: milijard[u >>|itim];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$
+            >>|<%%ord-prefix-masculine-hilj<milijarditim];"
+        - :value: 1000000000000
+          :rule: bilion[ >>|itim];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$
+            >>|<%%ord-prefix-mil<bilionitim];"
+        - :value: 1000000000000000
+          :rule: bilijard[u >>|itim];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$
+            >>|<%%ord-prefix-masculine-hilj<bilijarditim];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"
+      - :type: spellout-ordinal-neuter-instrumental
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-instrumental=;"
+      - :type: spellout-ordinal-feminine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: beskonačnom;
+        - :value: 0
+          :rule: nultom;
+        - :value: 1
+          :rule: prvom;
+        - :value: 2
+          :rule: drugom;
+        - :value: 3
+          :rule: trećom;
+        - :value: 4
+          :rule: četvrtom;
+        - :value: 5
+          :rule: petom;
+        - :value: 6
+          :rule: šestom;
+        - :value: 7
+          :rule: sedmom;
+        - :value: 8
+          :rule: osmom;
+        - :value: 9
+          :rule: devetom;
+        - :value: 10
+          :rule: desetom;
+        - :value: 11
+          :rule: jedanaestom;
+        - :value: 12
+          :rule: dvanaestom;
+        - :value: 13
+          :rule: trinaestom;
+        - :value: 14
+          :rule: četrnaestom;
+        - :value: 15
+          :rule: petnaestom;
+        - :value: 16
+          :rule: šesnaestom;
+        - :value: 17
+          :rule: sedamnaestom;
+        - :value: 18
+          :rule: osamnaestom;
+        - :value: 19
+          :rule: devetnaestom;
+        - :value: 20
+          :rule: dvadeset[ >>|om];
+        - :value: 30
+          :rule: trideset[ >>|om];
+        - :value: 40
+          :rule: četrdeset[ >>|om];
+        - :value: 50
+          :rule: pedeset[ >>|om];
+        - :value: 60
+          :rule: šezdeset[ >>|om];
+        - :value: 70
+          :rule: sedamdeset[ >>|om];
+        - :value: 80
+          :rule: osamdeset[ >>|om];
+        - :value: 90
+          :rule: devedeset[ >>|om];
+        - :value: 100
+          :rule: sto[ >>|tom];
+        - :value: 200
+          :rule: dvest[a >>|otom];
+        - :value: 300
+          :rule: trist[a >>|otom];
+        - :value: 400
+          :rule: "<%spellout-cardinal-masculine<sto[ >>|tom];"
+        - :value: 1000
+          :rule: hiljad[u>%%stoinf>|itom];
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{hiljada}few{hiljade}other{hiljada})$
+            >>|<%%ord-prefix-feminine-hilj<hiljaditom];"
+        - :value: 1000000
+          :rule: milion[ >>|itom];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{milion}few{miliona}other{miliona})$
+            >>|<%%ord-prefix-mil<milionitom];"
+        - :value: 1000000000
+          :rule: milijard[u >>|itom];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{milijarda}few{milijarde}other{milijardi})$
+            >>|<%%ord-prefix-feminine-hilj<milijarditom];"
+        - :value: 1000000000000
+          :rule: bilion[ >>|itom];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{bilion}few{biliona}other{biliona})$
+            >>|<%%ord-prefix-mil<bilionitom];"
+        - :value: 1000000000000000
+          :rule: bilijard[u >>|itom];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{bilijarda}few{bilijarde}other{bilijardi})$
+            >>|<%%ord-prefix-feminine-hilj<bilijarditom];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=.;"

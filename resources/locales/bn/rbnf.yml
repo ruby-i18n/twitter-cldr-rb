@@ -1,0 +1,284 @@
+---
+:bn:
+  :rbnf:
+    :grouping:
+    - :type: SpelloutRules
+      :ruleset:
+      - :type: spellout-numbering-year
+        :rules:
+        - :value: x.x
+          :rule: "=0.0=;"
+        - :value: 0
+          :rule: "=%spellout-numbering=;"
+      - :type: spellout-numbering
+        :rules:
+        - :value: Inf
+          :rule: অসীম;
+        - :value: 0
+          :rule: "=%spellout-cardinal=;"
+      - :type: spellout-cardinal
+        :rules:
+        - :value: "-x"
+          :rule: ঋণ >>;
+        - :value: x.x
+          :rule: "<< দশমিক >>;"
+        - :value: Inf
+          :rule: অসীম;
+        - :value: 0
+          :rule: শূন্য;
+        - :value: 1
+          :rule: এক;
+        - :value: 2
+          :rule: দুই;
+        - :value: 3
+          :rule: তিন;
+        - :value: 4
+          :rule: চার;
+        - :value: 5
+          :rule: পাঁচ;
+        - :value: 6
+          :rule: ছয়;
+        - :value: 7
+          :rule: সাত;
+        - :value: 8
+          :rule: আট;
+        - :value: 9
+          :rule: নয়;
+        - :value: 10
+          :rule: দশ;
+        - :value: 11
+          :rule: এগারো;
+        - :value: 12
+          :rule: বারো;
+        - :value: 13
+          :rule: তেরো;
+        - :value: 14
+          :rule: চৌদ্দ;
+        - :value: 15
+          :rule: পনেরো;
+        - :value: 16
+          :rule: ষোলো;
+        - :value: 17
+          :rule: সতেরো;
+        - :value: 18
+          :rule: আঠারো;
+        - :value: 19
+          :rule: উনিশ;
+        - :value: 20
+          :rule: কুড়ি;
+        - :value: 21
+          :rule: একুশ;
+        - :value: 22
+          :rule: বাইশ;
+        - :value: 23
+          :rule: তেইশ;
+        - :value: 24
+          :rule: চব্বিশ;
+        - :value: 25
+          :rule: পঁচিশ;
+        - :value: 26
+          :rule: ছাব্বিশ;
+        - :value: 27
+          :rule: সাতাশ;
+        - :value: 28
+          :rule: আঠাশ;
+        - :value: 29
+          :rule: উনত্রিশ;
+        - :value: 30
+          :rule: ত্রিশ;
+        - :value: 31
+          :rule: একত্রিশ;
+        - :value: 32
+          :rule: বত্রিশ;
+        - :value: 33
+          :rule: তেত্রিশ;
+        - :value: 34
+          :rule: চৌত্রিশ;
+        - :value: 35
+          :rule: পঁয়ত্রিশ;
+        - :value: 36
+          :rule: ছত্রিশ;
+        - :value: 37
+          :rule: সাঁইত্রিশ;
+        - :value: 38
+          :rule: আটত্রিশ;
+        - :value: 39
+          :rule: উনচল্লিশ;
+        - :value: 40
+          :rule: চল্লিশ;
+        - :value: 41
+          :rule: একচল্লিশ;
+        - :value: 42
+          :rule: বিয়াল্লিশ;
+        - :value: 43
+          :rule: তেতাল্লিশ;
+        - :value: 44
+          :rule: চুয়াল্লিশ;
+        - :value: 45
+          :rule: পঁয়তাল্লিশ;
+        - :value: 46
+          :rule: ছেচল্লিশ;
+        - :value: 47
+          :rule: সাতচল্লিশ;
+        - :value: 48
+          :rule: আটচল্লিশ;
+        - :value: 49
+          :rule: উনপঞ্চাশ;
+        - :value: 50
+          :rule: পঞ্চাশ;
+        - :value: 51
+          :rule: একান্ন;
+        - :value: 52
+          :rule: বায়ান্ন;
+        - :value: 53
+          :rule: তিপান্ন;
+        - :value: 54
+          :rule: চুয়ান্ন;
+        - :value: 55
+          :rule: পঞ্চান্ন;
+        - :value: 56
+          :rule: ছাপান্ন;
+        - :value: 57
+          :rule: সাতান্ন;
+        - :value: 58
+          :rule: আটান্ন;
+        - :value: 59
+          :rule: উনষাট;
+        - :value: 60
+          :rule: ষাট;
+        - :value: 61
+          :rule: একষট্টি;
+        - :value: 62
+          :rule: বাষট্টি;
+        - :value: 63
+          :rule: তেষট্টি;
+        - :value: 64
+          :rule: চৌষট্টি;
+        - :value: 65
+          :rule: পঁয়ষট্টি;
+        - :value: 66
+          :rule: ছেষট্টি;
+        - :value: 67
+          :rule: সাতষট্টি;
+        - :value: 68
+          :rule: আটষট্টি;
+        - :value: 69
+          :rule: উনসত্তর;
+        - :value: 70
+          :rule: সত্তর;
+        - :value: 71
+          :rule: একাত্তর;
+        - :value: 72
+          :rule: বাহাত্তর;
+        - :value: 73
+          :rule: তিয়াত্তর;
+        - :value: 74
+          :rule: চুয়াত্তর;
+        - :value: 75
+          :rule: পঁচাত্তর;
+        - :value: 76
+          :rule: ছিয়াত্তর;
+        - :value: 77
+          :rule: সাতাত্তর;
+        - :value: 78
+          :rule: আটাত্তর;
+        - :value: 79
+          :rule: উনআশি;
+        - :value: 80
+          :rule: আশি;
+        - :value: 81
+          :rule: একাশি;
+        - :value: 82
+          :rule: বিরাশি;
+        - :value: 83
+          :rule: তিরাশি;
+        - :value: 84
+          :rule: চুরাশি;
+        - :value: 85
+          :rule: পঁচাশি;
+        - :value: 86
+          :rule: ছিয়াশি;
+        - :value: 87
+          :rule: সাতাশি;
+        - :value: 88
+          :rule: অষ্টআশি;
+        - :value: 89
+          :rule: উননব্বই;
+        - :value: 90
+          :rule: নব্বই;
+        - :value: 91
+          :rule: একানব্বই;
+        - :value: 92
+          :rule: বিরানব্বই;
+        - :value: 93
+          :rule: তিরানব্বই;
+        - :value: 94
+          :rule: চুরানব্বই;
+        - :value: 95
+          :rule: পঁচানব্বই;
+        - :value: 96
+          :rule: ছিয়ানব্বই;
+        - :value: 97
+          :rule: সাতানব্বই;
+        - :value: 98
+          :rule: আটানব্বই;
+        - :value: 99
+          :rule: নিরানব্বই;
+        - :value: 100
+          :rule: "<<শো[ >>];"
+        - :value: 1000
+          :rule: "<< হাজার[ >>];"
+        - :value: 100000
+          :rule: "<< লাখ[ >>];"
+        - :value: 10000000
+          :rule: "<< কোটি[ >>];"
+        - :value: 1000000000
+          :rule: "<< আরব[ >>];"
+        - :value: 100000000000
+          :rule: "<< খরব[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##,##0=;"
+      - :type: spellout-ordinal
+        :rules:
+        - :value: "-x"
+          :rule: ঋণ >>;
+        - :value: x.x
+          :rule: "=#,##,##0.#=;"
+        - :value: Inf
+          :rule: অসীম;
+        - :value: 0
+          :rule: শূন্যতম;
+        - :value: 1
+          :rule: প্রথম;
+        - :value: 2
+          :rule: দ্বিতীয়;
+        - :value: 3
+          :rule: তৃতীয়;
+        - :value: 4
+          :rule: চতুর্থ;
+        - :value: 5
+          :rule: পঞ্চম;
+        - :value: 6
+          :rule: ষষ্ঠ;
+        - :value: 7
+          :rule: সপ্তম;
+        - :value: 8
+          :rule: অষ্টম;
+        - :value: 9
+          :rule: নবম;
+        - :value: 10
+          :rule: দশম;
+        - :value: 11
+          :rule: "=%spellout-cardinal=তম;"
+        - :value: 1000000000000000000
+          :rule: "=#,##,##0=তম;"
+    - :type: OrdinalRules
+      :ruleset:
+      - :type: digits-ordinal
+        :rules:
+        - :value: "-x"
+          :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: 0
+          :rule: "=#,##,##0=$(ordinal,one{ম}two{য়}few{র্থ}many{ষ্ঠ}other{তম})$;"

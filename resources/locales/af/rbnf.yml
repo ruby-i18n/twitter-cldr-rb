@@ -156,22 +156,9 @@
           :rule: "=#,##0=.;"
     - :type: OrdinalRules
       :ruleset:
-      - :type: digits-ordinal-indicator
-        :rules:
-        - :value: 0
-          :rule: ste;
-        - :value: 1
-          :rule: ste;
-        - :value: 2
-          :rule: de;
-        - :value: 20
-          :rule: ste;
-        - :value: 100
-          :rule: ">>;"
-        :access: private
       - :type: digits-ordinal
         :rules:
         - :value: "-x"
           :rule: "−>>;"
         - :value: 0
-          :rule: "=#,##0==%%digits-ordinal-indicator=;"
+          :rule: "=#,##0=$(ordinal,few{de}other{ste})$;"

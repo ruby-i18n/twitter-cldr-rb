@@ -1502,91 +1502,7 @@
         :rules:
         - :value: 0
           :rule: "=%spellout-cardinal-plural-instrumental=;"
-      - :type: yj
-        :rules:
-        - :value: 0
-          :rule: ный;
-        - :value: 1
-          :rule: а =%spellout-ordinal-masculine=;
-        :access: private
-      - :type: oe
-        :rules:
-        - :value: 0
-          :rule: ное;
-        - :value: 1
-          :rule: а =%spellout-ordinal-neuter=;
-        :access: private
-      - :type: aja
-        :rules:
-        - :value: 0
-          :rule: ная;
-        - :value: 1
-          :rule: а =%spellout-ordinal-feminine=;
-        :access: private
-      - :type: omu
-        :rules:
-        - :value: 0
-          :rule: ному;
-        - :value: 1
-          :rule: а =%spellout-ordinal-masculine-dative=;
-        :access: private
-      - :type: oj
-        :rules:
-        - :value: 0
-          :rule: ной;
-        - :value: 1
-          :rule: а =%spellout-ordinal-feminine-genitive=;
-        :access: private
-      - :type: ogo
-        :rules:
-        - :value: 0
-          :rule: ного;
-        - :value: 1
-          :rule: а =%spellout-ordinal-masculine-genitive=;
-        :access: private
-      - :type: uju
-        :rules:
-        - :value: 0
-          :rule: ную;
-        - :value: 1
-          :rule: а =%spellout-ordinal-feminine-accusative=;
-        :access: private
-      - :type: ym
-        :rules:
-        - :value: 0
-          :rule: ным;
-        - :value: 1
-          :rule: а =%spellout-ordinal-masculine-ablative=;
-        :access: private
-      - :type: om
-        :rules:
-        - :value: 0
-          :rule: ном;
-        - :value: 1
-          :rule: а =%spellout-ordinal-masculine-locative=;
-        :access: private
-      - :type: ye
-        :rules:
-        - :value: 0
-          :rule: ные;
-        - :value: 1
-          :rule: а =%spellout-ordinal-plural=;
-        :access: private
-      - :type: yh
-        :rules:
-        - :value: 0
-          :rule: ных;
-        - :value: 1
-          :rule: а =%spellout-ordinal-plural-genitive=;
-        :access: private
-      - :type: ymi
-        :rules:
-        - :value: 0
-          :rule: ными;
-        - :value: 1
-          :rule: а =%spellout-ordinal-plural-ablative=;
-        :access: private
-      - :type: thousandsprefixconjoined
+      - :type: prefixconjoined
         :rules:
         - :value: 0
           :rule: "=%spellout-cardinal-feminine-genitive=;"
@@ -1594,61 +1510,26 @@
           :rule: одно;
         - :value: 2
           :rule: "=%spellout-cardinal-feminine-genitive=;"
-        - :value: 21
-          :rule: двадцатиодно;
-        - :value: 22
+        - :value: 20
           :rule: двадцати[>>];
         - :value: 30
-          :rule: тридцати;
-        - :value: 31
-          :rule: тридцатиодно;
-        - :value: 32
           :rule: тридцати[>>];
         - :value: 40
-          :rule: сорока;
-        - :value: 41
-          :rule: сорокаодно;
-        - :value: 42
           :rule: сорока[>>];
         - :value: 50
-          :rule: пятидесяти;
-        - :value: 51
-          :rule: пятидесятиодно;
-        - :value: 52
           :rule: пятидесяти[>>];
         - :value: 60
-          :rule: шестидесяти;
-        - :value: 61
-          :rule: шестидесятиодно;
-        - :value: 62
           :rule: шестидесяти[>>];
         - :value: 70
-          :rule: семидесяти;
-        - :value: 71
-          :rule: семидесятиодно;
-        - :value: 72
           :rule: семидесяти[>>];
         - :value: 80
-          :rule: восьмидесяти;
-        - :value: 81
-          :rule: восьмидесятиодно;
-        - :value: 82
           :rule: восьмидесяти[>>];
         - :value: 90
-          :rule: "=%spellout-cardinal-feminine=;"
-        - :value: 91
-          :rule: девяностоодно;
-        - :value: 92
           :rule: девяносто[>>];
         - :value: 100
           :rule: сто[>>];
         - :value: 200
           :rule: "<%spellout-cardinal-feminine-genitive<сот[>>];"
-        :access: private
-      - :type: thousandsprefixseparate
-        :rules:
-        - :value: 0
-          :rule: "=%spellout-cardinal-feminine= ;"
         :access: private
       - :type: spellout-ordinal-masculine
         :rules:
@@ -1697,64 +1578,53 @@
         - :value: 19
           :rule: девятнадцатый;
         - :value: 20
-          :rule: двадцатый;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ый];
         - :value: 30
-          :rule: тридцатый;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ый];
         - :value: 40
-          :rule: сороковой;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|овой];
         - :value: 50
-          :rule: пятидесятый;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятый];"
         - :value: 60
-          :rule: шестидесятый;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятый];"
         - :value: 70
-          :rule: семидесятый;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятый];"
         - :value: 80
-          :rule: восьмидесятый;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятый];"
         - :value: 90
-          :rule: девяностый;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ый];
         - :value: 100
-          :rule: сотый;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотый];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотый];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотый];"
         - :value: 1000
-          :rule: тысяч>%%yj>;
-        - :value: 1001
-          :rule: одна тысяч>%%yj>;
+          :rule: "[тысяча >>|тысячный];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячный;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячный;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячный];"
+        - :value: 1000000
+          :rule: миллион[ >>|ный];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионный];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ный];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардный];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ный];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионный];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ный];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионный];"
+        - :value: 1000000000000000000
           :rule: "=0=-й;"
       - :type: spellout-ordinal-neuter
         :rules:
@@ -1803,64 +1673,53 @@
         - :value: 19
           :rule: девятнадцатое;
         - :value: 20
-          :rule: двадцатое;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ое];
         - :value: 30
-          :rule: тридцатое;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ое];
         - :value: 40
-          :rule: сороковое;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|овое];
         - :value: 50
-          :rule: пятидесятое;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятое];"
         - :value: 60
-          :rule: шестидесятое;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятое];"
         - :value: 70
-          :rule: семидесятое;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятое];"
         - :value: 80
-          :rule: восемьдесятое;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятое];"
         - :value: 90
-          :rule: девяностое;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ое];
         - :value: 100
-          :rule: сотое;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотое];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотое];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотое];"
         - :value: 1000
-          :rule: тысяч>%%oe>;
-        - :value: 1001
-          :rule: одна тысяч>%%oe>;
+          :rule: "[тысяча >>|тысячное];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячное;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячное;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячное];"
+        - :value: 1000000
+          :rule: миллион[ >>|ное];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионное];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ное];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардное];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ное];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионное];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ное];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионное];"
+        - :value: 1000000000000000000
           :rule: "=0=-е;"
       - :type: spellout-ordinal-feminine
         :rules:
@@ -1869,7 +1728,7 @@
         - :value: x.x
           :rule: "=0.#=;"
         - :value: 0
-          :rule: ноль;
+          :rule: нулевая;
         - :value: 1
           :rule: первая;
         - :value: 2
@@ -1909,64 +1768,53 @@
         - :value: 19
           :rule: девятнадцатая;
         - :value: 20
-          :rule: двадцатая;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ая];
         - :value: 30
-          :rule: тридцатая;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ая];
         - :value: 40
-          :rule: сороковая;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|овая];
         - :value: 50
-          :rule: пятидесятая;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятая];"
         - :value: 60
-          :rule: шестидесятая;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятая];"
         - :value: 70
-          :rule: семидесятая;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятая];"
         - :value: 80
-          :rule: восьмидесятая;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятая];"
         - :value: 90
-          :rule: девяностая;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ая];
         - :value: 100
-          :rule: сотая;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотая];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотая];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотая];"
         - :value: 1000
-          :rule: тысяч>%%aja>;
-        - :value: 1001
-          :rule: одна тысяч>%%aja>;
+          :rule: "[тысяча >>|тысячная];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячная;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячная;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячная];"
+        - :value: 1000000
+          :rule: миллион[ >>|ная];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионная];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ная];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардная];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ная];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионная];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ная];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионная];"
+        - :value: 1000000000000000000
           :rule: "=0=-я;"
       - :type: spellout-ordinal-plural
         :rules:
@@ -2015,65 +1863,54 @@
         - :value: 19
           :rule: девятнадцатые;
         - :value: 20
-          :rule: двадцатые;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ые];
         - :value: 30
-          :rule: тридцатые;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ые];
         - :value: 40
-          :rule: сороковые;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|овые];
         - :value: 50
-          :rule: пятидесятые;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятые];"
         - :value: 60
-          :rule: шестидесятые;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятые];"
         - :value: 70
-          :rule: семидесятые;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятые];"
         - :value: 80
-          :rule: восемьдесятые;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятые];"
         - :value: 90
-          :rule: девяностые;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ые];
         - :value: 100
-          :rule: сотые;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотые];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотые];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотые];"
         - :value: 1000
-          :rule: тысяч>%%ye>;
-        - :value: 1001
-          :rule: одна тысяч>%%ye>;
+          :rule: "[тысяча >>|тысячные];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячные;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячные;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
-          :rule: "=0=-e;"
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячные];"
+        - :value: 1000000
+          :rule: миллион[ >>|ные];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионные];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ные];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардные];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ные];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионные];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ные];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионные];"
+        - :value: 1000000000000000000
+          :rule: "=0=-е;"
       - :type: spellout-ordinal-masculine-genitive
         :rules:
         - :value: "-x"
@@ -2121,64 +1958,53 @@
         - :value: 19
           :rule: девятнадцатого;
         - :value: 20
-          :rule: двадцатого;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ого];
         - :value: 30
-          :rule: тридцатого;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ого];
         - :value: 40
-          :rule: сорокового;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|ового];
         - :value: 50
-          :rule: пятидесятого;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятого];"
         - :value: 60
-          :rule: шестидесятого;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятого];"
         - :value: 70
-          :rule: семидесятого;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятого];"
         - :value: 80
-          :rule: восьмидесятого;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятого];"
         - :value: 90
-          :rule: девяностого;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ого];
         - :value: 100
-          :rule: сотого;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотого];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотого];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотого];"
         - :value: 1000
-          :rule: тысяч>%%ogo>;
-        - :value: 1001
-          :rule: одна тысяч>%%ogo>;
+          :rule: "[тысяча >>|тысячного];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячного;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячного;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячного];"
+        - :value: 1000000
+          :rule: миллион[ >>|ного];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионного];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ного];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардного];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ного];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионного];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ного];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионного];"
+        - :value: 1000000000000000000
           :rule: "=0=-го;"
       - :type: spellout-ordinal-neuter-genitive
         :rules:
@@ -2231,64 +2057,53 @@
         - :value: 19
           :rule: девятнадцатой;
         - :value: 20
-          :rule: двадцатой;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ой];
         - :value: 30
-          :rule: тридцатой;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ой];
         - :value: 40
-          :rule: сороковой;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|овой];
         - :value: 50
-          :rule: пятидесятой;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятой];"
         - :value: 60
-          :rule: шестидесятой;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятой];"
         - :value: 70
-          :rule: семидесятой;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятой];"
         - :value: 80
-          :rule: восьмидесятой;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятой];"
         - :value: 90
-          :rule: девяностой;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ой];
         - :value: 100
-          :rule: сотой;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотой];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотой];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотой];"
         - :value: 1000
-          :rule: тысяч>%%oj>;
-        - :value: 1001
-          :rule: одна тысяч>%%oj>;
+          :rule: "[тысяча >>|тысячной];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячной;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячной;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячной];"
+        - :value: 1000000
+          :rule: миллион[ >>|ной];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионной];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ной];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардной];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ной];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионной];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ной];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионной];"
+        - :value: 1000000000000000000
           :rule: "=0=-й;"
       - :type: spellout-ordinal-plural-genitive
         :rules:
@@ -2337,64 +2152,53 @@
         - :value: 19
           :rule: девятнадцатых;
         - :value: 20
-          :rule: двадцатых;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ых];
         - :value: 30
-          :rule: тридцатых;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ых];
         - :value: 40
-          :rule: сороковых;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|овых];
         - :value: 50
-          :rule: пятидесятых;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятых];"
         - :value: 60
-          :rule: шестидесятых;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятых];"
         - :value: 70
-          :rule: семидесятых;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятых];"
         - :value: 80
-          :rule: восьмидесятых;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятых];"
         - :value: 90
-          :rule: девяностых;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ых];
         - :value: 100
-          :rule: сотых;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотых];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотых];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотых];"
         - :value: 1000
-          :rule: тысяч>%%yh>;
-        - :value: 1001
-          :rule: одна тысяч>%%yh>;
+          :rule: "[тысяча >>|тысячных];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячных;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячных;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячных];"
+        - :value: 1000000
+          :rule: миллион[ >>|ных];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионных];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ных];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардных];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ных];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионных];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ных];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионных];"
+        - :value: 1000000000000000000
           :rule: "=0=-х;"
       - :type: spellout-ordinal-masculine-dative
         :rules:
@@ -2409,7 +2213,7 @@
         - :value: 2
           :rule: второму;
         - :value: 3
-          :rule: третьому;
+          :rule: третьему;
         - :value: 4
           :rule: четвертому;
         - :value: 5
@@ -2443,64 +2247,53 @@
         - :value: 19
           :rule: девятнадцатому;
         - :value: 20
-          :rule: двадцатому;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ому];
         - :value: 30
-          :rule: тридцатому;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ому];
         - :value: 40
-          :rule: сороковому;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|овому];
         - :value: 50
-          :rule: пятидесятому;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятому];"
         - :value: 60
-          :rule: шестидесятому;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятому];"
         - :value: 70
-          :rule: семидесятому;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятому];"
         - :value: 80
-          :rule: восемьдесятому;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятому];"
         - :value: 90
-          :rule: девяностому;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ому];
         - :value: 100
-          :rule: сотому;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотому];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотому];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотому];"
         - :value: 1000
-          :rule: тысяч>%%omu>;
-        - :value: 1001
-          :rule: одна тысяч>%%omu>;
+          :rule: "[тысяча >>|тысячному];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячному;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячному;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячному];"
+        - :value: 1000000
+          :rule: миллион[ >>|ному];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионному];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ному];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардному];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ному];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионному];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ному];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионному];"
+        - :value: 1000000000000000000
           :rule: "=0=-му;"
       - :type: spellout-ordinal-neuter-dative
         :rules:
@@ -2513,7 +2306,7 @@
       - :type: spellout-ordinal-plural-dative
         :rules:
         - :value: 0
-          :rule: "=%spellout-ordinal-masculine-ablative=;"
+          :rule: "=%spellout-ordinal-masculine-instrumental=;"
       - :type: spellout-ordinal-masculine-accusative
         :rules:
         - :value: 0
@@ -2569,64 +2362,53 @@
         - :value: 19
           :rule: девятнадцатую;
         - :value: 20
-          :rule: двадцатую;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ую];
         - :value: 30
-          :rule: тридцатую;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ую];
         - :value: 40
-          :rule: сороковую;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|овую];
         - :value: 50
-          :rule: пятидесятую;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятую];"
         - :value: 60
-          :rule: шестидесятую;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятую];"
         - :value: 70
-          :rule: семидесятую;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятую];"
         - :value: 80
-          :rule: восьмидесятую;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятую];"
         - :value: 90
-          :rule: девяностую;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ую];
         - :value: 100
-          :rule: сотую;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотую];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотую];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотую];"
         - :value: 1000
-          :rule: тысяч>%%uju>;
-        - :value: 1001
-          :rule: одна тысяч>%%uju>;
+          :rule: "[тысяча >>|тысячную];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячную;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячную;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячную];"
+        - :value: 1000000
+          :rule: миллион[ >>|ную];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионную];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ную];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардную];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ную];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионную];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ную];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионную];"
+        - :value: 1000000000000000000
           :rule: "=0=-ю;"
       - :type: spellout-ordinal-plural-accusative
         :rules:
@@ -2679,64 +2461,53 @@
         - :value: 19
           :rule: девятнадцатом;
         - :value: 20
-          :rule: двадцатом;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ом];
         - :value: 30
-          :rule: тридцатом;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ом];
         - :value: 40
-          :rule: сороковой;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|овом];
         - :value: 50
-          :rule: пятидесятом;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятом];"
         - :value: 60
-          :rule: шестидесятом;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятом];"
         - :value: 70
-          :rule: семидесятом;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятом];"
         - :value: 80
-          :rule: восьмидесятом;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятом];"
         - :value: 90
-          :rule: девяностом;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ом];
         - :value: 100
-          :rule: сотом;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотом];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотом];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотом];"
         - :value: 1000
-          :rule: тысяч>%%om>;
-        - :value: 1001
-          :rule: одна тысяч>%%om>;
+          :rule: "[тысяча >>|тысячном];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячном;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячном;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячном];"
+        - :value: 1000000
+          :rule: миллион[ >>|ном];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионном];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ном];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардном];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ном];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионном];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ном];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионном];"
+        - :value: 1000000000000000000
           :rule: "=0=-м;"
       - :type: spellout-ordinal-neuter-prepositional
         :rules:
@@ -2813,64 +2584,53 @@
         - :value: 19
           :rule: девятнадцатым;
         - :value: 20
-          :rule: двадцатым;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ым];
         - :value: 30
-          :rule: тридцатым;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ым];
         - :value: 40
-          :rule: сороковым;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|овым];
         - :value: 50
-          :rule: пятидесятым;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятым];"
         - :value: 60
-          :rule: шестидесятым;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятым];"
         - :value: 70
-          :rule: семидесятым;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятым];"
         - :value: 80
-          :rule: восьмидесятым;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятым];"
         - :value: 90
-          :rule: девяностым;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ым];
         - :value: 100
-          :rule: сотым;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотым];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотым];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотым];"
         - :value: 1000
-          :rule: тысяч>%%ym>;
-        - :value: 1001
-          :rule: одна тысяч>%%ym>;
+          :rule: "[тысяча >>|тысячным];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячным;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячным;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячным];"
+        - :value: 1000000
+          :rule: миллион[ >>|ным];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионным];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ным];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардным];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ным];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионным];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ным];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионным];"
+        - :value: 1000000000000000000
           :rule: "=0=-м;"
       - :type: spellout-ordinal-neuter-instrumental
         :rules:
@@ -2927,64 +2687,53 @@
         - :value: 19
           :rule: девятнадцатыми;
         - :value: 20
-          :rule: двадцатыми;
-        - :value: 21
-          :rule: двадцать >>;
+          :rule: двадцат[ь >>|ыми];
         - :value: 30
-          :rule: тридцатыми;
-        - :value: 31
-          :rule: тридцать >>;
+          :rule: тридцат[ь >>|ыми];
         - :value: 40
-          :rule: сороковой;
-        - :value: 41
-          :rule: сорок >>;
+          :rule: сорок[ >>|овыми];
         - :value: 50
-          :rule: пятидесятыми;
-        - :value: 51
-          :rule: пятьдесят >>;
+          :rule: "[пятьдесят >>|пятидесятыми];"
         - :value: 60
-          :rule: шестидесятыми;
-        - :value: 61
-          :rule: шестьдесят >>;
+          :rule: "[шестьдесят >>|шестидесятыми];"
         - :value: 70
-          :rule: семидесятыми;
-        - :value: 71
-          :rule: семьдесят >>;
+          :rule: "[семьдесят >>|семидесятыми];"
         - :value: 80
-          :rule: восьмидесятыми;
-        - :value: 81
-          :rule: восемьдесят >>;
+          :rule: "[восемьдесят >>|восьмидесятыми];"
         - :value: 90
-          :rule: девяностыми;
-        - :value: 91
-          :rule: девяносто >>;
+          :rule: девяност[о >>|ыми];
         - :value: 100
-          :rule: сотыми;
-        - :value: 101
-          :rule: сто >>;
+          :rule: "[сто >>|сотыми];"
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine<сти[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<сти >>|<%spellout-cardinal-masculine-genitive<сотыми];"
         - :value: 300
-          :rule: "<%spellout-cardinal-feminine<ста[ >>];"
-        - :value: 500
-          :rule: "<%spellout-cardinal-feminine<сот[ >>];"
+          :rule: "[<%spellout-cardinal-feminine<$(cardinal,few{ста}other{сот})$ >>|<%spellout-cardinal-masculine-genitive<сотыми];"
         - :value: 1000
-          :rule: тысяч>%%ymi>;
-        - :value: 1001
-          :rule: одна тысяч>%%ymi>;
+          :rule: "[тысяча >>|тысячными];"
         - :value: 2000
-          :rule: "<%%thousandsprefixconjoined<тысячными;"
-          :radix: 1000
-        - :value: 2001
-          :rule: "<%%thousandsprefixseparate<тысячи[ >>];"
-          :radix: 1000
-        - :value: 5000
-          :rule: "<%%thousandsprefixconjoined<тысячными;"
-          :radix: 1000
-        - :value: 5001
-          :rule: "<%%thousandsprefixseparate<тысяч[ >>];"
-          :radix: 1000
-        - :value: 21001
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тысячу}few{тысячи}other{тысяч})$
+            >>|<%%prefixconjoined<тысячными];"
+        - :value: 1000000
+          :rule: миллион[ >>|ными];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллион}few{миллиона}other{миллионов})$
+            >>|<%%prefixconjoined<миллионными];"
+        - :value: 1000000000
+          :rule: миллиард[ >>|ными];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{миллиард}few{миллиарда}other{миллиардов})$
+            >>|<%%prefixconjoined<миллиардными];"
+        - :value: 1000000000000
+          :rule: триллион[ >>|ными];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{триллион}few{триллиона}other{триллионов})$
+            >>|<%%prefixconjoined<триллионными];"
+        - :value: 1000000000000000
+          :rule: квадриллион[ >>|ными];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{квадриллион}few{квадриллиона}other{квадриллионов})$
+            >>|<%%prefixconjoined<квадриллионными];"
+        - :value: 1000000000000000000
           :rule: "=0=-ми;"
       - :type: spellout-ordinal-masculine-ablative
         :rules:

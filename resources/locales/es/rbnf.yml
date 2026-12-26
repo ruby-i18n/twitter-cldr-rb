@@ -4,11 +4,6 @@
     :grouping:
     - :type: SpelloutRules
       :ruleset:
-      - :type: lenient-parse
-        :rules:
-        - :value: 0
-          :rule: "&[last primary ignorable ] << ' ' << ',' << '-' << '­';"
-        :access: private
       - :type: spellout-numbering-year
         :rules:
         - :value: x.x
@@ -531,29 +526,12 @@
           :rule: "=#,##0=ª;"
     - :type: OrdinalRules
       :ruleset:
-      - :type: dord-mascabbrev
-        :rules:
-        - :value: 0
-          :rule: º;
-        - :value: 1
-          :rule: ᵉʳ;
-        - :value: 2
-          :rule: º;
-        - :value: 3
-          :rule: ᵉʳ;
-        - :value: 4
-          :rule: º;
-        - :value: 20
-          :rule: ">>;"
-        - :value: 100
-          :rule: ">>;"
-        :access: private
       - :type: digits-ordinal-masculine-adjective
         :rules:
         - :value: "-x"
           :rule: "−>>;"
         - :value: 0
-          :rule: "=#,##0=.=%%dord-mascabbrev=;"
+          :rule: "=#,##0=.$(ordinal,one{ᵉʳ}other{º})$;"
       - :type: digits-ordinal-masculine
         :rules:
         - :value: "-x"

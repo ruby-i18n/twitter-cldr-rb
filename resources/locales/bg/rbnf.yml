@@ -1033,109 +1033,27 @@
         :access: private
     - :type: OrdinalRules
       :ruleset:
-      - :type: digits-ordinal-masculine-larger-suffix
-        :rules:
-        - :value: 0
-          :rule: тен;
-        - :value: 1
-          :rule: ">%%digits-ordinal-masculine-suffix>;"
-        - :value: 100
-          :rule: ">>;"
-        :access: private
-      - :type: digits-ordinal-masculine-suffix
-        :rules:
-        - :value: 0
-          :rule: и;
-        - :value: 1
-          :rule: ви;
-        - :value: 2
-          :rule: ри;
-        - :value: 3
-          :rule: ти;
-        - :value: 5
-          :rule: и;
-        - :value: 20
-          :rule: ">>;"
-        - :value: 100
-          :rule: ">%%digits-ordinal-masculine-larger-suffix>;"
-        - :value: 1000
-          :rule: ">>;"
-        :access: private
       - :type: digits-ordinal-masculine
         :rules:
         - :value: "-x"
           :rule: "−>>;"
         - :value: 0
-          :rule: "=#,##0=-=%%digits-ordinal-masculine-suffix=;"
-      - :type: digits-ordinal-feminine-larger-suffix
-        :rules:
-        - :value: 0
-          :rule: тна;
-        - :value: 1
-          :rule: ">%%digits-ordinal-feminine-suffix>;"
-        - :value: 100
-          :rule: ">>;"
-        :access: private
-      - :type: digits-ordinal-feminine-suffix
-        :rules:
-        - :value: 0
-          :rule: а;
-        - :value: 1
-          :rule: ва;
-        - :value: 2
-          :rule: ра;
-        - :value: 3
-          :rule: та;
-        - :value: 5
-          :rule: а;
-        - :value: 20
-          :rule: ">>;"
-        - :value: 100
-          :rule: ">%%digits-ordinal-feminine-larger-suffix>;"
-        - :value: 1000
-          :rule: ">>;"
-        :access: private
+          :rule: "=#,##0=-$(ordinal,one{ви}two{ри}few{ти}other{и})$;"
       - :type: digits-ordinal-feminine
         :rules:
         - :value: "-x"
           :rule: "−>>;"
         - :value: 0
-          :rule: "=#,##0=-=%%digits-ordinal-feminine-suffix=;"
-      - :type: digits-ordinal-neuter-larger-suffix
-        :rules:
-        - :value: 0
-          :rule: тно;
-        - :value: 1
-          :rule: ">%%digits-ordinal-neuter-suffix>;"
-        - :value: 100
-          :rule: ">>;"
-        :access: private
-      - :type: digits-ordinal-neuter-suffix
-        :rules:
-        - :value: 0
-          :rule: o;
-        - :value: 1
-          :rule: вo;
-        - :value: 2
-          :rule: рo;
-        - :value: 3
-          :rule: тo;
-        - :value: 5
-          :rule: o;
-        - :value: 20
-          :rule: ">>;"
-        - :value: 100
-          :rule: ">%%digits-ordinal-neuter-larger-suffix>;"
-        - :value: 1000
-          :rule: ">>;"
-        :access: private
+          :rule: "=#,##0=-$(ordinal,one{ва}two{ра}few{та}other{а})$;"
       - :type: digits-ordinal-neuter
         :rules:
         - :value: "-x"
           :rule: "−>>;"
         - :value: 0
-          :rule: "=#,##0=-=%%digits-ordinal-neuter-suffix=;"
+          :rule: "=#,##0=-$(ordinal,one{во}two{ро}few{то}other{о})$;"
       - :type: digits-ordinal
         :rules:
+        - :value: "-x"
+          :rule: "−>>;"
         - :value: 0
-          :rule: "=%digits-ordinal-masculine=;"
+          :rule: "=#,##0=.;"

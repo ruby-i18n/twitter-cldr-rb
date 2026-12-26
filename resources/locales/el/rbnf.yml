@@ -14,12 +14,35 @@
         :rules:
         - :value: 0
           :rule: "=%spellout-cardinal-neuter=;"
+      - :type: hundreds-prefix
+        :rules:
+        - :value: 1
+          :rule: ε;
+        - :value: 2
+          :rule: δια;
+        - :value: 3
+          :rule: τρια;
+        - :value: 4
+          :rule: τετρα;
+        - :value: 5
+          :rule: πεντα;
+        - :value: 6
+          :rule: εξα;
+        - :value: 7
+          :rule: επτα;
+        - :value: 8
+          :rule: οκτα;
+        - :value: 9
+          :rule: εννια;
+        :access: private
       - :type: spellout-cardinal-masculine
         :rules:
         - :value: "-x"
           :rule: μείον >>;
         - :value: x.x
           :rule: "<< κόμμα >>;"
+        - :value: Inf
+          :rule: άπειρος;
         - :value: 0
           :rule: μηδέν;
         - :value: 1
@@ -63,45 +86,27 @@
         - :value: 80
           :rule: ογδόντα[ >>];
         - :value: 90
-          :rule: εννενήντα[ >>];
+          :rule: ενενήντα[ >>];
         - :value: 100
           :rule: εκατό[ν >>];
         - :value: 200
-          :rule: διακόσιοι[ >>];
-        - :value: 300
-          :rule: τριακόσιοι[ >>];
-        - :value: 400
-          :rule: τετρακόσιοι[ >>];
-        - :value: 500
-          :rule: πεντακόσιοι[ >>];
-        - :value: 600
-          :rule: εξακόσιοι[ >>];
-        - :value: 700
-          :rule: επτακόσιοι[ >>];
-        - :value: 800
-          :rule: οκτακόσιοι[ >>];
-        - :value: 900
-          :rule: εννιακόσιοι[ >>];
+          :rule: "<%%hundreds-prefix<κόσιοι[ >>];"
         - :value: 1000
           :rule: χίλιοι[ >>];
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine< χίλιάδες[ >>];"
+          :rule: "<%spellout-cardinal-feminine< χιλιάδες[ >>];"
         - :value: 1000000
-          :rule: "<%spellout-cardinal-neuter< εκατομμύριο[ >>];"
-        - :value: 2000000
-          :rule: "<%spellout-cardinal-neuter< εκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{εκατομμύριο}other{εκατομμύρια})$[
+            >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-neuter< δισεκατομμύριο[ >>];"
-        - :value: 2000000000
-          :rule: "<%spellout-cardinal-neuter< δισεκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{δισεκατομμύριο}other{δισεκατομμύρια})$[
+            >>];"
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-neuter< τρισεκατομμύριο[ >>];"
-        - :value: 2000000000000
-          :rule: "<%spellout-cardinal-neuter< τρισεκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{τρισεκατομμύριο}other{τρισεκατομμύρια})$[
+            >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-neuter< τετράκις εκατομμύριο[ >>];"
-        - :value: 2000000000000000
-          :rule: "<%spellout-cardinal-neuter< τετράκις εκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< τετράκις $(cardinal,one{εκατομμύριο}other{εκατομμύρια})$[
+            >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: spellout-cardinal-feminine
@@ -110,6 +115,8 @@
           :rule: μείον >>;
         - :value: x.x
           :rule: "<< κόμμα >>;"
+        - :value: Inf
+          :rule: άπειρη;
         - :value: 0
           :rule: μηδέν;
         - :value: 1
@@ -153,45 +160,27 @@
         - :value: 80
           :rule: ογδόντα[ >>];
         - :value: 90
-          :rule: εννενήντα[ >>];
+          :rule: ενενήντα[ >>];
         - :value: 100
           :rule: εκατό[ν >>];
         - :value: 200
-          :rule: διακόσιες[ >>];
-        - :value: 300
-          :rule: τριακόσιες[ >>];
-        - :value: 400
-          :rule: τετρακόσιες[ >>];
-        - :value: 500
-          :rule: πεντακόσιες[ >>];
-        - :value: 600
-          :rule: εξακόσιες[ >>];
-        - :value: 700
-          :rule: επτακόσιες[ >>];
-        - :value: 800
-          :rule: οκτακόσιες[ >>];
-        - :value: 900
-          :rule: εννιακόσιες[ >>];
+          :rule: "<%%hundreds-prefix<κόσιες[ >>];"
         - :value: 1000
           :rule: χίλιες[ >>];
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine< χίλιάδες[ >>];"
+          :rule: "<%spellout-cardinal-feminine< χιλιάδες[ >>];"
         - :value: 1000000
-          :rule: "<%spellout-cardinal-neuter< εκατομμύριο[ >>];"
-        - :value: 2000000
-          :rule: "<%spellout-cardinal-neuter< εκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{εκατομμύριο}other{εκατομμύρια})$[
+            >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-neuter< δισεκατομμύριο[ >>];"
-        - :value: 2000000000
-          :rule: "<%spellout-cardinal-neuter< δισεκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{δισεκατομμύριο}other{δισεκατομμύρια})$[
+            >>];"
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-neuter< τρισεκατομμύριο[ >>];"
-        - :value: 2000000000000
-          :rule: "<%spellout-cardinal-neuter< τρισεκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{τρισεκατομμύριο}other{τρισεκατομμύρια})$[
+            >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-neuter< τετράκις εκατομμύριο[ >>];"
-        - :value: 2000000000000000
-          :rule: "<%spellout-cardinal-neuter< τετράκις εκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< τετράκις $(cardinal,one{εκατομμύριο}other{εκατομμύρια})$[
+            >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: spellout-cardinal-neuter
@@ -200,6 +189,8 @@
           :rule: μείον >>;
         - :value: x.x
           :rule: "<< κόμμα >>;"
+        - :value: Inf
+          :rule: άπειρο;
         - :value: 0
           :rule: μηδέν;
         - :value: 1
@@ -243,53 +234,227 @@
         - :value: 80
           :rule: ογδόντα[ >>];
         - :value: 90
-          :rule: εννενήντα[ >>];
+          :rule: ενενήντα[ >>];
         - :value: 100
           :rule: εκατό[ν >>];
         - :value: 200
-          :rule: διακόσια[ >>];
-        - :value: 300
-          :rule: τριακόσια[ >>];
-        - :value: 400
-          :rule: τετρακόσια[ >>];
-        - :value: 500
-          :rule: πεντακόσια[ >>];
-        - :value: 600
-          :rule: εξακόσια[ >>];
-        - :value: 700
-          :rule: επτακόσια[ >>];
-        - :value: 800
-          :rule: οκτακόσια[ >>];
-        - :value: 900
-          :rule: εννιακόσια[ >>];
+          :rule: "<%%hundreds-prefix<κόσια[ >>];"
         - :value: 1000
           :rule: χίλια[ >>];
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine< χίλιάδες[ >>];"
+          :rule: "<%spellout-cardinal-feminine< χιλιάδες[ >>];"
         - :value: 1000000
-          :rule: "<%spellout-cardinal-neuter< εκατομμύριο[ >>];"
-        - :value: 2000000
-          :rule: "<%spellout-cardinal-neuter< εκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{εκατομμύριο}other{εκατομμύρια})$[
+            >>];"
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-neuter< δισεκατομμύριο[ >>];"
-        - :value: 2000000000
-          :rule: "<%spellout-cardinal-neuter< δισεκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{δισεκατομμύριο}other{δισεκατομμύρια})$[
+            >>];"
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-neuter< τρισεκατομμύριο[ >>];"
-        - :value: 2000000000000
-          :rule: "<%spellout-cardinal-neuter< τρισεκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{τρισεκατομμύριο}other{τρισεκατομμύρια})$[
+            >>];"
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-neuter< τετράκις εκατομμύριο[ >>];"
-        - :value: 2000000000000000
-          :rule: "<%spellout-cardinal-neuter< τετράκις εκατομμύρια[ >>];"
+          :rule: "<%spellout-cardinal-neuter< τετράκις $(cardinal,one{εκατομμύριο}other{εκατομμύρια})$[
+            >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: μείον >>;
+        - :value: x.x
+          :rule: "<< κόμμα >>;"
+        - :value: Inf
+          :rule: απείρου;
+        - :value: 0
+          :rule: μηδενός;
+        - :value: 1
+          :rule: ενός;
+        - :value: 2
+          :rule: δύο;
+        - :value: 3
+          :rule: τριών;
+        - :value: 4
+          :rule: τεσσάρων;
+        - :value: 5
+          :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 13
+          :rule: δεκα­>>;
+        - :value: 20
+          :rule: είκοσι[ >>];
+        - :value: 30
+          :rule: τριάντα[ >>];
+        - :value: 40
+          :rule: σαράντα[ >>];
+        - :value: 50
+          :rule: πενήντα[ >>];
+        - :value: 60
+          :rule: εξήντα[ >>];
+        - :value: 70
+          :rule: εβδομήντα[ >>];
+        - :value: 80
+          :rule: ογδόντα[ >>];
+        - :value: 90
+          :rule: ενενήντα[ >>];
+        - :value: 100
+          :rule: εκατό[ν >>];
+        - :value: 200
+          :rule: "<%%hundreds-prefix<κοσίων[ >>];"
+        - :value: 1000
+          :rule: χιλίων[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-genitive< χιλιάδων[ >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-neuter-genitive< $(cardinal,one{εκατομμυρίου}other{εκατομμυρίων})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< $(cardinal,one{δισεκατομμυρίου}other{δισεκατομμυρίων})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< $(cardinal,one{τρισεκατομμυρίου}other{τρισεκατομμυρίων})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< τετράκις $(cardinal,one{εκατομμυρίου}other{εκατομμυρίων})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-feminine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: μείον >>;
+        - :value: x.x
+          :rule: "<< κόμμα >>;"
+        - :value: Inf
+          :rule: απείρης;
+        - :value: 0
+          :rule: μηδενός;
+        - :value: 1
+          :rule: μιας;
+        - :value: 2
+          :rule: δύο;
+        - :value: 3
+          :rule: τριών;
+        - :value: 4
+          :rule: τεσσάρων;
+        - :value: 5
+          :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 13
+          :rule: δεκα­>>;
+        - :value: 20
+          :rule: είκοσι[ >>];
+        - :value: 30
+          :rule: τριάντα[ >>];
+        - :value: 40
+          :rule: σαράντα[ >>];
+        - :value: 50
+          :rule: πενήντα[ >>];
+        - :value: 60
+          :rule: εξήντα[ >>];
+        - :value: 70
+          :rule: εβδομήντα[ >>];
+        - :value: 80
+          :rule: ογδόντα[ >>];
+        - :value: 90
+          :rule: ενενήντα[ >>];
+        - :value: 100
+          :rule: εκατό[ν >>];
+        - :value: 200
+          :rule: "<%%hundreds-prefix<κοσίων[ >>];"
+        - :value: 1000
+          :rule: χιλίων[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine-genitive< χιλιάδων[ >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-neuter-genitive< $(cardinal,one{εκατομμυρίου}other{εκατομμυρίων})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< $(cardinal,one{δισεκατομμυρίου}other{δισεκατομμυρίων})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< $(cardinal,one{τρισεκατομμυρίου}other{τρισεκατομμυρίων})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< τετράκις $(cardinal,one{εκατομμυρίου}other{εκατομμυρίων})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-genitive
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+      - :type: spellout-cardinal-masculine-accusative
+        :rules:
+        - :value: "-x"
+          :rule: μείον >>;
+        - :value: x.x
+          :rule: "<< κόμμα >>;"
+        - :value: Inf
+          :rule: άπειρο;
+        - :value: 0
+          :rule: μηδέν;
+        - :value: 1
+          :rule: έναν;
+        - :value: 2
+          :rule: δύο;
+        - :value: 3
+          :rule: τρεις;
+        - :value: 4
+          :rule: τέσσερις;
+        - :value: 5
+          :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 13
+          :rule: δεκα­>>;
+        - :value: 20
+          :rule: είκοσι[ >>];
+        - :value: 30
+          :rule: τριάντα[ >>];
+        - :value: 40
+          :rule: σαράντα[ >>];
+        - :value: 50
+          :rule: πενήντα[ >>];
+        - :value: 60
+          :rule: εξήντα[ >>];
+        - :value: 70
+          :rule: εβδομήντα[ >>];
+        - :value: 80
+          :rule: ογδόντα[ >>];
+        - :value: 90
+          :rule: ενενήντα[ >>];
+        - :value: 100
+          :rule: εκατό[ν >>];
+        - :value: 200
+          :rule: "<%%hundreds-prefix<κόσιους[ >>];"
+        - :value: 1000
+          :rule: χίλιους[ >>];
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine< χιλιάδες[ >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{εκατομμύριο}other{εκατομμύρια})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{δισεκατομμύριο}other{δισεκατομμύρια})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-neuter< $(cardinal,one{τρισεκατομμύριο}other{τρισεκατομμύρια})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-neuter< τετράκις $(cardinal,one{εκατομμύριο}other{εκατομμύρια})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-feminine-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-feminine=;"
+      - :type: spellout-cardinal-neuter-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-neuter=;"
       - :type: spellout-ordinal-masculine
         :rules:
         - :value: "-x"
           :rule: μείον >>;
         - :value: x.x
-          :rule: "=#,##0.#=;"
+          :rule: "=0.#=;"
         - :value: 0
           :rule: μηδενικός;
         - :value: 1
@@ -333,7 +498,7 @@
         - :value: 80
           :rule: ογδοηκοστός[ >>];
         - :value: 90
-          :rule: εννενηκοστός[ >>];
+          :rule: ενενηκοστός[ >>];
         - :value: 100
           :rule: εκατοστός[ >>];
         - :value: 200
@@ -377,7 +542,7 @@
           :rule: "<%spellout-cardinal-neuter< χιλιοστός[ >>];"
           :radix: 1000
         - :value: 1000000
-          :rule: "<%spellout-cardinal-neuter< εκατομμυριοστός [ >>];"
+          :rule: "<%spellout-cardinal-neuter< εκατομμυριοστός[ >>];"
         - :value: 1000000000
           :rule: "<%spellout-cardinal-neuter< δισεκατομμυριοστός[ >>];"
         - :value: 1000000000000
@@ -391,7 +556,7 @@
         - :value: "-x"
           :rule: μείον >>;
         - :value: x.x
-          :rule: "=#,##0.#=;"
+          :rule: "=0.#=;"
         - :value: 0
           :rule: μηδενική;
         - :value: 1
@@ -435,7 +600,7 @@
         - :value: 80
           :rule: ογδοηκοστή[ >>];
         - :value: 90
-          :rule: εννενηκοστή[ >>];
+          :rule: ενενηκοστή[ >>];
         - :value: 100
           :rule: εκατοστή[ >>];
         - :value: 200
@@ -443,7 +608,7 @@
         - :value: 300
           :rule: τριακοσιοστή[ >>];
         - :value: 400
-          :rule: τρετρακοσιοστή[ >>];
+          :rule: τετρακοσιοστή[ >>];
         - :value: 500
           :rule: πεντακοσιοστή[ >>];
         - :value: 600
@@ -479,7 +644,7 @@
           :rule: "<%spellout-cardinal-neuter< χιλιοστή[ >>];"
           :radix: 1000
         - :value: 1000000
-          :rule: "<%spellout-cardinal-neuter< εκατομμυριοστή [ >>];"
+          :rule: "<%spellout-cardinal-neuter< εκατομμυριοστή[ >>];"
         - :value: 1000000000
           :rule: "<%spellout-cardinal-neuter< δισεκατομμυριοστή[ >>];"
         - :value: 1000000000000
@@ -492,6 +657,8 @@
         :rules:
         - :value: "-x"
           :rule: μείον >>;
+        - :value: x.x
+          :rule: "=0.#=;"
         - :value: 0
           :rule: μηδενικό;
         - :value: 1
@@ -509,7 +676,7 @@
         - :value: 7
           :rule: έβδομο;
         - :value: 8
-          :rule: όγδο;
+          :rule: όγδοο;
         - :value: 9
           :rule: ένατο;
         - :value: 10
@@ -535,7 +702,7 @@
         - :value: 80
           :rule: ογδοηκοστό[ >>];
         - :value: 90
-          :rule: εννενηκοστό[ >>];
+          :rule: ενενηκοστό[ >>];
         - :value: 100
           :rule: εκατοστό[ >>];
         - :value: 200
@@ -547,7 +714,7 @@
         - :value: 500
           :rule: πεντακοσιοστό[ >>];
         - :value: 600
-          :rule: εξακοσιοστός[ >>];
+          :rule: εξακοσιοστό[ >>];
         - :value: 700
           :rule: επτακοσιοστό[ >>];
         - :value: 800
@@ -579,7 +746,7 @@
           :rule: "<%spellout-cardinal-neuter< χιλιοστό[ >>];"
           :radix: 1000
         - :value: 1000000
-          :rule: "<%spellout-cardinal-neuter< εκατομμυριοστό [ >>];"
+          :rule: "<%spellout-cardinal-neuter< εκατομμυριοστό[ >>];"
         - :value: 1000000000
           :rule: "<%spellout-cardinal-neuter< δισεκατομμυριοστό[ >>];"
         - :value: 1000000000000
@@ -588,6 +755,226 @@
           :rule: "<%spellout-cardinal-neuter< τετράκις εκατομμυριοστό[ >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
+      - :type: spellout-ordinal-masculine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: μείον >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: 0
+          :rule: μηδενικού;
+        - :value: 1
+          :rule: πρώτου;
+        - :value: 2
+          :rule: δεύτερου;
+        - :value: 3
+          :rule: τρίτου;
+        - :value: 4
+          :rule: τέταρτου;
+        - :value: 5
+          :rule: πέμπτου;
+        - :value: 6
+          :rule: έκτου;
+        - :value: 7
+          :rule: έβδομου;
+        - :value: 8
+          :rule: όγδοου;
+        - :value: 9
+          :rule: ένατου;
+        - :value: 10
+          :rule: δέκατου;
+        - :value: 11
+          :rule: ενδέκατου;
+        - :value: 12
+          :rule: δωδέκατου;
+        - :value: 13
+          :rule: δέκατου[ >>];
+        - :value: 20
+          :rule: εικοστού[ >>];
+        - :value: 30
+          :rule: τριακοστού[ >>];
+        - :value: 40
+          :rule: τεσσαρακοστού[ >>];
+        - :value: 50
+          :rule: πεντηκοστού[ >>];
+        - :value: 60
+          :rule: εξηκοστού[ >>];
+        - :value: 70
+          :rule: εβδομηκοστού[ >>];
+        - :value: 80
+          :rule: ογδοηκοστού[ >>];
+        - :value: 90
+          :rule: ενενηκοστού[ >>];
+        - :value: 100
+          :rule: εκατοστού[ >>];
+        - :value: 200
+          :rule: διακοσιοστού[ >>];
+        - :value: 300
+          :rule: τριακοσιοστού[ >>];
+        - :value: 400
+          :rule: τετρακοσιοστού[ >>];
+        - :value: 500
+          :rule: πεντακοσιοστού[ >>];
+        - :value: 600
+          :rule: εξακοσιοστού[ >>];
+        - :value: 700
+          :rule: επτακοσιοστού[ >>];
+        - :value: 800
+          :rule: οκτακοσιοστού[ >>];
+        - :value: 900
+          :rule: εννεακοσιοστού[ >>];
+        - :value: 1000
+          :rule: χιλιοστού[ >>];
+        - :value: 2000
+          :rule: δισχιλιοστού[ >>];
+        - :value: 3000
+          :rule: τρισχιλιοστού[ >>];
+        - :value: 4000
+          :rule: τετράκις χιλιοστού[ >>];
+        - :value: 5000
+          :rule: πεντάκις χιλιοστού[ >>];
+        - :value: 6000
+          :rule: εξάκις χιλιοστού[ >>];
+        - :value: 7000
+          :rule: επτάκις χιλιοστού[ >>];
+        - :value: 8000
+          :rule: οκτάκις χιλιοστού[ >>];
+        - :value: 9000
+          :rule: εννεάκις χιλιοστού[ >>];
+        - :value: 10000
+          :rule: δεκάκις χιλιοστού[ >>];
+          :radix: 1000
+        - :value: 11000
+          :rule: "<%spellout-cardinal-neuter-genitive< χιλιοστού[ >>];"
+          :radix: 1000
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-neuter-genitive< εκατομμυριοστού[ >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< δισεκατομμυριοστού[ >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< τρισεκατομμυριοστού[ >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< τετράκις εκατομμυριοστού[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-ordinal-feminine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: μείον >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: 0
+          :rule: μηδενικής;
+        - :value: 1
+          :rule: πρώτης;
+        - :value: 2
+          :rule: δεύτερης;
+        - :value: 3
+          :rule: τρίτης;
+        - :value: 4
+          :rule: τέταρτης;
+        - :value: 5
+          :rule: πέμπτης;
+        - :value: 6
+          :rule: έκτης;
+        - :value: 7
+          :rule: έβδομης;
+        - :value: 8
+          :rule: όγδοης;
+        - :value: 9
+          :rule: ένατης;
+        - :value: 10
+          :rule: δέκατης;
+        - :value: 11
+          :rule: ενδέκατης;
+        - :value: 12
+          :rule: δωδέκατης;
+        - :value: 13
+          :rule: δέκατης[ >>];
+        - :value: 20
+          :rule: εικοστής[ >>];
+        - :value: 30
+          :rule: τριακοστής[ >>];
+        - :value: 40
+          :rule: τεσσαρακοστής[ >>];
+        - :value: 50
+          :rule: πεντηκοστής[ >>];
+        - :value: 60
+          :rule: εξηκοστής[ >>];
+        - :value: 70
+          :rule: εβδομηκοστής[ >>];
+        - :value: 80
+          :rule: ογδοηκοστής[ >>];
+        - :value: 90
+          :rule: ενενηκοστής[ >>];
+        - :value: 100
+          :rule: εκατοστής[ >>];
+        - :value: 200
+          :rule: διακοσιοστής[ >>];
+        - :value: 300
+          :rule: τριακοσιοστής[ >>];
+        - :value: 400
+          :rule: τετρακοσιοστής[ >>];
+        - :value: 500
+          :rule: πεντακοσιοστής[ >>];
+        - :value: 600
+          :rule: εξακοσιοστής[ >>];
+        - :value: 700
+          :rule: επτακοσιοστής[ >>];
+        - :value: 800
+          :rule: οκτακοσιοστής[ >>];
+        - :value: 900
+          :rule: εννεακοσιοστής[ >>];
+        - :value: 1000
+          :rule: χιλιοστής[ >>];
+        - :value: 2000
+          :rule: δισχιλιοστής[ >>];
+        - :value: 3000
+          :rule: τρισχιλιοστής[ >>];
+        - :value: 4000
+          :rule: τετράκις χιλιοστής[ >>];
+        - :value: 5000
+          :rule: πεντάκις χιλιοστής[ >>];
+        - :value: 6000
+          :rule: εξάκις χιλιοστής[ >>];
+        - :value: 7000
+          :rule: επτάκις χιλιοστής[ >>];
+        - :value: 8000
+          :rule: οκτάκις χιλιοστής[ >>];
+        - :value: 9000
+          :rule: εννεάκις χιλιοστής[ >>];
+        - :value: 10000
+          :rule: δεκάκις χιλιοστής[ >>];
+          :radix: 1000
+        - :value: 11000
+          :rule: "<%spellout-cardinal-neuter-genitive< χιλιοστής[ >>];"
+          :radix: 1000
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-neuter-genitive< εκατομμυριοστής[ >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< δισεκατομμυριοστής[ >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< τρισεκατομμυριοστής[ >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-neuter-genitive< τετράκις εκατομμυριοστής[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-ordinal-neuter-genitive
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-genitive=;"
+      - :type: spellout-ordinal-masculine-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter=;"
+      - :type: spellout-ordinal-feminine-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-feminine=;"
+      - :type: spellout-ordinal-neuter-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter=;"
     - :type: OrdinalRules
       :ruleset:
       - :type: digits-ordinal

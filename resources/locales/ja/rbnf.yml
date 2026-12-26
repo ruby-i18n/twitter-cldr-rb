@@ -6,6 +6,8 @@
       :ruleset:
       - :type: spellout-numbering-year-latn
         :rules:
+        - :value: "-x"
+          :rule: マイナス>>;
         - :value: x.x
           :rule: "=0.0=;"
         - :value: 0
@@ -16,6 +18,8 @@
           :rule: "=0=;"
       - :type: spellout-numbering-year
         :rules:
+        - :value: "-x"
+          :rule: マイナス>>;
         - :value: x.x
           :rule: "=0.0=;"
         - :value: 0

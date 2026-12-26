@@ -20,6 +20,8 @@
           :rule: minus >>;
         - :value: x.x
           :rule: "<< virgulă >>;"
+        - :value: Inf
+          :rule: infinit;
         - :value: 0
           :rule: zero;
         - :value: 1
@@ -46,32 +48,55 @@
           :rule: unsprezece;
         - :value: 12
           :rule: ">>sprezece;"
+        - :value: 14
+          :rule: paisprezece;
+        - :value: 15
+          :rule: ">>sprezece;"
+        - :value: 16
+          :rule: șaisprezece;
+        - :value: 17
+          :rule: ">>sprezece;"
         - :value: 20
           :rule: "<%spellout-cardinal-feminine<zeci[ și >>];"
         - :value: 100
-          :rule: una sută[ >>];
+          :rule: o sută[ >>];
         - :value: 200
           :rule: "<%spellout-cardinal-feminine< sute[ >>];"
         - :value: 1000
-          :rule: una mie[ >>];
+          :rule: o mie[ >>];
         - :value: 2000
           :rule: "<%spellout-cardinal-feminine< mii[ >>];"
+        - :value: 20000
+          :rule: "<%spellout-cardinal-feminine< de mii[ >>];"
+          :radix: 1000
         - :value: 1000000
-          :rule: "<%spellout-cardinal-neuter< milion[ >>];"
+          :rule: un milion[ >>];
         - :value: 2000000
           :rule: "<%spellout-cardinal-neuter< milioane[ >>];"
+        - :value: 20000000
+          :rule: "<%spellout-cardinal-neuter< de milioane[ >>];"
+          :radix: 1000
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-neuter< miliard[ >>];"
+          :rule: un miliard[ >>];
         - :value: 2000000000
           :rule: "<%spellout-cardinal-neuter< miliarde[ >>];"
+        - :value: 20000000000
+          :rule: "<%spellout-cardinal-neuter< de miliarde[ >>];"
+          :radix: 1000
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-neuter< bilion[ >>];"
+          :rule: un bilion[ >>];
         - :value: 2000000000000
           :rule: "<%spellout-cardinal-neuter< bilioane[ >>];"
+        - :value: 20000000000000
+          :rule: "<%spellout-cardinal-neuter< de bilioane[ >>];"
+          :radix: 1000
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-neuter< biliard[ >>];"
+          :rule: un biliard[ >>];
         - :value: 2000000000000000
           :rule: "<%spellout-cardinal-neuter< biliarde[ >>];"
+        - :value: 20000000000000000
+          :rule: "<%spellout-cardinal-neuter< de biliarde[ >>];"
+          :radix: 1000
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: spellout-cardinal-feminine
@@ -80,6 +105,8 @@
           :rule: minus >>;
         - :value: x.x
           :rule: "<< virgulă >>;"
+        - :value: Inf
+          :rule: infinită;
         - :value: 0
           :rule: zero;
         - :value: 1
@@ -90,32 +117,55 @@
           :rule: "=%spellout-cardinal-masculine=;"
         - :value: 12
           :rule: ">>sprezece;"
+        - :value: 14
+          :rule: paisprezece;
+        - :value: 15
+          :rule: ">>sprezece;"
+        - :value: 16
+          :rule: șaisprezece;
+        - :value: 17
+          :rule: ">>sprezece;"
         - :value: 20
-          :rule: "<%spellout-cardinal-feminine<zeci[ și >>];"
+          :rule: "<<zeci[ și >>];"
         - :value: 100
-          :rule: una sută[ >>];
+          :rule: o sută[ >>];
         - :value: 200
-          :rule: "<%spellout-cardinal-feminine< sute[ >>];"
+          :rule: "<< sute[ >>];"
         - :value: 1000
-          :rule: una mie[ >>];
+          :rule: o mie[ >>];
         - :value: 2000
-          :rule: "<%spellout-cardinal-feminine< mii[ >>];"
+          :rule: "<< mii[ >>];"
+        - :value: 20000
+          :rule: "<< de mii[ >>];"
+          :radix: 1000
         - :value: 1000000
-          :rule: "<%spellout-cardinal-neuter< milion[ >>];"
+          :rule: un milion[ >>];
         - :value: 2000000
           :rule: "<%spellout-cardinal-neuter< milioane[ >>];"
+        - :value: 20000000
+          :rule: "<%spellout-cardinal-neuter< de milioane[ >>];"
+          :radix: 1000
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-neuter< miliard[ >>];"
+          :rule: un miliard[ >>];
         - :value: 2000000000
           :rule: "<%spellout-cardinal-neuter< miliarde[ >>];"
+        - :value: 20000000000
+          :rule: "<%spellout-cardinal-neuter< de miliarde[ >>];"
+          :radix: 1000
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-neuter< bilion[ >>];"
+          :rule: un bilion[ >>];
         - :value: 2000000000000
           :rule: "<%spellout-cardinal-neuter< bilioane[ >>];"
+        - :value: 20000000000000
+          :rule: "<%spellout-cardinal-neuter< de bilioane[ >>];"
+          :radix: 1000
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-neuter< biliard[ >>];"
+          :rule: un biliard[ >>];
         - :value: 2000000000000000
           :rule: "<%spellout-cardinal-neuter< biliarde[ >>];"
+        - :value: 20000000000000000
+          :rule: "<%spellout-cardinal-neuter< de biliarde[ >>];"
+          :radix: 1000
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
       - :type: spellout-cardinal-neuter
@@ -124,10 +174,12 @@
           :rule: minus >>;
         - :value: x.x
           :rule: "<< virgulă >>;"
+        - :value: Inf
+          :rule: infinit;
         - :value: 0
           :rule: zero;
         - :value: 1
-          :rule: unu;
+          :rule: un;
         - :value: 2
           :rule: "=%spellout-cardinal-feminine=;"
         - :value: 20
@@ -140,24 +192,203 @@
           :rule: una mie[ >>];
         - :value: 2000
           :rule: "<%spellout-cardinal-feminine< mii[ >>];"
+        - :value: 20000
+          :rule: "<%spellout-cardinal-feminine< de mii[ >>];"
+          :radix: 1000
         - :value: 1000000
-          :rule: "<%spellout-cardinal-neuter< milion[ >>];"
+          :rule: un milion[ >>];
         - :value: 2000000
           :rule: "<%spellout-cardinal-neuter< milioane[ >>];"
+        - :value: 20000000
+          :rule: "<%spellout-cardinal-neuter< de milioane[ >>];"
+          :radix: 1000
         - :value: 1000000000
-          :rule: "<%spellout-cardinal-neuter< miliard[ >>];"
+          :rule: un miliard[ >>];
         - :value: 2000000000
           :rule: "<%spellout-cardinal-neuter< miliarde[ >>];"
+        - :value: 20000000000
+          :rule: "<%spellout-cardinal-neuter< de miliarde[ >>];"
+          :radix: 1000
         - :value: 1000000000000
-          :rule: "<%spellout-cardinal-neuter< bilion[ >>];"
+          :rule: un bilion[ >>];
         - :value: 2000000000000
           :rule: "<%spellout-cardinal-neuter< bilioane[ >>];"
+        - :value: 20000000000000
+          :rule: "<%spellout-cardinal-neuter< de bilioane[ >>];"
+          :radix: 1000
         - :value: 1000000000000000
-          :rule: "<%spellout-cardinal-neuter< biliard[ >>];"
+          :rule: un biliard[ >>];
         - :value: 2000000000000000
           :rule: "<%spellout-cardinal-neuter< biliarde[ >>];"
+        - :value: 20000000000000000
+          :rule: "<%spellout-cardinal-neuter< de biliarde[ >>];"
+          :radix: 1000
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
+      - :type: ordinal-masculine-body
+        :rules:
+        - :value: 0
+          :rule: zerolea;
+        - :value: 1
+          :rule: unulea;
+        - :value: 2
+          :rule: doilea;
+        - :value: 3
+          :rule: treilea;
+        - :value: 4
+          :rule: patrulea;
+        - :value: 5
+          :rule: cincilea;
+        - :value: 6
+          :rule: șaselea;
+        - :value: 7
+          :rule: șaptelea;
+        - :value: 8
+          :rule: optulea;
+        - :value: 9
+          :rule: nouălea;
+        - :value: 10
+          :rule: zecelea;
+        - :value: 11
+          :rule: unsprezecelea;
+        - :value: 12
+          :rule: ">%spellout-cardinal-masculine>sprezecelea;"
+        - :value: 14
+          :rule: paisprezecelea;
+        - :value: 15
+          :rule: ">%spellout-cardinal-masculine>sprezecelea;"
+        - :value: 16
+          :rule: șaisprezecelea;
+        - :value: 17
+          :rule: ">%spellout-cardinal-masculine>sprezecelea;"
+        - :value: 20
+          :rule: "<%spellout-cardinal-feminine<[zeci și >>|zecilea];"
+        - :value: 100
+          :rule: "[o sută >>|o sutălea];"
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine< [sute >>|sutilea];"
+        - :value: 1000
+          :rule: "[o mie >>|o mielea];"
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine< [$(cardinal,one{mie}other{de mii}few{mii})$
+            >>|miilea];"
+        - :value: 1000000
+          :rule: "[un milion >>|milionulea];"
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-neuter< [$(cardinal,one{milion}other{de milioane}few{milioane})$
+            >>|milionulea];"
+        - :value: 1000000000
+          :rule: "[un miliard >>|miliardulea];"
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-neuter< [$(cardinal,one{miliard}other{de miliarde}few{miliarde})$
+            >>|miliardulea];"
+        - :value: 1000000000000
+          :rule: "[un bilion >>|bilionulea];"
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-neuter< [$(cardinal,one{bilion}other{de bilioane}few{bilioane})$
+            >>|bilionulea];"
+        - :value: 1000000000000000
+          :rule: "[un biliard >>|biliardulea];"
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-neuter< [$(cardinal,one{biliard}other{de biliarde}few{biliarde})$
+            >>|biliardulea];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=lea;"
+        :access: private
+      - :type: ordinal-feminine-body
+        :rules:
+        - :value: 0
+          :rule: zeroa;
+        - :value: 1
+          :rule: una;
+        - :value: 2
+          :rule: doua;
+        - :value: 3
+          :rule: treia;
+        - :value: 4
+          :rule: patra;
+        - :value: 5
+          :rule: cincea;
+        - :value: 6
+          :rule: șasea;
+        - :value: 7
+          :rule: șaptea;
+        - :value: 8
+          :rule: opta;
+        - :value: 9
+          :rule: noua;
+        - :value: 10
+          :rule: zecea;
+        - :value: 11
+          :rule: unsprezecea;
+        - :value: 12
+          :rule: ">%spellout-cardinal-feminine>sprezecea;"
+        - :value: 14
+          :rule: paisprezecea;
+        - :value: 15
+          :rule: ">%spellout-cardinal-feminine>sprezecea;"
+        - :value: 16
+          :rule: șaisprezecea;
+        - :value: 17
+          :rule: ">%spellout-cardinal-feminine>sprezecea;"
+        - :value: 20
+          :rule: "<%spellout-cardinal-feminine<[zeci și >>|zecea];"
+        - :value: 100
+          :rule: "[o sută >>|o suta];"
+        - :value: 200
+          :rule: "<%spellout-cardinal-feminine< [sute >>|suta];"
+        - :value: 1000
+          :rule: "[o mie >>|o mia];"
+        - :value: 2000
+          :rule: "<%spellout-cardinal-feminine< [$(cardinal,one{mie}other{de mii}few{mii})$
+            >>|mia];"
+        - :value: 1000000
+          :rule: "[un milion >>|milioana];"
+        - :value: 2000000
+          :rule: "<%spellout-cardinal-neuter< [$(cardinal,one{milion}other{de milioane}few{milioane})$
+            >>|milioana];"
+        - :value: 1000000000
+          :rule: "[un miliard >>|miliarda];"
+        - :value: 2000000000
+          :rule: "<%spellout-cardinal-neuter< [$(cardinal,one{miliard}other{de miliarde}few{miliarde})$
+            >>|miliarda];"
+        - :value: 1000000000000
+          :rule: "[un bilion >>|bilioana];"
+        - :value: 2000000000000
+          :rule: "<%spellout-cardinal-neuter< [$(cardinal,one{bilion}other{de bilioane}few{bilioane})$
+            >>|bilioana];"
+        - :value: 1000000000000000
+          :rule: "[un biliard >>|biliarda];"
+        - :value: 2000000000000000
+          :rule: "<%spellout-cardinal-neuter< [$(cardinal,one{biliard}other{de biliarde}few{biliarde})$
+            >>|biliarda];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=a;"
+        :access: private
+      - :type: spellout-ordinal-masculine
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: 0
+          :rule: al =%%ordinal-masculine-body=;
+        - :value: 1
+          :rule: primul;
+        - :value: 2
+          :rule: al =%%ordinal-masculine-body=;
+      - :type: spellout-ordinal-feminine
+        :rules:
+        - :value: "-x"
+          :rule: minus >>;
+        - :value: x.x
+          :rule: "=#,##0.#=;"
+        - :value: 0
+          :rule: a =%%ordinal-feminine-body=;
+        - :value: 1
+          :rule: prima;
+        - :value: 2
+          :rule: a =%%ordinal-feminine-body=;
     - :type: OrdinalRules
       :ruleset:
       - :type: digits-ordinal

@@ -12,6 +12,8 @@
           :rule: "=%spellout-numbering=;"
       - :type: spellout-numbering
         :rules:
+        - :value: Inf
+          :rule: અનંત;
         - :value: 0
           :rule: "=%spellout-cardinal=;"
       - :type: spellout-cardinal
@@ -20,6 +22,8 @@
           :rule: નકારાત્મક >>;
         - :value: x.x
           :rule: "<< દશાંશ >>;"
+        - :value: Inf
+          :rule: અનંત;
         - :value: 0
           :rule: શૂન્ય;
         - :value: 1
@@ -95,9 +99,9 @@
         - :value: 36
           :rule: છત્રીસ;
         - :value: 37
-          :rule: સડત્રીસ;
+          :rule: સાડત્રીસ;
         - :value: 38
-          :rule: અડત્રીસ;
+          :rule: આડત્રીસ;
         - :value: 39
           :rule: ઓગણચાલીસ;
         - :value: 40
@@ -107,7 +111,7 @@
         - :value: 42
           :rule: બેતાલીસ;
         - :value: 43
-          :rule: ત્રેતાલીસ;
+          :rule: તેતાલીસ;
         - :value: 44
           :rule: ચુંમાલીસ;
         - :value: 45
@@ -141,7 +145,7 @@
         - :value: 59
           :rule: ઓગણસાઠ;
         - :value: 60
-          :rule: સાઈઠ;
+          :rule: સાઠ;
         - :value: 61
           :rule: એકસઠ;
         - :value: 62
@@ -159,7 +163,7 @@
         - :value: 68
           :rule: અડસઠ;
         - :value: 69
-          :rule: અગણોસિત્તેર;
+          :rule: ઓગણસિત્તેર;
         - :value: 70
           :rule: સિત્તેર;
         - :value: 71
@@ -177,9 +181,9 @@
         - :value: 77
           :rule: સિત્યોતેર;
         - :value: 78
-          :rule: ઇઠ્યોતેર;
+          :rule: અઠ્યોતેર;
         - :value: 79
-          :rule: ઓગણાએંસી;
+          :rule: ઓગણએંસી;
         - :value: 80
           :rule: એંસી;
         - :value: 81
@@ -197,7 +201,7 @@
         - :value: 87
           :rule: સિત્યાસી;
         - :value: 88
-          :rule: ઈઠ્યાસી;
+          :rule: અઠ્યાસી;
         - :value: 89
           :rule: નેવ્યાસી;
         - :value: 90
@@ -219,7 +223,7 @@
         - :value: 98
           :rule: અઠ્ઠાણું;
         - :value: 99
-          :rule: નવ્વાણું;
+          :rule: નવાણું;
         - :value: 100
           :rule: "<< સો[ >>];"
         - :value: 1000
@@ -227,7 +231,7 @@
         - :value: 100000
           :rule: "<< લાખ[ >>];"
         - :value: 10000000
-          :rule: "<< કરોડ઼[ >>];"
+          :rule: "<< કરોડ[ >>];"
         - :value: 1000000000
           :rule: "<< અબજ[ >>];"
         - :value: 100000000000
@@ -240,10 +244,60 @@
           :rule: નકારાત્મક >>;
         - :value: x.x
           :rule: "=#,##,##0.0=;"
+        - :value: Inf
+          :rule: અનંતમો;
+        - :value: 0
+          :rule: શૂન્યમો;
+        - :value: 1
+          :rule: પહેલો;
+        - :value: 2
+          :rule: બીજો;
+        - :value: 3
+          :rule: ત્રીજો;
+        - :value: 4
+          :rule: ચોથો;
+        - :value: 5
+          :rule: પાંચમો;
+        - :value: 6
+          :rule: છઠ્ઠો;
+        - :value: 7
+          :rule: "=%spellout-cardinal=મો;"
+      - :type: spellout-ordinal-feminine
+        :rules:
+        - :value: "-x"
+          :rule: નકારાત્મક >>;
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: Inf
+          :rule: અનંતમી;
+        - :value: 0
+          :rule: શૂન્યમી;
+        - :value: 1
+          :rule: પહેલી;
+        - :value: 2
+          :rule: બીજી;
+        - :value: 3
+          :rule: ત્રીજી;
+        - :value: 4
+          :rule: ચોથી;
+        - :value: 5
+          :rule: પાંચમી;
+        - :value: 6
+          :rule: છઠ્ઠી;
+        - :value: 7
+          :rule: "=%spellout-cardinal=મી;"
+      - :type: spellout-ordinal-neuter
+        :rules:
+        - :value: "-x"
+          :rule: નકારાત્મક >>;
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: Inf
+          :rule: અનંતમું;
         - :value: 0
           :rule: શૂન્યમું;
         - :value: 1
-          :rule: પ્રથમ;
+          :rule: પહેલું;
         - :value: 2
           :rule: બીજું;
         - :value: 3
@@ -256,28 +310,6 @@
           :rule: છઠ્ઠું;
         - :value: 7
           :rule: "=%spellout-cardinal=મું;"
-      - :type: spellout-ordinal-feminine
-        :rules:
-        - :value: "-x"
-          :rule: નકારાત્મક >>;
-        - :value: x.x
-          :rule: "=#,##,##0.0=;"
-        - :value: 0
-          :rule: શુન્યમી;
-        - :value: 1
-          :rule: પેહલી;
-        - :value: 2
-          :rule: બીજી;
-        - :value: 3
-          :rule: ત્રીજી;
-        - :value: 4
-          :rule: ચૌથી;
-        - :value: 5
-          :rule: પાંચમી;
-        - :value: 6
-          :rule: છઠ્ઠી;
-        - :value: 7
-          :rule: "=%spellout-cardinal=મી;"
     - :type: OrdinalRules
       :ruleset:
       - :type: digits-ordinal-masculine
@@ -287,7 +319,7 @@
         - :value: x.x
           :rule: "=#,##,##0.0=;"
         - :value: 0
-          :rule: "=#,##,##0=$(ordinal,one{લા}two{જા}few{થા}many{્ઠા}other{મા})$;"
+          :rule: "=#,##,##0=$(ordinal,one{લો}two{જો}few{થો}many{ઠો}other{મો})$;"
       - :type: digits-ordinal-masculine-oblique
         :rules:
         - :value: "-x"
@@ -295,7 +327,15 @@
         - :value: x.x
           :rule: "=#,##,##0.0=;"
         - :value: 0
-          :rule: "=#,##,##0=$(ordinal,one{લે}two{જે}few{થે}many{ટ્ઠે}other{મેં})$;"
+          :rule: "=#,##,##0=$(ordinal,one{લા}two{જા}few{થા}many{ઠા}other{મા})$;"
+      - :type: digits-ordinal-locative
+        :rules:
+        - :value: "-x"
+          :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: 0
+          :rule: "=#,##,##0=$(ordinal,one{લે}two{જે}few{થે}many{ઠે}other{મે})$;"
       - :type: digits-ordinal-feminine
         :rules:
         - :value: "-x"
@@ -303,7 +343,23 @@
         - :value: x.x
           :rule: "=#,##,##0.0=;"
         - :value: 0
-          :rule: "=#,##,##0=$(ordinal,one{લી}two{જી}few{થી}many{ટ્ઠી}other{મી})$;"
+          :rule: "=#,##,##0=$(ordinal,one{લી}two{જી}few{થી}many{ઠી}other{મી})$;"
+      - :type: digits-ordinal-neuter
+        :rules:
+        - :value: "-x"
+          :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: 0
+          :rule: "=#,##,##0=$(ordinal,one{લું}two{જું}few{થું}many{ઠું}other{મું})$;"
+      - :type: digits-ordinal-neuter-plural
+        :rules:
+        - :value: "-x"
+          :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: 0
+          :rule: "=#,##,##0=$(ordinal,one{લાં}two{જાં}few{થાં}many{ઠાં}other{માં})$;"
       - :type: digits-ordinal
         :rules:
         - :value: 0

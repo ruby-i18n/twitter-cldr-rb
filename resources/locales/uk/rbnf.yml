@@ -12,14 +12,21 @@
           :rule: "=%spellout-numbering=;"
       - :type: spellout-numbering
         :rules:
+        - :value: Inf
+          :rule: нескінченність;
         - :value: 0
           :rule: "=%spellout-cardinal-masculine=;"
       - :type: spellout-cardinal-masculine
         :rules:
         - :value: "-x"
           :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine>;"
         - :value: x.x
-          :rule: "<< кома >>;"
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{ціла}other{цілих})$
+            >%%fractions-feminine>;"
+        - :value: Inf
+          :rule: нескінченний;
         - :value: 0
           :rule: нуль;
         - :value: 1
@@ -115,8 +122,13 @@
         :rules:
         - :value: "-x"
           :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine>;"
         - :value: x.x
-          :rule: "<< кома >>;"
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{ціла}other{цілих})$
+            >%%fractions-feminine>;"
+        - :value: Inf
+          :rule: нескінченне;
         - :value: 0
           :rule: нуль;
         - :value: 1
@@ -180,8 +192,12 @@
         :rules:
         - :value: "-x"
           :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine>;"
         - :value: x.x
-          :rule: "<< кома >>;"
+          :rule: "<< $(cardinal,one{ціла}other{цілих})$ >%%fractions-feminine>;"
+        - :value: Inf
+          :rule: нескінченна;
         - :value: 0
           :rule: нуль;
         - :value: 1
@@ -241,6 +257,2652 @@
             >>];"
         - :value: 1000000000000000000
           :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine-genitive>;"
+        - :value: x.x
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{цілої}other{цілих})$
+            >%%fractions-feminine-genitive>;"
+        - :value: Inf
+          :rule: нескінченного;
+        - :value: 0
+          :rule: нуля;
+        - :value: 1
+          :rule: одного;
+        - :value: 2
+          :rule: двох;
+        - :value: 3
+          :rule: трьох;
+        - :value: 4
+          :rule: чотирьох;
+        - :value: 5
+          :rule: пʼяти;
+        - :value: 6
+          :rule: шести;
+        - :value: 7
+          :rule: семи;
+        - :value: 8
+          :rule: вісьми;
+        - :value: 9
+          :rule: девʼяти;
+        - :value: 10
+          :rule: десяти;
+        - :value: 11
+          :rule: одинадцяти;
+        - :value: 12
+          :rule: дванадцяти;
+        - :value: 13
+          :rule: тринадцяти;
+        - :value: 14
+          :rule: чотирнадцяти;
+        - :value: 15
+          :rule: пʼятнадцяти;
+        - :value: 16
+          :rule: шістнадцяти;
+        - :value: 17
+          :rule: сімнадцяти;
+        - :value: 18
+          :rule: вісімнадцяти;
+        - :value: 19
+          :rule: девʼятнадцяти;
+        - :value: 20
+          :rule: двадцяти[ >>];
+        - :value: 30
+          :rule: тридцяти[ >>];
+        - :value: 40
+          :rule: сорока[ >>];
+        - :value: 50
+          :rule: пʼятдесяти[ >>];
+        - :value: 60
+          :rule: шістдесяти[ >>];
+        - :value: 70
+          :rule: сімдесяти[ >>];
+        - :value: 80
+          :rule: вісімдесяти[ >>];
+        - :value: 90
+          :rule: девʼяноста[ >>];
+        - :value: 100
+          :rule: ста[ >>];
+        - :value: 200
+          :rule: двохсот[ >>];
+        - :value: 300
+          :rule: трьохсот[ >>];
+        - :value: 400
+          :rule: чотирьохсот[ >>];
+        - :value: 500
+          :rule: пʼятисот[ >>];
+        - :value: 600
+          :rule: шестисот[ >>];
+        - :value: 700
+          :rule: семисот[ >>];
+        - :value: 800
+          :rule: вісьмисот[ >>];
+        - :value: 900
+          :rule: девʼятисот[ >>];
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{тисячі}other{тисяч})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{мільйона}other{мільйонів})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{мільярда}other{мільярдів})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{більйона}other{більйонів})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{більярда}other{більярдів})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-genitive
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+      - :type: spellout-cardinal-feminine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine-genitive>;"
+        - :value: x.x
+          :rule: "<< $(cardinal,one{цілої}other{цілих})$ >%%fractions-feminine-genitive>;"
+        - :value: Inf
+          :rule: нескінченної;
+        - :value: 0
+          :rule: нуля;
+        - :value: 1
+          :rule: одної;
+        - :value: 2
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+        - :value: 20
+          :rule: двадцяти[ >>];
+        - :value: 30
+          :rule: тридцяти[ >>];
+        - :value: 40
+          :rule: сорока[ >>];
+        - :value: 50
+          :rule: пʼятдесяти[ >>];
+        - :value: 60
+          :rule: шістдесяти[ >>];
+        - :value: 70
+          :rule: сімдесяти[ >>];
+        - :value: 80
+          :rule: вісімдесяти[ >>];
+        - :value: 90
+          :rule: девʼяноста[ >>];
+        - :value: 100
+          :rule: ста[ >>];
+        - :value: 200
+          :rule: двохсот[ >>];
+        - :value: 300
+          :rule: трьохсот[ >>];
+        - :value: 400
+          :rule: чотирьохсот[ >>];
+        - :value: 500
+          :rule: пʼятисот[ >>];
+        - :value: 600
+          :rule: шестисот[ >>];
+        - :value: 700
+          :rule: семисот[ >>];
+        - :value: 800
+          :rule: вісьмисот[ >>];
+        - :value: 900
+          :rule: девʼятисот[ >>];
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{тисячі}other{тисяч})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{мільйона}other{мільйонів})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{мільярда}other{мільярдів})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{більйона}other{більйонів})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-masculine-genitive< $(cardinal,one{більярда}other{більярдів})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-dative
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine-dative>;"
+        - :value: x.x
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{цілій}other{цілим})$
+            >%%fractions-feminine-dative>;"
+        - :value: Inf
+          :rule: нескінченному;
+        - :value: 0
+          :rule: нулю;
+        - :value: 1
+          :rule: одному;
+        - :value: 2
+          :rule: двом;
+        - :value: 3
+          :rule: трьом;
+        - :value: 4
+          :rule: чотирьом;
+        - :value: 5
+          :rule: пʼяти;
+        - :value: 6
+          :rule: шести;
+        - :value: 7
+          :rule: семи;
+        - :value: 8
+          :rule: вісьми;
+        - :value: 9
+          :rule: девʼяти;
+        - :value: 10
+          :rule: десяти;
+        - :value: 11
+          :rule: одинадцяти;
+        - :value: 12
+          :rule: дванадцяти;
+        - :value: 13
+          :rule: тринадцяти;
+        - :value: 14
+          :rule: чотирнадцяти;
+        - :value: 15
+          :rule: пʼятнадцяти;
+        - :value: 16
+          :rule: шістнадцяти;
+        - :value: 17
+          :rule: сімнадцяти;
+        - :value: 18
+          :rule: вісімнадцяти;
+        - :value: 19
+          :rule: девʼятнадцяти;
+        - :value: 20
+          :rule: двадцяти[ >>];
+        - :value: 30
+          :rule: тридцяти[ >>];
+        - :value: 40
+          :rule: сорока[ >>];
+        - :value: 50
+          :rule: пʼятдесяти[ >>];
+        - :value: 60
+          :rule: шістдесяти[ >>];
+        - :value: 70
+          :rule: сімдесяти[ >>];
+        - :value: 80
+          :rule: вісімдесяти[ >>];
+        - :value: 90
+          :rule: девʼяноста[ >>];
+        - :value: 100
+          :rule: ста[ >>];
+        - :value: 200
+          :rule: двомстам[ >>];
+        - :value: 300
+          :rule: трьомстам[ >>];
+        - :value: 400
+          :rule: чотирьомстам[ >>];
+        - :value: 500
+          :rule: пʼятистам[ >>];
+        - :value: 600
+          :rule: шестистам[ >>];
+        - :value: 700
+          :rule: семистам[ >>];
+        - :value: 800
+          :rule: вісьмистам[ >>];
+        - :value: 900
+          :rule: девʼятистам[ >>];
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{тисячі}other{тисячам})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{мільйону}other{мільйонам})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{мільярду}other{мільярдам})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{більйону}other{більйонам})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{більярду}other{більярдам})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-dative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-dative=;"
+      - :type: spellout-cardinal-feminine-dative
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine-dative>;"
+        - :value: x.x
+          :rule: "<< $(cardinal,one{цілій}other{цілим})$ >%%fractions-feminine-dative>;"
+        - :value: Inf
+          :rule: нескінченній;
+        - :value: 0
+          :rule: нулю;
+        - :value: 1
+          :rule: одній;
+        - :value: 2
+          :rule: "=%spellout-cardinal-masculine-dative=;"
+        - :value: 20
+          :rule: двадцяти[ >>];
+        - :value: 30
+          :rule: тридцяти[ >>];
+        - :value: 40
+          :rule: сорока[ >>];
+        - :value: 50
+          :rule: пʼятдесяти[ >>];
+        - :value: 60
+          :rule: шістдесяти[ >>];
+        - :value: 70
+          :rule: сімдесяти[ >>];
+        - :value: 80
+          :rule: вісімдесяти[ >>];
+        - :value: 90
+          :rule: девʼяноста[ >>];
+        - :value: 100
+          :rule: ста[ >>];
+        - :value: 200
+          :rule: двомстам[ >>];
+        - :value: 300
+          :rule: трьомстам[ >>];
+        - :value: 400
+          :rule: чотирьомстам[ >>];
+        - :value: 500
+          :rule: пʼятистам[ >>];
+        - :value: 600
+          :rule: шестистам[ >>];
+        - :value: 700
+          :rule: семистам[ >>];
+        - :value: 800
+          :rule: вісьмистам[ >>];
+        - :value: 900
+          :rule: девʼятистам[ >>];
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{тисячі}other{тисячам})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{мільйону}other{мільйонам})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{мільярду}other{мільярдам})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{більйону}other{більйонам})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-masculine-dative< $(cardinal,one{більярду}other{більярдам})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-accusative
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine-accusative>;"
+        - :value: x.x
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{цілу}other{цілих})$
+            >%%fractions-feminine-accusative>;"
+        - :value: Inf
+          :rule: нескінченний;
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine=;"
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{тисячу}few{тисячі}other{тисяч})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{більйон}few{більйони}other{більйонів})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{більярд}few{більярди}other{більярдів})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-animate-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+      - :type: spellout-cardinal-neuter-accusative
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine-accusative>;"
+        - :value: x.x
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{цілу}other{цілих})$
+            >%%fractions-feminine-accusative>;"
+        - :value: Inf
+          :rule: нескінченне;
+        - :value: 0
+          :rule: нуль;
+        - :value: 1
+          :rule: одне;
+        - :value: 2
+          :rule: два;
+        - :value: 3
+          :rule: "=%spellout-cardinal-masculine-accusative=;"
+        - :value: 20
+          :rule: двадцять[ >>];
+        - :value: 30
+          :rule: тридцять[ >>];
+        - :value: 40
+          :rule: сорок[ >>];
+        - :value: 50
+          :rule: пʼятдесят[ >>];
+        - :value: 60
+          :rule: шістдесят[ >>];
+        - :value: 70
+          :rule: сімдесят[ >>];
+        - :value: 80
+          :rule: вісімдесят[ >>];
+        - :value: 90
+          :rule: девʼяносто[ >>];
+        - :value: 100
+          :rule: сто[ >>];
+        - :value: 200
+          :rule: двісті[ >>];
+        - :value: 300
+          :rule: триста[ >>];
+        - :value: 400
+          :rule: чотириста[ >>];
+        - :value: 500
+          :rule: пʼятсот[ >>];
+        - :value: 600
+          :rule: шістсот[ >>];
+        - :value: 700
+          :rule: сімсот[ >>];
+        - :value: 800
+          :rule: вісімсот[ >>];
+        - :value: 900
+          :rule: девʼятсот[ >>];
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{тисячу}few{тисячі}other{тисяч})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{більйон}few{більйони}other{більйонів})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{більярд}few{більярди}other{більярдів})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-feminine-accusative
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine-accusative>;"
+        - :value: x.x
+          :rule: "<< $(cardinal,one{цілу}other{цілих})$ >%%fractions-feminine-accusative>;"
+        - :value: Inf
+          :rule: нескінченну;
+        - :value: 0
+          :rule: нуль;
+        - :value: 1
+          :rule: одну;
+        - :value: 2
+          :rule: дві;
+        - :value: 3
+          :rule: "=%spellout-cardinal-masculine-accusative=;"
+        - :value: 20
+          :rule: двадцять[ >>];
+        - :value: 30
+          :rule: тридцять[ >>];
+        - :value: 40
+          :rule: сорок[ >>];
+        - :value: 50
+          :rule: пʼятдесят[ >>];
+        - :value: 60
+          :rule: шістдесят[ >>];
+        - :value: 70
+          :rule: сімдесят[ >>];
+        - :value: 80
+          :rule: вісімдесят[ >>];
+        - :value: 90
+          :rule: девʼяносто[ >>];
+        - :value: 100
+          :rule: сто[ >>];
+        - :value: 200
+          :rule: двісті[ >>];
+        - :value: 300
+          :rule: триста[ >>];
+        - :value: 400
+          :rule: чотириста[ >>];
+        - :value: 500
+          :rule: пʼятсот[ >>];
+        - :value: 600
+          :rule: шістсот[ >>];
+        - :value: 700
+          :rule: сімсот[ >>];
+        - :value: 800
+          :rule: вісімсот[ >>];
+        - :value: 900
+          :rule: девʼятсот[ >>];
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{тисячу}few{тисячі}other{тисяч})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{більйон}few{більйони}other{більйонів})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-masculine-accusative< $(cardinal,one{більярд}few{більярди}other{більярдів})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine-instrumental>;"
+        - :value: x.x
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{цілою}other{цілими})$
+            >%%fractions-feminine-instrumental>;"
+        - :value: Inf
+          :rule: нескінченним;
+        - :value: 0
+          :rule: нулем;
+        - :value: 1
+          :rule: одним;
+        - :value: 2
+          :rule: двома;
+        - :value: 3
+          :rule: трьома;
+        - :value: 4
+          :rule: чотирма;
+        - :value: 5
+          :rule: пʼятьма;
+        - :value: 6
+          :rule: шістьма;
+        - :value: 7
+          :rule: сімома;
+        - :value: 8
+          :rule: вісьма;
+        - :value: 9
+          :rule: девʼятьма;
+        - :value: 10
+          :rule: десятьма;
+        - :value: 11
+          :rule: одинадцятьма;
+        - :value: 12
+          :rule: дванадцятьма;
+        - :value: 13
+          :rule: тринадцятьма;
+        - :value: 14
+          :rule: чотирнадцятьма;
+        - :value: 15
+          :rule: пʼятнадцятьма;
+        - :value: 16
+          :rule: шістнадцятьма;
+        - :value: 17
+          :rule: сімнадцятьма;
+        - :value: 18
+          :rule: вісімнадцятьма;
+        - :value: 19
+          :rule: девʼятнадцятьма;
+        - :value: 20
+          :rule: двадцятьма[ >>];
+        - :value: 30
+          :rule: тридцятьма[ >>];
+        - :value: 40
+          :rule: сорока[ >>];
+        - :value: 50
+          :rule: пʼятдесятьма[ >>];
+        - :value: 60
+          :rule: шістдесятьма[ >>];
+        - :value: 70
+          :rule: сімдесятьма[ >>];
+        - :value: 80
+          :rule: вісімдесятьма[ >>];
+        - :value: 90
+          :rule: девʼяноста[ >>];
+        - :value: 100
+          :rule: ста[ >>];
+        - :value: 200
+          :rule: двомастами[ >>];
+        - :value: 300
+          :rule: трьомастами[ >>];
+        - :value: 400
+          :rule: чотирмастами[ >>];
+        - :value: 500
+          :rule: пʼятьмастами[ >>];
+        - :value: 600
+          :rule: шістьмастами[ >>];
+        - :value: 700
+          :rule: сімомастами[ >>];
+        - :value: 800
+          :rule: вісьмастами[ >>];
+        - :value: 900
+          :rule: девʼятьмастами[ >>];
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{тисячею}other{тисячами})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{мільйоном}other{мільйонами})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{мільярдом}other{мільярдами})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{більйоном}other{більйонами})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{більярдом}other{більярдами})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-instrumental
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-instrumental=;"
+      - :type: spellout-cardinal-feminine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine-instrumental>;"
+        - :value: x.x
+          :rule: "<< $(cardinal,one{цілою}other{цілими})$ >%%fractions-feminine-instrumental>;"
+        - :value: Inf
+          :rule: нескінченною;
+        - :value: 0
+          :rule: нулем;
+        - :value: 1
+          :rule: однією;
+        - :value: 2
+          :rule: "=%spellout-cardinal-masculine-instrumental=;"
+        - :value: 20
+          :rule: двадцятьма[ >>];
+        - :value: 30
+          :rule: тридцятьма[ >>];
+        - :value: 40
+          :rule: сорока[ >>];
+        - :value: 50
+          :rule: пʼятдесятьма[ >>];
+        - :value: 60
+          :rule: шістдесятьма[ >>];
+        - :value: 70
+          :rule: сімдесятьма[ >>];
+        - :value: 80
+          :rule: вісімдесятьма[ >>];
+        - :value: 90
+          :rule: девʼяноста[ >>];
+        - :value: 100
+          :rule: ста[ >>];
+        - :value: 200
+          :rule: двомастами[ >>];
+        - :value: 300
+          :rule: трьомастами[ >>];
+        - :value: 400
+          :rule: чотирмастами[ >>];
+        - :value: 500
+          :rule: пʼятьмастами[ >>];
+        - :value: 600
+          :rule: шістьмастами[ >>];
+        - :value: 700
+          :rule: сімомастами[ >>];
+        - :value: 800
+          :rule: вісьмастами[ >>];
+        - :value: 900
+          :rule: девʼятьмастами[ >>];
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{тисячею}other{тисячами})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{мільйоном}other{мільйонами})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{мільярдом}other{мільярдами})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{більйоном}other{більйонами})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-masculine-instrumental< $(cardinal,one{більярдом}other{більярдами})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-masculine-locative
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine-locative>;"
+        - :value: x.x
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{цілій}other{цілих})$
+            >%%fractions-feminine-locative>;"
+        - :value: Inf
+          :rule: нескінченному;
+        - :value: 0
+          :rule: нулі;
+        - :value: 1
+          :rule: одному;
+        - :value: 2
+          :rule: двох;
+        - :value: 3
+          :rule: трьох;
+        - :value: 4
+          :rule: чотирьох;
+        - :value: 5
+          :rule: пʼяти;
+        - :value: 6
+          :rule: шести;
+        - :value: 7
+          :rule: семи;
+        - :value: 8
+          :rule: вісьми;
+        - :value: 9
+          :rule: девʼяти;
+        - :value: 10
+          :rule: десяти;
+        - :value: 11
+          :rule: одинадцяти;
+        - :value: 12
+          :rule: дванадцяти;
+        - :value: 13
+          :rule: тринадцяти;
+        - :value: 14
+          :rule: чотирнадцяти;
+        - :value: 15
+          :rule: пʼятнадцяти;
+        - :value: 16
+          :rule: шістнадцяти;
+        - :value: 17
+          :rule: сімнадцяти;
+        - :value: 18
+          :rule: вісімнадцяти;
+        - :value: 19
+          :rule: девʼятнадцяти;
+        - :value: 20
+          :rule: двадцяти[ >>];
+        - :value: 30
+          :rule: тридцяти[ >>];
+        - :value: 40
+          :rule: сорока[ >>];
+        - :value: 50
+          :rule: пʼятдесяти[ >>];
+        - :value: 60
+          :rule: шістдесяти[ >>];
+        - :value: 70
+          :rule: сімдесяти[ >>];
+        - :value: 80
+          :rule: вісімдесяти[ >>];
+        - :value: 90
+          :rule: девʼяноста[ >>];
+        - :value: 100
+          :rule: ста[ >>];
+        - :value: 200
+          :rule: двохстах[ >>];
+        - :value: 300
+          :rule: трьохстах[ >>];
+        - :value: 400
+          :rule: чотирьохстах[ >>];
+        - :value: 500
+          :rule: пʼятистах[ >>];
+        - :value: 600
+          :rule: шестистах[ >>];
+        - :value: 700
+          :rule: семистах[ >>];
+        - :value: 800
+          :rule: вісьмистах[ >>];
+        - :value: 900
+          :rule: девʼятистах[ >>];
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{тисячі}other{тисячах})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{мільйоні}other{мільйонах})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{мільярді}other{мільярдах})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{більйоні}other{більйонах})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{більярді}other{більярдах})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: spellout-cardinal-neuter-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-locative=;"
+      - :type: spellout-cardinal-feminine-locative
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: 0.x
+          :rule: ">%%fractions-feminine-locative>;"
+        - :value: x.x
+          :rule: "<< $(cardinal,one{цілій}other{цілих})$ >%%fractions-feminine-locative>;"
+        - :value: Inf
+          :rule: нескінченній;
+        - :value: 0
+          :rule: нулі;
+        - :value: 1
+          :rule: одній;
+        - :value: 2
+          :rule: "=%spellout-cardinal-masculine-locative=;"
+        - :value: 20
+          :rule: двадцяти[ >>];
+        - :value: 30
+          :rule: тридцяти[ >>];
+        - :value: 40
+          :rule: сорока[ >>];
+        - :value: 50
+          :rule: пʼятдесяти[ >>];
+        - :value: 60
+          :rule: шістдесяти[ >>];
+        - :value: 70
+          :rule: сімдесяти[ >>];
+        - :value: 80
+          :rule: вісімдесяти[ >>];
+        - :value: 90
+          :rule: девʼяноста[ >>];
+        - :value: 100
+          :rule: ста[ >>];
+        - :value: 200
+          :rule: двохстах[ >>];
+        - :value: 300
+          :rule: трьохстах[ >>];
+        - :value: 400
+          :rule: чотирьохстах[ >>];
+        - :value: 500
+          :rule: пʼятистах[ >>];
+        - :value: 600
+          :rule: шестистах[ >>];
+        - :value: 700
+          :rule: семистах[ >>];
+        - :value: 800
+          :rule: вісьмистах[ >>];
+        - :value: 900
+          :rule: девʼятистах[ >>];
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{тисячі}other{тисячах})$[
+            >>];"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{мільйоні}other{мільйонах})$[
+            >>];"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{мільярді}other{мільярдах})$[
+            >>];"
+        - :value: 1000000000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{більйоні}other{більйонах})$[
+            >>];"
+        - :value: 1000000000000000
+          :rule: "<%spellout-cardinal-masculine-locative< $(cardinal,one{більярді}other{більярдах})$[
+            >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=;"
+      - :type: fractions-feminine
+        :rules:
+        - :value: 10
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{десята}other{десятих})$;"
+        - :value: 100
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{сота}other{сотих})$;"
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{тисячна}other{тисячних})$;"
+        - :value: 10000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{десятитисячна}other{десятитисячних})$;"
+        - :value: 100000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{стотисячна}other{стотисячних})$;"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{мільйонна}other{мільйонних})$;"
+        - :value: 10000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{десятимільйонна}other{десятимільйонних})$;"
+        - :value: 100000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{стомільйонна}other{стомільйонних})$;"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{мільярдна}other{мільярдних})$;"
+        - :value: 10000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{десятимільярдна}other{десятимільярдних})$;"
+        - :value: 100000000000
+          :rule: "<%spellout-cardinal-feminine< $(cardinal,one{стомільярдна}other{стомільярдних})$;"
+        - :value: 1000000000000
+          :rule: "<0<;"
+        :access: private
+      - :type: fractions-feminine-genitive
+        :rules:
+        - :value: 10
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{десятої}other{десятих})$;"
+        - :value: 100
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{сотої}other{сотих})$;"
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{тисячної}other{тисячних})$;"
+        - :value: 10000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{десятитисячної}other{десятитисячних})$;"
+        - :value: 100000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{стотисячної}other{стотисячних})$;"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{мільйонної}other{мільйонних})$;"
+        - :value: 10000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{десятимільйонної}other{десятимільйонних})$;"
+        - :value: 100000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{стомільйонної}other{стомільйонних})$;"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{мільярдної}other{мільярдних})$;"
+        - :value: 10000000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{десятимільярдної}other{десятимільярдних})$;"
+        - :value: 100000000000
+          :rule: "<%spellout-cardinal-feminine-genitive< $(cardinal,one{стомільярдної}other{стомільярдних})$;"
+        - :value: 1000000000000
+          :rule: "<0<;"
+        :access: private
+      - :type: fractions-feminine-dative
+        :rules:
+        - :value: 10
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{десятій}other{десятим})$;"
+        - :value: 100
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{сотій}other{сотим})$;"
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{тисячній}other{тисячним})$;"
+        - :value: 10000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{десятитисячній}other{десятитисячним})$;"
+        - :value: 100000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{стотисячній}other{стотисячним})$;"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{мільйонній}other{мільйонним})$;"
+        - :value: 10000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{десятимільйонній}other{десятимільйонним})$;"
+        - :value: 100000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{стомільйонній}other{стомільйонним})$;"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{мільярдній}other{мільярдним})$;"
+        - :value: 10000000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{десятимільярдній}other{десятимільярдним})$;"
+        - :value: 100000000000
+          :rule: "<%spellout-cardinal-feminine-dative< $(cardinal,one{стомільярдній}other{стомільярдним})$;"
+        - :value: 1000000000000
+          :rule: "<0<;"
+        :access: private
+      - :type: fractions-feminine-accusative
+        :rules:
+        - :value: 10
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{десяту}other{десятих})$;"
+        - :value: 100
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{соту}other{сотих})$;"
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{тисячну}other{тисячних})$;"
+        - :value: 10000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{десятитисячну}other{десятитисячних})$;"
+        - :value: 100000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{стотисячну}other{стотисячних})$;"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{мільйонну}other{мільйонних})$;"
+        - :value: 10000000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{десятимільйонну}other{десятимільйонних})$;"
+        - :value: 100000000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{стомільйонну}other{стомільйонних})$;"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{мільярдну}other{мільярдних})$;"
+        - :value: 10000000000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{десятимільярдну}other{десятимільярдних})$;"
+        - :value: 100000000000
+          :rule: "<%spellout-cardinal-feminine-accusative< $(cardinal,one{стомільярдну}other{стомільярдних})$;"
+        - :value: 1000000000000
+          :rule: "<0<;"
+        :access: private
+      - :type: fractions-feminine-instrumental
+        :rules:
+        - :value: 10
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{десятою}other{десятими})$;"
+        - :value: 100
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{сотою}other{сотими})$;"
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{тисячною}other{тисячними})$;"
+        - :value: 10000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{десятитисячною}other{десятитисячними})$;"
+        - :value: 100000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{стотисячною}other{стотисячними})$;"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{мільйонною}other{мільйонними})$;"
+        - :value: 10000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{десятимільйонною}other{десятимільйонними})$;"
+        - :value: 100000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{стомільйонною}other{стомільйонними})$;"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{мільярдною}other{мільярдними})$;"
+        - :value: 10000000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{десятимільярдною}other{десятимільярдними})$;"
+        - :value: 100000000000
+          :rule: "<%spellout-cardinal-feminine-instrumental< $(cardinal,one{стомільярдною}other{стомільярдними})$;"
+        - :value: 1000000000000
+          :rule: "<0<;"
+        :access: private
+      - :type: fractions-feminine-locative
+        :rules:
+        - :value: 10
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{десятій}other{десятих})$;"
+        - :value: 100
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{сотій}other{сотих})$;"
+        - :value: 1000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{тисячній}other{тисячних})$;"
+        - :value: 10000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{десятитисячній}other{десятитисячних})$;"
+        - :value: 100000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{стотисячній}other{стотисячних})$;"
+        - :value: 1000000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{мільйонній}other{мільйонних})$;"
+        - :value: 10000000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{десятимільйонній}other{десятимільйонних})$;"
+        - :value: 100000000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{стомільйонній}other{стомільйонних})$;"
+        - :value: 1000000000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{мільярдній}other{мільярдних})$;"
+        - :value: 10000000000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{десятимільярдній}other{десятимільярдних})$;"
+        - :value: 100000000000
+          :rule: "<%spellout-cardinal-feminine-locative< $(cardinal,one{стомільярдній}other{стомільярдних})$;"
+        - :value: 1000000000000
+          :rule: "<0<;"
+        :access: private
+      - :type: prefixconjoined
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+        - :value: 1
+          :rule: одно;
+        - :value: 2
+          :rule: дво;
+        - :value: 3
+          :rule: "=%spellout-cardinal-masculine-genitive=;"
+        - :value: 20
+          :rule: двадцяти[>>];
+        - :value: 30
+          :rule: тридцяти[>>];
+        - :value: 40
+          :rule: сорока[>>];
+        - :value: 50
+          :rule: пʼятдесяти[>>];
+        - :value: 60
+          :rule: шістдесяти[>>];
+        - :value: 70
+          :rule: сімдесяти[>>];
+        - :value: 80
+          :rule: вісімдесяти[>>];
+        - :value: 90
+          :rule: девʼяносто[>>];
+        - :value: 100
+          :rule: сто[>>];
+        - :value: 200
+          :rule: двохсот[>>];
+        - :value: 300
+          :rule: трьохсот[>>];
+        - :value: 400
+          :rule: чотирьохсот[>>];
+        - :value: 500
+          :rule: пʼятисот[>>];
+        - :value: 600
+          :rule: шестисот[>>];
+        - :value: 700
+          :rule: семисот[>>];
+        - :value: 800
+          :rule: вісьмисот[>>];
+        - :value: 900
+          :rule: девʼятисот[>>];
+        :access: private
+      - :type: spellout-ordinal-masculine
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченний;
+        - :value: 0
+          :rule: нульовий;
+        - :value: 1
+          :rule: перший;
+        - :value: 2
+          :rule: другий;
+        - :value: 3
+          :rule: третій;
+        - :value: 4
+          :rule: четвертий;
+        - :value: 5
+          :rule: пʼятий;
+        - :value: 6
+          :rule: шостий;
+        - :value: 7
+          :rule: сьомий;
+        - :value: 8
+          :rule: восьмий;
+        - :value: 9
+          :rule: девʼятий;
+        - :value: 10
+          :rule: десятий;
+        - :value: 11
+          :rule: одинадцятий;
+        - :value: 12
+          :rule: дванадцятий;
+        - :value: 13
+          :rule: тринадцятий;
+        - :value: 14
+          :rule: чотирнадцятий;
+        - :value: 15
+          :rule: пʼятнадцятий;
+        - :value: 16
+          :rule: шістнадцятий;
+        - :value: 17
+          :rule: сімнадцятий;
+        - :value: 18
+          :rule: вісімнадцятий;
+        - :value: 19
+          :rule: девʼятнадцятий;
+        - :value: 20
+          :rule: двадцят[ь >>|ий];
+        - :value: 30
+          :rule: тридцят[ь >>|ий];
+        - :value: 40
+          :rule: сорок[ >>|овий];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесятий];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесятий];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесятий];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесятий];"
+        - :value: 90
+          :rule: девʼяност[о >>|ий];
+        - :value: 100
+          :rule: "[сто >>|сотий];"
+        - :value: 200
+          :rule: "[двісті >>|двохсотий];"
+        - :value: 300
+          :rule: "[триста >>|трьохсотий];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсотий];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисотий];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисотий];"
+        - :value: 700
+          :rule: "[сімсот >>|семисотий];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисотий];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисотий];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячний];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячний];"
+        - :value: 1000000
+          :rule: мільйон[ >>|ний];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонний];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|ний];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдний];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|ний];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонний];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|ний];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдний];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-й;"
+      - :type: spellout-ordinal-neuter
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченне;
+        - :value: 0
+          :rule: нульове;
+        - :value: 1
+          :rule: перше;
+        - :value: 2
+          :rule: друге;
+        - :value: 3
+          :rule: третє;
+        - :value: 4
+          :rule: четверте;
+        - :value: 5
+          :rule: пʼяте;
+        - :value: 6
+          :rule: шосте;
+        - :value: 7
+          :rule: сьоме;
+        - :value: 8
+          :rule: восьме;
+        - :value: 9
+          :rule: девʼяте;
+        - :value: 10
+          :rule: десяте;
+        - :value: 11
+          :rule: одинадцяте;
+        - :value: 12
+          :rule: дванадцяте;
+        - :value: 13
+          :rule: тринадцяте;
+        - :value: 14
+          :rule: чотирнадцяте;
+        - :value: 15
+          :rule: пʼятнадцяте;
+        - :value: 16
+          :rule: шістнадцяте;
+        - :value: 17
+          :rule: сімнадцяте;
+        - :value: 18
+          :rule: вісімнадцяте;
+        - :value: 19
+          :rule: девʼятнадцяте;
+        - :value: 20
+          :rule: двадцят[ь >>|е];
+        - :value: 30
+          :rule: тридцят[ь >>|е];
+        - :value: 40
+          :rule: сорок[ >>|ове];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесяте];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесяте];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесяте];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесяте];"
+        - :value: 90
+          :rule: девʼяност[о >>|е];
+        - :value: 100
+          :rule: "[сто >>|соте];"
+        - :value: 200
+          :rule: "[двісті >>|двохсоте];"
+        - :value: 300
+          :rule: "[триста >>|трьохсоте];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсоте];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисоте];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисоте];"
+        - :value: 700
+          :rule: "[сімсот >>|семисоте];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисоте];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисоте];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячне];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячне];"
+        - :value: 1000000
+          :rule: мільйон[ >>|не];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонне];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|не];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдне];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|не];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонне];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|не];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдне];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-е;"
+      - :type: spellout-ordinal-feminine
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченна;
+        - :value: 0
+          :rule: нульова;
+        - :value: 1
+          :rule: перша;
+        - :value: 2
+          :rule: друга;
+        - :value: 3
+          :rule: третя;
+        - :value: 4
+          :rule: четверта;
+        - :value: 5
+          :rule: пʼята;
+        - :value: 6
+          :rule: шоста;
+        - :value: 7
+          :rule: сьома;
+        - :value: 8
+          :rule: восьма;
+        - :value: 9
+          :rule: девʼята;
+        - :value: 10
+          :rule: десята;
+        - :value: 11
+          :rule: одинадцята;
+        - :value: 12
+          :rule: дванадцята;
+        - :value: 13
+          :rule: тринадцята;
+        - :value: 14
+          :rule: чотирнадцята;
+        - :value: 15
+          :rule: пʼятнадцята;
+        - :value: 16
+          :rule: шістнадцята;
+        - :value: 17
+          :rule: сімнадцята;
+        - :value: 18
+          :rule: вісімнадцята;
+        - :value: 19
+          :rule: девʼятнадцята;
+        - :value: 20
+          :rule: двадцят[ь >>|а];
+        - :value: 30
+          :rule: тридцят[ь >>|а];
+        - :value: 40
+          :rule: сорок[ >>|ова];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесята];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесята];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесята];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесята];"
+        - :value: 90
+          :rule: девʼяност[о >>|а];
+        - :value: 100
+          :rule: "[сто >>|сота];"
+        - :value: 200
+          :rule: "[двісті >>|двохсота];"
+        - :value: 300
+          :rule: "[триста >>|трьохсота];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсота];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисота];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисота];"
+        - :value: 700
+          :rule: "[сімсот >>|семисота];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисота];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисота];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячна];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячна];"
+        - :value: 1000000
+          :rule: мільйон[ >>|на];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонна];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|на];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдна];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|на];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонна];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|на];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдна];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-а;"
+      - :type: spellout-ordinal-plural
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченні;
+        - :value: 0
+          :rule: нульові;
+        - :value: 1
+          :rule: перші;
+        - :value: 2
+          :rule: другі;
+        - :value: 3
+          :rule: треті;
+        - :value: 4
+          :rule: четверті;
+        - :value: 5
+          :rule: пʼяті;
+        - :value: 6
+          :rule: шості;
+        - :value: 7
+          :rule: сьомі;
+        - :value: 8
+          :rule: восьмі;
+        - :value: 9
+          :rule: девʼяті;
+        - :value: 10
+          :rule: десяті;
+        - :value: 11
+          :rule: одинадцяті;
+        - :value: 12
+          :rule: дванадцяті;
+        - :value: 13
+          :rule: тринадцяті;
+        - :value: 14
+          :rule: чотирнадцяті;
+        - :value: 15
+          :rule: пʼятнадцяті;
+        - :value: 16
+          :rule: шістнадцяті;
+        - :value: 17
+          :rule: сімнадцяті;
+        - :value: 18
+          :rule: вісімнадцяті;
+        - :value: 19
+          :rule: девʼятнадцяті;
+        - :value: 20
+          :rule: двадцят[ь >>|і];
+        - :value: 30
+          :rule: тридцят[ь >>|і];
+        - :value: 40
+          :rule: сорок[ >>|ові];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесяті];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесяті];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесяті];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесяті];"
+        - :value: 90
+          :rule: девʼяност[о >>|і];
+        - :value: 100
+          :rule: "[сто >>|соті];"
+        - :value: 200
+          :rule: "[двісті >>|двохсоті];"
+        - :value: 300
+          :rule: "[триста >>|трьохсоті];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсоті];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисоті];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисоті];"
+        - :value: 700
+          :rule: "[сімсот >>|семисоті];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисоті];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисоті];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячні];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячні];"
+        - :value: 1000000
+          :rule: мільйон[ >>|ні];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонні];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|ні];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдні];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|ні];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонні];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|ні];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдні];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-і;"
+      - :type: spellout-ordinal-masculine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченного;
+        - :value: 0
+          :rule: нульового;
+        - :value: 1
+          :rule: першого;
+        - :value: 2
+          :rule: другого;
+        - :value: 3
+          :rule: третього;
+        - :value: 4
+          :rule: четвертого;
+        - :value: 5
+          :rule: пʼятого;
+        - :value: 6
+          :rule: шостого;
+        - :value: 7
+          :rule: сьомого;
+        - :value: 8
+          :rule: восьмого;
+        - :value: 9
+          :rule: девʼятого;
+        - :value: 10
+          :rule: десятого;
+        - :value: 11
+          :rule: одинадцятого;
+        - :value: 12
+          :rule: дванадцятого;
+        - :value: 13
+          :rule: тринадцятого;
+        - :value: 14
+          :rule: чотирнадцятого;
+        - :value: 15
+          :rule: пʼятнадцятого;
+        - :value: 16
+          :rule: шістнадцятого;
+        - :value: 17
+          :rule: сімнадцятого;
+        - :value: 18
+          :rule: вісімнадцятого;
+        - :value: 19
+          :rule: девʼятнадцятого;
+        - :value: 20
+          :rule: двадцят[ь >>|ого];
+        - :value: 30
+          :rule: тридцят[ь >>|ого];
+        - :value: 40
+          :rule: сорок[ >>|ового];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесятого];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесятого];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесятого];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесятого];"
+        - :value: 90
+          :rule: девʼяност[о >>|ого];
+        - :value: 100
+          :rule: "[сто >>|сотого];"
+        - :value: 200
+          :rule: "[двісті >>|двохсотого];"
+        - :value: 300
+          :rule: "[триста >>|трьохсотого];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсотого];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисотого];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисотого];"
+        - :value: 700
+          :rule: "[сімсот >>|семисотого];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисотого];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисотого];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячного];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячного];"
+        - :value: 1000000
+          :rule: мільйон[ >>|ного];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонного];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|ного];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдного];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|ного];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонного];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|ного];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдного];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-го;"
+      - :type: spellout-ordinal-neuter-genitive
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-genitive=;"
+      - :type: spellout-ordinal-feminine-genitive
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченної;
+        - :value: 0
+          :rule: нульової;
+        - :value: 1
+          :rule: першої;
+        - :value: 2
+          :rule: другої;
+        - :value: 3
+          :rule: третьої;
+        - :value: 4
+          :rule: четвертої;
+        - :value: 5
+          :rule: пʼятої;
+        - :value: 6
+          :rule: шостої;
+        - :value: 7
+          :rule: сьомої;
+        - :value: 8
+          :rule: восьмої;
+        - :value: 9
+          :rule: девʼятої;
+        - :value: 10
+          :rule: десятої;
+        - :value: 11
+          :rule: одинадцятої;
+        - :value: 12
+          :rule: дванадцятої;
+        - :value: 13
+          :rule: тринадцятої;
+        - :value: 14
+          :rule: чотирнадцятої;
+        - :value: 15
+          :rule: пʼятнадцятої;
+        - :value: 16
+          :rule: шістнадцятої;
+        - :value: 17
+          :rule: сімнадцятої;
+        - :value: 18
+          :rule: вісімнадцятої;
+        - :value: 19
+          :rule: девʼятнадцятої;
+        - :value: 20
+          :rule: двадцят[ь >>|ої];
+        - :value: 30
+          :rule: тридцят[ь >>|ої];
+        - :value: 40
+          :rule: сорок[ >>|ової];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесятої];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесятої];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесятої];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесятої];"
+        - :value: 90
+          :rule: девʼяност[о >>|ої];
+        - :value: 100
+          :rule: "[сто >>|сотої];"
+        - :value: 200
+          :rule: "[двісті >>|двохсотої];"
+        - :value: 300
+          :rule: "[триста >>|трьохсотої];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсотої];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисотої];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисотої];"
+        - :value: 700
+          :rule: "[сімсот >>|семисотої];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисотої];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисотої];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячної];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячної];"
+        - :value: 1000000
+          :rule: мільйон[ >>|ної];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонної];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|ної];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдної];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|ної];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонної];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|ної];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдної];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-ї;"
+      - :type: spellout-ordinal-plural-genitive
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченних;
+        - :value: 0
+          :rule: нульових;
+        - :value: 1
+          :rule: перших;
+        - :value: 2
+          :rule: других;
+        - :value: 3
+          :rule: третіх;
+        - :value: 4
+          :rule: четвертих;
+        - :value: 5
+          :rule: пʼятих;
+        - :value: 6
+          :rule: шостих;
+        - :value: 7
+          :rule: сьомих;
+        - :value: 8
+          :rule: восьмих;
+        - :value: 9
+          :rule: девʼятих;
+        - :value: 10
+          :rule: десятих;
+        - :value: 11
+          :rule: одинадцятих;
+        - :value: 12
+          :rule: дванадцятих;
+        - :value: 13
+          :rule: тринадцятих;
+        - :value: 14
+          :rule: чотирнадцятих;
+        - :value: 15
+          :rule: пʼятнадцятих;
+        - :value: 16
+          :rule: шістнадцятих;
+        - :value: 17
+          :rule: сімнадцятих;
+        - :value: 18
+          :rule: вісімнадцятих;
+        - :value: 19
+          :rule: девʼятнадцятих;
+        - :value: 20
+          :rule: двадцят[ь >>|их];
+        - :value: 30
+          :rule: тридцят[ь >>|их];
+        - :value: 40
+          :rule: сорок[ >>|ових];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесятих];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесятих];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесятих];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесятих];"
+        - :value: 90
+          :rule: девʼяност[о >>|их];
+        - :value: 100
+          :rule: "[сто >>|сотих];"
+        - :value: 200
+          :rule: "[двісті >>|двохсотих];"
+        - :value: 300
+          :rule: "[триста >>|трьохсотих];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсотих];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисотих];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисотих];"
+        - :value: 700
+          :rule: "[сімсот >>|семисотих];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисотих];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисотих];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячних];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячних];"
+        - :value: 1000000
+          :rule: мільйон[ >>|них];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонних];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|них];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдних];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|них];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонних];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|них];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдних];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-х;"
+      - :type: spellout-ordinal-masculine-dative
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченному;
+        - :value: 0
+          :rule: нульовому;
+        - :value: 1
+          :rule: першому;
+        - :value: 2
+          :rule: другому;
+        - :value: 3
+          :rule: третьому;
+        - :value: 4
+          :rule: четвертому;
+        - :value: 5
+          :rule: пʼятому;
+        - :value: 6
+          :rule: шостому;
+        - :value: 7
+          :rule: сьомому;
+        - :value: 8
+          :rule: восьмому;
+        - :value: 9
+          :rule: девʼятому;
+        - :value: 10
+          :rule: десятому;
+        - :value: 11
+          :rule: одинадцятому;
+        - :value: 12
+          :rule: дванадцятому;
+        - :value: 13
+          :rule: тринадцятому;
+        - :value: 14
+          :rule: чотирнадцятому;
+        - :value: 15
+          :rule: пʼятнадцятому;
+        - :value: 16
+          :rule: шістнадцятому;
+        - :value: 17
+          :rule: сімнадцятому;
+        - :value: 18
+          :rule: вісімнадцятому;
+        - :value: 19
+          :rule: девʼятнадцятому;
+        - :value: 20
+          :rule: двадцят[ь >>|ому];
+        - :value: 30
+          :rule: тридцят[ь >>|ому];
+        - :value: 40
+          :rule: сорок[ >>|овому];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесятому];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесятому];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесятому];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесятому];"
+        - :value: 90
+          :rule: девʼяност[о >>|ому];
+        - :value: 100
+          :rule: "[сто >>|сотому];"
+        - :value: 200
+          :rule: "[двісті >>|двохсотому];"
+        - :value: 300
+          :rule: "[триста >>|трьохсотому];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсотому];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисотому];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисотому];"
+        - :value: 700
+          :rule: "[сімсот >>|семисотому];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисотому];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисотому];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячному];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячному];"
+        - :value: 1000000
+          :rule: мільйон[ >>|ному];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонному];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|ному];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдному];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|ному];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонному];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|ному];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдному];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-му;"
+      - :type: spellout-ordinal-neuter-dative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-dative=;"
+      - :type: spellout-ordinal-feminine-dative
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченній;
+        - :value: 0
+          :rule: нульовій;
+        - :value: 1
+          :rule: першій;
+        - :value: 2
+          :rule: другій;
+        - :value: 3
+          :rule: третій;
+        - :value: 4
+          :rule: четвертій;
+        - :value: 5
+          :rule: пʼятій;
+        - :value: 6
+          :rule: шостій;
+        - :value: 7
+          :rule: сьомій;
+        - :value: 8
+          :rule: восьмій;
+        - :value: 9
+          :rule: девʼятій;
+        - :value: 10
+          :rule: десятій;
+        - :value: 11
+          :rule: одинадцятій;
+        - :value: 12
+          :rule: дванадцятій;
+        - :value: 13
+          :rule: тринадцятій;
+        - :value: 14
+          :rule: чотирнадцятій;
+        - :value: 15
+          :rule: пʼятнадцятій;
+        - :value: 16
+          :rule: шістнадцятій;
+        - :value: 17
+          :rule: сімнадцятій;
+        - :value: 18
+          :rule: вісімнадцятій;
+        - :value: 19
+          :rule: девʼятнадцятій;
+        - :value: 20
+          :rule: двадцят[ь >>|ій];
+        - :value: 30
+          :rule: тридцят[ь >>|ій];
+        - :value: 40
+          :rule: сорок[ >>|овій];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесятій];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесятій];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесятій];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесятій];"
+        - :value: 90
+          :rule: девʼяност[о >>|ій];
+        - :value: 100
+          :rule: "[сто >>|сотій];"
+        - :value: 200
+          :rule: "[двісті >>|двохсотій];"
+        - :value: 300
+          :rule: "[триста >>|трьохсотій];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсотій];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисотій];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисотій];"
+        - :value: 700
+          :rule: "[сімсот >>|семисотій];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисотій];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисотій];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячній];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячній];"
+        - :value: 1000000
+          :rule: мільйон[ >>|ній];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонній];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|ній];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдній];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|ній];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонній];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|ній];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдній];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-й;"
+      - :type: spellout-ordinal-plural-dative
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченним;
+        - :value: 0
+          :rule: нульовим;
+        - :value: 1
+          :rule: першим;
+        - :value: 2
+          :rule: другим;
+        - :value: 3
+          :rule: третім;
+        - :value: 4
+          :rule: четвертим;
+        - :value: 5
+          :rule: пʼятим;
+        - :value: 6
+          :rule: шостим;
+        - :value: 7
+          :rule: сьомим;
+        - :value: 8
+          :rule: восьмим;
+        - :value: 9
+          :rule: девʼятим;
+        - :value: 10
+          :rule: десятим;
+        - :value: 11
+          :rule: одинадцятим;
+        - :value: 12
+          :rule: дванадцятим;
+        - :value: 13
+          :rule: тринадцятим;
+        - :value: 14
+          :rule: чотирнадцятим;
+        - :value: 15
+          :rule: пʼятнадцятим;
+        - :value: 16
+          :rule: шістнадцятим;
+        - :value: 17
+          :rule: сімнадцятим;
+        - :value: 18
+          :rule: вісімнадцятим;
+        - :value: 19
+          :rule: девʼятнадцятим;
+        - :value: 20
+          :rule: двадцят[ь >>|им];
+        - :value: 30
+          :rule: тридцят[ь >>|им];
+        - :value: 40
+          :rule: сорок[ >>|овим];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесятим];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесятим];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесятим];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесятим];"
+        - :value: 90
+          :rule: девʼяност[о >>|им];
+        - :value: 100
+          :rule: "[сто >>|сотим];"
+        - :value: 200
+          :rule: "[двісті >>|двохсотим];"
+        - :value: 300
+          :rule: "[триста >>|трьохсотим];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсотим];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисотим];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисотим];"
+        - :value: 700
+          :rule: "[сімсот >>|семисотим];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисотим];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисотим];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячним];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячним];"
+        - :value: 1000000
+          :rule: мільйон[ >>|ним];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонним];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|ним];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдним];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|ним];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонним];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|ним];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдним];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-м;"
+      - :type: spellout-ordinal-masculine-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine=;"
+      - :type: spellout-ordinal-masculine-animate-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-genitive=;"
+      - :type: spellout-ordinal-neuter-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-neuter=;"
+      - :type: spellout-ordinal-feminine-accusative
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченну;
+        - :value: 0
+          :rule: нульову;
+        - :value: 1
+          :rule: першу;
+        - :value: 2
+          :rule: другу;
+        - :value: 3
+          :rule: третю;
+        - :value: 4
+          :rule: четверту;
+        - :value: 5
+          :rule: пʼяту;
+        - :value: 6
+          :rule: шосту;
+        - :value: 7
+          :rule: сьому;
+        - :value: 8
+          :rule: восьму;
+        - :value: 9
+          :rule: девʼяту;
+        - :value: 10
+          :rule: десяту;
+        - :value: 11
+          :rule: одинадцяту;
+        - :value: 12
+          :rule: дванадцяту;
+        - :value: 13
+          :rule: тринадцяту;
+        - :value: 14
+          :rule: чотирнадцяту;
+        - :value: 15
+          :rule: пʼятнадцяту;
+        - :value: 16
+          :rule: шістнадцяту;
+        - :value: 17
+          :rule: сімнадцяту;
+        - :value: 18
+          :rule: вісімнадцяту;
+        - :value: 19
+          :rule: девʼятнадцяту;
+        - :value: 20
+          :rule: двадцят[ь >>|у];
+        - :value: 30
+          :rule: тридцят[ь >>|у];
+        - :value: 40
+          :rule: сорок[ >>|ову];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесяту];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесяту];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесяту];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесяту];"
+        - :value: 90
+          :rule: девʼяност[о >>|у];
+        - :value: 100
+          :rule: "[сто >>|соту];"
+        - :value: 200
+          :rule: "[двісті >>|двохсоту];"
+        - :value: 300
+          :rule: "[триста >>|трьохсоту];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсоту];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисоту];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисоту];"
+        - :value: 700
+          :rule: "[сімсот >>|семисоту];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисоту];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисоту];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячну];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячну];"
+        - :value: 1000000
+          :rule: мільйон[ >>|ну];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонну];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|ну];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдну];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|ну];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонну];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|ну];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдну];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-у;"
+      - :type: spellout-ordinal-plural-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-plural=;"
+      - :type: spellout-ordinal-plural-animate-accusative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-plural-genitive=;"
+      - :type: spellout-ordinal-masculine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченним;
+        - :value: 0
+          :rule: нульовим;
+        - :value: 1
+          :rule: першим;
+        - :value: 2
+          :rule: другим;
+        - :value: 3
+          :rule: третім;
+        - :value: 4
+          :rule: четвертим;
+        - :value: 5
+          :rule: пʼятим;
+        - :value: 6
+          :rule: шостим;
+        - :value: 7
+          :rule: сьомим;
+        - :value: 8
+          :rule: восьмим;
+        - :value: 9
+          :rule: девʼятим;
+        - :value: 10
+          :rule: десятим;
+        - :value: 11
+          :rule: одинадцятим;
+        - :value: 12
+          :rule: дванадцятим;
+        - :value: 13
+          :rule: тринадцятим;
+        - :value: 14
+          :rule: чотирнадцятим;
+        - :value: 15
+          :rule: пʼятнадцятим;
+        - :value: 16
+          :rule: шістнадцятим;
+        - :value: 17
+          :rule: сімнадцятим;
+        - :value: 18
+          :rule: вісімнадцятим;
+        - :value: 19
+          :rule: девʼятнадцятим;
+        - :value: 20
+          :rule: двадцят[ь >>|им];
+        - :value: 30
+          :rule: тридцят[ь >>|им];
+        - :value: 40
+          :rule: сорок[ >>|овим];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесятим];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесятим];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесятим];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесятим];"
+        - :value: 90
+          :rule: девʼяност[о >>|им];
+        - :value: 100
+          :rule: "[сто >>|сотим];"
+        - :value: 200
+          :rule: "[двісті >>|двохсотим];"
+        - :value: 300
+          :rule: "[триста >>|трьохсотим];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсотим];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисотим];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисотим];"
+        - :value: 700
+          :rule: "[сімсот >>|семисотим];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисотим];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисотим];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячним];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячним];"
+        - :value: 1000000
+          :rule: мільйон[ >>|ним];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонним];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|ним];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдним];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|ним];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонним];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|ним];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдним];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-м;"
+      - :type: spellout-ordinal-neuter-instrumental
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-instrumental=;"
+      - :type: spellout-ordinal-feminine-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченною;
+        - :value: 0
+          :rule: нульовою;
+        - :value: 1
+          :rule: першою;
+        - :value: 2
+          :rule: другою;
+        - :value: 3
+          :rule: третьою;
+        - :value: 4
+          :rule: четвертою;
+        - :value: 5
+          :rule: пʼятою;
+        - :value: 6
+          :rule: шостою;
+        - :value: 7
+          :rule: сьомою;
+        - :value: 8
+          :rule: восьмою;
+        - :value: 9
+          :rule: девʼятою;
+        - :value: 10
+          :rule: десятою;
+        - :value: 11
+          :rule: одинадцятою;
+        - :value: 12
+          :rule: дванадцятою;
+        - :value: 13
+          :rule: тринадцятою;
+        - :value: 14
+          :rule: чотирнадцятою;
+        - :value: 15
+          :rule: пʼятнадцятою;
+        - :value: 16
+          :rule: шістнадцятою;
+        - :value: 17
+          :rule: сімнадцятою;
+        - :value: 18
+          :rule: вісімнадцятою;
+        - :value: 19
+          :rule: девʼятнадцятою;
+        - :value: 20
+          :rule: двадцят[ь >>|ою];
+        - :value: 30
+          :rule: тридцят[ь >>|ою];
+        - :value: 40
+          :rule: сорок[ >>|овою];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесятою];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесятою];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесятою];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесятою];"
+        - :value: 90
+          :rule: девʼяност[о >>|ою];
+        - :value: 100
+          :rule: "[сто >>|сотою];"
+        - :value: 200
+          :rule: "[двісті >>|двохсотою];"
+        - :value: 300
+          :rule: "[триста >>|трьохсотою];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсотою];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисотою];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисотою];"
+        - :value: 700
+          :rule: "[сімсот >>|семисотою];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисотою];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисотою];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячною];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячною];"
+        - :value: 1000000
+          :rule: мільйон[ >>|ною];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонною];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|ною];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдною];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|ною];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонною];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|ною];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдною];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-ю;"
+      - :type: spellout-ordinal-plural-instrumental
+        :rules:
+        - :value: "-x"
+          :rule: мінус >>;
+        - :value: x.x
+          :rule: "=0.#=;"
+        - :value: Inf
+          :rule: нескінченними;
+        - :value: 0
+          :rule: нульовими;
+        - :value: 1
+          :rule: першими;
+        - :value: 2
+          :rule: другими;
+        - :value: 3
+          :rule: третіми;
+        - :value: 4
+          :rule: четвертими;
+        - :value: 5
+          :rule: пʼятими;
+        - :value: 6
+          :rule: шостими;
+        - :value: 7
+          :rule: сьомими;
+        - :value: 8
+          :rule: восьмими;
+        - :value: 9
+          :rule: девʼятими;
+        - :value: 10
+          :rule: десятими;
+        - :value: 11
+          :rule: одинадцятими;
+        - :value: 12
+          :rule: дванадцятими;
+        - :value: 13
+          :rule: тринадцятими;
+        - :value: 14
+          :rule: чотирнадцятими;
+        - :value: 15
+          :rule: пʼятнадцятими;
+        - :value: 16
+          :rule: шістнадцятими;
+        - :value: 17
+          :rule: сімнадцятими;
+        - :value: 18
+          :rule: вісімнадцятими;
+        - :value: 19
+          :rule: девʼятнадцятими;
+        - :value: 20
+          :rule: двадцят[ь >>|ими];
+        - :value: 30
+          :rule: тридцят[ь >>|ими];
+        - :value: 40
+          :rule: сорок[ >>|овими];
+        - :value: 50
+          :rule: "[пʼятдесят >>|пʼятдесятими];"
+        - :value: 60
+          :rule: "[шістдесят >>|шістдесятими];"
+        - :value: 70
+          :rule: "[сімдесят >>|сімдесятими];"
+        - :value: 80
+          :rule: "[вісімдесят >>|вісімдесятими];"
+        - :value: 90
+          :rule: девʼяност[о >>|ими];
+        - :value: 100
+          :rule: "[сто >>|сотими];"
+        - :value: 200
+          :rule: "[двісті >>|двохсотими];"
+        - :value: 300
+          :rule: "[триста >>|трьохсотими];"
+        - :value: 400
+          :rule: "[чотириста >>|чотирьохсотими];"
+        - :value: 500
+          :rule: "[пʼятсот >>|пʼятисотими];"
+        - :value: 600
+          :rule: "[шістсот >>|шестисотими];"
+        - :value: 700
+          :rule: "[сімсот >>|семисотими];"
+        - :value: 800
+          :rule: "[вісімсот >>|вісьмисотими];"
+        - :value: 900
+          :rule: "[девʼятсот >>|девʼятисотими];"
+        - :value: 1000
+          :rule: "[тисяча >>|тисячними];"
+        - :value: 2000
+          :rule: "[<%spellout-cardinal-feminine< $(cardinal,one{тисяча}few{тисячі}other{тисяч})$
+            >>|<%%prefixconjoined<тисячними];"
+        - :value: 1000000
+          :rule: мільйон[ >>|ними];
+        - :value: 2000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільйон}few{мільйони}other{мільйонів})$
+            >>|<%%prefixconjoined<мільйонними];"
+        - :value: 1000000000
+          :rule: мільярд[ >>|ними];
+        - :value: 2000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{мільярд}few{мільярди}other{мільярдів})$
+            >>|<%%prefixconjoined<мільярдними];"
+        - :value: 1000000000000
+          :rule: більйон[ >>|ними];
+        - :value: 2000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більйон}few{більйони}other{більйонів})$
+            >>|<%%prefixconjoined<більйонними];"
+        - :value: 1000000000000000
+          :rule: більярд[ >>|ними];
+        - :value: 2000000000000000
+          :rule: "[<%spellout-cardinal-masculine< $(cardinal,one{більярд}few{більярди}other{більярдів})$
+            >>|<%%prefixconjoined<більярдними];"
+        - :value: 1000000000000000000
+          :rule: "=#,##0=-ми;"
+      - :type: spellout-ordinal-masculine-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-dative=;"
+      - :type: spellout-ordinal-neuter-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-masculine-dative=;"
+      - :type: spellout-ordinal-feminine-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-feminine-dative=;"
+      - :type: spellout-ordinal-plural-locative
+        :rules:
+        - :value: 0
+          :rule: "=%spellout-ordinal-plural-genitive=;"
     - :type: OrdinalRules
       :ruleset:
       - :type: digits-ordinal

@@ -31,7 +31,7 @@ module TwitterCldr
             TokenRecognizer.new(:pipe, /\|/),
             TokenRecognizer.new(:close_bracket, /\]/),
             TokenRecognizer.new(:decimal, /[0#][0#,\.]*/),
-            TokenRecognizer.new(:plural, /\$\(.*\)\$/),
+            TokenRecognizer.new(:plural, /\$\([^$]+\)\$/),
 
             # ending
             TokenRecognizer.new(:semicolon, /;/),

@@ -1,131 +1,833 @@
 ---
 SpelloutRules:
-  spellout-ordinal-feminine:
-    -1141: minus tisuću st četrdeset prva
-    -1142: minus tisuću st četrdeset druga
-    -1143: minus tisuću st četrdeset treća
-    -100: minus sta
-    -75: minus sedamdeset peta
-    -50: minus pedeseta
-    -24: minus dvadeset četvrta
-    0: nulaa
-    1: prva
-    2: druga
-    3: treća
-    4: četvrta
-    5: peta
-    6: šesta
-    7: sedma
-    8: osma
-    9: deveta
-    10: deseta
-    11: jedanaesta
-    12: dvanaesta
-    13: trinaesta
-    14: četrnaesta
-    15: petnaesta
-    16: šesnaesta
-    17: sedamnaesta
-    18: osamnaesta
-    19: devetnaesta
-    20: dvadeseta
-    21: dvadeset prva
-    22: dvadeset druga
-    23: dvadeset treća
-    24: dvadeset četvrta
-    25: dvadeset peta
-    26: dvadeset šesta
-    27: dvadeset sedma
-    28: dvadeset osma
-    29: dvadeset deveta
-    30: trideseta
-    31: trideset prva
-    32: trideset druga
-    33: trideset treća
-    34: trideset četvrta
-    35: trideset peta
-    36: trideset šesta
-    37: trideset sedma
-    38: trideset osma
-    39: trideset deveta
-    40: četrdeseta
-    41: četrdeset prva
-    42: četrdeset druga
-    43: četrdeset treća
-    44: četrdeset četvrta
-    45: četrdeset peta
-    46: četrdeset šesta
-    47: četrdeset sedma
-    48: četrdeset osma
-    49: četrdeset deveta
-    50: pedeseta
-    51: pedeset prva
-    52: pedeset druga
-    53: pedeset treća
-    54: pedeset četvrta
-    55: pedeset peta
-    56: pedeset šesta
-    57: pedeset sedma
-    58: pedeset osma
-    59: pedeset deveta
-    60: šezdeseta
-    61: šezdeset prva
-    62: šezdeset druga
-    63: šezdeset treća
-    64: šezdeset četvrta
-    65: šezdeset peta
-    66: šezdeset šesta
-    67: šezdeset sedma
-    68: šezdeset osma
-    69: šezdeset deveta
-    70: sedamdeseta
-    71: sedamdeset prva
-    72: sedamdeset druga
-    73: sedamdeset treća
-    74: sedamdeset četvrta
-    75: sedamdeset peta
-    76: sedamdeset šesta
-    77: sedamdeset sedma
-    78: sedamdeset osma
-    79: sedamdeset deveta
-    80: osamdeseta
-    81: osamdeset prva
-    82: osamdeset druga
-    83: osamdeset treća
-    84: osamdeset četvrta
-    85: osamdeset peta
-    86: osamdeset šesta
-    87: osamdeset sedma
-    88: osamdeset osma
-    89: osamdeset deveta
-    90: devedeseta
-    91: devedeset prva
-    92: devedeset druga
-    93: devedeset treća
-    94: devedeset četvrta
-    95: devedeset peta
-    96: devedeset šesta
-    97: devedeset sedma
-    98: devedeset osma
-    99: devedeset deveta
-    100: sta
-    321: trist dvadeset prva
-    322: trist dvadeset druga
-    323: trist dvadeset treća
-    1141: tisuću st četrdeset prva
-    1142: tisuću st četrdeset druga
-    1143: tisuću st četrdeset treća
-    10311: deset tisuću trist jedanaesta
-    138400: sto trideset i osam tisuću četrista
-  spellout-ordinal-neuter:
-    -1141: minus tisuću st četrdeset prvo
-    -1142: minus tisuću st četrdeset drugo
-    -1143: minus tisuću st četrdeset trećo
-    -100: minus sto
+  spellout-ordinal-feminine-instrumental:
+    -1141: minus tisuću sto četrdeset prvom
+    -1142: minus tisuću sto četrdeset drugom
+    -1143: minus tisuću sto četrdeset trećom
+    -100: minus stotom
+    -75: minus sedamdeset petom
+    -50: minus pedesetom
+    -24: minus dvadeset četvrtom
+    0: nultom
+    1: prvom
+    2: drugom
+    3: trećom
+    4: četvrtom
+    5: petom
+    6: šestom
+    7: sedmom
+    8: osmom
+    9: devetom
+    10: desetom
+    11: jedanaestom
+    12: dvanaestom
+    13: trinaestom
+    14: četrnaestom
+    15: petnaestom
+    16: šesnaestom
+    17: sedamnaestom
+    18: osamnaestom
+    19: devetnaestom
+    20: dvadesetom
+    21: dvadeset prvom
+    22: dvadeset drugom
+    23: dvadeset trećom
+    24: dvadeset četvrtom
+    25: dvadeset petom
+    26: dvadeset šestom
+    27: dvadeset sedmom
+    28: dvadeset osmom
+    29: dvadeset devetom
+    30: tridesetom
+    31: trideset prvom
+    32: trideset drugom
+    33: trideset trećom
+    34: trideset četvrtom
+    35: trideset petom
+    36: trideset šestom
+    37: trideset sedmom
+    38: trideset osmom
+    39: trideset devetom
+    40: četrdesetom
+    41: četrdeset prvom
+    42: četrdeset drugom
+    43: četrdeset trećom
+    44: četrdeset četvrtom
+    45: četrdeset petom
+    46: četrdeset šestom
+    47: četrdeset sedmom
+    48: četrdeset osmom
+    49: četrdeset devetom
+    50: pedesetom
+    51: pedeset prvom
+    52: pedeset drugom
+    53: pedeset trećom
+    54: pedeset četvrtom
+    55: pedeset petom
+    56: pedeset šestom
+    57: pedeset sedmom
+    58: pedeset osmom
+    59: pedeset devetom
+    60: šezdesetom
+    61: šezdeset prvom
+    62: šezdeset drugom
+    63: šezdeset trećom
+    64: šezdeset četvrtom
+    65: šezdeset petom
+    66: šezdeset šestom
+    67: šezdeset sedmom
+    68: šezdeset osmom
+    69: šezdeset devetom
+    70: sedamdesetom
+    71: sedamdeset prvom
+    72: sedamdeset drugom
+    73: sedamdeset trećom
+    74: sedamdeset četvrtom
+    75: sedamdeset petom
+    76: sedamdeset šestom
+    77: sedamdeset sedmom
+    78: sedamdeset osmom
+    79: sedamdeset devetom
+    80: osamdesetom
+    81: osamdeset prvom
+    82: osamdeset drugom
+    83: osamdeset trećom
+    84: osamdeset četvrtom
+    85: osamdeset petom
+    86: osamdeset šestom
+    87: osamdeset sedmom
+    88: osamdeset osmom
+    89: osamdeset devetom
+    90: devedesetom
+    91: devedeset prvom
+    92: devedeset drugom
+    93: devedeset trećom
+    94: devedeset četvrtom
+    95: devedeset petom
+    96: devedeset šestom
+    97: devedeset sedmom
+    98: devedeset osmom
+    99: devedeset devetom
+    100: stotom
+    321: tristo dvadeset prvom
+    322: tristo dvadeset drugom
+    323: tristo dvadeset trećom
+    1141: tisuću sto četrdeset prvom
+    1142: tisuću sto četrdeset drugom
+    1143: tisuću sto četrdeset trećom
+    10311: deset tisuća tristo jedanaestom
+    138400: sto trideset i osam tisuća četiristotom
+  spellout-ordinal-neuter-instrumental:
+    -1141: minus tisuću sto četrdeset prvim
+    -1142: minus tisuću sto četrdeset drugim
+    -1143: minus tisuću sto četrdeset trećim
+    -100: minus stotim
+    -75: minus sedamdeset petim
+    -50: minus pedesetim
+    -24: minus dvadeset četvrtim
+    0: nultim
+    1: prvim
+    2: drugim
+    3: trećim
+    4: četvrtim
+    5: petim
+    6: šestim
+    7: sedmim
+    8: osmim
+    9: devetim
+    10: desetim
+    11: jedanaestim
+    12: dvanaestim
+    13: trinaestim
+    14: četrnaestim
+    15: petnaestim
+    16: šesnaestim
+    17: sedamnaestim
+    18: osamnaestim
+    19: devetnaestim
+    20: dvadesetim
+    21: dvadeset prvim
+    22: dvadeset drugim
+    23: dvadeset trećim
+    24: dvadeset četvrtim
+    25: dvadeset petim
+    26: dvadeset šestim
+    27: dvadeset sedmim
+    28: dvadeset osmim
+    29: dvadeset devetim
+    30: tridesetim
+    31: trideset prvim
+    32: trideset drugim
+    33: trideset trećim
+    34: trideset četvrtim
+    35: trideset petim
+    36: trideset šestim
+    37: trideset sedmim
+    38: trideset osmim
+    39: trideset devetim
+    40: četrdesetim
+    41: četrdeset prvim
+    42: četrdeset drugim
+    43: četrdeset trećim
+    44: četrdeset četvrtim
+    45: četrdeset petim
+    46: četrdeset šestim
+    47: četrdeset sedmim
+    48: četrdeset osmim
+    49: četrdeset devetim
+    50: pedesetim
+    51: pedeset prvim
+    52: pedeset drugim
+    53: pedeset trećim
+    54: pedeset četvrtim
+    55: pedeset petim
+    56: pedeset šestim
+    57: pedeset sedmim
+    58: pedeset osmim
+    59: pedeset devetim
+    60: šezdesetim
+    61: šezdeset prvim
+    62: šezdeset drugim
+    63: šezdeset trećim
+    64: šezdeset četvrtim
+    65: šezdeset petim
+    66: šezdeset šestim
+    67: šezdeset sedmim
+    68: šezdeset osmim
+    69: šezdeset devetim
+    70: sedamdesetim
+    71: sedamdeset prvim
+    72: sedamdeset drugim
+    73: sedamdeset trećim
+    74: sedamdeset četvrtim
+    75: sedamdeset petim
+    76: sedamdeset šestim
+    77: sedamdeset sedmim
+    78: sedamdeset osmim
+    79: sedamdeset devetim
+    80: osamdesetim
+    81: osamdeset prvim
+    82: osamdeset drugim
+    83: osamdeset trećim
+    84: osamdeset četvrtim
+    85: osamdeset petim
+    86: osamdeset šestim
+    87: osamdeset sedmim
+    88: osamdeset osmim
+    89: osamdeset devetim
+    90: devedesetim
+    91: devedeset prvim
+    92: devedeset drugim
+    93: devedeset trećim
+    94: devedeset četvrtim
+    95: devedeset petim
+    96: devedeset šestim
+    97: devedeset sedmim
+    98: devedeset osmim
+    99: devedeset devetim
+    100: stotim
+    321: tristo dvadeset prvim
+    322: tristo dvadeset drugim
+    323: tristo dvadeset trećim
+    1141: tisuću sto četrdeset prvim
+    1142: tisuću sto četrdeset drugim
+    1143: tisuću sto četrdeset trećim
+    10311: deset tisuća tristo jedanaestim
+    138400: sto trideset i osam tisuća četiristotim
+  spellout-ordinal-masculine-instrumental:
+    -1141: minus tisuću sto četrdeset prvim
+    -1142: minus tisuću sto četrdeset drugim
+    -1143: minus tisuću sto četrdeset trećim
+    -100: minus stotim
+    -75: minus sedamdeset petim
+    -50: minus pedesetim
+    -24: minus dvadeset četvrtim
+    0: nultim
+    1: prvim
+    2: drugim
+    3: trećim
+    4: četvrtim
+    5: petim
+    6: šestim
+    7: sedmim
+    8: osmim
+    9: devetim
+    10: desetim
+    11: jedanaestim
+    12: dvanaestim
+    13: trinaestim
+    14: četrnaestim
+    15: petnaestim
+    16: šesnaestim
+    17: sedamnaestim
+    18: osamnaestim
+    19: devetnaestim
+    20: dvadesetim
+    21: dvadeset prvim
+    22: dvadeset drugim
+    23: dvadeset trećim
+    24: dvadeset četvrtim
+    25: dvadeset petim
+    26: dvadeset šestim
+    27: dvadeset sedmim
+    28: dvadeset osmim
+    29: dvadeset devetim
+    30: tridesetim
+    31: trideset prvim
+    32: trideset drugim
+    33: trideset trećim
+    34: trideset četvrtim
+    35: trideset petim
+    36: trideset šestim
+    37: trideset sedmim
+    38: trideset osmim
+    39: trideset devetim
+    40: četrdesetim
+    41: četrdeset prvim
+    42: četrdeset drugim
+    43: četrdeset trećim
+    44: četrdeset četvrtim
+    45: četrdeset petim
+    46: četrdeset šestim
+    47: četrdeset sedmim
+    48: četrdeset osmim
+    49: četrdeset devetim
+    50: pedesetim
+    51: pedeset prvim
+    52: pedeset drugim
+    53: pedeset trećim
+    54: pedeset četvrtim
+    55: pedeset petim
+    56: pedeset šestim
+    57: pedeset sedmim
+    58: pedeset osmim
+    59: pedeset devetim
+    60: šezdesetim
+    61: šezdeset prvim
+    62: šezdeset drugim
+    63: šezdeset trećim
+    64: šezdeset četvrtim
+    65: šezdeset petim
+    66: šezdeset šestim
+    67: šezdeset sedmim
+    68: šezdeset osmim
+    69: šezdeset devetim
+    70: sedamdesetim
+    71: sedamdeset prvim
+    72: sedamdeset drugim
+    73: sedamdeset trećim
+    74: sedamdeset četvrtim
+    75: sedamdeset petim
+    76: sedamdeset šestim
+    77: sedamdeset sedmim
+    78: sedamdeset osmim
+    79: sedamdeset devetim
+    80: osamdesetim
+    81: osamdeset prvim
+    82: osamdeset drugim
+    83: osamdeset trećim
+    84: osamdeset četvrtim
+    85: osamdeset petim
+    86: osamdeset šestim
+    87: osamdeset sedmim
+    88: osamdeset osmim
+    89: osamdeset devetim
+    90: devedesetim
+    91: devedeset prvim
+    92: devedeset drugim
+    93: devedeset trećim
+    94: devedeset četvrtim
+    95: devedeset petim
+    96: devedeset šestim
+    97: devedeset sedmim
+    98: devedeset osmim
+    99: devedeset devetim
+    100: stotim
+    321: tristo dvadeset prvim
+    322: tristo dvadeset drugim
+    323: tristo dvadeset trećim
+    1141: tisuću sto četrdeset prvim
+    1142: tisuću sto četrdeset drugim
+    1143: tisuću sto četrdeset trećim
+    10311: deset tisuća tristo jedanaestim
+    138400: sto trideset i osam tisuća četiristotim
+  spellout-ordinal-feminine-locative:
+    -1141: minus tisuću sto četrdeset prvoj
+    -1142: minus tisuću sto četrdeset drugoj
+    -1143: minus tisuću sto četrdeset trećoj
+    -100: minus stotoj
+    -75: minus sedamdeset petoj
+    -50: minus pedesetoj
+    -24: minus dvadeset četvrtoj
+    0: nultoj
+    1: prvoj
+    2: drugoj
+    3: trećoj
+    4: četvrtoj
+    5: petoj
+    6: šestoj
+    7: sedmoj
+    8: osmoj
+    9: devetoj
+    10: desetoj
+    11: jedanaestoj
+    12: dvanaestoj
+    13: trinaestoj
+    14: četrnaestoj
+    15: petnaestoj
+    16: šesnaestoj
+    17: sedamnaestoj
+    18: osamnaestoj
+    19: devetnaestoj
+    20: dvadesetoj
+    21: dvadeset prvoj
+    22: dvadeset drugoj
+    23: dvadeset trećoj
+    24: dvadeset četvrtoj
+    25: dvadeset petoj
+    26: dvadeset šestoj
+    27: dvadeset sedmoj
+    28: dvadeset osmoj
+    29: dvadeset devetoj
+    30: tridesetoj
+    31: trideset prvoj
+    32: trideset drugoj
+    33: trideset trećoj
+    34: trideset četvrtoj
+    35: trideset petoj
+    36: trideset šestoj
+    37: trideset sedmoj
+    38: trideset osmoj
+    39: trideset devetoj
+    40: četrdesetoj
+    41: četrdeset prvoj
+    42: četrdeset drugoj
+    43: četrdeset trećoj
+    44: četrdeset četvrtoj
+    45: četrdeset petoj
+    46: četrdeset šestoj
+    47: četrdeset sedmoj
+    48: četrdeset osmoj
+    49: četrdeset devetoj
+    50: pedesetoj
+    51: pedeset prvoj
+    52: pedeset drugoj
+    53: pedeset trećoj
+    54: pedeset četvrtoj
+    55: pedeset petoj
+    56: pedeset šestoj
+    57: pedeset sedmoj
+    58: pedeset osmoj
+    59: pedeset devetoj
+    60: šezdesetoj
+    61: šezdeset prvoj
+    62: šezdeset drugoj
+    63: šezdeset trećoj
+    64: šezdeset četvrtoj
+    65: šezdeset petoj
+    66: šezdeset šestoj
+    67: šezdeset sedmoj
+    68: šezdeset osmoj
+    69: šezdeset devetoj
+    70: sedamdesetoj
+    71: sedamdeset prvoj
+    72: sedamdeset drugoj
+    73: sedamdeset trećoj
+    74: sedamdeset četvrtoj
+    75: sedamdeset petoj
+    76: sedamdeset šestoj
+    77: sedamdeset sedmoj
+    78: sedamdeset osmoj
+    79: sedamdeset devetoj
+    80: osamdesetoj
+    81: osamdeset prvoj
+    82: osamdeset drugoj
+    83: osamdeset trećoj
+    84: osamdeset četvrtoj
+    85: osamdeset petoj
+    86: osamdeset šestoj
+    87: osamdeset sedmoj
+    88: osamdeset osmoj
+    89: osamdeset devetoj
+    90: devedesetoj
+    91: devedeset prvoj
+    92: devedeset drugoj
+    93: devedeset trećoj
+    94: devedeset četvrtoj
+    95: devedeset petoj
+    96: devedeset šestoj
+    97: devedeset sedmoj
+    98: devedeset osmoj
+    99: devedeset devetoj
+    100: stotoj
+    321: tristo dvadeset prvoj
+    322: tristo dvadeset drugoj
+    323: tristo dvadeset trećoj
+    1141: tisuću sto četrdeset prvoj
+    1142: tisuću sto četrdeset drugoj
+    1143: tisuću sto četrdeset trećoj
+    10311: deset tisuća tristo jedanaestoj
+    138400: sto trideset i osam tisuća četiristotoj
+  spellout-ordinal-neuter-locative:
+    -1141: minus tisuću sto četrdeset prvom
+    -1142: minus tisuću sto četrdeset drugom
+    -1143: minus tisuću sto četrdeset trećom
+    -100: minus stotom
+    -75: minus sedamdeset petom
+    -50: minus pedesetom
+    -24: minus dvadeset četvrtom
+    0: nultom
+    1: prvom
+    2: drugom
+    3: trećem
+    4: četvrtom
+    5: petom
+    6: šestom
+    7: sedmom
+    8: osmom
+    9: devetom
+    10: desetom
+    11: jedanaestom
+    12: dvanaestom
+    13: trinaestom
+    14: četrnaestom
+    15: petnaestom
+    16: šesnaestom
+    17: sedamnaestom
+    18: osamnaestom
+    19: devetnaestom
+    20: dvadesetom
+    21: dvadeset prvom
+    22: dvadeset drugom
+    23: dvadeset trećom
+    24: dvadeset četvrtom
+    25: dvadeset petom
+    26: dvadeset šestom
+    27: dvadeset sedmom
+    28: dvadeset osmom
+    29: dvadeset devetom
+    30: tridesetom
+    31: trideset prvom
+    32: trideset drugom
+    33: trideset trećom
+    34: trideset četvrtom
+    35: trideset petom
+    36: trideset šestom
+    37: trideset sedmom
+    38: trideset osmom
+    39: trideset devetom
+    40: četrdesetom
+    41: četrdeset prvom
+    42: četrdeset drugom
+    43: četrdeset trećom
+    44: četrdeset četvrtom
+    45: četrdeset petom
+    46: četrdeset šestom
+    47: četrdeset sedmom
+    48: četrdeset osmom
+    49: četrdeset devetom
+    50: pedesetom
+    51: pedeset prvom
+    52: pedeset drugom
+    53: pedeset trećom
+    54: pedeset četvrtom
+    55: pedeset petom
+    56: pedeset šestom
+    57: pedeset sedmom
+    58: pedeset osmom
+    59: pedeset devetom
+    60: šezdesetom
+    61: šezdeset prvom
+    62: šezdeset drugom
+    63: šezdeset trećom
+    64: šezdeset četvrtom
+    65: šezdeset petom
+    66: šezdeset šestom
+    67: šezdeset sedmom
+    68: šezdeset osmom
+    69: šezdeset devetom
+    70: sedamdesetom
+    71: sedamdeset prvom
+    72: sedamdeset drugom
+    73: sedamdeset trećom
+    74: sedamdeset četvrtom
+    75: sedamdeset petom
+    76: sedamdeset šestom
+    77: sedamdeset sedmom
+    78: sedamdeset osmom
+    79: sedamdeset devetom
+    80: osamdesetom
+    81: osamdeset prvom
+    82: osamdeset drugom
+    83: osamdeset trećom
+    84: osamdeset četvrtom
+    85: osamdeset petom
+    86: osamdeset šestom
+    87: osamdeset sedmom
+    88: osamdeset osmom
+    89: osamdeset devetom
+    90: devedesetom
+    91: devedeset prvom
+    92: devedeset drugom
+    93: devedeset trećom
+    94: devedeset četvrtom
+    95: devedeset petom
+    96: devedeset šestom
+    97: devedeset sedmom
+    98: devedeset osmom
+    99: devedeset devetom
+    100: stotom
+    321: tristo dvadeset prvom
+    322: tristo dvadeset drugom
+    323: tristo dvadeset trećom
+    1141: tisuću sto četrdeset prvom
+    1142: tisuću sto četrdeset drugom
+    1143: tisuću sto četrdeset trećom
+    10311: deset tisuća tristo jedanaestom
+    138400: sto trideset i osam tisuća četiristotom
+  spellout-ordinal-masculine-locative:
+    -1141: minus tisuću sto četrdeset prvom
+    -1142: minus tisuću sto četrdeset drugom
+    -1143: minus tisuću sto četrdeset trećom
+    -100: minus stotom
+    -75: minus sedamdeset petom
+    -50: minus pedesetom
+    -24: minus dvadeset četvrtom
+    0: nultom
+    1: prvom
+    2: drugom
+    3: trećem
+    4: četvrtom
+    5: petom
+    6: šestom
+    7: sedmom
+    8: osmom
+    9: devetom
+    10: desetom
+    11: jedanaestom
+    12: dvanaestom
+    13: trinaestom
+    14: četrnaestom
+    15: petnaestom
+    16: šesnaestom
+    17: sedamnaestom
+    18: osamnaestom
+    19: devetnaestom
+    20: dvadesetom
+    21: dvadeset prvom
+    22: dvadeset drugom
+    23: dvadeset trećom
+    24: dvadeset četvrtom
+    25: dvadeset petom
+    26: dvadeset šestom
+    27: dvadeset sedmom
+    28: dvadeset osmom
+    29: dvadeset devetom
+    30: tridesetom
+    31: trideset prvom
+    32: trideset drugom
+    33: trideset trećom
+    34: trideset četvrtom
+    35: trideset petom
+    36: trideset šestom
+    37: trideset sedmom
+    38: trideset osmom
+    39: trideset devetom
+    40: četrdesetom
+    41: četrdeset prvom
+    42: četrdeset drugom
+    43: četrdeset trećom
+    44: četrdeset četvrtom
+    45: četrdeset petom
+    46: četrdeset šestom
+    47: četrdeset sedmom
+    48: četrdeset osmom
+    49: četrdeset devetom
+    50: pedesetom
+    51: pedeset prvom
+    52: pedeset drugom
+    53: pedeset trećom
+    54: pedeset četvrtom
+    55: pedeset petom
+    56: pedeset šestom
+    57: pedeset sedmom
+    58: pedeset osmom
+    59: pedeset devetom
+    60: šezdesetom
+    61: šezdeset prvom
+    62: šezdeset drugom
+    63: šezdeset trećom
+    64: šezdeset četvrtom
+    65: šezdeset petom
+    66: šezdeset šestom
+    67: šezdeset sedmom
+    68: šezdeset osmom
+    69: šezdeset devetom
+    70: sedamdesetom
+    71: sedamdeset prvom
+    72: sedamdeset drugom
+    73: sedamdeset trećom
+    74: sedamdeset četvrtom
+    75: sedamdeset petom
+    76: sedamdeset šestom
+    77: sedamdeset sedmom
+    78: sedamdeset osmom
+    79: sedamdeset devetom
+    80: osamdesetom
+    81: osamdeset prvom
+    82: osamdeset drugom
+    83: osamdeset trećom
+    84: osamdeset četvrtom
+    85: osamdeset petom
+    86: osamdeset šestom
+    87: osamdeset sedmom
+    88: osamdeset osmom
+    89: osamdeset devetom
+    90: devedesetom
+    91: devedeset prvom
+    92: devedeset drugom
+    93: devedeset trećom
+    94: devedeset četvrtom
+    95: devedeset petom
+    96: devedeset šestom
+    97: devedeset sedmom
+    98: devedeset osmom
+    99: devedeset devetom
+    100: stotom
+    321: tristo dvadeset prvom
+    322: tristo dvadeset drugom
+    323: tristo dvadeset trećom
+    1141: tisuću sto četrdeset prvom
+    1142: tisuću sto četrdeset drugom
+    1143: tisuću sto četrdeset trećom
+    10311: deset tisuća tristo jedanaestom
+    138400: sto trideset i osam tisuća četiristotom
+  spellout-ordinal-feminine-accusative:
+    -1141: minus tisuću sto četrdeset prvu
+    -1142: minus tisuću sto četrdeset drugu
+    -1143: minus tisuću sto četrdeset treću
+    -100: minus stotu
+    -75: minus sedamdeset petu
+    -50: minus pedesetu
+    -24: minus dvadeset četvrtu
+    0: nultu
+    1: prvu
+    2: drugu
+    3: treću
+    4: četvrtu
+    5: petu
+    6: šestu
+    7: sedmu
+    8: osmu
+    9: devetu
+    10: desetu
+    11: jedanaestu
+    12: dvanaestu
+    13: trinaestu
+    14: četrnaestu
+    15: petnaestu
+    16: šesnaestu
+    17: sedamnaestu
+    18: osamnaestu
+    19: devetnaestu
+    20: dvadesetu
+    21: dvadeset prvu
+    22: dvadeset drugu
+    23: dvadeset treću
+    24: dvadeset četvrtu
+    25: dvadeset petu
+    26: dvadeset šestu
+    27: dvadeset sedmu
+    28: dvadeset osmu
+    29: dvadeset devetu
+    30: tridesetu
+    31: trideset prvu
+    32: trideset drugu
+    33: trideset treću
+    34: trideset četvrtu
+    35: trideset petu
+    36: trideset šestu
+    37: trideset sedmu
+    38: trideset osmu
+    39: trideset devetu
+    40: četrdesetu
+    41: četrdeset prvu
+    42: četrdeset drugu
+    43: četrdeset treću
+    44: četrdeset četvrtu
+    45: četrdeset petu
+    46: četrdeset šestu
+    47: četrdeset sedmu
+    48: četrdeset osmu
+    49: četrdeset devetu
+    50: pedesetu
+    51: pedeset prvu
+    52: pedeset drugu
+    53: pedeset treću
+    54: pedeset četvrtu
+    55: pedeset petu
+    56: pedeset šestu
+    57: pedeset sedmu
+    58: pedeset osmu
+    59: pedeset devetu
+    60: šezdesetu
+    61: šezdeset prvu
+    62: šezdeset drugu
+    63: šezdeset treću
+    64: šezdeset četvrtu
+    65: šezdeset petu
+    66: šezdeset šestu
+    67: šezdeset sedmu
+    68: šezdeset osmu
+    69: šezdeset devetu
+    70: sedamdesetu
+    71: sedamdeset prvu
+    72: sedamdeset drugu
+    73: sedamdeset treću
+    74: sedamdeset četvrtu
+    75: sedamdeset petu
+    76: sedamdeset šestu
+    77: sedamdeset sedmu
+    78: sedamdeset osmu
+    79: sedamdeset devetu
+    80: osamdesetu
+    81: osamdeset prvu
+    82: osamdeset drugu
+    83: osamdeset treću
+    84: osamdeset četvrtu
+    85: osamdeset petu
+    86: osamdeset šestu
+    87: osamdeset sedmu
+    88: osamdeset osmu
+    89: osamdeset devetu
+    90: devedesetu
+    91: devedeset prvu
+    92: devedeset drugu
+    93: devedeset treću
+    94: devedeset četvrtu
+    95: devedeset petu
+    96: devedeset šestu
+    97: devedeset sedmu
+    98: devedeset osmu
+    99: devedeset devetu
+    100: stotu
+    321: tristo dvadeset prvu
+    322: tristo dvadeset drugu
+    323: tristo dvadeset treću
+    1141: tisuću sto četrdeset prvu
+    1142: tisuću sto četrdeset drugu
+    1143: tisuću sto četrdeset treću
+    10311: deset tisuća tristo jedanaestu
+    138400: sto trideset i osam tisuća četiristotu
+  spellout-ordinal-neuter-accusative:
+    -1141: minus tisuću sto četrdeset prvo
+    -1142: minus tisuću sto četrdeset drugo
+    -1143: minus tisuću sto četrdeset treće
+    -100: minus stoto
     -75: minus sedamdeset peto
     -50: minus pedeseto
     -24: minus dvadeset četvrto
-    0: nulao
+    0: nulto
     1: prvo
     2: drugo
     3: treće
@@ -148,7 +850,7 @@ SpelloutRules:
     20: dvadeseto
     21: dvadeset prvo
     22: dvadeset drugo
-    23: dvadeset trećo
+    23: dvadeset treće
     24: dvadeset četvrto
     25: dvadeset peto
     26: dvadeset šesto
@@ -158,7 +860,7 @@ SpelloutRules:
     30: trideseto
     31: trideset prvo
     32: trideset drugo
-    33: trideset trećo
+    33: trideset treće
     34: trideset četvrto
     35: trideset peto
     36: trideset šesto
@@ -168,7 +870,7 @@ SpelloutRules:
     40: četrdeseto
     41: četrdeset prvo
     42: četrdeset drugo
-    43: četrdeset trećo
+    43: četrdeset treće
     44: četrdeset četvrto
     45: četrdeset peto
     46: četrdeset šesto
@@ -178,7 +880,7 @@ SpelloutRules:
     50: pedeseto
     51: pedeset prvo
     52: pedeset drugo
-    53: pedeset trećo
+    53: pedeset treće
     54: pedeset četvrto
     55: pedeset peto
     56: pedeset šesto
@@ -188,7 +890,7 @@ SpelloutRules:
     60: šezdeseto
     61: šezdeset prvo
     62: šezdeset drugo
-    63: šezdeset trećo
+    63: šezdeset treće
     64: šezdeset četvrto
     65: šezdeset peto
     66: šezdeset šesto
@@ -198,7 +900,7 @@ SpelloutRules:
     70: sedamdeseto
     71: sedamdeset prvo
     72: sedamdeset drugo
-    73: sedamdeset trećo
+    73: sedamdeset treće
     74: sedamdeset četvrto
     75: sedamdeset peto
     76: sedamdeset šesto
@@ -208,7 +910,7 @@ SpelloutRules:
     80: osamdeseto
     81: osamdeset prvo
     82: osamdeset drugo
-    83: osamdeset trećo
+    83: osamdeset treće
     84: osamdeset četvrto
     85: osamdeset peto
     86: osamdeset šesto
@@ -218,31 +920,148 @@ SpelloutRules:
     90: devedeseto
     91: devedeset prvo
     92: devedeset drugo
-    93: devedeset trećo
+    93: devedeset treće
     94: devedeset četvrto
     95: devedeset peto
     96: devedeset šesto
     97: devedeset sedmo
     98: devedeset osmo
     99: devedeset deveto
-    100: sto
-    321: trist dvadeset prvo
-    322: trist dvadeset drugo
-    323: trist dvadeset trećo
-    1141: tisuću st četrdeset prvo
-    1142: tisuću st četrdeset drugo
-    1143: tisuću st četrdeset trećo
-    10311: deset tisuću trist jedanaesto
-    138400: sto trideset i osam tisuću četristo
-  spellout-ordinal-masculine:
-    -1141: minus tisuću st četrdeset prvi
-    -1142: minus tisuću st četrdeset drugi
-    -1143: minus tisuću st četrdeset treći
-    -100: minus sti
+    100: stoto
+    321: tristo dvadeset prvo
+    322: tristo dvadeset drugo
+    323: tristo dvadeset treće
+    1141: tisuću sto četrdeset prvo
+    1142: tisuću sto četrdeset drugo
+    1143: tisuću sto četrdeset treće
+    10311: deset tisuća tristo jedanaesto
+    138400: sto trideset i osam tisuća četiristoto
+  spellout-ordinal-masculine-animate-accusative:
+    -1141: minus tisuću sto četrdeset prvog
+    -1142: minus tisuću sto četrdeset drugog
+    -1143: minus tisuću sto četrdeset trećog
+    -100: minus stotog
+    -75: minus sedamdeset petog
+    -50: minus pedesetog
+    -24: minus dvadeset četvrtog
+    0: nultog
+    1: prvog
+    2: drugog
+    3: trećeg
+    4: četvrtog
+    5: petog
+    6: šestog
+    7: sedmog
+    8: osmog
+    9: devetog
+    10: desetog
+    11: jedanaestog
+    12: dvanaestog
+    13: trinaestog
+    14: četrnaestog
+    15: petnaestog
+    16: šesnaestog
+    17: sedamnaestog
+    18: osamnaestog
+    19: devetnaestog
+    20: dvadesetog
+    21: dvadeset prvog
+    22: dvadeset drugog
+    23: dvadeset trećog
+    24: dvadeset četvrtog
+    25: dvadeset petog
+    26: dvadeset šestog
+    27: dvadeset sedmog
+    28: dvadeset osmog
+    29: dvadeset devetog
+    30: tridesetog
+    31: trideset prvog
+    32: trideset drugog
+    33: trideset trećog
+    34: trideset četvrtog
+    35: trideset petog
+    36: trideset šestog
+    37: trideset sedmog
+    38: trideset osmog
+    39: trideset devetog
+    40: četrdesetog
+    41: četrdeset prvog
+    42: četrdeset drugog
+    43: četrdeset trećog
+    44: četrdeset četvrtog
+    45: četrdeset petog
+    46: četrdeset šestog
+    47: četrdeset sedmog
+    48: četrdeset osmog
+    49: četrdeset devetog
+    50: pedesetog
+    51: pedeset prvog
+    52: pedeset drugog
+    53: pedeset trećog
+    54: pedeset četvrtog
+    55: pedeset petog
+    56: pedeset šestog
+    57: pedeset sedmog
+    58: pedeset osmog
+    59: pedeset devetog
+    60: šezdesetog
+    61: šezdeset prvog
+    62: šezdeset drugog
+    63: šezdeset trećog
+    64: šezdeset četvrtog
+    65: šezdeset petog
+    66: šezdeset šestog
+    67: šezdeset sedmog
+    68: šezdeset osmog
+    69: šezdeset devetog
+    70: sedamdesetog
+    71: sedamdeset prvog
+    72: sedamdeset drugog
+    73: sedamdeset trećog
+    74: sedamdeset četvrtog
+    75: sedamdeset petog
+    76: sedamdeset šestog
+    77: sedamdeset sedmog
+    78: sedamdeset osmog
+    79: sedamdeset devetog
+    80: osamdesetog
+    81: osamdeset prvog
+    82: osamdeset drugog
+    83: osamdeset trećog
+    84: osamdeset četvrtog
+    85: osamdeset petog
+    86: osamdeset šestog
+    87: osamdeset sedmog
+    88: osamdeset osmog
+    89: osamdeset devetog
+    90: devedesetog
+    91: devedeset prvog
+    92: devedeset drugog
+    93: devedeset trećog
+    94: devedeset četvrtog
+    95: devedeset petog
+    96: devedeset šestog
+    97: devedeset sedmog
+    98: devedeset osmog
+    99: devedeset devetog
+    100: stotog
+    321: tristo dvadeset prvog
+    322: tristo dvadeset drugog
+    323: tristo dvadeset trećog
+    1141: tisuću sto četrdeset prvog
+    1142: tisuću sto četrdeset drugog
+    1143: tisuću sto četrdeset trećog
+    10311: deset tisuća tristo jedanaestog
+    138400: sto trideset i osam tisuća četiristotog
+  spellout-ordinal-masculine-accusative:
+    -1141: minus tisuću sto četrdeset prvi
+    -1142: minus tisuću sto četrdeset drugi
+    -1143: minus tisuću sto četrdeset treći
+    -100: minus stoti
     -75: minus sedamdeset peti
     -50: minus pedeseti
     -24: minus dvadeset četvrti
-    0: nulai
+    0: nulti
     1: prvi
     2: drugi
     3: treći
@@ -342,15 +1161,2940 @@ SpelloutRules:
     97: devedeset sedmi
     98: devedeset osmi
     99: devedeset deveti
-    100: sti
-    321: trist dvadeset prvi
-    322: trist dvadeset drugi
-    323: trist dvadeset treći
-    1141: tisuću st četrdeset prvi
-    1142: tisuću st četrdeset drugi
-    1143: tisuću st četrdeset treći
-    10311: deset tisuću trist jedanaesti
-    138400: sto trideset i osam tisuću četristi
+    100: stoti
+    321: tristo dvadeset prvi
+    322: tristo dvadeset drugi
+    323: tristo dvadeset treći
+    1141: tisuću sto četrdeset prvi
+    1142: tisuću sto četrdeset drugi
+    1143: tisuću sto četrdeset treći
+    10311: deset tisuća tristo jedanaesti
+    138400: sto trideset i osam tisuća četiristoti
+  spellout-ordinal-feminine-dative:
+    -1141: minus tisuću sto četrdeset prvoj
+    -1142: minus tisuću sto četrdeset drugoj
+    -1143: minus tisuću sto četrdeset trećoj
+    -100: minus stotoj
+    -75: minus sedamdeset petoj
+    -50: minus pedesetoj
+    -24: minus dvadeset četvrtoj
+    0: nultoj
+    1: prvoj
+    2: drugoj
+    3: trećoj
+    4: četvrtoj
+    5: petoj
+    6: šestoj
+    7: sedmoj
+    8: osmoj
+    9: devetoj
+    10: desetoj
+    11: jedanaestoj
+    12: dvanaestoj
+    13: trinaestoj
+    14: četrnaestoj
+    15: petnaestoj
+    16: šesnaestoj
+    17: sedamnaestoj
+    18: osamnaestoj
+    19: devetnaestoj
+    20: dvadesetoj
+    21: dvadeset prvoj
+    22: dvadeset drugoj
+    23: dvadeset trećoj
+    24: dvadeset četvrtoj
+    25: dvadeset petoj
+    26: dvadeset šestoj
+    27: dvadeset sedmoj
+    28: dvadeset osmoj
+    29: dvadeset devetoj
+    30: tridesetoj
+    31: trideset prvoj
+    32: trideset drugoj
+    33: trideset trećoj
+    34: trideset četvrtoj
+    35: trideset petoj
+    36: trideset šestoj
+    37: trideset sedmoj
+    38: trideset osmoj
+    39: trideset devetoj
+    40: četrdesetoj
+    41: četrdeset prvoj
+    42: četrdeset drugoj
+    43: četrdeset trećoj
+    44: četrdeset četvrtoj
+    45: četrdeset petoj
+    46: četrdeset šestoj
+    47: četrdeset sedmoj
+    48: četrdeset osmoj
+    49: četrdeset devetoj
+    50: pedesetoj
+    51: pedeset prvoj
+    52: pedeset drugoj
+    53: pedeset trećoj
+    54: pedeset četvrtoj
+    55: pedeset petoj
+    56: pedeset šestoj
+    57: pedeset sedmoj
+    58: pedeset osmoj
+    59: pedeset devetoj
+    60: šezdesetoj
+    61: šezdeset prvoj
+    62: šezdeset drugoj
+    63: šezdeset trećoj
+    64: šezdeset četvrtoj
+    65: šezdeset petoj
+    66: šezdeset šestoj
+    67: šezdeset sedmoj
+    68: šezdeset osmoj
+    69: šezdeset devetoj
+    70: sedamdesetoj
+    71: sedamdeset prvoj
+    72: sedamdeset drugoj
+    73: sedamdeset trećoj
+    74: sedamdeset četvrtoj
+    75: sedamdeset petoj
+    76: sedamdeset šestoj
+    77: sedamdeset sedmoj
+    78: sedamdeset osmoj
+    79: sedamdeset devetoj
+    80: osamdesetoj
+    81: osamdeset prvoj
+    82: osamdeset drugoj
+    83: osamdeset trećoj
+    84: osamdeset četvrtoj
+    85: osamdeset petoj
+    86: osamdeset šestoj
+    87: osamdeset sedmoj
+    88: osamdeset osmoj
+    89: osamdeset devetoj
+    90: devedesetoj
+    91: devedeset prvoj
+    92: devedeset drugoj
+    93: devedeset trećoj
+    94: devedeset četvrtoj
+    95: devedeset petoj
+    96: devedeset šestoj
+    97: devedeset sedmoj
+    98: devedeset osmoj
+    99: devedeset devetoj
+    100: stotoj
+    321: tristo dvadeset prvoj
+    322: tristo dvadeset drugoj
+    323: tristo dvadeset trećoj
+    1141: tisuću sto četrdeset prvoj
+    1142: tisuću sto četrdeset drugoj
+    1143: tisuću sto četrdeset trećoj
+    10311: deset tisuća tristo jedanaestoj
+    138400: sto trideset i osam tisuća četiristotoj
+  spellout-ordinal-neuter-dative:
+    -1141: minus tisuću sto četrdeset prvom
+    -1142: minus tisuću sto četrdeset drugom
+    -1143: minus tisuću sto četrdeset trećom
+    -100: minus stotom
+    -75: minus sedamdeset petom
+    -50: minus pedesetom
+    -24: minus dvadeset četvrtom
+    0: nultom
+    1: prvom
+    2: drugom
+    3: trećem
+    4: četvrtom
+    5: petom
+    6: šestom
+    7: sedmom
+    8: osmom
+    9: devetom
+    10: desetom
+    11: jedanaestom
+    12: dvanaestom
+    13: trinaestom
+    14: četrnaestom
+    15: petnaestom
+    16: šesnaestom
+    17: sedamnaestom
+    18: osamnaestom
+    19: devetnaestom
+    20: dvadesetom
+    21: dvadeset prvom
+    22: dvadeset drugom
+    23: dvadeset trećom
+    24: dvadeset četvrtom
+    25: dvadeset petom
+    26: dvadeset šestom
+    27: dvadeset sedmom
+    28: dvadeset osmom
+    29: dvadeset devetom
+    30: tridesetom
+    31: trideset prvom
+    32: trideset drugom
+    33: trideset trećom
+    34: trideset četvrtom
+    35: trideset petom
+    36: trideset šestom
+    37: trideset sedmom
+    38: trideset osmom
+    39: trideset devetom
+    40: četrdesetom
+    41: četrdeset prvom
+    42: četrdeset drugom
+    43: četrdeset trećom
+    44: četrdeset četvrtom
+    45: četrdeset petom
+    46: četrdeset šestom
+    47: četrdeset sedmom
+    48: četrdeset osmom
+    49: četrdeset devetom
+    50: pedesetom
+    51: pedeset prvom
+    52: pedeset drugom
+    53: pedeset trećom
+    54: pedeset četvrtom
+    55: pedeset petom
+    56: pedeset šestom
+    57: pedeset sedmom
+    58: pedeset osmom
+    59: pedeset devetom
+    60: šezdesetom
+    61: šezdeset prvom
+    62: šezdeset drugom
+    63: šezdeset trećom
+    64: šezdeset četvrtom
+    65: šezdeset petom
+    66: šezdeset šestom
+    67: šezdeset sedmom
+    68: šezdeset osmom
+    69: šezdeset devetom
+    70: sedamdesetom
+    71: sedamdeset prvom
+    72: sedamdeset drugom
+    73: sedamdeset trećom
+    74: sedamdeset četvrtom
+    75: sedamdeset petom
+    76: sedamdeset šestom
+    77: sedamdeset sedmom
+    78: sedamdeset osmom
+    79: sedamdeset devetom
+    80: osamdesetom
+    81: osamdeset prvom
+    82: osamdeset drugom
+    83: osamdeset trećom
+    84: osamdeset četvrtom
+    85: osamdeset petom
+    86: osamdeset šestom
+    87: osamdeset sedmom
+    88: osamdeset osmom
+    89: osamdeset devetom
+    90: devedesetom
+    91: devedeset prvom
+    92: devedeset drugom
+    93: devedeset trećom
+    94: devedeset četvrtom
+    95: devedeset petom
+    96: devedeset šestom
+    97: devedeset sedmom
+    98: devedeset osmom
+    99: devedeset devetom
+    100: stotom
+    321: tristo dvadeset prvom
+    322: tristo dvadeset drugom
+    323: tristo dvadeset trećom
+    1141: tisuću sto četrdeset prvom
+    1142: tisuću sto četrdeset drugom
+    1143: tisuću sto četrdeset trećom
+    10311: deset tisuća tristo jedanaestom
+    138400: sto trideset i osam tisuća četiristotom
+  spellout-ordinal-masculine-dative:
+    -1141: minus tisuću sto četrdeset prvom
+    -1142: minus tisuću sto četrdeset drugom
+    -1143: minus tisuću sto četrdeset trećom
+    -100: minus stotom
+    -75: minus sedamdeset petom
+    -50: minus pedesetom
+    -24: minus dvadeset četvrtom
+    0: nultom
+    1: prvom
+    2: drugom
+    3: trećem
+    4: četvrtom
+    5: petom
+    6: šestom
+    7: sedmom
+    8: osmom
+    9: devetom
+    10: desetom
+    11: jedanaestom
+    12: dvanaestom
+    13: trinaestom
+    14: četrnaestom
+    15: petnaestom
+    16: šesnaestom
+    17: sedamnaestom
+    18: osamnaestom
+    19: devetnaestom
+    20: dvadesetom
+    21: dvadeset prvom
+    22: dvadeset drugom
+    23: dvadeset trećom
+    24: dvadeset četvrtom
+    25: dvadeset petom
+    26: dvadeset šestom
+    27: dvadeset sedmom
+    28: dvadeset osmom
+    29: dvadeset devetom
+    30: tridesetom
+    31: trideset prvom
+    32: trideset drugom
+    33: trideset trećom
+    34: trideset četvrtom
+    35: trideset petom
+    36: trideset šestom
+    37: trideset sedmom
+    38: trideset osmom
+    39: trideset devetom
+    40: četrdesetom
+    41: četrdeset prvom
+    42: četrdeset drugom
+    43: četrdeset trećom
+    44: četrdeset četvrtom
+    45: četrdeset petom
+    46: četrdeset šestom
+    47: četrdeset sedmom
+    48: četrdeset osmom
+    49: četrdeset devetom
+    50: pedesetom
+    51: pedeset prvom
+    52: pedeset drugom
+    53: pedeset trećom
+    54: pedeset četvrtom
+    55: pedeset petom
+    56: pedeset šestom
+    57: pedeset sedmom
+    58: pedeset osmom
+    59: pedeset devetom
+    60: šezdesetom
+    61: šezdeset prvom
+    62: šezdeset drugom
+    63: šezdeset trećom
+    64: šezdeset četvrtom
+    65: šezdeset petom
+    66: šezdeset šestom
+    67: šezdeset sedmom
+    68: šezdeset osmom
+    69: šezdeset devetom
+    70: sedamdesetom
+    71: sedamdeset prvom
+    72: sedamdeset drugom
+    73: sedamdeset trećom
+    74: sedamdeset četvrtom
+    75: sedamdeset petom
+    76: sedamdeset šestom
+    77: sedamdeset sedmom
+    78: sedamdeset osmom
+    79: sedamdeset devetom
+    80: osamdesetom
+    81: osamdeset prvom
+    82: osamdeset drugom
+    83: osamdeset trećom
+    84: osamdeset četvrtom
+    85: osamdeset petom
+    86: osamdeset šestom
+    87: osamdeset sedmom
+    88: osamdeset osmom
+    89: osamdeset devetom
+    90: devedesetom
+    91: devedeset prvom
+    92: devedeset drugom
+    93: devedeset trećom
+    94: devedeset četvrtom
+    95: devedeset petom
+    96: devedeset šestom
+    97: devedeset sedmom
+    98: devedeset osmom
+    99: devedeset devetom
+    100: stotom
+    321: tristo dvadeset prvom
+    322: tristo dvadeset drugom
+    323: tristo dvadeset trećom
+    1141: tisuću sto četrdeset prvom
+    1142: tisuću sto četrdeset drugom
+    1143: tisuću sto četrdeset trećom
+    10311: deset tisuća tristo jedanaestom
+    138400: sto trideset i osam tisuća četiristotom
+  spellout-ordinal-feminine-genitive:
+    -1141: minus tisuću sto četrdeset prve
+    -1142: minus tisuću sto četrdeset druge
+    -1143: minus tisuću sto četrdeset treće
+    -100: minus stote
+    -75: minus sedamdeset pete
+    -50: minus pedesete
+    -24: minus dvadeset četvrte
+    0: nulte
+    1: prve
+    2: druge
+    3: treće
+    4: četvrte
+    5: pete
+    6: šeste
+    7: sedme
+    8: osme
+    9: devete
+    10: desete
+    11: jedanaeste
+    12: dvanaeste
+    13: trinaeste
+    14: četrnaeste
+    15: petnaeste
+    16: šesnaeste
+    17: sedamnaeste
+    18: osamnaeste
+    19: devetnaeste
+    20: dvadesete
+    21: dvadeset prve
+    22: dvadeset druge
+    23: dvadeset treće
+    24: dvadeset četvrte
+    25: dvadeset pete
+    26: dvadeset šeste
+    27: dvadeset sedme
+    28: dvadeset osme
+    29: dvadeset devete
+    30: tridesete
+    31: trideset prve
+    32: trideset druge
+    33: trideset treće
+    34: trideset četvrte
+    35: trideset pete
+    36: trideset šeste
+    37: trideset sedme
+    38: trideset osme
+    39: trideset devete
+    40: četrdesete
+    41: četrdeset prve
+    42: četrdeset druge
+    43: četrdeset treće
+    44: četrdeset četvrte
+    45: četrdeset pete
+    46: četrdeset šeste
+    47: četrdeset sedme
+    48: četrdeset osme
+    49: četrdeset devete
+    50: pedesete
+    51: pedeset prve
+    52: pedeset druge
+    53: pedeset treće
+    54: pedeset četvrte
+    55: pedeset pete
+    56: pedeset šeste
+    57: pedeset sedme
+    58: pedeset osme
+    59: pedeset devete
+    60: šezdesete
+    61: šezdeset prve
+    62: šezdeset druge
+    63: šezdeset treće
+    64: šezdeset četvrte
+    65: šezdeset pete
+    66: šezdeset šeste
+    67: šezdeset sedme
+    68: šezdeset osme
+    69: šezdeset devete
+    70: sedamdesete
+    71: sedamdeset prve
+    72: sedamdeset druge
+    73: sedamdeset treće
+    74: sedamdeset četvrte
+    75: sedamdeset pete
+    76: sedamdeset šeste
+    77: sedamdeset sedme
+    78: sedamdeset osme
+    79: sedamdeset devete
+    80: osamdesete
+    81: osamdeset prve
+    82: osamdeset druge
+    83: osamdeset treće
+    84: osamdeset četvrte
+    85: osamdeset pete
+    86: osamdeset šeste
+    87: osamdeset sedme
+    88: osamdeset osme
+    89: osamdeset devete
+    90: devedesete
+    91: devedeset prve
+    92: devedeset druge
+    93: devedeset treće
+    94: devedeset četvrte
+    95: devedeset pete
+    96: devedeset šeste
+    97: devedeset sedme
+    98: devedeset osme
+    99: devedeset devete
+    100: stote
+    321: tristo dvadeset prve
+    322: tristo dvadeset druge
+    323: tristo dvadeset treće
+    1141: tisuću sto četrdeset prve
+    1142: tisuću sto četrdeset druge
+    1143: tisuću sto četrdeset treće
+    10311: deset tisuća tristo jedanaeste
+    138400: sto trideset i osam tisuća četiristote
+  spellout-ordinal-neuter-genitive:
+    -1141: minus tisuću sto četrdeset prvog
+    -1142: minus tisuću sto četrdeset drugog
+    -1143: minus tisuću sto četrdeset trećog
+    -100: minus stotog
+    -75: minus sedamdeset petog
+    -50: minus pedesetog
+    -24: minus dvadeset četvrtog
+    0: nultog
+    1: prvog
+    2: drugog
+    3: trećeg
+    4: četvrtog
+    5: petog
+    6: šestog
+    7: sedmog
+    8: osmog
+    9: devetog
+    10: desetog
+    11: jedanaestog
+    12: dvanaestog
+    13: trinaestog
+    14: četrnaestog
+    15: petnaestog
+    16: šesnaestog
+    17: sedamnaestog
+    18: osamnaestog
+    19: devetnaestog
+    20: dvadesetog
+    21: dvadeset prvog
+    22: dvadeset drugog
+    23: dvadeset trećog
+    24: dvadeset četvrtog
+    25: dvadeset petog
+    26: dvadeset šestog
+    27: dvadeset sedmog
+    28: dvadeset osmog
+    29: dvadeset devetog
+    30: tridesetog
+    31: trideset prvog
+    32: trideset drugog
+    33: trideset trećog
+    34: trideset četvrtog
+    35: trideset petog
+    36: trideset šestog
+    37: trideset sedmog
+    38: trideset osmog
+    39: trideset devetog
+    40: četrdesetog
+    41: četrdeset prvog
+    42: četrdeset drugog
+    43: četrdeset trećog
+    44: četrdeset četvrtog
+    45: četrdeset petog
+    46: četrdeset šestog
+    47: četrdeset sedmog
+    48: četrdeset osmog
+    49: četrdeset devetog
+    50: pedesetog
+    51: pedeset prvog
+    52: pedeset drugog
+    53: pedeset trećog
+    54: pedeset četvrtog
+    55: pedeset petog
+    56: pedeset šestog
+    57: pedeset sedmog
+    58: pedeset osmog
+    59: pedeset devetog
+    60: šezdesetog
+    61: šezdeset prvog
+    62: šezdeset drugog
+    63: šezdeset trećog
+    64: šezdeset četvrtog
+    65: šezdeset petog
+    66: šezdeset šestog
+    67: šezdeset sedmog
+    68: šezdeset osmog
+    69: šezdeset devetog
+    70: sedamdesetog
+    71: sedamdeset prvog
+    72: sedamdeset drugog
+    73: sedamdeset trećog
+    74: sedamdeset četvrtog
+    75: sedamdeset petog
+    76: sedamdeset šestog
+    77: sedamdeset sedmog
+    78: sedamdeset osmog
+    79: sedamdeset devetog
+    80: osamdesetog
+    81: osamdeset prvog
+    82: osamdeset drugog
+    83: osamdeset trećog
+    84: osamdeset četvrtog
+    85: osamdeset petog
+    86: osamdeset šestog
+    87: osamdeset sedmog
+    88: osamdeset osmog
+    89: osamdeset devetog
+    90: devedesetog
+    91: devedeset prvog
+    92: devedeset drugog
+    93: devedeset trećog
+    94: devedeset četvrtog
+    95: devedeset petog
+    96: devedeset šestog
+    97: devedeset sedmog
+    98: devedeset osmog
+    99: devedeset devetog
+    100: stotog
+    321: tristo dvadeset prvog
+    322: tristo dvadeset drugog
+    323: tristo dvadeset trećog
+    1141: tisuću sto četrdeset prvog
+    1142: tisuću sto četrdeset drugog
+    1143: tisuću sto četrdeset trećog
+    10311: deset tisuća tristo jedanaestog
+    138400: sto trideset i osam tisuća četiristotog
+  spellout-ordinal-masculine-genitive:
+    -1141: minus tisuću sto četrdeset prvog
+    -1142: minus tisuću sto četrdeset drugog
+    -1143: minus tisuću sto četrdeset trećog
+    -100: minus stotog
+    -75: minus sedamdeset petog
+    -50: minus pedesetog
+    -24: minus dvadeset četvrtog
+    0: nultog
+    1: prvog
+    2: drugog
+    3: trećeg
+    4: četvrtog
+    5: petog
+    6: šestog
+    7: sedmog
+    8: osmog
+    9: devetog
+    10: desetog
+    11: jedanaestog
+    12: dvanaestog
+    13: trinaestog
+    14: četrnaestog
+    15: petnaestog
+    16: šesnaestog
+    17: sedamnaestog
+    18: osamnaestog
+    19: devetnaestog
+    20: dvadesetog
+    21: dvadeset prvog
+    22: dvadeset drugog
+    23: dvadeset trećog
+    24: dvadeset četvrtog
+    25: dvadeset petog
+    26: dvadeset šestog
+    27: dvadeset sedmog
+    28: dvadeset osmog
+    29: dvadeset devetog
+    30: tridesetog
+    31: trideset prvog
+    32: trideset drugog
+    33: trideset trećog
+    34: trideset četvrtog
+    35: trideset petog
+    36: trideset šestog
+    37: trideset sedmog
+    38: trideset osmog
+    39: trideset devetog
+    40: četrdesetog
+    41: četrdeset prvog
+    42: četrdeset drugog
+    43: četrdeset trećog
+    44: četrdeset četvrtog
+    45: četrdeset petog
+    46: četrdeset šestog
+    47: četrdeset sedmog
+    48: četrdeset osmog
+    49: četrdeset devetog
+    50: pedesetog
+    51: pedeset prvog
+    52: pedeset drugog
+    53: pedeset trećog
+    54: pedeset četvrtog
+    55: pedeset petog
+    56: pedeset šestog
+    57: pedeset sedmog
+    58: pedeset osmog
+    59: pedeset devetog
+    60: šezdesetog
+    61: šezdeset prvog
+    62: šezdeset drugog
+    63: šezdeset trećog
+    64: šezdeset četvrtog
+    65: šezdeset petog
+    66: šezdeset šestog
+    67: šezdeset sedmog
+    68: šezdeset osmog
+    69: šezdeset devetog
+    70: sedamdesetog
+    71: sedamdeset prvog
+    72: sedamdeset drugog
+    73: sedamdeset trećog
+    74: sedamdeset četvrtog
+    75: sedamdeset petog
+    76: sedamdeset šestog
+    77: sedamdeset sedmog
+    78: sedamdeset osmog
+    79: sedamdeset devetog
+    80: osamdesetog
+    81: osamdeset prvog
+    82: osamdeset drugog
+    83: osamdeset trećog
+    84: osamdeset četvrtog
+    85: osamdeset petog
+    86: osamdeset šestog
+    87: osamdeset sedmog
+    88: osamdeset osmog
+    89: osamdeset devetog
+    90: devedesetog
+    91: devedeset prvog
+    92: devedeset drugog
+    93: devedeset trećog
+    94: devedeset četvrtog
+    95: devedeset petog
+    96: devedeset šestog
+    97: devedeset sedmog
+    98: devedeset osmog
+    99: devedeset devetog
+    100: stotog
+    321: tristo dvadeset prvog
+    322: tristo dvadeset drugog
+    323: tristo dvadeset trećog
+    1141: tisuću sto četrdeset prvog
+    1142: tisuću sto četrdeset drugog
+    1143: tisuću sto četrdeset trećog
+    10311: deset tisuća tristo jedanaestog
+    138400: sto trideset i osam tisuća četiristotog
+  spellout-ordinal-feminine:
+    -1141: minus tisuću sto četrdeset prva
+    -1142: minus tisuću sto četrdeset druga
+    -1143: minus tisuću sto četrdeset treća
+    -100: minus stota
+    -75: minus sedamdeset peta
+    -50: minus pedeseta
+    -24: minus dvadeset četvrta
+    0: nulta
+    1: prva
+    2: druga
+    3: treća
+    4: četvrta
+    5: peta
+    6: šesta
+    7: sedma
+    8: osma
+    9: deveta
+    10: deseta
+    11: jedanaesta
+    12: dvanaesta
+    13: trinaesta
+    14: četrnaesta
+    15: petnaesta
+    16: šesnaesta
+    17: sedamnaesta
+    18: osamnaesta
+    19: devetnaesta
+    20: dvadeseta
+    21: dvadeset prva
+    22: dvadeset druga
+    23: dvadeset treća
+    24: dvadeset četvrta
+    25: dvadeset peta
+    26: dvadeset šesta
+    27: dvadeset sedma
+    28: dvadeset osma
+    29: dvadeset deveta
+    30: trideseta
+    31: trideset prva
+    32: trideset druga
+    33: trideset treća
+    34: trideset četvrta
+    35: trideset peta
+    36: trideset šesta
+    37: trideset sedma
+    38: trideset osma
+    39: trideset deveta
+    40: četrdeseta
+    41: četrdeset prva
+    42: četrdeset druga
+    43: četrdeset treća
+    44: četrdeset četvrta
+    45: četrdeset peta
+    46: četrdeset šesta
+    47: četrdeset sedma
+    48: četrdeset osma
+    49: četrdeset deveta
+    50: pedeseta
+    51: pedeset prva
+    52: pedeset druga
+    53: pedeset treća
+    54: pedeset četvrta
+    55: pedeset peta
+    56: pedeset šesta
+    57: pedeset sedma
+    58: pedeset osma
+    59: pedeset deveta
+    60: šezdeseta
+    61: šezdeset prva
+    62: šezdeset druga
+    63: šezdeset treća
+    64: šezdeset četvrta
+    65: šezdeset peta
+    66: šezdeset šesta
+    67: šezdeset sedma
+    68: šezdeset osma
+    69: šezdeset deveta
+    70: sedamdeseta
+    71: sedamdeset prva
+    72: sedamdeset druga
+    73: sedamdeset treća
+    74: sedamdeset četvrta
+    75: sedamdeset peta
+    76: sedamdeset šesta
+    77: sedamdeset sedma
+    78: sedamdeset osma
+    79: sedamdeset deveta
+    80: osamdeseta
+    81: osamdeset prva
+    82: osamdeset druga
+    83: osamdeset treća
+    84: osamdeset četvrta
+    85: osamdeset peta
+    86: osamdeset šesta
+    87: osamdeset sedma
+    88: osamdeset osma
+    89: osamdeset deveta
+    90: devedeseta
+    91: devedeset prva
+    92: devedeset druga
+    93: devedeset treća
+    94: devedeset četvrta
+    95: devedeset peta
+    96: devedeset šesta
+    97: devedeset sedma
+    98: devedeset osma
+    99: devedeset deveta
+    100: stota
+    321: tristo dvadeset prva
+    322: tristo dvadeset druga
+    323: tristo dvadeset treća
+    1141: tisuću sto četrdeset prva
+    1142: tisuću sto četrdeset druga
+    1143: tisuću sto četrdeset treća
+    10311: deset tisuća tristo jedanaesta
+    138400: sto trideset i osam tisuća četiristota
+  spellout-ordinal-neuter:
+    -1141: minus tisuću sto četrdeset prvo
+    -1142: minus tisuću sto četrdeset drugo
+    -1143: minus tisuću sto četrdeset treće
+    -100: minus stoto
+    -75: minus sedamdeset peto
+    -50: minus pedeseto
+    -24: minus dvadeset četvrto
+    0: nulto
+    1: prvo
+    2: drugo
+    3: treće
+    4: četvrto
+    5: peto
+    6: šesto
+    7: sedmo
+    8: osmo
+    9: deveto
+    10: deseto
+    11: jedanaesto
+    12: dvanaesto
+    13: trinaesto
+    14: četrnaesto
+    15: petnaesto
+    16: šesnaesto
+    17: sedamnaesto
+    18: osamnaesto
+    19: devetnaesto
+    20: dvadeseto
+    21: dvadeset prvo
+    22: dvadeset drugo
+    23: dvadeset treće
+    24: dvadeset četvrto
+    25: dvadeset peto
+    26: dvadeset šesto
+    27: dvadeset sedmo
+    28: dvadeset osmo
+    29: dvadeset deveto
+    30: trideseto
+    31: trideset prvo
+    32: trideset drugo
+    33: trideset treće
+    34: trideset četvrto
+    35: trideset peto
+    36: trideset šesto
+    37: trideset sedmo
+    38: trideset osmo
+    39: trideset deveto
+    40: četrdeseto
+    41: četrdeset prvo
+    42: četrdeset drugo
+    43: četrdeset treće
+    44: četrdeset četvrto
+    45: četrdeset peto
+    46: četrdeset šesto
+    47: četrdeset sedmo
+    48: četrdeset osmo
+    49: četrdeset deveto
+    50: pedeseto
+    51: pedeset prvo
+    52: pedeset drugo
+    53: pedeset treće
+    54: pedeset četvrto
+    55: pedeset peto
+    56: pedeset šesto
+    57: pedeset sedmo
+    58: pedeset osmo
+    59: pedeset deveto
+    60: šezdeseto
+    61: šezdeset prvo
+    62: šezdeset drugo
+    63: šezdeset treće
+    64: šezdeset četvrto
+    65: šezdeset peto
+    66: šezdeset šesto
+    67: šezdeset sedmo
+    68: šezdeset osmo
+    69: šezdeset deveto
+    70: sedamdeseto
+    71: sedamdeset prvo
+    72: sedamdeset drugo
+    73: sedamdeset treće
+    74: sedamdeset četvrto
+    75: sedamdeset peto
+    76: sedamdeset šesto
+    77: sedamdeset sedmo
+    78: sedamdeset osmo
+    79: sedamdeset deveto
+    80: osamdeseto
+    81: osamdeset prvo
+    82: osamdeset drugo
+    83: osamdeset treće
+    84: osamdeset četvrto
+    85: osamdeset peto
+    86: osamdeset šesto
+    87: osamdeset sedmo
+    88: osamdeset osmo
+    89: osamdeset deveto
+    90: devedeseto
+    91: devedeset prvo
+    92: devedeset drugo
+    93: devedeset treće
+    94: devedeset četvrto
+    95: devedeset peto
+    96: devedeset šesto
+    97: devedeset sedmo
+    98: devedeset osmo
+    99: devedeset deveto
+    100: stoto
+    321: tristo dvadeset prvo
+    322: tristo dvadeset drugo
+    323: tristo dvadeset treće
+    1141: tisuću sto četrdeset prvo
+    1142: tisuću sto četrdeset drugo
+    1143: tisuću sto četrdeset treće
+    10311: deset tisuća tristo jedanaesto
+    138400: sto trideset i osam tisuća četiristoto
+  spellout-ordinal-masculine:
+    -1141: minus tisuću sto četrdeset prvi
+    -1142: minus tisuću sto četrdeset drugi
+    -1143: minus tisuću sto četrdeset treći
+    -100: minus stoti
+    -75: minus sedamdeset peti
+    -50: minus pedeseti
+    -24: minus dvadeset četvrti
+    0: nulti
+    1: prvi
+    2: drugi
+    3: treći
+    4: četvrti
+    5: peti
+    6: šesti
+    7: sedmi
+    8: osmi
+    9: deveti
+    10: deseti
+    11: jedanaesti
+    12: dvanaesti
+    13: trinaesti
+    14: četrnaesti
+    15: petnaesti
+    16: šesnaesti
+    17: sedamnaesti
+    18: osamnaesti
+    19: devetnaesti
+    20: dvadeseti
+    21: dvadeset prvi
+    22: dvadeset drugi
+    23: dvadeset treći
+    24: dvadeset četvrti
+    25: dvadeset peti
+    26: dvadeset šesti
+    27: dvadeset sedmi
+    28: dvadeset osmi
+    29: dvadeset deveti
+    30: trideseti
+    31: trideset prvi
+    32: trideset drugi
+    33: trideset treći
+    34: trideset četvrti
+    35: trideset peti
+    36: trideset šesti
+    37: trideset sedmi
+    38: trideset osmi
+    39: trideset deveti
+    40: četrdeseti
+    41: četrdeset prvi
+    42: četrdeset drugi
+    43: četrdeset treći
+    44: četrdeset četvrti
+    45: četrdeset peti
+    46: četrdeset šesti
+    47: četrdeset sedmi
+    48: četrdeset osmi
+    49: četrdeset deveti
+    50: pedeseti
+    51: pedeset prvi
+    52: pedeset drugi
+    53: pedeset treći
+    54: pedeset četvrti
+    55: pedeset peti
+    56: pedeset šesti
+    57: pedeset sedmi
+    58: pedeset osmi
+    59: pedeset deveti
+    60: šezdeseti
+    61: šezdeset prvi
+    62: šezdeset drugi
+    63: šezdeset treći
+    64: šezdeset četvrti
+    65: šezdeset peti
+    66: šezdeset šesti
+    67: šezdeset sedmi
+    68: šezdeset osmi
+    69: šezdeset deveti
+    70: sedamdeseti
+    71: sedamdeset prvi
+    72: sedamdeset drugi
+    73: sedamdeset treći
+    74: sedamdeset četvrti
+    75: sedamdeset peti
+    76: sedamdeset šesti
+    77: sedamdeset sedmi
+    78: sedamdeset osmi
+    79: sedamdeset deveti
+    80: osamdeseti
+    81: osamdeset prvi
+    82: osamdeset drugi
+    83: osamdeset treći
+    84: osamdeset četvrti
+    85: osamdeset peti
+    86: osamdeset šesti
+    87: osamdeset sedmi
+    88: osamdeset osmi
+    89: osamdeset deveti
+    90: devedeseti
+    91: devedeset prvi
+    92: devedeset drugi
+    93: devedeset treći
+    94: devedeset četvrti
+    95: devedeset peti
+    96: devedeset šesti
+    97: devedeset sedmi
+    98: devedeset osmi
+    99: devedeset deveti
+    100: stoti
+    321: tristo dvadeset prvi
+    322: tristo dvadeset drugi
+    323: tristo dvadeset treći
+    1141: tisuću sto četrdeset prvi
+    1142: tisuću sto četrdeset drugi
+    1143: tisuću sto četrdeset treći
+    10311: deset tisuća tristo jedanaesti
+    138400: sto trideset i osam tisuća četiristoti
+  spellout-cardinal-feminine-instrumental:
+    -1141: minus tisućom sto četrdeset i jednom
+    -1142: minus tisućom sto četrdeset i dvjema
+    -1143: minus tisućom sto četrdeset i trima
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četirima
+    0: nulom
+    1: jednom
+    2: dvjema
+    3: trima
+    4: četirima
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednom
+    22: dvadeset i dvjema
+    23: dvadeset i trima
+    24: dvadeset i četirima
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednom
+    32: trideset i dvjema
+    33: trideset i trima
+    34: trideset i četirima
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednom
+    42: četrdeset i dvjema
+    43: četrdeset i trima
+    44: četrdeset i četirima
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednom
+    52: pedeset i dvjema
+    53: pedeset i trima
+    54: pedeset i četirima
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednom
+    62: šezdeset i dvjema
+    63: šezdeset i trima
+    64: šezdeset i četirima
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednom
+    72: sedamdeset i dvjema
+    73: sedamdeset i trima
+    74: sedamdeset i četirima
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednom
+    82: osamdeset i dvjema
+    83: osamdeset i trima
+    84: osamdeset i četirima
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednom
+    92: devedeset i dvjema
+    93: devedeset i trima
+    94: devedeset i četirima
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednom
+    322: tristo dvadeset i dvjema
+    323: tristo dvadeset i trima
+    1141: tisućom sto četrdeset i jednom
+    1142: tisućom sto četrdeset i dvjema
+    1143: tisućom sto četrdeset i trima
+    10311: deset tisućama tristo jedanaest
+    138400: sto trideset i osam tisućama četiristo
+  spellout-cardinal-neuter-instrumental:
+    -1141: minus tisućom sto četrdeset i jednim
+    -1142: minus tisućom sto četrdeset i dvama
+    -1143: minus tisućom sto četrdeset i trima
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četirima
+    0: nulom
+    1: jednim
+    2: dvama
+    3: trima
+    4: četirima
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednim
+    22: dvadeset i dvama
+    23: dvadeset i trima
+    24: dvadeset i četirima
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednim
+    32: trideset i dvama
+    33: trideset i trima
+    34: trideset i četirima
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednim
+    42: četrdeset i dvama
+    43: četrdeset i trima
+    44: četrdeset i četirima
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednim
+    52: pedeset i dvama
+    53: pedeset i trima
+    54: pedeset i četirima
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednim
+    62: šezdeset i dvama
+    63: šezdeset i trima
+    64: šezdeset i četirima
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednim
+    72: sedamdeset i dvama
+    73: sedamdeset i trima
+    74: sedamdeset i četirima
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednim
+    82: osamdeset i dvama
+    83: osamdeset i trima
+    84: osamdeset i četirima
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednim
+    92: devedeset i dvama
+    93: devedeset i trima
+    94: devedeset i četirima
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednim
+    322: tristo dvadeset i dvama
+    323: tristo dvadeset i trima
+    1141: tisućom sto četrdeset i jednim
+    1142: tisućom sto četrdeset i dvama
+    1143: tisućom sto četrdeset i trima
+    10311: deset tisućama tristo jedanaest
+    138400: sto trideset i osam tisućama četiristo
+  spellout-cardinal-masculine-instrumental:
+    -1141: minus tisućom sto četrdeset i jednim
+    -1142: minus tisućom sto četrdeset i dvama
+    -1143: minus tisućom sto četrdeset i trima
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četirima
+    0: nulom
+    1: jednim
+    2: dvama
+    3: trima
+    4: četirima
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednim
+    22: dvadeset i dvama
+    23: dvadeset i trima
+    24: dvadeset i četirima
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednim
+    32: trideset i dvama
+    33: trideset i trima
+    34: trideset i četirima
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednim
+    42: četrdeset i dvama
+    43: četrdeset i trima
+    44: četrdeset i četirima
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednim
+    52: pedeset i dvama
+    53: pedeset i trima
+    54: pedeset i četirima
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednim
+    62: šezdeset i dvama
+    63: šezdeset i trima
+    64: šezdeset i četirima
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednim
+    72: sedamdeset i dvama
+    73: sedamdeset i trima
+    74: sedamdeset i četirima
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednim
+    82: osamdeset i dvama
+    83: osamdeset i trima
+    84: osamdeset i četirima
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednim
+    92: devedeset i dvama
+    93: devedeset i trima
+    94: devedeset i četirima
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednim
+    322: tristo dvadeset i dvama
+    323: tristo dvadeset i trima
+    1141: tisućom sto četrdeset i jednim
+    1142: tisućom sto četrdeset i dvama
+    1143: tisućom sto četrdeset i trima
+    10311: deset tisućama tristo jedanaest
+    138400: sto trideset i osam tisućama četiristo
+  spellout-cardinal-feminine-locative:
+    -1141: minus tisući sto četrdeset i jednoj
+    -1142: minus tisući sto četrdeset i dvjema
+    -1143: minus tisući sto četrdeset i trima
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četirima
+    0: nuli
+    1: jednoj
+    2: dvjema
+    3: trima
+    4: četirima
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednoj
+    22: dvadeset i dvjema
+    23: dvadeset i trima
+    24: dvadeset i četirima
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednoj
+    32: trideset i dvjema
+    33: trideset i trima
+    34: trideset i četirima
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednoj
+    42: četrdeset i dvjema
+    43: četrdeset i trima
+    44: četrdeset i četirima
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednoj
+    52: pedeset i dvjema
+    53: pedeset i trima
+    54: pedeset i četirima
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednoj
+    62: šezdeset i dvjema
+    63: šezdeset i trima
+    64: šezdeset i četirima
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednoj
+    72: sedamdeset i dvjema
+    73: sedamdeset i trima
+    74: sedamdeset i četirima
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednoj
+    82: osamdeset i dvjema
+    83: osamdeset i trima
+    84: osamdeset i četirima
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednoj
+    92: devedeset i dvjema
+    93: devedeset i trima
+    94: devedeset i četirima
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednoj
+    322: tristo dvadeset i dvjema
+    323: tristo dvadeset i trima
+    1141: tisući sto četrdeset i jednoj
+    1142: tisući sto četrdeset i dvjema
+    1143: tisući sto četrdeset i trima
+    10311: deset tisućama tristo jedanaest
+    138400: sto trideset i osam tisućama četiristo
+  spellout-cardinal-neuter-locative:
+    -1141: minus tisući sto četrdeset i jednom
+    -1142: minus tisući sto četrdeset i dvama
+    -1143: minus tisući sto četrdeset i trima
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četirima
+    0: nuli
+    1: jednom
+    2: dvama
+    3: trima
+    4: četirima
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednom
+    22: dvadeset i dvama
+    23: dvadeset i trima
+    24: dvadeset i četirima
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednom
+    32: trideset i dvama
+    33: trideset i trima
+    34: trideset i četirima
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednom
+    42: četrdeset i dvama
+    43: četrdeset i trima
+    44: četrdeset i četirima
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednom
+    52: pedeset i dvama
+    53: pedeset i trima
+    54: pedeset i četirima
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednom
+    62: šezdeset i dvama
+    63: šezdeset i trima
+    64: šezdeset i četirima
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednom
+    72: sedamdeset i dvama
+    73: sedamdeset i trima
+    74: sedamdeset i četirima
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednom
+    82: osamdeset i dvama
+    83: osamdeset i trima
+    84: osamdeset i četirima
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednom
+    92: devedeset i dvama
+    93: devedeset i trima
+    94: devedeset i četirima
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednom
+    322: tristo dvadeset i dvama
+    323: tristo dvadeset i trima
+    1141: tisući sto četrdeset i jednom
+    1142: tisući sto četrdeset i dvama
+    1143: tisući sto četrdeset i trima
+    10311: deset tisućama tristo jedanaest
+    138400: sto trideset i osam tisućama četiristo
+  spellout-cardinal-masculine-locative:
+    -1141: minus tisući sto četrdeset i jednom
+    -1142: minus tisući sto četrdeset i dvama
+    -1143: minus tisući sto četrdeset i trima
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četirima
+    0: nuli
+    1: jednom
+    2: dvama
+    3: trima
+    4: četirima
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednom
+    22: dvadeset i dvama
+    23: dvadeset i trima
+    24: dvadeset i četirima
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednom
+    32: trideset i dvama
+    33: trideset i trima
+    34: trideset i četirima
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednom
+    42: četrdeset i dvama
+    43: četrdeset i trima
+    44: četrdeset i četirima
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednom
+    52: pedeset i dvama
+    53: pedeset i trima
+    54: pedeset i četirima
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednom
+    62: šezdeset i dvama
+    63: šezdeset i trima
+    64: šezdeset i četirima
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednom
+    72: sedamdeset i dvama
+    73: sedamdeset i trima
+    74: sedamdeset i četirima
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednom
+    82: osamdeset i dvama
+    83: osamdeset i trima
+    84: osamdeset i četirima
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednom
+    92: devedeset i dvama
+    93: devedeset i trima
+    94: devedeset i četirima
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednom
+    322: tristo dvadeset i dvama
+    323: tristo dvadeset i trima
+    1141: tisući sto četrdeset i jednom
+    1142: tisući sto četrdeset i dvama
+    1143: tisući sto četrdeset i trima
+    10311: deset tisućama tristo jedanaest
+    138400: sto trideset i osam tisućama četiristo
+  spellout-cardinal-feminine-accusative:
+    -1141: minus tisuću sto četrdeset i jedna
+    -1142: minus tisuću sto četrdeset i dvije
+    -1143: minus tisuću sto četrdeset i tri
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četiri
+    0: nulu
+    1: jednu
+    2: dvije
+    3: tri
+    4: četiri
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jedna
+    22: dvadeset i dvije
+    23: dvadeset i tri
+    24: dvadeset i četiri
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jedna
+    32: trideset i dvije
+    33: trideset i tri
+    34: trideset i četiri
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jedna
+    42: četrdeset i dvije
+    43: četrdeset i tri
+    44: četrdeset i četiri
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jedna
+    52: pedeset i dvije
+    53: pedeset i tri
+    54: pedeset i četiri
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jedna
+    62: šezdeset i dvije
+    63: šezdeset i tri
+    64: šezdeset i četiri
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jedna
+    72: sedamdeset i dvije
+    73: sedamdeset i tri
+    74: sedamdeset i četiri
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jedna
+    82: osamdeset i dvije
+    83: osamdeset i tri
+    84: osamdeset i četiri
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jedna
+    92: devedeset i dvije
+    93: devedeset i tri
+    94: devedeset i četiri
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jedna
+    322: tristo dvadeset i dvije
+    323: tristo dvadeset i tri
+    1141: tisuću sto četrdeset i jedna
+    1142: tisuću sto četrdeset i dvije
+    1143: tisuću sto četrdeset i tri
+    10311: deset tisuća tristo jedanaest
+    138400: sto trideset i osam tisuća četiristo
+  spellout-cardinal-neuter-accusative:
+    -1141: minus tisuću sto četrdeset i jedno
+    -1142: minus tisuću sto četrdeset i dva
+    -1143: minus tisuću sto četrdeset i tri
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četiri
+    0: nula
+    1: jedno
+    2: dva
+    3: tri
+    4: četiri
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jedno
+    22: dvadeset i dva
+    23: dvadeset i tri
+    24: dvadeset i četiri
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jedno
+    32: trideset i dva
+    33: trideset i tri
+    34: trideset i četiri
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jedno
+    42: četrdeset i dva
+    43: četrdeset i tri
+    44: četrdeset i četiri
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jedno
+    52: pedeset i dva
+    53: pedeset i tri
+    54: pedeset i četiri
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jedno
+    62: šezdeset i dva
+    63: šezdeset i tri
+    64: šezdeset i četiri
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jedno
+    72: sedamdeset i dva
+    73: sedamdeset i tri
+    74: sedamdeset i četiri
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jedno
+    82: osamdeset i dva
+    83: osamdeset i tri
+    84: osamdeset i četiri
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jedno
+    92: devedeset i dva
+    93: devedeset i tri
+    94: devedeset i četiri
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jedno
+    322: tristo dvadeset i dva
+    323: tristo dvadeset i tri
+    1141: tisuću sto četrdeset i jedno
+    1142: tisuću sto četrdeset i dva
+    1143: tisuću sto četrdeset i tri
+    10311: deset tisuća tristo jedanaest
+    138400: sto trideset i osam tisuća četiristo
+  spellout-cardinal-masculine-animate-accusative:
+    -1141: minus tisuće sto četrdeset i jednog
+    -1142: minus tisuće sto četrdeset i dvaju
+    -1143: minus tisuće sto četrdeset i triju
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četiriju
+    0: nule
+    1: jednog
+    2: dvaju
+    3: triju
+    4: četiriju
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednog
+    22: dvadeset i dvaju
+    23: dvadeset i triju
+    24: dvadeset i četiriju
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednog
+    32: trideset i dvaju
+    33: trideset i triju
+    34: trideset i četiriju
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednog
+    42: četrdeset i dvaju
+    43: četrdeset i triju
+    44: četrdeset i četiriju
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednog
+    52: pedeset i dvaju
+    53: pedeset i triju
+    54: pedeset i četiriju
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednog
+    62: šezdeset i dvaju
+    63: šezdeset i triju
+    64: šezdeset i četiriju
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednog
+    72: sedamdeset i dvaju
+    73: sedamdeset i triju
+    74: sedamdeset i četiriju
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednog
+    82: osamdeset i dvaju
+    83: osamdeset i triju
+    84: osamdeset i četiriju
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednog
+    92: devedeset i dvaju
+    93: devedeset i triju
+    94: devedeset i četiriju
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednog
+    322: tristo dvadeset i dvaju
+    323: tristo dvadeset i triju
+    1141: tisuće sto četrdeset i jednog
+    1142: tisuće sto četrdeset i dvaju
+    1143: tisuće sto četrdeset i triju
+    10311: deset tisuća tristo jedanaest
+    138400: sto trideset i osam tisuća četiristo
+  spellout-cardinal-masculine-accusative:
+    -1141: minus tisuću sto četrdeset i jedan
+    -1142: minus tisuću sto četrdeset i dva
+    -1143: minus tisuću sto četrdeset i tri
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četiri
+    0: nula
+    1: jedan
+    2: dva
+    3: tri
+    4: četiri
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jedan
+    22: dvadeset i dva
+    23: dvadeset i tri
+    24: dvadeset i četiri
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jedan
+    32: trideset i dva
+    33: trideset i tri
+    34: trideset i četiri
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jedan
+    42: četrdeset i dva
+    43: četrdeset i tri
+    44: četrdeset i četiri
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jedan
+    52: pedeset i dva
+    53: pedeset i tri
+    54: pedeset i četiri
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jedan
+    62: šezdeset i dva
+    63: šezdeset i tri
+    64: šezdeset i četiri
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jedan
+    72: sedamdeset i dva
+    73: sedamdeset i tri
+    74: sedamdeset i četiri
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jedan
+    82: osamdeset i dva
+    83: osamdeset i tri
+    84: osamdeset i četiri
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jedan
+    92: devedeset i dva
+    93: devedeset i tri
+    94: devedeset i četiri
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jedan
+    322: tristo dvadeset i dva
+    323: tristo dvadeset i tri
+    1141: tisuću sto četrdeset i jedan
+    1142: tisuću sto četrdeset i dva
+    1143: tisuću sto četrdeset i tri
+    10311: deset tisuća tristo jedanaest
+    138400: sto trideset i osam tisuća četiristo
+  spellout-cardinal-feminine-dative:
+    -1141: minus tisući sto četrdeset i jednoj
+    -1142: minus tisući sto četrdeset i dvjema
+    -1143: minus tisući sto četrdeset i trima
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četirima
+    0: nuli
+    1: jednoj
+    2: dvjema
+    3: trima
+    4: četirima
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednoj
+    22: dvadeset i dvjema
+    23: dvadeset i trima
+    24: dvadeset i četirima
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednoj
+    32: trideset i dvjema
+    33: trideset i trima
+    34: trideset i četirima
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednoj
+    42: četrdeset i dvjema
+    43: četrdeset i trima
+    44: četrdeset i četirima
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednoj
+    52: pedeset i dvjema
+    53: pedeset i trima
+    54: pedeset i četirima
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednoj
+    62: šezdeset i dvjema
+    63: šezdeset i trima
+    64: šezdeset i četirima
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednoj
+    72: sedamdeset i dvjema
+    73: sedamdeset i trima
+    74: sedamdeset i četirima
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednoj
+    82: osamdeset i dvjema
+    83: osamdeset i trima
+    84: osamdeset i četirima
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednoj
+    92: devedeset i dvjema
+    93: devedeset i trima
+    94: devedeset i četirima
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednoj
+    322: tristo dvadeset i dvjema
+    323: tristo dvadeset i trima
+    1141: tisući sto četrdeset i jednoj
+    1142: tisući sto četrdeset i dvjema
+    1143: tisući sto četrdeset i trima
+    10311: deset tisućama tristo jedanaest
+    138400: sto trideset i osam tisućama četiristo
+  spellout-cardinal-neuter-dative:
+    -1141: minus tisući sto četrdeset i jednom
+    -1142: minus tisući sto četrdeset i dvama
+    -1143: minus tisući sto četrdeset i trima
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četirima
+    0: nuli
+    1: jednom
+    2: dvama
+    3: trima
+    4: četirima
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednom
+    22: dvadeset i dvama
+    23: dvadeset i trima
+    24: dvadeset i četirima
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednom
+    32: trideset i dvama
+    33: trideset i trima
+    34: trideset i četirima
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednom
+    42: četrdeset i dvama
+    43: četrdeset i trima
+    44: četrdeset i četirima
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednom
+    52: pedeset i dvama
+    53: pedeset i trima
+    54: pedeset i četirima
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednom
+    62: šezdeset i dvama
+    63: šezdeset i trima
+    64: šezdeset i četirima
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednom
+    72: sedamdeset i dvama
+    73: sedamdeset i trima
+    74: sedamdeset i četirima
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednom
+    82: osamdeset i dvama
+    83: osamdeset i trima
+    84: osamdeset i četirima
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednom
+    92: devedeset i dvama
+    93: devedeset i trima
+    94: devedeset i četirima
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednom
+    322: tristo dvadeset i dvama
+    323: tristo dvadeset i trima
+    1141: tisući sto četrdeset i jednom
+    1142: tisući sto četrdeset i dvama
+    1143: tisući sto četrdeset i trima
+    10311: deset tisućama tristo jedanaest
+    138400: sto trideset i osam tisućama četiristo
+  spellout-cardinal-masculine-dative:
+    -1141: minus tisući sto četrdeset i jednom
+    -1142: minus tisući sto četrdeset i dvama
+    -1143: minus tisući sto četrdeset i trima
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četirima
+    0: nuli
+    1: jednom
+    2: dvama
+    3: trima
+    4: četirima
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednom
+    22: dvadeset i dvama
+    23: dvadeset i trima
+    24: dvadeset i četirima
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednom
+    32: trideset i dvama
+    33: trideset i trima
+    34: trideset i četirima
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednom
+    42: četrdeset i dvama
+    43: četrdeset i trima
+    44: četrdeset i četirima
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednom
+    52: pedeset i dvama
+    53: pedeset i trima
+    54: pedeset i četirima
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednom
+    62: šezdeset i dvama
+    63: šezdeset i trima
+    64: šezdeset i četirima
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednom
+    72: sedamdeset i dvama
+    73: sedamdeset i trima
+    74: sedamdeset i četirima
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednom
+    82: osamdeset i dvama
+    83: osamdeset i trima
+    84: osamdeset i četirima
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednom
+    92: devedeset i dvama
+    93: devedeset i trima
+    94: devedeset i četirima
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednom
+    322: tristo dvadeset i dvama
+    323: tristo dvadeset i trima
+    1141: tisući sto četrdeset i jednom
+    1142: tisući sto četrdeset i dvama
+    1143: tisući sto četrdeset i trima
+    10311: deset tisućama tristo jedanaest
+    138400: sto trideset i osam tisućama četiristo
+  spellout-cardinal-feminine-genitive:
+    -1141: minus tisuće sto četrdeset i jedne
+    -1142: minus tisuće sto četrdeset i dviju
+    -1143: minus tisuće sto četrdeset i triju
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četiriju
+    0: nule
+    1: jedne
+    2: dviju
+    3: triju
+    4: četiriju
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jedne
+    22: dvadeset i dviju
+    23: dvadeset i triju
+    24: dvadeset i četiriju
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jedne
+    32: trideset i dviju
+    33: trideset i triju
+    34: trideset i četiriju
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jedne
+    42: četrdeset i dviju
+    43: četrdeset i triju
+    44: četrdeset i četiriju
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jedne
+    52: pedeset i dviju
+    53: pedeset i triju
+    54: pedeset i četiriju
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jedne
+    62: šezdeset i dviju
+    63: šezdeset i triju
+    64: šezdeset i četiriju
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jedne
+    72: sedamdeset i dviju
+    73: sedamdeset i triju
+    74: sedamdeset i četiriju
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jedne
+    82: osamdeset i dviju
+    83: osamdeset i triju
+    84: osamdeset i četiriju
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jedne
+    92: devedeset i dviju
+    93: devedeset i triju
+    94: devedeset i četiriju
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jedne
+    322: tristo dvadeset i dviju
+    323: tristo dvadeset i triju
+    1141: tisuće sto četrdeset i jedne
+    1142: tisuće sto četrdeset i dviju
+    1143: tisuće sto četrdeset i triju
+    10311: deset tisuća tristo jedanaest
+    138400: sto trideset i osam tisuća četiristo
+  spellout-cardinal-neuter-genitive:
+    -1141: minus tisuće sto četrdeset i jednog
+    -1142: minus tisuće sto četrdeset i dvaju
+    -1143: minus tisuće sto četrdeset i triju
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četiriju
+    0: nule
+    1: jednog
+    2: dvaju
+    3: triju
+    4: četiriju
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednog
+    22: dvadeset i dvaju
+    23: dvadeset i triju
+    24: dvadeset i četiriju
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednog
+    32: trideset i dvaju
+    33: trideset i triju
+    34: trideset i četiriju
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednog
+    42: četrdeset i dvaju
+    43: četrdeset i triju
+    44: četrdeset i četiriju
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednog
+    52: pedeset i dvaju
+    53: pedeset i triju
+    54: pedeset i četiriju
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednog
+    62: šezdeset i dvaju
+    63: šezdeset i triju
+    64: šezdeset i četiriju
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednog
+    72: sedamdeset i dvaju
+    73: sedamdeset i triju
+    74: sedamdeset i četiriju
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednog
+    82: osamdeset i dvaju
+    83: osamdeset i triju
+    84: osamdeset i četiriju
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednog
+    92: devedeset i dvaju
+    93: devedeset i triju
+    94: devedeset i četiriju
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednog
+    322: tristo dvadeset i dvaju
+    323: tristo dvadeset i triju
+    1141: tisuće sto četrdeset i jednog
+    1142: tisuće sto četrdeset i dvaju
+    1143: tisuće sto četrdeset i triju
+    10311: deset tisuća tristo jedanaest
+    138400: sto trideset i osam tisuća četiristo
+  spellout-cardinal-masculine-genitive:
+    -1141: minus tisuće sto četrdeset i jednog
+    -1142: minus tisuće sto četrdeset i dvaju
+    -1143: minus tisuće sto četrdeset i triju
+    -100: minus sto
+    -75: minus sedamdeset i pet
+    -50: minus pedeset
+    -24: minus dvadeset i četiriju
+    0: nule
+    1: jednog
+    2: dvaju
+    3: triju
+    4: četiriju
+    5: pet
+    6: šest
+    7: sedam
+    8: osam
+    9: devet
+    10: deset
+    11: jedanaest
+    12: dvanaest
+    13: trinaest
+    14: četrnaest
+    15: petnaest
+    16: šesnaest
+    17: sedamnaest
+    18: osamnaest
+    19: devetnaest
+    20: dvadeset
+    21: dvadeset i jednog
+    22: dvadeset i dvaju
+    23: dvadeset i triju
+    24: dvadeset i četiriju
+    25: dvadeset i pet
+    26: dvadeset i šest
+    27: dvadeset i sedam
+    28: dvadeset i osam
+    29: dvadeset i devet
+    30: trideset
+    31: trideset i jednog
+    32: trideset i dvaju
+    33: trideset i triju
+    34: trideset i četiriju
+    35: trideset i pet
+    36: trideset i šest
+    37: trideset i sedam
+    38: trideset i osam
+    39: trideset i devet
+    40: četrdeset
+    41: četrdeset i jednog
+    42: četrdeset i dvaju
+    43: četrdeset i triju
+    44: četrdeset i četiriju
+    45: četrdeset i pet
+    46: četrdeset i šest
+    47: četrdeset i sedam
+    48: četrdeset i osam
+    49: četrdeset i devet
+    50: pedeset
+    51: pedeset i jednog
+    52: pedeset i dvaju
+    53: pedeset i triju
+    54: pedeset i četiriju
+    55: pedeset i pet
+    56: pedeset i šest
+    57: pedeset i sedam
+    58: pedeset i osam
+    59: pedeset i devet
+    60: šezdeset
+    61: šezdeset i jednog
+    62: šezdeset i dvaju
+    63: šezdeset i triju
+    64: šezdeset i četiriju
+    65: šezdeset i pet
+    66: šezdeset i šest
+    67: šezdeset i sedam
+    68: šezdeset i osam
+    69: šezdeset i devet
+    70: sedamdeset
+    71: sedamdeset i jednog
+    72: sedamdeset i dvaju
+    73: sedamdeset i triju
+    74: sedamdeset i četiriju
+    75: sedamdeset i pet
+    76: sedamdeset i šest
+    77: sedamdeset i sedam
+    78: sedamdeset i osam
+    79: sedamdeset i devet
+    80: osamdeset
+    81: osamdeset i jednog
+    82: osamdeset i dvaju
+    83: osamdeset i triju
+    84: osamdeset i četiriju
+    85: osamdeset i pet
+    86: osamdeset i šest
+    87: osamdeset i sedam
+    88: osamdeset i osam
+    89: osamdeset i devet
+    90: devedeset
+    91: devedeset i jednog
+    92: devedeset i dvaju
+    93: devedeset i triju
+    94: devedeset i četiriju
+    95: devedeset i pet
+    96: devedeset i šest
+    97: devedeset i sedam
+    98: devedeset i osam
+    99: devedeset i devet
+    100: sto
+    321: tristo dvadeset i jednog
+    322: tristo dvadeset i dvaju
+    323: tristo dvadeset i triju
+    1141: tisuće sto četrdeset i jednog
+    1142: tisuće sto četrdeset i dvaju
+    1143: tisuće sto četrdeset i triju
+    10311: deset tisuća tristo jedanaest
+    138400: sto trideset i osam tisuća četiristo
   spellout-cardinal-feminine:
     -1141: minus tisuću sto četrdeset i jedna
     -1142: minus tisuću sto četrdeset i dvije
@@ -820,122 +4564,122 @@ SpelloutRules:
     10311: deset tisuća tristo jedanaest
     138400: sto trideset i osam tisuća četiristo
   spellout-numbering-year:
-    -1141: minus tisuću sto četrdeset i jedan
-    -1142: minus tisuću sto četrdeset i dva
-    -1143: minus tisuću sto četrdeset i tri
-    -100: minus sto
-    -75: minus sedamdeset i pet
-    -50: minus pedeset
-    -24: minus dvadeset i četiri
-    0: nula
-    1: jedan
-    2: dva
-    3: tri
-    4: četiri
-    5: pet
-    6: šest
-    7: sedam
-    8: osam
-    9: devet
-    10: deset
-    11: jedanaest
-    12: dvanaest
-    13: trinaest
-    14: četrnaest
-    15: petnaest
-    16: šesnaest
-    17: sedamnaest
-    18: osamnaest
-    19: devetnaest
-    20: dvadeset
-    21: dvadeset i jedan
-    22: dvadeset i dva
-    23: dvadeset i tri
-    24: dvadeset i četiri
-    25: dvadeset i pet
-    26: dvadeset i šest
-    27: dvadeset i sedam
-    28: dvadeset i osam
-    29: dvadeset i devet
-    30: trideset
-    31: trideset i jedan
-    32: trideset i dva
-    33: trideset i tri
-    34: trideset i četiri
-    35: trideset i pet
-    36: trideset i šest
-    37: trideset i sedam
-    38: trideset i osam
-    39: trideset i devet
-    40: četrdeset
-    41: četrdeset i jedan
-    42: četrdeset i dva
-    43: četrdeset i tri
-    44: četrdeset i četiri
-    45: četrdeset i pet
-    46: četrdeset i šest
-    47: četrdeset i sedam
-    48: četrdeset i osam
-    49: četrdeset i devet
-    50: pedeset
-    51: pedeset i jedan
-    52: pedeset i dva
-    53: pedeset i tri
-    54: pedeset i četiri
-    55: pedeset i pet
-    56: pedeset i šest
-    57: pedeset i sedam
-    58: pedeset i osam
-    59: pedeset i devet
-    60: šezdeset
-    61: šezdeset i jedan
-    62: šezdeset i dva
-    63: šezdeset i tri
-    64: šezdeset i četiri
-    65: šezdeset i pet
-    66: šezdeset i šest
-    67: šezdeset i sedam
-    68: šezdeset i osam
-    69: šezdeset i devet
-    70: sedamdeset
-    71: sedamdeset i jedan
-    72: sedamdeset i dva
-    73: sedamdeset i tri
-    74: sedamdeset i četiri
-    75: sedamdeset i pet
-    76: sedamdeset i šest
-    77: sedamdeset i sedam
-    78: sedamdeset i osam
-    79: sedamdeset i devet
-    80: osamdeset
-    81: osamdeset i jedan
-    82: osamdeset i dva
-    83: osamdeset i tri
-    84: osamdeset i četiri
-    85: osamdeset i pet
-    86: osamdeset i šest
-    87: osamdeset i sedam
-    88: osamdeset i osam
-    89: osamdeset i devet
-    90: devedeset
-    91: devedeset i jedan
-    92: devedeset i dva
-    93: devedeset i tri
-    94: devedeset i četiri
-    95: devedeset i pet
-    96: devedeset i šest
-    97: devedeset i sedam
-    98: devedeset i osam
-    99: devedeset i devet
-    100: sto
-    321: tristo dvadeset i jedan
-    322: tristo dvadeset i dva
-    323: tristo dvadeset i tri
-    1141: tisuću sto četrdeset i jedan
-    1142: tisuću sto četrdeset i dva
-    1143: tisuću sto četrdeset i tri
-    10311: deset tisuća tristo jedanaest
-    138400: sto trideset i osam tisuća četiristo
+    -1141: minus tisuću sto četrdeset prva
+    -1142: minus tisuću sto četrdeset druga
+    -1143: minus tisuću sto četrdeset treća
+    -100: minus stota
+    -75: minus sedamdeset peta
+    -50: minus pedeseta
+    -24: minus dvadeset četvrta
+    0: nulta
+    1: prva
+    2: druga
+    3: treća
+    4: četvrta
+    5: peta
+    6: šesta
+    7: sedma
+    8: osma
+    9: deveta
+    10: deseta
+    11: jedanaesta
+    12: dvanaesta
+    13: trinaesta
+    14: četrnaesta
+    15: petnaesta
+    16: šesnaesta
+    17: sedamnaesta
+    18: osamnaesta
+    19: devetnaesta
+    20: dvadeseta
+    21: dvadeset prva
+    22: dvadeset druga
+    23: dvadeset treća
+    24: dvadeset četvrta
+    25: dvadeset peta
+    26: dvadeset šesta
+    27: dvadeset sedma
+    28: dvadeset osma
+    29: dvadeset deveta
+    30: trideseta
+    31: trideset prva
+    32: trideset druga
+    33: trideset treća
+    34: trideset četvrta
+    35: trideset peta
+    36: trideset šesta
+    37: trideset sedma
+    38: trideset osma
+    39: trideset deveta
+    40: četrdeseta
+    41: četrdeset prva
+    42: četrdeset druga
+    43: četrdeset treća
+    44: četrdeset četvrta
+    45: četrdeset peta
+    46: četrdeset šesta
+    47: četrdeset sedma
+    48: četrdeset osma
+    49: četrdeset deveta
+    50: pedeseta
+    51: pedeset prva
+    52: pedeset druga
+    53: pedeset treća
+    54: pedeset četvrta
+    55: pedeset peta
+    56: pedeset šesta
+    57: pedeset sedma
+    58: pedeset osma
+    59: pedeset deveta
+    60: šezdeseta
+    61: šezdeset prva
+    62: šezdeset druga
+    63: šezdeset treća
+    64: šezdeset četvrta
+    65: šezdeset peta
+    66: šezdeset šesta
+    67: šezdeset sedma
+    68: šezdeset osma
+    69: šezdeset deveta
+    70: sedamdeseta
+    71: sedamdeset prva
+    72: sedamdeset druga
+    73: sedamdeset treća
+    74: sedamdeset četvrta
+    75: sedamdeset peta
+    76: sedamdeset šesta
+    77: sedamdeset sedma
+    78: sedamdeset osma
+    79: sedamdeset deveta
+    80: osamdeseta
+    81: osamdeset prva
+    82: osamdeset druga
+    83: osamdeset treća
+    84: osamdeset četvrta
+    85: osamdeset peta
+    86: osamdeset šesta
+    87: osamdeset sedma
+    88: osamdeset osma
+    89: osamdeset deveta
+    90: devedeseta
+    91: devedeset prva
+    92: devedeset druga
+    93: devedeset treća
+    94: devedeset četvrta
+    95: devedeset peta
+    96: devedeset šesta
+    97: devedeset sedma
+    98: devedeset osma
+    99: devedeset deveta
+    100: stota
+    321: tristo dvadeset prva
+    322: tristo dvadeset druga
+    323: tristo dvadeset treća
+    1141: tisuću sto četrdeset prva
+    1142: tisuću sto četrdeset druga
+    1143: tisuću sto četrdeset treća
+    10311: deset tisuća tristo jedanaesta
+    138400: sto trideset i osam tisuća četiristota
 OrdinalRules:
   digits-ordinal:
     -1141: "−1.141."

@@ -1,0 +1,360 @@
+---
+:ur:
+  :rbnf:
+    :grouping:
+    - :type: SpelloutRules
+      :ruleset:
+      - :type: spellout-numbering-year
+        :rules:
+        - :value: x.x
+          :rule: "=0.0=;"
+        - :value: 0
+          :rule: "=%spellout-numbering=;"
+      - :type: spellout-numbering
+        :rules:
+        - :value: Inf
+          :rule: لامحدود;
+        - :value: 0
+          :rule: "=%spellout-cardinal=;"
+      - :type: spellout-cardinal
+        :rules:
+        - :value: "-x"
+          :rule: منفی >>;
+        - :value: x.x
+          :rule: "<< اعشاریہ >>;"
+        - :value: Inf
+          :rule: لامحدود;
+        - :value: 0
+          :rule: صفر;
+        - :value: 1
+          :rule: ایک;
+        - :value: 2
+          :rule: دو;
+        - :value: 3
+          :rule: تین;
+        - :value: 4
+          :rule: چار;
+        - :value: 5
+          :rule: پانچ;
+        - :value: 6
+          :rule: چھ;
+        - :value: 7
+          :rule: سات;
+        - :value: 8
+          :rule: آٹھ;
+        - :value: 9
+          :rule: نو;
+        - :value: 10
+          :rule: دس;
+        - :value: 11
+          :rule: گیارہ;
+        - :value: 12
+          :rule: بارہ;
+        - :value: 13
+          :rule: تیرہ;
+        - :value: 14
+          :rule: چودہ;
+        - :value: 15
+          :rule: پندرہ;
+        - :value: 16
+          :rule: سولہ;
+        - :value: 17
+          :rule: سترہ;
+        - :value: 18
+          :rule: اٹھارہ;
+        - :value: 19
+          :rule: انیس;
+        - :value: 20
+          :rule: بیس;
+        - :value: 21
+          :rule: اکیس;
+        - :value: 22
+          :rule: بائیس;
+        - :value: 23
+          :rule: تئیس;
+        - :value: 24
+          :rule: چوبیس;
+        - :value: 25
+          :rule: پچیس;
+        - :value: 26
+          :rule: چھبیس;
+        - :value: 27
+          :rule: ستائیس;
+        - :value: 28
+          :rule: اٹھائیس;
+        - :value: 29
+          :rule: انتیس;
+        - :value: 30
+          :rule: تیس;
+        - :value: 31
+          :rule: اکتیس;
+        - :value: 32
+          :rule: بتیس;
+        - :value: 33
+          :rule: تینتیس;
+        - :value: 34
+          :rule: چونتیس;
+        - :value: 35
+          :rule: پینتیس;
+        - :value: 36
+          :rule: چھتیس;
+        - :value: 37
+          :rule: سینتیس;
+        - :value: 38
+          :rule: اڑتیس;
+        - :value: 39
+          :rule: انتالیس;
+        - :value: 40
+          :rule: چالیس;
+        - :value: 41
+          :rule: اکتالیس;
+        - :value: 42
+          :rule: بیالیس;
+        - :value: 43
+          :rule: تینتالیس;
+        - :value: 44
+          :rule: چوالیس;
+        - :value: 45
+          :rule: پینتالیس;
+        - :value: 46
+          :rule: چھیالیس;
+        - :value: 47
+          :rule: سینتالیس;
+        - :value: 48
+          :rule: اڑتالیس;
+        - :value: 49
+          :rule: انچاس;
+        - :value: 50
+          :rule: پچاس;
+        - :value: 51
+          :rule: اکیاون;
+        - :value: 52
+          :rule: باون;
+        - :value: 53
+          :rule: تریپن;
+        - :value: 54
+          :rule: چون;
+        - :value: 55
+          :rule: پچپن;
+        - :value: 56
+          :rule: چھپن;
+        - :value: 57
+          :rule: ستاون;
+        - :value: 58
+          :rule: اٹھاون;
+        - :value: 59
+          :rule: انسٹھ;
+        - :value: 60
+          :rule: ساٹھ;
+        - :value: 61
+          :rule: اکسٹھ;
+        - :value: 62
+          :rule: باسٹھ;
+        - :value: 63
+          :rule: تریسٹھ;
+        - :value: 64
+          :rule: چونسٹھ;
+        - :value: 65
+          :rule: پینسٹھ;
+        - :value: 66
+          :rule: چھیاسٹھ;
+        - :value: 67
+          :rule: سڑسٹھ;
+        - :value: 68
+          :rule: اڑسٹھ;
+        - :value: 69
+          :rule: انہتر;
+        - :value: 70
+          :rule: ستر;
+        - :value: 71
+          :rule: اکہتر;
+        - :value: 72
+          :rule: بہتر;
+        - :value: 73
+          :rule: تہتر;
+        - :value: 74
+          :rule: چوہتر;
+        - :value: 75
+          :rule: پچہتر;
+        - :value: 76
+          :rule: چھہتر;
+        - :value: 77
+          :rule: ستہتر;
+        - :value: 78
+          :rule: اٹھہتر;
+        - :value: 79
+          :rule: انیاسی;
+        - :value: 80
+          :rule: اسی;
+        - :value: 81
+          :rule: اکیاسی;
+        - :value: 82
+          :rule: بیاسی;
+        - :value: 83
+          :rule: تراسی;
+        - :value: 84
+          :rule: چوراسی;
+        - :value: 85
+          :rule: پچاسی;
+        - :value: 86
+          :rule: چھیاسی;
+        - :value: 87
+          :rule: ستاسی;
+        - :value: 88
+          :rule: اٹھاسی;
+        - :value: 89
+          :rule: نواسی;
+        - :value: 90
+          :rule: نوے;
+        - :value: 91
+          :rule: اکیانوے;
+        - :value: 92
+          :rule: بانوے;
+        - :value: 93
+          :rule: ترانوے;
+        - :value: 94
+          :rule: چورانوے;
+        - :value: 95
+          :rule: پچانوے;
+        - :value: 96
+          :rule: چھیانوے;
+        - :value: 97
+          :rule: ستانوے;
+        - :value: 98
+          :rule: اٹھانوے;
+        - :value: 99
+          :rule: ننانوے;
+        - :value: 100
+          :rule: "<< سو[ >>];"
+        - :value: 1000
+          :rule: "<< ہزار[ >>];"
+        - :value: 100000
+          :rule: "<< لاکھ[ >>];"
+        - :value: 10000000
+          :rule: "<< کروڑ[ >>];"
+        - :value: 1000000000
+          :rule: "<< ارب[ >>];"
+        - :value: 100000000000
+          :rule: "<< کھرب[ >>];"
+        - :value: 1000000000000000000
+          :rule: "=#,##,##0=;"
+      - :type: spellout-ordinal-masculine
+        :rules:
+        - :value: "-x"
+          :rule: منفی >>;
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: Inf
+          :rule: لامحدودواں;
+        - :value: 0
+          :rule: صفرواں;
+        - :value: 1
+          :rule: پہلا;
+        - :value: 2
+          :rule: دوسرا;
+        - :value: 3
+          :rule: تیسرا;
+        - :value: 4
+          :rule: چوتھا;
+        - :value: 5
+          :rule: پانچواں;
+        - :value: 6
+          :rule: چھٹا;
+        - :value: 7
+          :rule: ساتواں;
+        - :value: 8
+          :rule: آٹھواں;
+        - :value: 9
+          :rule: نواں;
+        - :value: 10
+          :rule: "=%spellout-cardinal=واں;"
+      - :type: spellout-ordinal-masculine-oblique
+        :rules:
+        - :value: "-x"
+          :rule: منفی >>;
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: Inf
+          :rule: لامحدودویں;
+        - :value: 0
+          :rule: صفرویں;
+        - :value: 1
+          :rule: پہلے;
+        - :value: 2
+          :rule: دوسرے;
+        - :value: 3
+          :rule: تیسرے;
+        - :value: 4
+          :rule: چوتھے;
+        - :value: 5
+          :rule: پانچویں;
+        - :value: 6
+          :rule: چھٹے;
+        - :value: 7
+          :rule: ساتویں;
+        - :value: 8
+          :rule: آٹھویں;
+        - :value: 9
+          :rule: نویں;
+        - :value: 10
+          :rule: "=%spellout-cardinal=ویں;"
+      - :type: spellout-ordinal-feminine
+        :rules:
+        - :value: "-x"
+          :rule: منفی >>;
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: Inf
+          :rule: لامحدودویں;
+        - :value: 0
+          :rule: صفرویں;
+        - :value: 1
+          :rule: پہلی;
+        - :value: 2
+          :rule: دوسری;
+        - :value: 3
+          :rule: تیسری;
+        - :value: 4
+          :rule: چوتھی;
+        - :value: 5
+          :rule: پانچویں;
+        - :value: 6
+          :rule: چھٹی;
+        - :value: 7
+          :rule: ساتویں;
+        - :value: 8
+          :rule: آٹھویں;
+        - :value: 9
+          :rule: نویں;
+        - :value: 10
+          :rule: "=%spellout-cardinal=ویں;"
+    - :type: OrdinalRules
+      :ruleset:
+      - :type: digits-ordinal-masculine
+        :rules:
+        - :value: "-x"
+          :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: 0
+          :rule: "=#,##,##0=واں;"
+      - :type: digits-ordinal-masculine-oblique
+        :rules:
+        - :value: "-x"
+          :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: 0
+          :rule: "=#,##,##0=ویں;"
+      - :type: digits-ordinal-feminine
+        :rules:
+        - :value: "-x"
+          :rule: "−>>;"
+        - :value: x.x
+          :rule: "=#,##,##0.0=;"
+        - :value: 0
+          :rule: "=#,##,##0=ویں;"
+      - :type: digits-ordinal
+        :rules:
+        - :value: 0
+          :rule: "=%digits-ordinal-masculine=;"
