@@ -379,7 +379,7 @@ module TwitterCldr
       end
 
       def combining_class_for(cp)
-        combining_class_cache[cp] ||= TwitterCldr::Shared::CodePoint.get(cp).combining_class
+        combining_class_cache[cp] ||= TwitterCldr::Shared::CodePoint.get(cp)&.combining_class || "0"
       end
 
       def combining_class_cache

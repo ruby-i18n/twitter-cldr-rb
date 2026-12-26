@@ -213,6 +213,8 @@ module TwitterCldr
       end
 
       def execute
+        FileUtils.rm_rf(params[:output_path])
+
         dump_root
         dump_locales
       end
