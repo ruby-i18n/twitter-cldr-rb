@@ -1,5 +1,10 @@
 # TwitterCldr Changelog
 
+### 6.15.1 (Dec 26th, 2026)
+* Fix date formatting in en-GB and other locales based on en.
+  - Merging the entire ancestor chain without filtering out "alt" nodes resulted in the last node winning.
+  - Resulted in en-GB and others suddenly adopting a 12-hour clock, which is incorrect.
+
 ### 6.15.0 (Dec 11th, 2026)
 * Upgrade to CLDR v48.2, ICU 78.3, and Unicode v17.0.0.
 * Add BigDecimal as a dependency (@noraj, #4)
