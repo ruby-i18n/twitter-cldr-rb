@@ -5,10 +5,10 @@
       :generic: "+HH:mm;−HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}tid"
       :daylight: "{0} (sommartid)"
@@ -201,9 +201,6 @@
       :city: Addis Abeba
     :Europe/Helsinki:
       :city: Helsingfors
-    :Europe/London:
-      :long:
-        :daylight: brittisk sommartid
     :America/Thule:
       :city: Qaanaaq
     :Europe/Athens:
@@ -212,9 +209,6 @@
       :city: Sydgeorgien
     :Asia/Hong_Kong:
       :city: Hongkong
-    :Europe/Dublin:
-      :long:
-        :daylight: irländsk sommartid
     :Asia/Baghdad:
       :city: Bagdad
     :Asia/Tehran:
@@ -288,6 +282,14 @@
     :Europe/Vatican:
       :city: Vatikanen
   :metazones:
+    :British:
+      :long:
+        :generic: brittisk tid
+        :daylight: brittisk sommartid
+    :Irish:
+      :long:
+        :generic: irländsk tid
+        :daylight: irländsk normaltid
     :Acre:
       :long:
         :generic: västbrasiliansk tid
@@ -313,11 +315,6 @@
         :generic: Alaskatid
         :standard: Alaska, normaltid
         :daylight: Alaska, sommartid
-    :Almaty:
-      :long:
-        :generic: Almatytid
-        :standard: Almatynormaltid
-        :daylight: Almatysommartid
     :Amazon:
       :long:
         :generic: Amazonastid
@@ -353,16 +350,6 @@
         :generic: Apiatid
         :standard: Apia, normaltid
         :daylight: Apia, sommartid
-    :Aqtau:
-      :long:
-        :generic: Aqtautid
-        :standard: Aqtaunormaltid
-        :daylight: Aqtausommartid
-    :Aqtobe:
-      :long:
-        :generic: Aqtöbetid
-        :standard: Aqtöbenormaltid
-        :daylight: Aqtöbesommartid
     :Arabian:
       :long:
         :generic: saudiarabisk tid
@@ -566,6 +553,11 @@
         :standard: Greenwichtid
       :short:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: grönländsk tid
+        :standard: grönländsk normaltid
+        :daylight: grönländsk sommartid
     :Greenland_Eastern:
       :long:
         :generic: östgrönländsk tid
@@ -576,9 +568,6 @@
         :generic: västgrönländsk tid
         :standard: västgrönländsk normaltid
         :daylight: västgrönländsk sommartid
-    :Guam:
-      :long:
-        :standard: Guamtid
     :Gulf:
       :long:
         :standard: Persiska vikentid
@@ -644,8 +633,8 @@
     :Kamchatka:
       :long:
         :generic: Kamtjatkatid
-        :standard: Kamtjatkanormaltid
-        :daylight: Kamtjatkasommartid
+        :standard: Kamtjatka, normaltid
+        :daylight: Kamtjatka, sommartid
     :Kazakhstan:
       :long:
         :standard: kazakstansk tid
@@ -671,9 +660,6 @@
     :Kyrgystan:
       :long:
         :standard: kirgizisk tid
-    :Lanka:
-      :long:
-        :standard: Sri Lankatid
     :Line_Islands:
       :long:
         :standard: Lineöarnas tid
@@ -682,11 +668,6 @@
         :generic: Lord Howetid
         :standard: Lord Howe, normaltid
         :daylight: Lord Howe, sommartid
-    :Macau:
-      :long:
-        :generic: Macaotid
-        :standard: Macaonormaltid
-        :daylight: Macaosommartid
     :Magadan:
       :long:
         :generic: Magadantid
@@ -764,9 +745,6 @@
         :generic: Fernando de Noronhatid
         :standard: Fernando de Noronha, normaltid
         :daylight: Fernando de Noronha, sommartid
-    :North_Mariana:
-      :long:
-        :standard: Nordmarianernas tid
     :Novosibirsk:
       :long:
         :generic: Novosibirsktid
@@ -820,11 +798,6 @@
     :Pyongyang:
       :long:
         :standard: Pyongyangtid
-    :Qyzylorda:
-      :long:
-        :generic: Qyzylordatid
-        :standard: Qyzylordanormaltid
-        :daylight: Qyzylordasommartid
     :Reunion:
       :long:
         :standard: Réuniontid
@@ -839,13 +812,11 @@
     :Samara:
       :long:
         :generic: Samaratid
-        :standard: Samaranormaltid
-        :daylight: Samarasommartid
+        :standard: Samara, normaltid
+        :daylight: Samara, sommartid
     :Samoa:
       :long:
-        :generic: samoansk tid
         :standard: samoansk normaltid
-        :daylight: samoansk sommartid
     :Seychelles:
       :long:
         :standard: Seychellernatid
@@ -904,6 +875,9 @@
         :generic: uruguayansk tid
         :standard: uruguayansk normaltid
         :daylight: uruguayansk sommartid
+    :Urumqi:
+      :long:
+        :standard: Ürümqitid
     :Uzbekistan:
       :long:
         :generic: uzbekisk tid

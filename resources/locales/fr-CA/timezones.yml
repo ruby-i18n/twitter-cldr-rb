@@ -5,10 +5,10 @@
       :generic: "+HH:mm;−HH:mm"
     :gmt_formats:
       :generic: UTC{0}
-    :gmt_zero_formats:
-      :generic: UTC
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: 'heure : {0}'
       :daylight: "{0} (heure avancée)"
@@ -220,8 +220,6 @@
     :Pacific/Fiji:
       :city: Fidji
     :Europe/London:
-      :long:
-        :daylight: heure avancée britannique
       :city: Londres
     :America/Grenada:
       :city: Grenade
@@ -237,9 +235,6 @@
       :city: Géorgie du Sud
     :Asia/Makassar:
       :city: Macassar
-    :Europe/Dublin:
-      :long:
-        :daylight: heure avancée irlandaise
     :Asia/Jerusalem:
       :city: Jérusalem
     :Europe/Isle_of_Man:
@@ -355,6 +350,14 @@
     :Asia/Thimphu:
       :city: Thimphou
   :metazones:
+    :British:
+      :long:
+        :generic: heure britannique
+        :daylight: heure avancée britannique
+    :Irish:
+      :long:
+        :generic: heure irlandaise
+        :daylight: heure avancée irlandaise
     :Acre:
       :long:
         :generic: heure de l’Acre
@@ -380,11 +383,6 @@
         :generic: heure de l’Alaska
         :standard: heure normale de l’Alaska
         :daylight: heure avancée de l’Alaska
-    :Almaty:
-      :long:
-        :generic: heure d’Alma Ata
-        :standard: heure normale d’Alma Ata
-        :daylight: heure avancée d’Alma Ata
     :Amazon:
       :long:
         :generic: heure de l’Amazonie
@@ -433,19 +431,9 @@
         :daylight: heure avancée d’Anadyr
     :Apia:
       :long:
-        :generic: heure d’Apia
-        :standard: heure normale d’Apia
+        :generic: heure des Samoa occidentales
+        :standard: heure normale des Samoa occidentales
         :daylight: heure avancée d’Apia
-    :Aqtau:
-      :long:
-        :generic: heure d’Aktaou
-        :standard: heure normale d’Aktaou
-        :daylight: heure avancée d’Aktaou
-    :Aqtobe:
-      :long:
-        :generic: heure d’Aqtöbe
-        :standard: heure normale d’Aqtöbe
-        :daylight: heure avancée d’Aqtöbe
     :Arabian:
       :long:
         :generic: heure de l’Arabie
@@ -636,6 +624,13 @@
     :GMT:
       :long:
         :standard: heure moyenne de Greenwich
+      :short:
+        :standard: GMT
+    :Greenland:
+      :long:
+        :generic: heure du Groenland
+        :standard: heure normale du Groenland
+        :daylight: heure avancée du Groenland
     :Greenland_Eastern:
       :long:
         :generic: heure de l’Est du Groenland
@@ -646,9 +641,6 @@
         :generic: heure de l’Ouest du Groenland
         :standard: heure normale de l’Ouest du Groenland
         :daylight: heure avancée de l’Ouest du Groenland
-    :Guam:
-      :long:
-        :standard: heure de Guam
     :Gulf:
       :long:
         :standard: heure du Golfe
@@ -657,7 +649,7 @@
         :standard: heure du Guyana
     :Hawaii:
       :long:
-        :standard: heure normale d’Hawaï-Aléoutiennes
+        :standard: heure d’Hawaï
     :Hawaii_Aleutian:
       :long:
         :generic: heure d’Hawaï-Aléoutiennes
@@ -713,8 +705,8 @@
         :daylight: heure avancée du Japon
     :Kamchatka:
       :long:
-        :generic: heure de Petropavlovsk-Kamchatski
-        :standard: heure normale de Petropavlovsk-Kamchatski
+        :generic: heure du Kamtchatka
+        :standard: heure normale du Kamtchatka
         :daylight: heure avancée de Petropavlovsk-Kamchatski
     :Kazakhstan:
       :long:
@@ -830,9 +822,6 @@
         :generic: heure de Fernando de Noronha
         :standard: heure normale de Fernando de Noronha
         :daylight: heure avancée de Fernando de Noronha
-    :North_Mariana:
-      :long:
-        :standard: heure des îles Mariannes du Nord
     :Novosibirsk:
       :long:
         :generic: heure de Novossibirsk
@@ -908,9 +897,7 @@
         :daylight: heure d’été de Samara
     :Samoa:
       :long:
-        :generic: heure des Samoa
         :standard: heure normale des Samoa
-        :daylight: heure avancée des Samoa
     :Seychelles:
       :long:
         :standard: heure des Seychelles
@@ -955,7 +942,7 @@
       :long:
         :generic: heure de Turquie
         :standard: heure normale de Turquie
-        :daylight: heure avancée de Turquie
+        :daylight: heure d’été de Turquie
     :Turkmenistan:
       :long:
         :generic: heure du Turkménistan
@@ -969,6 +956,9 @@
         :generic: heure de l’Uruguay
         :standard: heure normale de l’Uruguay
         :daylight: heure avancée de l’Uruguay
+    :Urumqi:
+      :long:
+        :standard: heure d’Ürümqi
     :Uzbekistan:
       :long:
         :generic: heure de l’Ouzbékistan

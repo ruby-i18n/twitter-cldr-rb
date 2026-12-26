@@ -2079,7 +2079,7 @@ America/Costa_Rica:
   :ZONE_ID_SHORT: crsjo
   :EXEMPLAR_LOCATION: Kosta Rika
 America/Coyhaique:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: Coyhaique Saati
@@ -3948,13 +3948,13 @@ America/Puerto_Rico:
   :ZONE_ID_SHORT: prsju
   :EXEMPLAR_LOCATION: Porto Riko
 America/Punta_Arenas:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: Punta Arenas Saati
-  :GENERIC_LONG: Punta Arenas Saati
+  :GENERIC_LONG: Şili Saati
   :GENERIC_SHORT: Punta Arenas Saati
-  :SPECIFIC_LONG: GMT-03:00
+  :SPECIFIC_LONG: Şili Yaz Saati
   :SPECIFIC_SHORT: GMT-3
   :ISO_BASIC_SHORT: "-03"
   :ISO_BASIC_LOCAL_SHORT: "-03"
@@ -5740,7 +5740,7 @@ Asia/Istanbul:
   :GENERIC_LONG: Türkiye Standart Saati
   :GENERIC_SHORT: TSİ
   :SPECIFIC_LONG: Türkiye Standart Saati
-  :SPECIFIC_SHORT: GMT+3
+  :SPECIFIC_SHORT: TSİ
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
   :ISO_BASIC_FIXED: "+0300"
@@ -5886,7 +5886,7 @@ Asia/Kashgar:
   :GENERIC_LOCATION: Urumçi Saati
   :GENERIC_LONG: Urumçi Saati
   :GENERIC_SHORT: Urumçi Saati
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: Urumçi Saati
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -6513,9 +6513,9 @@ Asia/Samarkand:
   :offset: 18000000
   :LOCALIZED_GMT: GMT+05:00
   :LOCALIZED_GMT_SHORT: GMT+5
-  :GENERIC_LOCATION: Semerkand Saati
+  :GENERIC_LOCATION: Semerkant Saati
   :GENERIC_LONG: Özbekistan Standart Saati
-  :GENERIC_SHORT: Semerkand Saati
+  :GENERIC_SHORT: Semerkant Saati
   :SPECIFIC_LONG: Özbekistan Standart Saati
   :SPECIFIC_SHORT: GMT+5
   :ISO_BASIC_SHORT: "+05"
@@ -6529,7 +6529,7 @@ Asia/Samarkand:
   :ISO_EXTENDED_FULL: "+05:00"
   :ISO_EXTENDED_LOCAL_FULL: "+05:00"
   :ZONE_ID_SHORT: uzskd
-  :EXEMPLAR_LOCATION: Semerkand
+  :EXEMPLAR_LOCATION: Semerkant
 Asia/Seoul:
   :offset: 32400000
   :LOCALIZED_GMT: GMT+09:00
@@ -6873,7 +6873,7 @@ Asia/Urumqi:
   :GENERIC_LOCATION: Urumçi Saati
   :GENERIC_LONG: Urumçi Saati
   :GENERIC_SHORT: Urumçi Saati
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: Urumçi Saati
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -7878,10 +7878,10 @@ CST6CDT:
   :offset: -21600000
   :LOCALIZED_GMT: GMT-06:00
   :LOCALIZED_GMT_SHORT: GMT-6
-  :GENERIC_LOCATION: Chicago Saati
-  :GENERIC_LONG: Kuzey Amerika Merkezi Saati
-  :GENERIC_SHORT: Chicago Saati
-  :SPECIFIC_LONG: Kuzey Amerika Merkezi Standart Saati
+  :GENERIC_LOCATION: GMT-06:00
+  :GENERIC_LONG: GMT-06:00
+  :GENERIC_SHORT: GMT-6
+  :SPECIFIC_LONG: GMT-06:00
   :SPECIFIC_SHORT: GMT-6
   :ISO_BASIC_SHORT: "-06"
   :ISO_BASIC_LOCAL_SHORT: "-06"
@@ -7893,8 +7893,8 @@ CST6CDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-06:00"
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
-  :ZONE_ID_SHORT: uschi
-  :EXEMPLAR_LOCATION: Chicago
+  :ZONE_ID_SHORT: cst6cdt
+  :EXEMPLAR_LOCATION: Bilinmeyen Şehir
 Canada/Atlantic:
   :offset: -14400000
   :LOCALIZED_GMT: GMT-04:00
@@ -8172,10 +8172,10 @@ EST5EDT:
   :offset: -18000000
   :LOCALIZED_GMT: GMT-05:00
   :LOCALIZED_GMT_SHORT: GMT-5
-  :GENERIC_LOCATION: New York Saati
-  :GENERIC_LONG: Kuzey Amerika Doğu Saati
-  :GENERIC_SHORT: New York Saati
-  :SPECIFIC_LONG: Kuzey Amerika Doğu Standart Saati
+  :GENERIC_LOCATION: GMT-05:00
+  :GENERIC_LONG: GMT-05:00
+  :GENERIC_SHORT: GMT-5
+  :SPECIFIC_LONG: GMT-05:00
   :SPECIFIC_SHORT: GMT-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -8187,8 +8187,8 @@ EST5EDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-05:00"
   :ISO_EXTENDED_FULL: "-05:00"
   :ISO_EXTENDED_LOCAL_FULL: "-05:00"
-  :ZONE_ID_SHORT: usnyc
-  :EXEMPLAR_LOCATION: New York
+  :ZONE_ID_SHORT: est5edt
+  :EXEMPLAR_LOCATION: Bilinmeyen Şehir
 Egypt:
   :offset: 7200000
   :LOCALIZED_GMT: GMT+02:00
@@ -8217,7 +8217,7 @@ Eire:
   :GENERIC_LOCATION: İrlanda Saati
   :GENERIC_LONG: İrlanda Saati
   :GENERIC_SHORT: İrlanda Saati
-  :SPECIFIC_LONG: Greenwich Ortalama Saati
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9055,9 +9055,9 @@ Europe/Belfast:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Birleşik Krallık Saati
-  :GENERIC_LONG: Birleşik Krallık Saati
+  :GENERIC_LONG: İngiltere Saati
   :GENERIC_SHORT: Birleşik Krallık Saati
-  :SPECIFIC_LONG: Greenwich Ortalama Saati
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9267,7 +9267,7 @@ Europe/Dublin:
   :GENERIC_LOCATION: İrlanda Saati
   :GENERIC_LONG: İrlanda Saati
   :GENERIC_SHORT: İrlanda Saati
-  :SPECIFIC_LONG: Greenwich Ortalama Saati
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9307,9 +9307,9 @@ Europe/Guernsey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Guernsey Saati
-  :GENERIC_LONG: Guernsey Saati
+  :GENERIC_LONG: İngiltere Saati
   :GENERIC_SHORT: Guernsey Saati
-  :SPECIFIC_LONG: Greenwich Ortalama Saati
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9349,9 +9349,9 @@ Europe/Isle_of_Man:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Man Adası Saati
-  :GENERIC_LONG: Man Adası Saati
+  :GENERIC_LONG: İngiltere Saati
   :GENERIC_SHORT: Man Adası Saati
-  :SPECIFIC_LONG: Greenwich Ortalama Saati
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9373,7 +9373,7 @@ Europe/Istanbul:
   :GENERIC_LONG: Türkiye Standart Saati
   :GENERIC_SHORT: TSİ
   :SPECIFIC_LONG: Türkiye Standart Saati
-  :SPECIFIC_SHORT: GMT+3
+  :SPECIFIC_SHORT: TSİ
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
   :ISO_BASIC_FIXED: "+0300"
@@ -9391,9 +9391,9 @@ Europe/Jersey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Jersey Saati
-  :GENERIC_LONG: Jersey Saati
+  :GENERIC_LONG: İngiltere Saati
   :GENERIC_SHORT: Jersey Saati
-  :SPECIFIC_LONG: Greenwich Ortalama Saati
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9538,9 +9538,9 @@ Europe/London:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Birleşik Krallık Saati
-  :GENERIC_LONG: Birleşik Krallık Saati
+  :GENERIC_LONG: İngiltere Saati
   :GENERIC_SHORT: Birleşik Krallık Saati
-  :SPECIFIC_LONG: Greenwich Ortalama Saati
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10315,9 +10315,9 @@ GB:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Birleşik Krallık Saati
-  :GENERIC_LONG: Birleşik Krallık Saati
+  :GENERIC_LONG: İngiltere Saati
   :GENERIC_SHORT: Birleşik Krallık Saati
-  :SPECIFIC_LONG: Greenwich Ortalama Saati
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10336,9 +10336,9 @@ GB-Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Birleşik Krallık Saati
-  :GENERIC_LONG: Birleşik Krallık Saati
+  :GENERIC_LONG: İngiltere Saati
   :GENERIC_SHORT: Birleşik Krallık Saati
-  :SPECIFIC_LONG: Greenwich Ortalama Saati
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10462,9 +10462,9 @@ HST:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Honolulu Saati
-  :GENERIC_LONG: Hawaii-Aleut Standart Saati
+  :GENERIC_LONG: Hawaii Standart Saati
   :GENERIC_SHORT: Honolulu Saati
-  :SPECIFIC_LONG: Hawaii-Aleut Standart Saati
+  :SPECIFIC_LONG: Hawaii Standart Saati
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -10923,10 +10923,10 @@ MST7MDT:
   :offset: -25200000
   :LOCALIZED_GMT: GMT-07:00
   :LOCALIZED_GMT_SHORT: GMT-7
-  :GENERIC_LOCATION: Denver Saati
-  :GENERIC_LONG: Kuzey Amerika Dağ Saati
-  :GENERIC_SHORT: Denver Saati
-  :SPECIFIC_LONG: Kuzey Amerika Dağ Standart Saati
+  :GENERIC_LOCATION: GMT-07:00
+  :GENERIC_LONG: GMT-07:00
+  :GENERIC_SHORT: GMT-7
+  :SPECIFIC_LONG: GMT-07:00
   :SPECIFIC_SHORT: GMT-7
   :ISO_BASIC_SHORT: "-07"
   :ISO_BASIC_LOCAL_SHORT: "-07"
@@ -10938,8 +10938,8 @@ MST7MDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-07:00"
   :ISO_EXTENDED_FULL: "-07:00"
   :ISO_EXTENDED_LOCAL_FULL: "-07:00"
-  :ZONE_ID_SHORT: usden
-  :EXEMPLAR_LOCATION: Denver
+  :ZONE_ID_SHORT: mst7mdt
+  :EXEMPLAR_LOCATION: Bilinmeyen Şehir
 Mexico/BajaNorte:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
@@ -11091,10 +11091,10 @@ PST8PDT:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
   :LOCALIZED_GMT_SHORT: GMT-8
-  :GENERIC_LOCATION: Los Angeles Saati
-  :GENERIC_LONG: Kuzey Amerika Pasifik Saati
-  :GENERIC_SHORT: Los Angeles Saati
-  :SPECIFIC_LONG: Kuzey Amerika Pasifik Standart Saati
+  :GENERIC_LOCATION: GMT-08:00
+  :GENERIC_LONG: GMT-08:00
+  :GENERIC_SHORT: GMT-8
+  :SPECIFIC_LONG: GMT-08:00
   :SPECIFIC_SHORT: GMT-8
   :ISO_BASIC_SHORT: "-08"
   :ISO_BASIC_LOCAL_SHORT: "-08"
@@ -11106,8 +11106,8 @@ PST8PDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-08:00"
   :ISO_EXTENDED_FULL: "-08:00"
   :ISO_EXTENDED_LOCAL_FULL: "-08:00"
-  :ZONE_ID_SHORT: uslax
-  :EXEMPLAR_LOCATION: Los Angeles
+  :ZONE_ID_SHORT: pst8pdt
+  :EXEMPLAR_LOCATION: Bilinmeyen Şehir
 Pacific/Apia:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+14:00
@@ -11428,9 +11428,9 @@ Pacific/Honolulu:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Honolulu Saati
-  :GENERIC_LONG: Hawaii-Aleut Standart Saati
+  :GENERIC_LONG: Hawaii Standart Saati
   :GENERIC_SHORT: Honolulu Saati
-  :SPECIFIC_LONG: Hawaii-Aleut Standart Saati
+  :SPECIFIC_LONG: Hawaii Standart Saati
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -11449,9 +11449,9 @@ Pacific/Johnston:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Honolulu Saati
-  :GENERIC_LONG: Hawaii-Aleut Standart Saati
+  :GENERIC_LONG: Hawaii Standart Saati
   :GENERIC_SHORT: Honolulu Saati
-  :SPECIFIC_LONG: Hawaii-Aleut Standart Saati
+  :SPECIFIC_LONG: Hawaii Standart Saati
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -12145,7 +12145,7 @@ Turkey:
   :GENERIC_LONG: Türkiye Standart Saati
   :GENERIC_SHORT: TSİ
   :SPECIFIC_LONG: Türkiye Standart Saati
-  :SPECIFIC_SHORT: GMT+3
+  :SPECIFIC_SHORT: TSİ
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
   :ISO_BASIC_FIXED: "+0300"
@@ -12310,9 +12310,9 @@ US/Hawaii:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Honolulu Saati
-  :GENERIC_LONG: Hawaii-Aleut Standart Saati
+  :GENERIC_LONG: Hawaii Standart Saati
   :GENERIC_SHORT: Honolulu Saati
-  :SPECIFIC_LONG: Hawaii-Aleut Standart Saati
+  :SPECIFIC_LONG: Hawaii Standart Saati
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"

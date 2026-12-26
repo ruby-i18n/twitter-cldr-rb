@@ -2079,7 +2079,7 @@ America/Costa_Rica:
   :ZONE_ID_SHORT: crsjo
   :EXEMPLAR_LOCATION: Kostarika
 America/Coyhaique:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: časové pásmo Coyhaique
@@ -3948,13 +3948,13 @@ America/Puerto_Rico:
   :ZONE_ID_SHORT: prsju
   :EXEMPLAR_LOCATION: Portoriko
 America/Punta_Arenas:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: časové pásmo Punta Arenas
-  :GENERIC_LONG: časové pásmo Punta Arenas
+  :GENERIC_LONG: čilský čas
   :GENERIC_SHORT: časové pásmo Punta Arenas
-  :SPECIFIC_LONG: GMT-03:00
+  :SPECIFIC_LONG: čilský letný čas
   :SPECIFIC_SHORT: GMT-3
   :ISO_BASIC_SHORT: "-03"
   :ISO_BASIC_LOCAL_SHORT: "-03"
@@ -5023,9 +5023,9 @@ Asia/Anadyr:
   :LOCALIZED_GMT: GMT+12:00
   :LOCALIZED_GMT_SHORT: GMT+12
   :GENERIC_LOCATION: časové pásmo Anadyr
-  :GENERIC_LONG: Petropavlovsk-Kamčatský štandardný čas
+  :GENERIC_LONG: kamčatský štandardný čas
   :GENERIC_SHORT: časové pásmo Anadyr
-  :SPECIFIC_LONG: Petropavlovsk-Kamčatský štandardný čas
+  :SPECIFIC_LONG: kamčatský štandardný čas
   :SPECIFIC_SHORT: GMT+12
   :ISO_BASIC_SHORT: "+12"
   :ISO_BASIC_LOCAL_SHORT: "+12"
@@ -5737,9 +5737,9 @@ Asia/Istanbul:
   :LOCALIZED_GMT: GMT+03:00
   :LOCALIZED_GMT_SHORT: GMT+3
   :GENERIC_LOCATION: časové pásmo Turecko
-  :GENERIC_LONG: časové pásmo Turecko
+  :GENERIC_LONG: turecký štandardný čas
   :GENERIC_SHORT: časové pásmo Turecko
-  :SPECIFIC_LONG: GMT+03:00
+  :SPECIFIC_LONG: turecký štandardný čas
   :SPECIFIC_SHORT: GMT+3
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
@@ -5842,9 +5842,9 @@ Asia/Kamchatka:
   :LOCALIZED_GMT: GMT+12:00
   :LOCALIZED_GMT_SHORT: GMT+12
   :GENERIC_LOCATION: časové pásmo Kamčatka
-  :GENERIC_LONG: Petropavlovsk-Kamčatský štandardný čas
+  :GENERIC_LONG: kamčatský štandardný čas
   :GENERIC_SHORT: časové pásmo Kamčatka
-  :SPECIFIC_LONG: Petropavlovsk-Kamčatský štandardný čas
+  :SPECIFIC_LONG: kamčatský štandardný čas
   :SPECIFIC_SHORT: GMT+12
   :ISO_BASIC_SHORT: "+12"
   :ISO_BASIC_LOCAL_SHORT: "+12"
@@ -5884,9 +5884,9 @@ Asia/Kashgar:
   :LOCALIZED_GMT: GMT+06:00
   :LOCALIZED_GMT_SHORT: GMT+6
   :GENERIC_LOCATION: časové pásmo Urumči
-  :GENERIC_LONG: časové pásmo Urumči
+  :GENERIC_LONG: čas Urumči
   :GENERIC_SHORT: časové pásmo Urumči
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: čas Urumči
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -6871,9 +6871,9 @@ Asia/Urumqi:
   :LOCALIZED_GMT: GMT+06:00
   :LOCALIZED_GMT_SHORT: GMT+6
   :GENERIC_LOCATION: časové pásmo Urumči
-  :GENERIC_LONG: časové pásmo Urumči
+  :GENERIC_LONG: čas Urumči
   :GENERIC_SHORT: časové pásmo Urumči
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: čas Urumči
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -7878,10 +7878,10 @@ CST6CDT:
   :offset: -21600000
   :LOCALIZED_GMT: GMT-06:00
   :LOCALIZED_GMT_SHORT: GMT-6
-  :GENERIC_LOCATION: časové pásmo Chicago
-  :GENERIC_LONG: severoamerický centrálny čas
-  :GENERIC_SHORT: časové pásmo Chicago
-  :SPECIFIC_LONG: severoamerický centrálny štandardný čas
+  :GENERIC_LOCATION: GMT-06:00
+  :GENERIC_LONG: GMT-06:00
+  :GENERIC_SHORT: GMT-6
+  :SPECIFIC_LONG: GMT-06:00
   :SPECIFIC_SHORT: GMT-6
   :ISO_BASIC_SHORT: "-06"
   :ISO_BASIC_LOCAL_SHORT: "-06"
@@ -7893,8 +7893,8 @@ CST6CDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-06:00"
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
-  :ZONE_ID_SHORT: uschi
-  :EXEMPLAR_LOCATION: Chicago
+  :ZONE_ID_SHORT: cst6cdt
+  :EXEMPLAR_LOCATION: neznáme mesto
 Canada/Atlantic:
   :offset: -14400000
   :LOCALIZED_GMT: GMT-04:00
@@ -8172,10 +8172,10 @@ EST5EDT:
   :offset: -18000000
   :LOCALIZED_GMT: GMT-05:00
   :LOCALIZED_GMT_SHORT: GMT-5
-  :GENERIC_LOCATION: časové pásmo New York
-  :GENERIC_LONG: severoamerický východný čas
-  :GENERIC_SHORT: časové pásmo New York
-  :SPECIFIC_LONG: severoamerický východný štandardný čas
+  :GENERIC_LOCATION: GMT-05:00
+  :GENERIC_LONG: GMT-05:00
+  :GENERIC_SHORT: GMT-5
+  :SPECIFIC_LONG: GMT-05:00
   :SPECIFIC_SHORT: GMT-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -8187,8 +8187,8 @@ EST5EDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-05:00"
   :ISO_EXTENDED_FULL: "-05:00"
   :ISO_EXTENDED_LOCAL_FULL: "-05:00"
-  :ZONE_ID_SHORT: usnyc
-  :EXEMPLAR_LOCATION: New York
+  :ZONE_ID_SHORT: est5edt
+  :EXEMPLAR_LOCATION: neznáme mesto
 Egypt:
   :offset: 7200000
   :LOCALIZED_GMT: GMT+02:00
@@ -8215,9 +8215,9 @@ Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: časové pásmo Írsko
-  :GENERIC_LONG: časové pásmo Írsko
+  :GENERIC_LONG: írsky čas
   :GENERIC_SHORT: časové pásmo Írsko
-  :SPECIFIC_LONG: greenwichský čas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9013,9 +9013,9 @@ Europe/Astrakhan:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: časové pásmo Astrachán
-  :GENERIC_LONG: Samarský štandardný čas
+  :GENERIC_LONG: samarský štandardný čas
   :GENERIC_SHORT: časové pásmo Astrachán
-  :SPECIFIC_LONG: Samarský štandardný čas
+  :SPECIFIC_LONG: samarský štandardný čas
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -9055,9 +9055,9 @@ Europe/Belfast:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: časové pásmo Spojené kráľovstvo
-  :GENERIC_LONG: časové pásmo Spojené kráľovstvo
+  :GENERIC_LONG: britský čas
   :GENERIC_SHORT: časové pásmo Spojené kráľovstvo
-  :SPECIFIC_LONG: greenwichský čas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9265,9 +9265,9 @@ Europe/Dublin:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: časové pásmo Írsko
-  :GENERIC_LONG: časové pásmo Írsko
+  :GENERIC_LONG: írsky čas
   :GENERIC_SHORT: časové pásmo Írsko
-  :SPECIFIC_LONG: greenwichský čas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9307,9 +9307,9 @@ Europe/Guernsey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: časové pásmo Guernsey
-  :GENERIC_LONG: časové pásmo Guernsey
+  :GENERIC_LONG: britský čas
   :GENERIC_SHORT: časové pásmo Guernsey
-  :SPECIFIC_LONG: greenwichský čas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9349,9 +9349,9 @@ Europe/Isle_of_Man:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: časové pásmo Ostrov Man
-  :GENERIC_LONG: časové pásmo Ostrov Man
+  :GENERIC_LONG: britský čas
   :GENERIC_SHORT: časové pásmo Ostrov Man
-  :SPECIFIC_LONG: greenwichský čas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9370,9 +9370,9 @@ Europe/Istanbul:
   :LOCALIZED_GMT: GMT+03:00
   :LOCALIZED_GMT_SHORT: GMT+3
   :GENERIC_LOCATION: časové pásmo Turecko
-  :GENERIC_LONG: časové pásmo Turecko
+  :GENERIC_LONG: turecký štandardný čas
   :GENERIC_SHORT: časové pásmo Turecko
-  :SPECIFIC_LONG: GMT+03:00
+  :SPECIFIC_LONG: turecký štandardný čas
   :SPECIFIC_SHORT: GMT+3
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
@@ -9391,9 +9391,9 @@ Europe/Jersey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: časové pásmo Jersey
-  :GENERIC_LONG: časové pásmo Jersey
+  :GENERIC_LONG: britský čas
   :GENERIC_SHORT: časové pásmo Jersey
-  :SPECIFIC_LONG: greenwichský čas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9538,9 +9538,9 @@ Europe/London:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: časové pásmo Spojené kráľovstvo
-  :GENERIC_LONG: časové pásmo Spojené kráľovstvo
+  :GENERIC_LONG: britský čas
   :GENERIC_SHORT: časové pásmo Spojené kráľovstvo
-  :SPECIFIC_LONG: greenwichský čas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9853,9 +9853,9 @@ Europe/Samara:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: časové pásmo Samara
-  :GENERIC_LONG: Samarský štandardný čas
+  :GENERIC_LONG: samarský štandardný čas
   :GENERIC_SHORT: časové pásmo Samara
-  :SPECIFIC_LONG: Samarský štandardný čas
+  :SPECIFIC_LONG: samarský štandardný čas
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -9916,9 +9916,9 @@ Europe/Saratov:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: časové pásmo Saratov
-  :GENERIC_LONG: Samarský štandardný čas
+  :GENERIC_LONG: samarský štandardný čas
   :GENERIC_SHORT: časové pásmo Saratov
-  :SPECIFIC_LONG: Samarský štandardný čas
+  :SPECIFIC_LONG: samarský štandardný čas
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -10084,9 +10084,9 @@ Europe/Ulyanovsk:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: časové pásmo Uľjanovsk
-  :GENERIC_LONG: Samarský štandardný čas
+  :GENERIC_LONG: samarský štandardný čas
   :GENERIC_SHORT: časové pásmo Uľjanovsk
-  :SPECIFIC_LONG: Samarský štandardný čas
+  :SPECIFIC_LONG: samarský štandardný čas
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -10315,9 +10315,9 @@ GB:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: časové pásmo Spojené kráľovstvo
-  :GENERIC_LONG: časové pásmo Spojené kráľovstvo
+  :GENERIC_LONG: britský čas
   :GENERIC_SHORT: časové pásmo Spojené kráľovstvo
-  :SPECIFIC_LONG: greenwichský čas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10336,9 +10336,9 @@ GB-Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: časové pásmo Spojené kráľovstvo
-  :GENERIC_LONG: časové pásmo Spojené kráľovstvo
+  :GENERIC_LONG: britský čas
   :GENERIC_SHORT: časové pásmo Spojené kráľovstvo
-  :SPECIFIC_LONG: greenwichský čas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10462,9 +10462,9 @@ HST:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: časové pásmo Honolulu
-  :GENERIC_LONG: havajsko-aleutský štandardný čas
+  :GENERIC_LONG: havajský čas
   :GENERIC_SHORT: časové pásmo Honolulu
-  :SPECIFIC_LONG: havajsko-aleutský štandardný čas
+  :SPECIFIC_LONG: havajský čas
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -10923,10 +10923,10 @@ MST7MDT:
   :offset: -25200000
   :LOCALIZED_GMT: GMT-07:00
   :LOCALIZED_GMT_SHORT: GMT-7
-  :GENERIC_LOCATION: časové pásmo Denver
-  :GENERIC_LONG: severoamerický horský čas
-  :GENERIC_SHORT: časové pásmo Denver
-  :SPECIFIC_LONG: severoamerický horský štandardný čas
+  :GENERIC_LOCATION: GMT-07:00
+  :GENERIC_LONG: GMT-07:00
+  :GENERIC_SHORT: GMT-7
+  :SPECIFIC_LONG: GMT-07:00
   :SPECIFIC_SHORT: GMT-7
   :ISO_BASIC_SHORT: "-07"
   :ISO_BASIC_LOCAL_SHORT: "-07"
@@ -10938,8 +10938,8 @@ MST7MDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-07:00"
   :ISO_EXTENDED_FULL: "-07:00"
   :ISO_EXTENDED_LOCAL_FULL: "-07:00"
-  :ZONE_ID_SHORT: usden
-  :EXEMPLAR_LOCATION: Denver
+  :ZONE_ID_SHORT: mst7mdt
+  :EXEMPLAR_LOCATION: neznáme mesto
 Mexico/BajaNorte:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
@@ -11091,10 +11091,10 @@ PST8PDT:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
   :LOCALIZED_GMT_SHORT: GMT-8
-  :GENERIC_LOCATION: časové pásmo Los Angeles
-  :GENERIC_LONG: severoamerický tichomorský čas
-  :GENERIC_SHORT: časové pásmo Los Angeles
-  :SPECIFIC_LONG: severoamerický tichomorský štandardný čas
+  :GENERIC_LOCATION: GMT-08:00
+  :GENERIC_LONG: GMT-08:00
+  :GENERIC_SHORT: GMT-8
+  :SPECIFIC_LONG: GMT-08:00
   :SPECIFIC_SHORT: GMT-8
   :ISO_BASIC_SHORT: "-08"
   :ISO_BASIC_LOCAL_SHORT: "-08"
@@ -11106,8 +11106,8 @@ PST8PDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-08:00"
   :ISO_EXTENDED_FULL: "-08:00"
   :ISO_EXTENDED_LOCAL_FULL: "-08:00"
-  :ZONE_ID_SHORT: uslax
-  :EXEMPLAR_LOCATION: Los Angeles
+  :ZONE_ID_SHORT: pst8pdt
+  :EXEMPLAR_LOCATION: neznáme mesto
 Pacific/Apia:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+14:00
@@ -11428,9 +11428,9 @@ Pacific/Honolulu:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: časové pásmo Honolulu
-  :GENERIC_LONG: havajsko-aleutský štandardný čas
+  :GENERIC_LONG: havajský čas
   :GENERIC_SHORT: časové pásmo Honolulu
-  :SPECIFIC_LONG: havajsko-aleutský štandardný čas
+  :SPECIFIC_LONG: havajský čas
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -11449,9 +11449,9 @@ Pacific/Johnston:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: časové pásmo Honolulu
-  :GENERIC_LONG: havajsko-aleutský štandardný čas
+  :GENERIC_LONG: havajský čas
   :GENERIC_SHORT: časové pásmo Honolulu
-  :SPECIFIC_LONG: havajsko-aleutský štandardný čas
+  :SPECIFIC_LONG: havajský čas
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -12142,9 +12142,9 @@ Turkey:
   :LOCALIZED_GMT: GMT+03:00
   :LOCALIZED_GMT_SHORT: GMT+3
   :GENERIC_LOCATION: časové pásmo Turecko
-  :GENERIC_LONG: časové pásmo Turecko
+  :GENERIC_LONG: turecký štandardný čas
   :GENERIC_SHORT: časové pásmo Turecko
-  :SPECIFIC_LONG: GMT+03:00
+  :SPECIFIC_LONG: turecký štandardný čas
   :SPECIFIC_SHORT: GMT+3
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
@@ -12310,9 +12310,9 @@ US/Hawaii:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: časové pásmo Honolulu
-  :GENERIC_LONG: havajsko-aleutský štandardný čas
+  :GENERIC_LONG: havajský čas
   :GENERIC_SHORT: časové pásmo Honolulu
-  :SPECIFIC_LONG: havajsko-aleutský štandardný čas
+  :SPECIFIC_LONG: havajský čas
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"

@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: UTC{0}
-    :gmt_zero_formats:
-      :generic: UTC
     :gmt_unknown_formats:
       :generic: UTC+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: 'tempo: {0}'
       :daylight: "{0} (somera tempo)"
@@ -326,8 +326,6 @@
     :Africa/Libreville:
       :city: Librevilo
     :Europe/London:
-      :long:
-        :daylight: brita somera tempo
       :city: Londono
     :America/Grenada:
       :city: Grenado
@@ -374,8 +372,6 @@
     :Asia/Jakarta:
       :city: Ĝakarto
     :Europe/Dublin:
-      :long:
-        :daylight: irlanda norma tempo
       :city: Dublino
     :Asia/Jerusalem:
       :city: Jerusalemo
@@ -676,6 +672,19 @@
     :Africa/Harare:
       :city: Harareo
   :metazones:
+    :British:
+      :long:
+        :generic: brita tempo
+        :daylight: brita somera tempo
+    :Irish:
+      :long:
+        :generic: irlanda tempo
+        :daylight: irlanda norma tempo
+    :Acre:
+      :long:
+        :generic: 'tempo: Akro'
+        :standard: Akro (norma tempo)
+        :daylight: Akro (somera tempo)
     :Afghanistan:
       :long:
         :standard: afgana tempo
@@ -911,7 +920,12 @@
         :standard: gilbertinsula tempo
     :GMT:
       :long:
-        :standard: universala tempo kunordigita
+        :standard: grenviĉa meza tempo
+    :Greenland:
+      :long:
+        :generic: gronlanda tempo
+        :standard: gronlanda norma tempo
+        :daylight: gronlanda somera tempo
     :Greenland_Eastern:
       :long:
         :generic: orienta gronlanda tempo
@@ -930,7 +944,7 @@
         :standard: gujana tempo
     :Hawaii:
       :long:
-        :standard: Havajo-Aleutoj (norma tempo)
+        :standard: havaja tempo
     :Hawaii_Aleutian:
       :long:
         :generic: 'tempo: Havajo-Aleutoj'
@@ -984,6 +998,11 @@
         :generic: japana tempo
         :standard: japana norma tempo
         :daylight: japana somera tempo
+    :Kamchatka:
+      :long:
+        :generic: kamĉatka tempo
+        :standard: kamĉatka norma tempo
+        :daylight: kamĉatka somera tempo
     :Kazakhstan:
       :long:
         :standard: kazaĥa tempo
@@ -1158,11 +1177,14 @@
         :generic: saĥalena tempo
         :standard: saĥalena norma tempo
         :daylight: saĥalena somera tempo
+    :Samara:
+      :long:
+        :generic: 'tempo: Samara'
+        :standard: Samara (norma tempo)
+        :daylight: Samara (somera tempo)
     :Samoa:
       :long:
-        :generic: uson-samoa tempo
         :standard: uson-samoa norma tempo
-        :daylight: uson-samoa somera tempo
     :Seychelles:
       :long:
         :standard: sejŝela tempo
@@ -1203,6 +1225,11 @@
     :Truk:
       :long:
         :standard: 'tempo: Ĉuuk'
+    :Turkey:
+      :long:
+        :generic: turka tempo
+        :standard: turka norma tempo
+        :daylight: turka somera tempo
     :Turkmenistan:
       :long:
         :generic: turkmena tempo
@@ -1216,6 +1243,9 @@
         :generic: urugvaja tempo
         :standard: urugvaja norma tempo
         :daylight: urugvaja somera tempo
+    :Urumqi:
+      :long:
+        :standard: 'tempo: Urumĉio'
     :Uzbekistan:
       :long:
         :generic: uzbeka tempo

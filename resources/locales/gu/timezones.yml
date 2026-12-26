@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} સમય"
       :daylight: "{0} દિવસ સમય"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: લિબ્રેવિલે
     :Europe/London:
-      :long:
-        :daylight: બ્રિટિશ ગ્રીષ્મ સમય
       :city: લંડન
     :America/Grenada:
       :city: ગ્રેનેડા
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: જયાપુરા
     :Europe/Dublin:
-      :long:
-        :daylight: આઈરિશ માનક સમય
       :city: ડબલિન
     :Asia/Jerusalem:
       :city: જેરુસલેમ
@@ -864,6 +860,14 @@
     :Africa/Harare:
       :city: હરારે
   :metazones:
+    :British:
+      :long:
+        :generic: બ્રિટિશ સમય
+        :daylight: બ્રિટિશ ગ્રીષ્મ સમય
+    :Irish:
+      :long:
+        :generic: આઈરિશ સમય
+        :daylight: આઈરિશ માનક સમય
     :Acre:
       :long:
         :generic: એકર સમય
@@ -889,11 +893,6 @@
         :generic: અલાસ્કા સમય
         :standard: અલાસ્કા માનક સમય
         :daylight: અલાસ્કા દિવસ સમય
-    :Almaty:
-      :long:
-        :generic: અલ્માટી સમય
-        :standard: અલ્માટી પ્રમાણભૂત સમય
-        :daylight: અલ્માટી ગ્રીષ્મ સમય
     :Amazon:
       :long:
         :generic: એમેઝોન સમય
@@ -929,16 +928,6 @@
         :generic: એપિયા સમય
         :standard: એપિયા માનક સમય
         :daylight: એપિયા દિવસ સમય
-    :Aqtau:
-      :long:
-        :generic: અક્તાઉ સમય
-        :standard: અક્તાઉ પ્રમાણભૂત સમય
-        :daylight: અક્તાઉ ગ્રીષ્મ સમય
-    :Aqtobe:
-      :long:
-        :generic: ઍક્ટોબ સમય
-        :standard: ઍક્ટોબ પ્રમાણભૂત સમય
-        :daylight: ઍક્ટોબ ગ્રીષ્મ સમય
     :Arabian:
       :long:
         :generic: અરેબિયન સમય
@@ -1125,6 +1114,11 @@
     :GMT:
       :long:
         :standard: ગ્રીનવિચ મધ્યમ સમય
+    :Greenland:
+      :long:
+        :generic: ગ્રીનલૅન્ડ સમય
+        :standard: ગ્રીનલૅન્ડ માનક સમય
+        :daylight: ગ્રીનલૅન્ડ ગ્રીષ્મ સમય
     :Greenland_Eastern:
       :long:
         :generic: પૂર્વ ગ્રીનલેન્ડ સમય
@@ -1135,9 +1129,6 @@
         :generic: પશ્ચિમ ગ્રીનલેન્ડ સમય
         :standard: પશ્ચિમ ગ્રીનલેન્ડ માનક સમય
         :daylight: પશ્ચિમ ગ્રીનલેન્ડ ગ્રીષ્મ સમય
-    :Guam:
-      :long:
-        :standard: ગ્વામ પ્રમાણભૂત સમય
     :Gulf:
       :long:
         :standard: ગલ્ફ માનક સમય
@@ -1146,7 +1137,7 @@
         :standard: ગયાના સમય
     :Hawaii:
       :long:
-        :standard: હવાઇ-એલ્યુશિઅન માનક સમય
+        :standard: હવાઇ સમય
     :Hawaii_Aleutian:
       :long:
         :generic: હવાઈ-એલ્યુશિઅન સમય
@@ -1232,9 +1223,6 @@
     :Kyrgystan:
       :long:
         :standard: કિર્ગિઝ્સ્તાન સમય
-    :Lanka:
-      :long:
-        :standard: લંકા સમય
     :Line_Islands:
       :long:
         :standard: લાઇન આઇલેન્ડ્સ સમય
@@ -1243,11 +1231,6 @@
         :generic: લોર્ડ હોવ સમય
         :standard: લોર્ડ હોવ માનક સમય
         :daylight: લોર્ડ હોવ દિવસ સમય
-    :Macau:
-      :long:
-        :generic: મકાઉ સમય
-        :standard: મકાઉ પ્રમાણભૂત સમય
-        :daylight: મકાઉ ગ્રીષ્મ સમય
     :Magadan:
       :long:
         :generic: મગાડન સમય
@@ -1325,9 +1308,6 @@
         :generic: ફર્નાન્ડો ડી નોરોન્હા સમય
         :standard: ફર્નાન્ડો ડી નોરોન્હા માનક સમય
         :daylight: ફર્નાન્ડો દે નોરોહા ગ્રીષ્મ સમય
-    :North_Mariana:
-      :long:
-        :standard: ઉત્તર મારિયાના આઇલેન્ડ્સ
     :Novosibirsk:
       :long:
         :generic: નોવસિબિર્સ્ક સમય
@@ -1381,11 +1361,6 @@
     :Pyongyang:
       :long:
         :standard: પ્યોંગયાંગ સમય
-    :Qyzylorda:
-      :long:
-        :generic: કિઝિલોર્ડા સમય
-        :standard: કિઝિલોર્ડા પ્રમાણભૂત સમય
-        :daylight: કિઝિલોર્ડા ગ્રીષ્મ સમય
     :Reunion:
       :long:
         :standard: રીયુનિયન સમય
@@ -1404,9 +1379,7 @@
         :daylight: સમારા ગ્રીષ્મ સમય
     :Samoa:
       :long:
-        :generic: સમોઆ સમય
         :standard: સમોઆ માનક સમય
-        :daylight: સમોઆ ગ્રીષ્મ સમય
     :Seychelles:
       :long:
         :standard: સેશલ્સ સમય
@@ -1447,6 +1420,11 @@
     :Truk:
       :long:
         :standard: ચુઉક સમય
+    :Turkey:
+      :long:
+        :generic: તુર્કિયે સમય
+        :standard: તુર્કિયે માનક સમય
+        :daylight: તુર્કિયે ગ્રીષ્મ સમય
     :Turkmenistan:
       :long:
         :generic: તુર્કમેનિસ્તાન સમય
@@ -1460,6 +1438,9 @@
         :generic: ઉરુગ્વે સમય
         :standard: ઉરુગ્વે માનક સમય
         :daylight: ઉરુગ્વે ગ્રીષ્મ સમય
+    :Urumqi:
+      :long:
+        :standard: ઉરુમ્કી સમય
     :Uzbekistan:
       :long:
         :generic: ઉઝ્બેકિસ્તાન સમય

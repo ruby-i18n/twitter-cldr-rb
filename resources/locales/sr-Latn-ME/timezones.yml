@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}"
       :daylight: "{0}, letnje vreme"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: Librevil
     :Europe/London:
-      :long:
-        :daylight: Britanija, letnje vreme
       :city: London
     :America/Grenada:
       :city: Grenada
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: Džajapura
     :Europe/Dublin:
-      :long:
-        :daylight: Irska, standardno vreme
       :city: Dablin
     :Asia/Jerusalem:
       :city: Jerusalim
@@ -864,6 +860,14 @@
     :Africa/Harare:
       :city: Harare
   :metazones:
+    :British:
+      :long:
+        :generic: Britanija vreme
+        :daylight: Britanija, letnje vreme
+    :Irish:
+      :long:
+        :generic: Irska vreme
+        :daylight: Irska, standardno vreme
     :Acre:
       :long:
         :generic: Akre vreme
@@ -889,11 +893,6 @@
         :generic: Aljaska
         :standard: Aljaska, standardno vreme
         :daylight: Aljaska, letnje vreme
-    :Almaty:
-      :long:
-        :generic: Almati vreme
-        :standard: Almati standardno vreme
-        :daylight: Almati letnje računanje vremena
     :Amazon:
       :long:
         :generic: Amazon vreme
@@ -929,16 +928,6 @@
         :generic: Apija vreme
         :standard: Apija, standardno vreme
         :daylight: Apija, letnje vreme
-    :Aqtau:
-      :long:
-        :generic: Akvatau vreme
-        :standard: Akvatau standardno vreme
-        :daylight: Akvatau letnje računanje vremena
-    :Aqtobe:
-      :long:
-        :generic: Akutobe vreme
-        :standard: Akutobe standardno vreme
-        :daylight: Akutobe letnje računanje vremena
     :Arabian:
       :long:
         :generic: Arabijsko vreme
@@ -1139,6 +1128,11 @@
         :standard: Srednje vreme po Griniču
       :short:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: Grenland
+        :standard: Grenland, standardno vreme
+        :daylight: Grenland, letnje vreme
     :Greenland_Eastern:
       :long:
         :generic: Istočni Grenland
@@ -1149,9 +1143,6 @@
         :generic: Zapadni Grenland
         :standard: Zapadni Grenland, standardno vreme
         :daylight: Zapadni Grenland, letnje vreme
-    :Guam:
-      :long:
-        :standard: Guam standardno vreme
     :Gulf:
       :long:
         :standard: Zalivsko vreme
@@ -1160,12 +1151,12 @@
         :standard: Gvajana vreme
     :Hawaii:
       :long:
-        :standard: Havajsko-aleutsko standardno vreme
+        :standard: Havaji, standardno vreme
     :Hawaii_Aleutian:
       :long:
-        :generic: Havajsko-aleutsko vreme
-        :standard: Havajsko-aleutsko standardno vreme
-        :daylight: Havajsko-aleutsko letnje vreme
+        :generic: Havaji i Aleutska ostrva, vreme
+        :standard: Havaji i Aleutska ostrva, standardno vreme
+        :daylight: Havaji i Aleutska ostrva, letnje vreme
     :Hong_Kong:
       :long:
         :generic: Hong Kong vreme
@@ -1216,9 +1207,9 @@
         :daylight: Japansko letnje vreme
     :Kamchatka:
       :long:
-        :generic: Petropavlovsko-kamčatsko vreme
-        :standard: Petropavlovsko-kamčatsko standardno vreme
-        :daylight: Petropavlovsko-kamčatsko letnje računanje vremena
+        :generic: Kamčatka, vreme
+        :standard: Kamčatka, standardno vreme
+        :daylight: Kamčatka, letnje vreme
     :Kazakhstan:
       :long:
         :standard: Kazahstansko vreme
@@ -1244,9 +1235,6 @@
     :Kyrgystan:
       :long:
         :standard: Kirgistan vreme
-    :Lanka:
-      :long:
-        :standard: Šri Lanka vreme
     :Line_Islands:
       :long:
         :standard: Ostrva Lajn vreme
@@ -1255,11 +1243,6 @@
         :generic: Lord Hov vreme
         :standard: Lord Hov, standardno vreme
         :daylight: Lord Hov, letnje vreme
-    :Macau:
-      :long:
-        :generic: Makao vreme
-        :standard: Makao standardno vreme
-        :daylight: Makao letnje računanje vremena
     :Magadan:
       :long:
         :generic: Magadan vreme
@@ -1337,9 +1320,6 @@
         :generic: Fernando de Noronja vreme
         :standard: Fernando de Noronja, standardno vreme
         :daylight: Fernando de Noronja, letnje vreme
-    :North_Mariana:
-      :long:
-        :standard: Severna Marijanska Ostrva vreme
     :Novosibirsk:
       :long:
         :generic: Novosibirsk vreme
@@ -1393,11 +1373,6 @@
     :Pyongyang:
       :long:
         :standard: Pjongjanško vreme
-    :Qyzylorda:
-      :long:
-        :generic: Kizilorda vreme
-        :standard: Kizilorda standardno vreme
-        :daylight: Kizilorda letnje računanje vremena
     :Reunion:
       :long:
         :standard: Reinion vreme
@@ -1416,9 +1391,7 @@
         :daylight: Samara letnje računanje vremena
     :Samoa:
       :long:
-        :generic: Samoa vreme
         :standard: Samoa, standardno vreme
-        :daylight: Samoa, letnje vreme
     :Seychelles:
       :long:
         :standard: Sejšeli vreme
@@ -1477,6 +1450,9 @@
         :generic: Urugvaj vreme
         :standard: Urugvaj, standardno vreme
         :daylight: Urugvaj, letnje vreme
+    :Urumqi:
+      :long:
+        :standard: Urumči vreme
     :Uzbekistan:
       :long:
         :generic: Uzbekistan vreme

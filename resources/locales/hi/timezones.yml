@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} समय"
       :daylight: "{0} डेलाइट समय"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: लिब्रेविले
     :Europe/London:
-      :long:
-        :daylight: ब्रिटिश ग्रीष्मकालीन समय
       :city: लंदन
     :America/Grenada:
       :city: ग्रेनाडा
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: जयापुरा
     :Europe/Dublin:
-      :long:
-        :daylight: आइरिश मानक समय
       :city: डबलिन
     :Asia/Jerusalem:
       :city: यरूशलम
@@ -864,6 +860,19 @@
     :Africa/Harare:
       :city: हरारे
   :metazones:
+    :British:
+      :long:
+        :generic: ब्रिटिश समय
+        :daylight: ब्रिटिश ग्रीष्मकालीन समय
+    :Irish:
+      :long:
+        :generic: आयरिश समय
+        :daylight: आइरिश मानक समय
+    :Acre:
+      :long:
+        :generic: एकर समय
+        :standard: एकर का मानक समय
+        :daylight: एकर ग्रीष्मकालीन समय
     :Afghanistan:
       :long:
         :standard: अफ़गानिस्तान समय
@@ -1105,6 +1114,11 @@
     :GMT:
       :long:
         :standard: ग्रीनविच मीन टाइम
+    :Greenland:
+      :long:
+        :generic: ग्रीनलैंड समय
+        :standard: ग्रीनलैंड मानक समय
+        :daylight: ग्रीनलैंड ग्रीष्मकालीन समय
     :Greenland_Eastern:
       :long:
         :generic: पूर्वी ग्रीनलैंड समय
@@ -1123,7 +1137,7 @@
         :standard: गुयाना समय
     :Hawaii:
       :long:
-        :standard: हवाई–आल्यूशन मानक समय
+        :standard: हवाई समय
     :Hawaii_Aleutian:
       :long:
         :generic: हवाई–आल्यूशन समय
@@ -1181,9 +1195,9 @@
         :daylight: जापान डेलाइट समय
     :Kamchatka:
       :long:
-        :generic: पेट्रोपेवलास्क-कैमचात्सकी समय
-        :standard: पेट्रोपेवलास्क-कैमचात्सकी मानक समय
-        :daylight: पेट्रोपेवलास्क-कैमचात्सकी ग्रीष्मकालीन समय
+        :generic: कैमचात्का समय
+        :standard: कैमचात्का मानक समय
+        :daylight: कैमचात्का ग्रीष्मकालीन समय
     :Kazakhstan:
       :long:
         :standard: कज़ाखस्तान समय
@@ -1365,9 +1379,7 @@
         :daylight: समारा ग्रीष्मकालीन समय
     :Samoa:
       :long:
-        :generic: समोआ समय
         :standard: समोआ मानक समय
-        :daylight: समोआ डेलाइट समय
     :Seychelles:
       :long:
         :standard: सेशेल्स समय
@@ -1408,6 +1420,11 @@
     :Truk:
       :long:
         :standard: चुक समय
+    :Turkey:
+      :long:
+        :generic: तुर्किये समय
+        :standard: तुर्किये मानक समय
+        :daylight: तुर्किये समर टाइम
     :Turkmenistan:
       :long:
         :generic: तुर्कमेनिस्तान समय
@@ -1421,6 +1438,9 @@
         :generic: उरुग्वे समय
         :standard: उरुग्वे मानक समय
         :daylight: उरुग्वे ग्रीष्मकालीन समय
+    :Urumqi:
+      :long:
+        :standard: ऊरूमची समय
     :Uzbekistan:
       :long:
         :generic: उज़्बेकिस्तान समय

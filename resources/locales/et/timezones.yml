@@ -5,10 +5,10 @@
       :generic: "+HH:mm;−HH:mm"
     :gmt_formats:
       :generic: GMT {0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "({0})"
       :daylight: "{0} (+1)"
@@ -96,7 +96,7 @@
     :Asia/Rangoon:
       :city: Yangon
     :Asia/Hovd:
-      :city: Khovd
+      :city: Hovd
     :Asia/Macau:
       :city: Macau
     :America/Ciudad_Juarez:
@@ -104,7 +104,7 @@
     :America/Mazatlan:
       :city: Mazatlán
     :America/Bahia_Banderas:
-      :city: Bahia Banderas
+      :city: Bahía de Banderas
     :America/Mexico_City:
       :city: México
     :America/Merida:
@@ -213,9 +213,6 @@
       :city: Fidži
     :Europe/Paris:
       :city: Pariis
-    :Europe/London:
-      :long:
-        :daylight: Briti suveaeg
     :Asia/Tbilisi:
       :city: Thbilisi
     :Europe/Athens:
@@ -224,9 +221,6 @@
       :city: Lõuna-Georgia
     :Asia/Hong_Kong:
       :city: Hongkong
-    :Europe/Dublin:
-      :long:
-        :daylight: Iiri suveaeg
     :Asia/Jerusalem:
       :city: Jeruusalemm
     :Europe/Isle_of_Man:
@@ -239,8 +233,6 @@
       :city: Reykjavík
     :Europe/Rome:
       :city: Rooma
-    :Asia/Tokyo:
-      :city: Tōkyō
     :Asia/Bishkek:
       :city: Biškek
     :Asia/Seoul:
@@ -326,6 +318,14 @@
     :Europe/Vatican:
       :city: Vatikan
   :metazones:
+    :British:
+      :long:
+        :generic: Briti aeg
+        :daylight: Briti suveaeg
+    :Irish:
+      :long:
+        :generic: Iiri aeg
+        :daylight: Iiri suveaeg
     :Acre:
       :long:
         :generic: Acre aeg
@@ -351,11 +351,6 @@
         :generic: Alaska aeg
         :standard: Alaska standardaeg
         :daylight: Alaska suveaeg
-    :Almaty:
-      :long:
-        :generic: Almatõ aeg
-        :standard: Almatõ standardaeg
-        :daylight: Almatõ suveaeg
     :Amazon:
       :long:
         :generic: Amazonase aeg
@@ -391,16 +386,6 @@
         :generic: Apia aeg
         :standard: Apia standardaeg
         :daylight: Apia suveaeg
-    :Aqtau:
-      :long:
-        :generic: Aktau aeg
-        :standard: Aktau standardaeg
-        :daylight: Aktau suveaeg
-    :Aqtobe:
-      :long:
-        :generic: Aktöbe aeg
-        :standard: Aktöbe standardaeg
-        :daylight: Aktöbe suveaeg
     :Arabian:
       :long:
         :generic: Araabia aeg
@@ -605,9 +590,6 @@
         :generic: Lääne-Gröönimaa aeg
         :standard: Lääne-Gröönimaa standardaeg
         :daylight: Lääne-Gröönimaa suveaeg
-    :Guam:
-      :long:
-        :standard: Guami standardaeg
     :Gulf:
       :long:
         :standard: Pärsia lahe standardaeg
@@ -616,7 +598,7 @@
         :standard: Guyana aeg
     :Hawaii:
       :long:
-        :standard: Hawaii-Aleuudi standardaeg
+        :standard: Hawaii aeg
     :Hawaii_Aleutian:
       :long:
         :generic: Hawaii-Aleuudi aeg
@@ -700,9 +682,6 @@
     :Kyrgystan:
       :long:
         :standard: Kõrgõzstani aeg
-    :Lanka:
-      :long:
-        :standard: Sri Lanka aeg
     :Line_Islands:
       :long:
         :standard: Line’i saarte aeg
@@ -711,11 +690,6 @@
         :generic: Lord Howe’i aeg
         :standard: Lord Howe’i standardaeg
         :daylight: Lord Howe’i suveaeg
-    :Macau:
-      :long:
-        :generic: Macau aeg
-        :standard: Macau standardaeg
-        :daylight: Macau suveaeg
     :Magadan:
       :long:
         :generic: Magadani aeg
@@ -793,9 +767,6 @@
         :generic: Fernando de Noronha aeg
         :standard: Fernando de Noronha standardaeg
         :daylight: Fernando de Noronha suveaeg
-    :North_Mariana:
-      :long:
-        :standard: Põhja-Mariaani aeg
     :Novosibirsk:
       :long:
         :generic: Novosibirski aeg
@@ -849,11 +820,6 @@
     :Pyongyang:
       :long:
         :standard: Pyongyangi aeg
-    :Qyzylorda:
-      :long:
-        :generic: Kõzõlorda aeg
-        :standard: Kõzõlorda standardaeg
-        :daylight: Kõzõlorda suveaeg
     :Reunion:
       :long:
         :standard: Réunioni aeg
@@ -872,9 +838,7 @@
         :daylight: Samara suveaeg
     :Samoa:
       :long:
-        :generic: Samoa aeg
         :standard: Samoa standardaeg
-        :daylight: Samoa suveaeg
     :Seychelles:
       :long:
         :standard: Seišelli aeg
@@ -933,6 +897,9 @@
         :generic: Uruguay aeg
         :standard: Uruguay standardaeg
         :daylight: Uruguay suveaeg
+    :Urumqi:
+      :long:
+        :standard: Ürümqi aeg
     :Uzbekistan:
       :long:
         :generic: Usbekistani aeg

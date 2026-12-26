@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} Time"
       :daylight: "{0} Daylight Time"
@@ -191,12 +191,6 @@
       :city: Easter Island
     :Indian/Christmas:
       :city: Christmas Island
-    :Europe/London:
-      :long:
-        :daylight: British Summer Time
-    :Europe/Dublin:
-      :long:
-        :daylight: Irish Standard Time
     :Indian/Chagos:
       :city: Chagos Archipelago
     :Asia/Aqtau:
@@ -222,6 +216,14 @@
     :Pacific/Wake:
       :city: Wake Island
   :metazones:
+    :British:
+      :long:
+        :generic: British Time
+        :daylight: British Summer Time
+    :Irish:
+      :long:
+        :generic: Irish Time
+        :daylight: Irish Standard Time
     :Acre:
       :long:
         :generic: Acre Time
@@ -247,11 +249,6 @@
         :generic: Alaska Time
         :standard: Alaska Standard Time
         :daylight: Alaska Daylight Time
-    :Almaty:
-      :long:
-        :generic: Almaty Time
-        :standard: Almaty Standard Time
-        :daylight: Almaty Summer Time
     :Amazon:
       :long:
         :generic: Amazon Time
@@ -284,19 +281,9 @@
         :daylight: Anadyr Summer Time
     :Apia:
       :long:
-        :generic: Samoa Time
-        :standard: Samoa Standard Time
-        :daylight: Samoa Daylight Time
-    :Aqtau:
-      :long:
-        :generic: Aqtau Time
-        :standard: Aqtau Standard Time
-        :daylight: Aqtau Summer Time
-    :Aqtobe:
-      :long:
-        :generic: Aqtobe Time
-        :standard: Aqtobe Standard Time
-        :daylight: Aqtobe Summer Time
+        :generic: West Samoa Time
+        :standard: West Samoa Standard Time
+        :daylight: West Samoa Daylight Time
     :Arabian:
       :long:
         :generic: Arabian Time
@@ -468,7 +455,7 @@
         :standard: French Guiana Time
     :French_Southern:
       :long:
-        :standard: French Southern & Antarctic Time
+        :standard: French Southern Territories Time
     :Galapagos:
       :long:
         :standard: Galapagos Time
@@ -503,9 +490,6 @@
         :generic: West Greenland Time
         :standard: West Greenland Standard Time
         :daylight: West Greenland Summer Time
-    :Guam:
-      :long:
-        :standard: Guam Standard Time
     :Gulf:
       :long:
         :standard: Gulf Standard Time
@@ -514,7 +498,7 @@
         :standard: Guyana Time
     :Hawaii:
       :long:
-        :standard: Hawaii-Aleutian Standard Time
+        :standard: Hawaii Time
     :Hawaii_Aleutian:
       :long:
         :generic: Hawaii-Aleutian Time
@@ -598,9 +582,6 @@
     :Kyrgystan:
       :long:
         :standard: Kyrgyzstan Time
-    :Lanka:
-      :long:
-        :standard: Lanka Time
     :Line_Islands:
       :long:
         :standard: Line Islands Time
@@ -609,11 +590,6 @@
         :generic: Lord Howe Time
         :standard: Lord Howe Standard Time
         :daylight: Lord Howe Daylight Time
-    :Macau:
-      :long:
-        :generic: Macao Time
-        :standard: Macao Standard Time
-        :daylight: Macao Summer Time
     :Magadan:
       :long:
         :generic: Magadan Time
@@ -691,9 +667,6 @@
         :generic: Fernando de Noronha Time
         :standard: Fernando de Noronha Standard Time
         :daylight: Fernando de Noronha Summer Time
-    :North_Mariana:
-      :long:
-        :standard: Northern Mariana Islands Time
     :Novosibirsk:
       :long:
         :generic: Novosibirsk Time
@@ -747,11 +720,6 @@
     :Pyongyang:
       :long:
         :standard: North Korea Time
-    :Qyzylorda:
-      :long:
-        :generic: Kyzylorda Time
-        :standard: Kyzylorda Standard Time
-        :daylight: Kyzylorda Summer Time
     :Reunion:
       :long:
         :standard: Réunion Time
@@ -770,9 +738,7 @@
         :daylight: Samara Summer Time
     :Samoa:
       :long:
-        :generic: American Samoa Time
-        :standard: American Samoa Standard Time
-        :daylight: American Samoa Daylight Time
+        :standard: American Samoa Time
     :Seychelles:
       :long:
         :standard: Seychelles Time
@@ -831,6 +797,9 @@
         :generic: Uruguay Time
         :standard: Uruguay Standard Time
         :daylight: Uruguay Summer Time
+    :Urumqi:
+      :long:
+        :standard: Ürümqi Time
     :Uzbekistan:
       :long:
         :generic: Uzbekistan Time

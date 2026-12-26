@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: Amser {0}
       :daylight: Amser Haf {0}
@@ -184,18 +184,14 @@
     :Africa/Algiers:
       :city: Alger
     :Europe/London:
-      :long:
-        :daylight: Amser Haf Prydain
       :city: Llundain
     :Asia/Tbilisi:
       :city: Tiflis
-    :Europe/Guernsey:
-      :city: Ynys y Garn
+    :Europe/Athens:
+      :city: Athen
     :Atlantic/South_Georgia:
       :city: De Georgia
     :Europe/Dublin:
-      :long:
-        :daylight: Amser Safonol Iwerddon
       :city: Dulyn
     :Asia/Jerusalem:
       :city: Jerwsalem
@@ -211,17 +207,28 @@
       :city: Lwcsembwrg
     :Asia/Ulaanbaatar:
       :city: Ulan Bator
-    :Asia/Gaza:
-      :city: Gasa
     :Europe/Bucharest:
       :city: Bwcarést
     :Europe/Istanbul:
-      :city: Caergystennin
+      :city: Istanbwl
     :America/New_York:
       :city: Efrog Newydd
     :Europe/Vatican:
       :city: Y Fatican
   :metazones:
+    :British:
+      :long:
+        :generic: Amser Prydain
+        :daylight: Amser Haf Prydain
+    :Irish:
+      :long:
+        :generic: Amser Iwerddon
+        :daylight: Amser Safonol Iwerddon
+    :Acre:
+      :long:
+        :generic: Amser Acrys
+        :standard: Amser Safonol Acrys
+        :daylight: Amser Haf Acrys
     :Afghanistan:
       :long:
         :standard: Amser Afghanistan
@@ -472,6 +479,11 @@
         :standard: Amser Safonol Greenwich
       :short:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: Amser yr Ynys Las
+        :standard: Amser Safonol yr Ynys Las
+        :daylight: Amser Haf yr Ynys Las
     :Greenland_Eastern:
       :long:
         :generic: Amser Dwyrain yr Ynys Las
@@ -490,7 +502,7 @@
         :standard: Amser Guyana
     :Hawaii:
       :long:
-        :standard: Amser Safonol Hawaii-Aleutian
+        :standard: Amser Hawaii
     :Hawaii_Aleutian:
       :long:
         :generic: Amser Hawaii-Aleutian
@@ -544,6 +556,11 @@
         :generic: Amser Japan
         :standard: Amser Safonol Japan
         :daylight: Amser Haf Japan
+    :Kamchatka:
+      :long:
+        :generic: Amser Kamchatka
+        :standard: Amser Safonol Kamchatka
+        :daylight: Amser Haf Kamchatka
     :Kazakhstan:
       :long:
         :standard: Amser Kazakhstan
@@ -706,7 +723,7 @@
         :standard: Amser Pohnpei
     :Pyongyang:
       :long:
-        :standard: Amser Pyongyang
+        :standard: Amser Gogledd Korea
     :Reunion:
       :long:
         :standard: Amser Réunion
@@ -725,9 +742,7 @@
         :daylight: Amser Haf Samara
     :Samoa:
       :long:
-        :generic: Amser Samoa
         :standard: Amser Safonol Samoa
-        :daylight: Amser Haf Samoa
     :Seychelles:
       :long:
         :standard: Amser Seychelles
@@ -751,9 +766,9 @@
         :standard: Amser Tahiti
     :Taipei:
       :long:
-        :generic: Amser Taipei
-        :standard: Amser Safonol Taipei
-        :daylight: Amser Haf Taipei
+        :generic: Amser Taiwan
+        :standard: Amser Safonol Taiwan
+        :daylight: Amser Haf Taiwan
     :Tajikistan:
       :long:
         :standard: Amser Tajicistan
@@ -768,6 +783,11 @@
     :Truk:
       :long:
         :standard: Amser Chuuk
+    :Turkey:
+      :long:
+        :generic: Amser Türkiye
+        :standard: Amser Safonol Türkiye
+        :daylight: Amser Haf Türkiye
     :Turkmenistan:
       :long:
         :generic: Amser Tyrcmenistan
@@ -781,6 +801,9 @@
         :generic: Amser Uruguay
         :standard: Amser Safonol Uruguay
         :daylight: Amser Haf Uruguay
+    :Urumqi:
+      :long:
+        :standard: Amser Ürümqi
     :Uzbekistan:
       :long:
         :generic: Amser Uzbekistan

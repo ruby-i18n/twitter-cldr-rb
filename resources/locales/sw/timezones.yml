@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT {0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: Saa za {0}
       :daylight: Saa za Mchana za {0}
@@ -94,7 +94,7 @@
     :Europe/Chisinau:
       :city: Chișinău
     :Asia/Rangoon:
-      :city: Rangoon
+      :city: Yangon
     :Asia/Hovd:
       :city: Khovd
     :Asia/Macau:
@@ -169,17 +169,24 @@
       :city: Honolulu
     :Etc/Unknown:
       :city: Jiji Lisilojulikana
-    :Europe/London:
-      :long:
-        :daylight: Saa za Majira ya Joto za Uingereza
     :Atlantic/South_Georgia:
       :city: Georgia Kusini
-    :Europe/Dublin:
-      :long:
-        :daylight: Saa za Majira ya Joto za Ayalandi
     :Asia/Qostanay:
       :city: Kostanay
   :metazones:
+    :British:
+      :long:
+        :generic: Saa za Uingereza
+        :daylight: Saa za Majira ya Joto za Uingereza
+    :Irish:
+      :long:
+        :generic: Saa za Ayalandi
+        :daylight: Saa za Majira ya Joto za Ayalandi
+    :Acre:
+      :long:
+        :generic: Saa za Acre
+        :standard: Saa Wastani za Acre
+        :daylight: Saa za Acre Majira ya Joto
     :Afghanistan:
       :long:
         :standard: Saa za Afghanistan
@@ -232,7 +239,7 @@
         :daylight: Saa za Kiangazi za Anadyr
     :Apia:
       :long:
-        :generic: Saa za Apia
+        :generic: Saa za Samoa Magharibi
         :standard: Saa za Wastani za Apia
         :daylight: Saa za Mchana za Apia
     :Arabian:
@@ -421,6 +428,11 @@
     :GMT:
       :long:
         :standard: Saa za Greenwich
+    :Greenland:
+      :long:
+        :generic: Saa za Greenland
+        :standard: Saa Wastani za Greenland
+        :daylight: Saa Wastani za Greenland Majira ya Joto
     :Greenland_Eastern:
       :long:
         :generic: Saa za Greenland Mashariki
@@ -439,11 +451,11 @@
         :standard: Saa za Guyana
     :Hawaii:
       :long:
-        :standard: Saa za Wastani za Hawaii-Aleutian
+        :standard: Saa za Hawaii
     :Hawaii_Aleutian:
       :long:
         :generic: Saa za Hawaii-Aleutian
-        :standard: Saa za Wastani za Hawaii-Aleutian
+        :standard: Saa Wastani za Hawaii-Aleutian
         :daylight: Saa za Mchana za Hawaii-Aleutian
     :Hong_Kong:
       :long:
@@ -475,9 +487,9 @@
         :standard: Saa za Magharibi mwa Indonesia
     :Iran:
       :long:
-        :generic: Saa za Iran
-        :standard: Saa za Wastani za Iran
-        :daylight: Saa za Mchana za Iran
+        :generic: Saa za Irani
+        :standard: Saa za Wastani za Irani
+        :daylight: Saa za Mchana za Irani
     :Irkutsk:
       :long:
         :generic: Saa za Irkutsk
@@ -679,9 +691,7 @@
         :daylight: Saa za Kiangazi za Samara
     :Samoa:
       :long:
-        :generic: Saa za Samoa
         :standard: Saa za Wastani za Samoa
-        :daylight: Saa za Majira ya joto za Samoa
     :Seychelles:
       :long:
         :standard: Saa za Ushelisheli
@@ -722,6 +732,11 @@
     :Truk:
       :long:
         :standard: Saa za Chuuk
+    :Turkey:
+      :long:
+        :generic: Saa za Uturuki
+        :standard: Saa Wastani za Uturuki
+        :daylight: Saa za Uturuki Majira ya Joto
     :Turkmenistan:
       :long:
         :generic: Saa za Turkmenistan
@@ -735,6 +750,9 @@
         :generic: Saa za Urugwai
         :standard: Saa za Wastani za Urugwai
         :daylight: Saa za Majira ya joto za Urugwai
+    :Urumqi:
+      :long:
+        :standard: Saa za Urumqi
     :Uzbekistan:
       :long:
         :generic: Saa za Uzbekistan

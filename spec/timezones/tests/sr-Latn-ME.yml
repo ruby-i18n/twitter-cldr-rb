@@ -1138,9 +1138,9 @@ America/Adak:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Adak
-  :GENERIC_LONG: Havajsko-aleutsko vreme
+  :GENERIC_LONG: Havaji i Aleutska ostrva, vreme
   :GENERIC_SHORT: Adak
-  :SPECIFIC_LONG: Havajsko-aleutsko standardno vreme
+  :SPECIFIC_LONG: Havaji i Aleutska ostrva, standardno vreme
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -1579,9 +1579,9 @@ America/Atka:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Adak
-  :GENERIC_LONG: Havajsko-aleutsko vreme
+  :GENERIC_LONG: Havaji i Aleutska ostrva, vreme
   :GENERIC_SHORT: Adak
-  :SPECIFIC_LONG: Havajsko-aleutsko standardno vreme
+  :SPECIFIC_LONG: Havaji i Aleutska ostrva, standardno vreme
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -2079,7 +2079,7 @@ America/Costa_Rica:
   :ZONE_ID_SHORT: crsjo
   :EXEMPLAR_LOCATION: Kostarika
 America/Coyhaique:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: Kojajke
@@ -3948,13 +3948,13 @@ America/Puerto_Rico:
   :ZONE_ID_SHORT: prsju
   :EXEMPLAR_LOCATION: Porto Riko
 America/Punta_Arenas:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: Punta Arenas
-  :GENERIC_LONG: Punta Arenas
+  :GENERIC_LONG: Čile vreme
   :GENERIC_SHORT: Punta Arenas
-  :SPECIFIC_LONG: GMT-03:00
+  :SPECIFIC_LONG: Čile, letnje vreme
   :SPECIFIC_SHORT: GMT-3
   :ISO_BASIC_SHORT: "-03"
   :ISO_BASIC_LOCAL_SHORT: "-03"
@@ -5023,9 +5023,9 @@ Asia/Anadyr:
   :LOCALIZED_GMT: GMT+12:00
   :LOCALIZED_GMT_SHORT: GMT+12
   :GENERIC_LOCATION: Anadir
-  :GENERIC_LONG: Petropavlovsko-kamčatsko standardno vreme
+  :GENERIC_LONG: Kamčatka, standardno vreme
   :GENERIC_SHORT: Anadir
-  :SPECIFIC_LONG: Petropavlovsko-kamčatsko standardno vreme
+  :SPECIFIC_LONG: Kamčatka, standardno vreme
   :SPECIFIC_SHORT: GMT+12
   :ISO_BASIC_SHORT: "+12"
   :ISO_BASIC_LOCAL_SHORT: "+12"
@@ -5842,9 +5842,9 @@ Asia/Kamchatka:
   :LOCALIZED_GMT: GMT+12:00
   :LOCALIZED_GMT_SHORT: GMT+12
   :GENERIC_LOCATION: Kamčatka
-  :GENERIC_LONG: Petropavlovsko-kamčatsko standardno vreme
+  :GENERIC_LONG: Kamčatka, standardno vreme
   :GENERIC_SHORT: Kamčatka
-  :SPECIFIC_LONG: Petropavlovsko-kamčatsko standardno vreme
+  :SPECIFIC_LONG: Kamčatka, standardno vreme
   :SPECIFIC_SHORT: GMT+12
   :ISO_BASIC_SHORT: "+12"
   :ISO_BASIC_LOCAL_SHORT: "+12"
@@ -5884,9 +5884,9 @@ Asia/Kashgar:
   :LOCALIZED_GMT: GMT+06:00
   :LOCALIZED_GMT_SHORT: GMT+6
   :GENERIC_LOCATION: Urumći
-  :GENERIC_LONG: Urumći
+  :GENERIC_LONG: Urumči vreme
   :GENERIC_SHORT: Urumći
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: Urumči vreme
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -6871,9 +6871,9 @@ Asia/Urumqi:
   :LOCALIZED_GMT: GMT+06:00
   :LOCALIZED_GMT_SHORT: GMT+6
   :GENERIC_LOCATION: Urumći
-  :GENERIC_LONG: Urumći
+  :GENERIC_LONG: Urumči vreme
   :GENERIC_SHORT: Urumći
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: Urumči vreme
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -7878,10 +7878,10 @@ CST6CDT:
   :offset: -21600000
   :LOCALIZED_GMT: GMT-06:00
   :LOCALIZED_GMT_SHORT: GMT-6
-  :GENERIC_LOCATION: Čikago
-  :GENERIC_LONG: Severnoameričko centralno vreme
-  :GENERIC_SHORT: Čikago
-  :SPECIFIC_LONG: Severnoameričko centralno standardno vreme
+  :GENERIC_LOCATION: GMT-06:00
+  :GENERIC_LONG: GMT-06:00
+  :GENERIC_SHORT: GMT-6
+  :SPECIFIC_LONG: GMT-06:00
   :SPECIFIC_SHORT: GMT-6
   :ISO_BASIC_SHORT: "-06"
   :ISO_BASIC_LOCAL_SHORT: "-06"
@@ -7893,8 +7893,8 @@ CST6CDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-06:00"
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
-  :ZONE_ID_SHORT: uschi
-  :EXEMPLAR_LOCATION: Čikago
+  :ZONE_ID_SHORT: cst6cdt
+  :EXEMPLAR_LOCATION: Nepoznat grad
 Canada/Atlantic:
   :offset: -14400000
   :LOCALIZED_GMT: GMT-04:00
@@ -8172,10 +8172,10 @@ EST5EDT:
   :offset: -18000000
   :LOCALIZED_GMT: GMT-05:00
   :LOCALIZED_GMT_SHORT: GMT-5
-  :GENERIC_LOCATION: Njujork
-  :GENERIC_LONG: Severnoameričko istočno vreme
-  :GENERIC_SHORT: Njujork
-  :SPECIFIC_LONG: Severnoameričko istočno standardno vreme
+  :GENERIC_LOCATION: GMT-05:00
+  :GENERIC_LONG: GMT-05:00
+  :GENERIC_SHORT: GMT-5
+  :SPECIFIC_LONG: GMT-05:00
   :SPECIFIC_SHORT: GMT-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -8187,8 +8187,8 @@ EST5EDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-05:00"
   :ISO_EXTENDED_FULL: "-05:00"
   :ISO_EXTENDED_LOCAL_FULL: "-05:00"
-  :ZONE_ID_SHORT: usnyc
-  :EXEMPLAR_LOCATION: Njujork
+  :ZONE_ID_SHORT: est5edt
+  :EXEMPLAR_LOCATION: Nepoznat grad
 Egypt:
   :offset: 7200000
   :LOCALIZED_GMT: GMT+02:00
@@ -8215,10 +8215,10 @@ Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Irska
-  :GENERIC_LONG: Irska
+  :GENERIC_LONG: Irska vreme
   :GENERIC_SHORT: Irska
-  :SPECIFIC_LONG: Srednje vreme po Griniču
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9055,10 +9055,10 @@ Europe/Belfast:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ujedinjeno Kraljevstvo
-  :GENERIC_LONG: Ujedinjeno Kraljevstvo
+  :GENERIC_LONG: Britanija vreme
   :GENERIC_SHORT: Ujedinjeno Kraljevstvo
-  :SPECIFIC_LONG: Srednje vreme po Griniču
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9265,10 +9265,10 @@ Europe/Dublin:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Irska
-  :GENERIC_LONG: Irska
+  :GENERIC_LONG: Irska vreme
   :GENERIC_SHORT: Irska
-  :SPECIFIC_LONG: Srednje vreme po Griniču
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9307,10 +9307,10 @@ Europe/Guernsey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Gernzi
-  :GENERIC_LONG: Gernzi
+  :GENERIC_LONG: Britanija vreme
   :GENERIC_SHORT: Gernzi
-  :SPECIFIC_LONG: Srednje vreme po Griniču
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9349,10 +9349,10 @@ Europe/Isle_of_Man:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ostrvo Man
-  :GENERIC_LONG: Ostrvo Man
+  :GENERIC_LONG: Britanija vreme
   :GENERIC_SHORT: Ostrvo Man
-  :SPECIFIC_LONG: Srednje vreme po Griniču
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9391,10 +9391,10 @@ Europe/Jersey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Džerzi
-  :GENERIC_LONG: Džerzi
+  :GENERIC_LONG: Britanija vreme
   :GENERIC_SHORT: Džerzi
-  :SPECIFIC_LONG: Srednje vreme po Griniču
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9538,10 +9538,10 @@ Europe/London:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ujedinjeno Kraljevstvo
-  :GENERIC_LONG: Ujedinjeno Kraljevstvo
+  :GENERIC_LONG: Britanija vreme
   :GENERIC_SHORT: Ujedinjeno Kraljevstvo
-  :SPECIFIC_LONG: Srednje vreme po Griniču
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -10315,10 +10315,10 @@ GB:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ujedinjeno Kraljevstvo
-  :GENERIC_LONG: Ujedinjeno Kraljevstvo
+  :GENERIC_LONG: Britanija vreme
   :GENERIC_SHORT: Ujedinjeno Kraljevstvo
-  :SPECIFIC_LONG: Srednje vreme po Griniču
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -10336,10 +10336,10 @@ GB-Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ujedinjeno Kraljevstvo
-  :GENERIC_LONG: Ujedinjeno Kraljevstvo
+  :GENERIC_LONG: Britanija vreme
   :GENERIC_SHORT: Ujedinjeno Kraljevstvo
-  :SPECIFIC_LONG: Srednje vreme po Griniču
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -10462,9 +10462,9 @@ HST:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Honolulu
-  :GENERIC_LONG: Havajsko-aleutsko standardno vreme
+  :GENERIC_LONG: Havaji, standardno vreme
   :GENERIC_SHORT: Honolulu
-  :SPECIFIC_LONG: Havajsko-aleutsko standardno vreme
+  :SPECIFIC_LONG: Havaji, standardno vreme
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -10923,10 +10923,10 @@ MST7MDT:
   :offset: -25200000
   :LOCALIZED_GMT: GMT-07:00
   :LOCALIZED_GMT_SHORT: GMT-7
-  :GENERIC_LOCATION: Denver
-  :GENERIC_LONG: Severnoameričko planinsko vreme
-  :GENERIC_SHORT: Denver
-  :SPECIFIC_LONG: Severnoameričko planinsko standardno vreme
+  :GENERIC_LOCATION: GMT-07:00
+  :GENERIC_LONG: GMT-07:00
+  :GENERIC_SHORT: GMT-7
+  :SPECIFIC_LONG: GMT-07:00
   :SPECIFIC_SHORT: GMT-7
   :ISO_BASIC_SHORT: "-07"
   :ISO_BASIC_LOCAL_SHORT: "-07"
@@ -10938,8 +10938,8 @@ MST7MDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-07:00"
   :ISO_EXTENDED_FULL: "-07:00"
   :ISO_EXTENDED_LOCAL_FULL: "-07:00"
-  :ZONE_ID_SHORT: usden
-  :EXEMPLAR_LOCATION: Denver
+  :ZONE_ID_SHORT: mst7mdt
+  :EXEMPLAR_LOCATION: Nepoznat grad
 Mexico/BajaNorte:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
@@ -11091,10 +11091,10 @@ PST8PDT:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
   :LOCALIZED_GMT_SHORT: GMT-8
-  :GENERIC_LOCATION: Los Anđeles
-  :GENERIC_LONG: Severnoameričko pacifičko vreme
-  :GENERIC_SHORT: Los Anđeles
-  :SPECIFIC_LONG: Severnoameričko pacifičko standardno vreme
+  :GENERIC_LOCATION: GMT-08:00
+  :GENERIC_LONG: GMT-08:00
+  :GENERIC_SHORT: GMT-8
+  :SPECIFIC_LONG: GMT-08:00
   :SPECIFIC_SHORT: GMT-8
   :ISO_BASIC_SHORT: "-08"
   :ISO_BASIC_LOCAL_SHORT: "-08"
@@ -11106,8 +11106,8 @@ PST8PDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-08:00"
   :ISO_EXTENDED_FULL: "-08:00"
   :ISO_EXTENDED_LOCAL_FULL: "-08:00"
-  :ZONE_ID_SHORT: uslax
-  :EXEMPLAR_LOCATION: Los Anđeles
+  :ZONE_ID_SHORT: pst8pdt
+  :EXEMPLAR_LOCATION: Nepoznat grad
 Pacific/Apia:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+14:00
@@ -11428,9 +11428,9 @@ Pacific/Honolulu:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Honolulu
-  :GENERIC_LONG: Havajsko-aleutsko standardno vreme
+  :GENERIC_LONG: Havaji, standardno vreme
   :GENERIC_SHORT: Honolulu
-  :SPECIFIC_LONG: Havajsko-aleutsko standardno vreme
+  :SPECIFIC_LONG: Havaji, standardno vreme
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -11449,9 +11449,9 @@ Pacific/Johnston:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Honolulu
-  :GENERIC_LONG: Havajsko-aleutsko standardno vreme
+  :GENERIC_LONG: Havaji, standardno vreme
   :GENERIC_SHORT: Honolulu
-  :SPECIFIC_LONG: Havajsko-aleutsko standardno vreme
+  :SPECIFIC_LONG: Havaji, standardno vreme
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -12205,9 +12205,9 @@ US/Aleutian:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Adak
-  :GENERIC_LONG: Havajsko-aleutsko vreme
+  :GENERIC_LONG: Havaji i Aleutska ostrva, vreme
   :GENERIC_SHORT: Adak
-  :SPECIFIC_LONG: Havajsko-aleutsko standardno vreme
+  :SPECIFIC_LONG: Havaji i Aleutska ostrva, standardno vreme
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -12310,9 +12310,9 @@ US/Hawaii:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Honolulu
-  :GENERIC_LONG: Havajsko-aleutsko standardno vreme
+  :GENERIC_LONG: Havaji, standardno vreme
   :GENERIC_SHORT: Honolulu
-  :SPECIFIC_LONG: Havajsko-aleutsko standardno vreme
+  :SPECIFIC_LONG: Havaji, standardno vreme
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"

@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} (Ortszeit)"
       :daylight: "{0} (Sommerzeit)"
@@ -207,9 +207,6 @@
       :city: Addis Abeba
     :Pacific/Fiji:
       :city: Fidschi
-    :Europe/London:
-      :long:
-        :daylight: Britische Sommerzeit
     :Asia/Tbilisi:
       :city: Tiflis
     :Europe/Athens:
@@ -218,9 +215,6 @@
       :city: Südgeorgien
     :Asia/Hong_Kong:
       :city: Hongkong
-    :Europe/Dublin:
-      :long:
-        :daylight: Irische Sommerzeit
     :Asia/Baghdad:
       :city: Bagdad
     :Asia/Tehran:
@@ -322,6 +316,14 @@
     :Europe/Vatican:
       :city: Vatikan
   :metazones:
+    :British:
+      :long:
+        :generic: Britische Zeit
+        :daylight: Britische Sommerzeit
+    :Irish:
+      :long:
+        :generic: Irische Zeit
+        :daylight: Irische Sommerzeit
     :Acre:
       :long:
         :generic: Acre-Zeit
@@ -347,11 +349,6 @@
         :generic: Alaska-Zeit
         :standard: Alaska-Normalzeit
         :daylight: Alaska-Sommerzeit
-    :Almaty:
-      :long:
-        :generic: Almaty-Zeit
-        :standard: Almaty-Normalzeit
-        :daylight: Almaty-Sommerzeit
     :Amazon:
       :long:
         :generic: Amazonas-Zeit
@@ -387,16 +384,6 @@
         :generic: Apia-Zeit
         :standard: Apia-Normalzeit
         :daylight: Apia-Sommerzeit
-    :Aqtau:
-      :long:
-        :generic: Aqtau-Zeit
-        :standard: Aqtau-Normalzeit
-        :daylight: Aqtau-Sommerzeit
-    :Aqtobe:
-      :long:
-        :generic: Aqtöbe-Zeit
-        :standard: Aqtöbe-Normalzeit
-        :daylight: Aqtöbe-Sommerzeit
     :Arabian:
       :long:
         :generic: Arabische Zeit
@@ -598,19 +585,21 @@
     :GMT:
       :long:
         :standard: Mittlere Greenwich-Zeit
+    :Greenland:
+      :long:
+        :generic: Grönländische Zeit
+        :standard: Grönländische Normalzeit
+        :daylight: Grönländische Sommerzeit
     :Greenland_Eastern:
       :long:
-        :generic: Ostgrönland-Zeit
-        :standard: Ostgrönland-Normalzeit
-        :daylight: Ostgrönland-Sommerzeit
+        :generic: Ostgrönländische Zeit
+        :standard: Ostgrönländische Normalzeit
+        :daylight: Ostgrönländische Sommerzeit
     :Greenland_Western:
       :long:
-        :generic: Westgrönland-Zeit
-        :standard: Westgrönland-Normalzeit
-        :daylight: Westgrönland-Sommerzeit
-    :Guam:
-      :long:
-        :standard: Guam-Zeit
+        :generic: Westgrönländische Zeit
+        :standard: Westgrönländische Normalzeit
+        :daylight: Westgrönländische Sommerzeit
     :Gulf:
       :long:
         :standard: Golf-Zeit
@@ -619,7 +608,7 @@
         :standard: Guyana-Zeit
     :Hawaii:
       :long:
-        :standard: Hawaii-Aleuten-Normalzeit
+        :standard: Hawaii-Normalzeit
     :Hawaii_Aleutian:
       :long:
         :generic: Hawaii-Aleuten-Zeit
@@ -703,9 +692,6 @@
     :Kyrgystan:
       :long:
         :standard: Kirgisische Zeit
-    :Lanka:
-      :long:
-        :standard: Sri-Lanka-Zeit
     :Line_Islands:
       :long:
         :standard: Linieninseln-Zeit
@@ -714,11 +700,6 @@
         :generic: Lord-Howe-Zeit
         :standard: Lord-Howe-Normalzeit
         :daylight: Lord-Howe-Sommerzeit
-    :Macau:
-      :long:
-        :generic: Macau-Zeit
-        :standard: Macau-Normalzeit
-        :daylight: Macau-Sommerzeit
     :Magadan:
       :long:
         :generic: Magadan-Zeit
@@ -796,9 +777,6 @@
         :generic: Fernando-de-Noronha-Zeit
         :standard: Fernando-de-Noronha-Normalzeit
         :daylight: Fernando-de-Noronha-Sommerzeit
-    :North_Mariana:
-      :long:
-        :standard: Nördliche-Marianen-Zeit
     :Novosibirsk:
       :long:
         :generic: Nowosibirsker Zeit
@@ -852,11 +830,6 @@
     :Pyongyang:
       :long:
         :standard: Pjöngjang-Zeit
-    :Qyzylorda:
-      :long:
-        :generic: Quysylorda-Zeit
-        :standard: Quysylorda-Normalzeit
-        :daylight: Qysylorda-Sommerzeit
     :Reunion:
       :long:
         :standard: Réunion-Zeit
@@ -875,9 +848,7 @@
         :daylight: Samara-Sommerzeit
     :Samoa:
       :long:
-        :generic: Samoa-Zeit
         :standard: Samoa-Normalzeit
-        :daylight: Samoa-Sommerzeit
     :Seychelles:
       :long:
         :standard: Seychellen-Zeit
@@ -936,6 +907,9 @@
         :generic: Uruguayische Zeit
         :standard: Uruguayische Normalzeit
         :daylight: Uruguayische Sommerzeit
+    :Urumqi:
+      :long:
+        :standard: Ürümqi-Zeit
     :Uzbekistan:
       :long:
         :generic: Usbekische Zeit

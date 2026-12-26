@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: 'час: {0}'
       :daylight: 'час: {0}, літній'
@@ -26,7 +26,7 @@
     :Antarctica/Syowa:
       :city: Сьова
     :Antarctica/DumontDUrville:
-      :city: Дюмон-дʼЮрвіль
+      :city: Дюмон-Дюрвіль
     :America/Argentina/Rio_Gallegos:
       :city: Ріо-Ґальєґос
     :America/Argentina/Tucuman:
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: Лібревіль
     :Europe/London:
-      :long:
-        :daylight: за літнім часом у Великій Британії
       :city: Лондон
     :America/Grenada:
       :city: Ґренада
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: Джайпур
     :Europe/Dublin:
-      :long:
-        :daylight: за літнім часом в Ірландії
       :city: Дублін
     :Asia/Jerusalem:
       :city: Єрусалим
@@ -864,11 +860,19 @@
     :Africa/Harare:
       :city: Хараре
   :metazones:
+    :British:
+      :long:
+        :generic: за часом у Великій Британії
+        :daylight: за літнім часом у Великій Британії
+    :Irish:
+      :long:
+        :generic: за часом в Ірландії
+        :daylight: за літнім часом в Ірландії
     :Acre:
       :long:
-        :generic: 'час: Акрі'
-        :standard: 'час: Акрі, стандартний'
-        :daylight: 'час: Акрі, літній'
+        :generic: за часом в Акрі
+        :standard: за стандартним часом в Акрі
+        :daylight: за літнім часом в Акрі
     :Afghanistan:
       :long:
         :standard: за часом в Афганістані
@@ -896,24 +900,24 @@
         :daylight: за літнім часом на Амазонці
     :America_Central:
       :long:
-        :generic: за північноамериканським центральним часом
-        :standard: за північноамериканським центральним стандартним часом
-        :daylight: за північноамериканським центральним літнім часом
+        :generic: за центральним часом (CT)
+        :standard: за центральним стандартним часом (CST)
+        :daylight: за центральним літнім часом (CDT)
     :America_Eastern:
       :long:
-        :generic: за північноамериканським східним часом
-        :standard: за північноамериканським східним стандартним часом
-        :daylight: за північноамериканським східним літнім часом
+        :generic: за східним часом (ET)
+        :standard: за східним стандартним часом (EST)
+        :daylight: за східним літнім часом (EDT)
     :America_Mountain:
       :long:
-        :generic: за північноамериканським гірським часом
-        :standard: за північноамериканським гірським стандартним часом
-        :daylight: за північноамериканським гірським літнім часом
+        :generic: за гірським часом (MT)
+        :standard: за гірським стандартним часом (MST)
+        :daylight: за гірським літнім часом (MDT)
     :America_Pacific:
       :long:
-        :generic: за північноамериканським тихоокеанським часом
-        :standard: за північноамериканським тихоокеанським стандартним часом
-        :daylight: за північноамериканським тихоокеанським літнім часом
+        :generic: за тихоокеанським часом (PT)
+        :standard: за тихоокеанським стандартним часом (PST)
+        :daylight: за тихоокеанським літнім часом (PDT)
     :Anadyr:
       :long:
         :generic: 'час: Анадир'
@@ -1047,7 +1051,7 @@
         :standard: за часом на станції Девіс
     :DumontDUrville:
       :long:
-        :standard: за часом на станції Дюмон дʼЮрвіль
+        :standard: за часом на станції Дюмон-Дюрвіль
     :East_Timor:
       :long:
         :standard: за часом у Східному Тиморі
@@ -1110,16 +1114,21 @@
     :GMT:
       :long:
         :standard: за Гринвічем
+    :Greenland:
+      :long:
+        :generic: за часом у Гренландії
+        :standard: за стандартним часом у Гренландії
+        :daylight: за літнім часом у Гренландії
     :Greenland_Eastern:
       :long:
-        :generic: за східним часом у Ґренландії
-        :standard: за стандартним східним часом у Ґренландії
-        :daylight: за літнім східним часом у Ґренландії
+        :generic: за східним часом у Гренландії
+        :standard: за стандартним східним часом у Гренландії
+        :daylight: за літнім східним часом у Гренландії
     :Greenland_Western:
       :long:
-        :generic: за західним часом у Ґренландії
-        :standard: за стандартним західним часом у Ґренландії
-        :daylight: за літнім західним часом у Ґренландії
+        :generic: за західним часом у Гренландії
+        :standard: за стандартним західним часом у Гренландії
+        :daylight: за літнім західним часом у Гренландії
     :Gulf:
       :long:
         :standard: за часом Перської затоки
@@ -1128,7 +1137,7 @@
         :standard: за часом у Ґаяні
     :Hawaii:
       :long:
-        :standard: за стандартним гавайсько-алеутським часом
+        :standard: за стандартним гавайським часом
     :Hawaii_Aleutian:
       :long:
         :generic: за гавайсько-алеутським часом
@@ -1212,9 +1221,6 @@
     :Kyrgystan:
       :long:
         :standard: за часом у Киргизстані
-    :Lanka:
-      :long:
-        :standard: 'час: Ланка'
     :Line_Islands:
       :long:
         :standard: за часом на острові Лайн
@@ -1353,11 +1359,6 @@
     :Pyongyang:
       :long:
         :standard: за часом у Пхеньяні
-    :Qyzylorda:
-      :long:
-        :generic: 'час: Кизилорда'
-        :standard: 'час: Кизилорда, стандартний'
-        :daylight: 'час: Кизилорда, літній'
     :Reunion:
       :long:
         :standard: за часом на острові Реюньйон
@@ -1376,9 +1377,7 @@
         :daylight: за самарським літнім часом
     :Samoa:
       :long:
-        :generic: за часом на острові Самоа
         :standard: за стандартним часом на острові Самоа
-        :daylight: за літнім часом на острові Самоа
     :Seychelles:
       :long:
         :standard: за часом на Сейшельських Островах
@@ -1437,6 +1436,9 @@
         :generic: за часом в Уруґваї
         :standard: за стандартним часом в Уруґваї
         :daylight: за літнім часом в Уруґваї
+    :Urumqi:
+      :long:
+        :standard: за часом в Урумчі
     :Uzbekistan:
       :long:
         :generic: за часом в Узбекистані

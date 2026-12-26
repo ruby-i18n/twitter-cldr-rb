@@ -2079,7 +2079,7 @@ America/Costa_Rica:
   :ZONE_ID_SHORT: crsjo
   :EXEMPLAR_LOCATION: Costa Rica
 America/Coyhaique:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: UTC-03.00
   :LOCALIZED_GMT_SHORT: UTC-3
   :GENERIC_LOCATION: 'aikavyöhyke: Coyhaique'
@@ -3948,13 +3948,13 @@ America/Puerto_Rico:
   :ZONE_ID_SHORT: prsju
   :EXEMPLAR_LOCATION: Puerto Rico
 America/Punta_Arenas:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: UTC-03.00
   :LOCALIZED_GMT_SHORT: UTC-3
   :GENERIC_LOCATION: 'aikavyöhyke: Punta Arenas'
-  :GENERIC_LONG: 'aikavyöhyke: Punta Arenas'
+  :GENERIC_LONG: Chilen aika
   :GENERIC_SHORT: 'aikavyöhyke: Punta Arenas'
-  :SPECIFIC_LONG: UTC-03.00
+  :SPECIFIC_LONG: Chilen kesäaika
   :SPECIFIC_SHORT: UTC-3
   :ISO_BASIC_SHORT: "-03"
   :ISO_BASIC_LOCAL_SHORT: "-03"
@@ -5884,9 +5884,9 @@ Asia/Kashgar:
   :LOCALIZED_GMT: UTC+06.00
   :LOCALIZED_GMT_SHORT: UTC+6
   :GENERIC_LOCATION: 'aikavyöhyke: Ürümqi'
-  :GENERIC_LONG: 'aikavyöhyke: Ürümqi'
+  :GENERIC_LONG: Ürümqin aika
   :GENERIC_SHORT: 'aikavyöhyke: Ürümqi'
-  :SPECIFIC_LONG: UTC+06.00
+  :SPECIFIC_LONG: Ürümqin aika
   :SPECIFIC_SHORT: UTC+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -6871,9 +6871,9 @@ Asia/Urumqi:
   :LOCALIZED_GMT: UTC+06.00
   :LOCALIZED_GMT_SHORT: UTC+6
   :GENERIC_LOCATION: 'aikavyöhyke: Ürümqi'
-  :GENERIC_LONG: 'aikavyöhyke: Ürümqi'
+  :GENERIC_LONG: Ürümqin aika
   :GENERIC_SHORT: 'aikavyöhyke: Ürümqi'
-  :SPECIFIC_LONG: UTC+06.00
+  :SPECIFIC_LONG: Ürümqin aika
   :SPECIFIC_SHORT: UTC+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -7248,9 +7248,9 @@ Atlantic/St_Helena:
   :offset: 0
   :LOCALIZED_GMT: UTC+00.00
   :LOCALIZED_GMT_SHORT: UTC+0
-  :GENERIC_LOCATION: 'aikavyöhyke: Saint Helena'
+  :GENERIC_LOCATION: 'aikavyöhyke: Saint Helena, Ascension ja Tristan da Cunha'
   :GENERIC_LONG: Greenwichin normaaliaika
-  :GENERIC_SHORT: 'aikavyöhyke: Saint Helena'
+  :GENERIC_SHORT: 'aikavyöhyke: Saint Helena, Ascension ja Tristan da Cunha'
   :SPECIFIC_LONG: Greenwichin normaaliaika
   :SPECIFIC_SHORT: UTC+0
   :ISO_BASIC_SHORT: Z
@@ -7878,10 +7878,10 @@ CST6CDT:
   :offset: -21600000
   :LOCALIZED_GMT: UTC-06.00
   :LOCALIZED_GMT_SHORT: UTC-6
-  :GENERIC_LOCATION: 'aikavyöhyke: Chicago'
-  :GENERIC_LONG: Yhdysvaltain keskinen aika
-  :GENERIC_SHORT: 'aikavyöhyke: Chicago'
-  :SPECIFIC_LONG: Yhdysvaltain keskinen normaaliaika
+  :GENERIC_LOCATION: UTC-06.00
+  :GENERIC_LONG: UTC-06.00
+  :GENERIC_SHORT: UTC-6
+  :SPECIFIC_LONG: UTC-06.00
   :SPECIFIC_SHORT: UTC-6
   :ISO_BASIC_SHORT: "-06"
   :ISO_BASIC_LOCAL_SHORT: "-06"
@@ -7893,8 +7893,8 @@ CST6CDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-06:00"
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
-  :ZONE_ID_SHORT: uschi
-  :EXEMPLAR_LOCATION: Chicago
+  :ZONE_ID_SHORT: cst6cdt
+  :EXEMPLAR_LOCATION: tuntematon
 Canada/Atlantic:
   :offset: -14400000
   :LOCALIZED_GMT: UTC-04.00
@@ -8172,10 +8172,10 @@ EST5EDT:
   :offset: -18000000
   :LOCALIZED_GMT: UTC-05.00
   :LOCALIZED_GMT_SHORT: UTC-5
-  :GENERIC_LOCATION: 'aikavyöhyke: New York'
-  :GENERIC_LONG: Yhdysvaltain itäinen aika
-  :GENERIC_SHORT: 'aikavyöhyke: New York'
-  :SPECIFIC_LONG: Yhdysvaltain itäinen normaaliaika
+  :GENERIC_LOCATION: UTC-05.00
+  :GENERIC_LONG: UTC-05.00
+  :GENERIC_SHORT: UTC-5
+  :SPECIFIC_LONG: UTC-05.00
   :SPECIFIC_SHORT: UTC-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -8187,8 +8187,8 @@ EST5EDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-05:00"
   :ISO_EXTENDED_FULL: "-05:00"
   :ISO_EXTENDED_LOCAL_FULL: "-05:00"
-  :ZONE_ID_SHORT: usnyc
-  :EXEMPLAR_LOCATION: New York
+  :ZONE_ID_SHORT: est5edt
+  :EXEMPLAR_LOCATION: tuntematon
 Egypt:
   :offset: 7200000
   :LOCALIZED_GMT: UTC+02.00
@@ -8215,9 +8215,9 @@ Eire:
   :LOCALIZED_GMT: UTC+00.00
   :LOCALIZED_GMT_SHORT: UTC+0
   :GENERIC_LOCATION: 'aikavyöhyke: Irlanti'
-  :GENERIC_LONG: 'aikavyöhyke: Irlanti'
+  :GENERIC_LONG: Irlannin aika
   :GENERIC_SHORT: 'aikavyöhyke: Irlanti'
-  :SPECIFIC_LONG: Greenwichin normaaliaika
+  :SPECIFIC_LONG: UTC+00.00
   :SPECIFIC_SHORT: UTC+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9055,9 +9055,9 @@ Europe/Belfast:
   :LOCALIZED_GMT: UTC+00.00
   :LOCALIZED_GMT_SHORT: UTC+0
   :GENERIC_LOCATION: 'aikavyöhyke: Iso-Britannia'
-  :GENERIC_LONG: 'aikavyöhyke: Iso-Britannia'
+  :GENERIC_LONG: Ison-Britannian aika
   :GENERIC_SHORT: 'aikavyöhyke: Iso-Britannia'
-  :SPECIFIC_LONG: Greenwichin normaaliaika
+  :SPECIFIC_LONG: UTC+00.00
   :SPECIFIC_SHORT: UTC+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9265,9 +9265,9 @@ Europe/Dublin:
   :LOCALIZED_GMT: UTC+00.00
   :LOCALIZED_GMT_SHORT: UTC+0
   :GENERIC_LOCATION: 'aikavyöhyke: Irlanti'
-  :GENERIC_LONG: 'aikavyöhyke: Irlanti'
+  :GENERIC_LONG: Irlannin aika
   :GENERIC_SHORT: 'aikavyöhyke: Irlanti'
-  :SPECIFIC_LONG: Greenwichin normaaliaika
+  :SPECIFIC_LONG: UTC+00.00
   :SPECIFIC_SHORT: UTC+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9307,9 +9307,9 @@ Europe/Guernsey:
   :LOCALIZED_GMT: UTC+00.00
   :LOCALIZED_GMT_SHORT: UTC+0
   :GENERIC_LOCATION: 'aikavyöhyke: Guernsey'
-  :GENERIC_LONG: 'aikavyöhyke: Guernsey'
+  :GENERIC_LONG: Ison-Britannian aika
   :GENERIC_SHORT: 'aikavyöhyke: Guernsey'
-  :SPECIFIC_LONG: Greenwichin normaaliaika
+  :SPECIFIC_LONG: UTC+00.00
   :SPECIFIC_SHORT: UTC+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9349,9 +9349,9 @@ Europe/Isle_of_Man:
   :LOCALIZED_GMT: UTC+00.00
   :LOCALIZED_GMT_SHORT: UTC+0
   :GENERIC_LOCATION: 'aikavyöhyke: Mansaari'
-  :GENERIC_LONG: 'aikavyöhyke: Mansaari'
+  :GENERIC_LONG: Ison-Britannian aika
   :GENERIC_SHORT: 'aikavyöhyke: Mansaari'
-  :SPECIFIC_LONG: Greenwichin normaaliaika
+  :SPECIFIC_LONG: UTC+00.00
   :SPECIFIC_SHORT: UTC+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9391,9 +9391,9 @@ Europe/Jersey:
   :LOCALIZED_GMT: UTC+00.00
   :LOCALIZED_GMT_SHORT: UTC+0
   :GENERIC_LOCATION: 'aikavyöhyke: Jersey'
-  :GENERIC_LONG: 'aikavyöhyke: Jersey'
+  :GENERIC_LONG: Ison-Britannian aika
   :GENERIC_SHORT: 'aikavyöhyke: Jersey'
-  :SPECIFIC_LONG: Greenwichin normaaliaika
+  :SPECIFIC_LONG: UTC+00.00
   :SPECIFIC_SHORT: UTC+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9538,9 +9538,9 @@ Europe/London:
   :LOCALIZED_GMT: UTC+00.00
   :LOCALIZED_GMT_SHORT: UTC+0
   :GENERIC_LOCATION: 'aikavyöhyke: Iso-Britannia'
-  :GENERIC_LONG: 'aikavyöhyke: Iso-Britannia'
+  :GENERIC_LONG: Ison-Britannian aika
   :GENERIC_SHORT: 'aikavyöhyke: Iso-Britannia'
-  :SPECIFIC_LONG: Greenwichin normaaliaika
+  :SPECIFIC_LONG: UTC+00.00
   :SPECIFIC_SHORT: UTC+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10315,9 +10315,9 @@ GB:
   :LOCALIZED_GMT: UTC+00.00
   :LOCALIZED_GMT_SHORT: UTC+0
   :GENERIC_LOCATION: 'aikavyöhyke: Iso-Britannia'
-  :GENERIC_LONG: 'aikavyöhyke: Iso-Britannia'
+  :GENERIC_LONG: Ison-Britannian aika
   :GENERIC_SHORT: 'aikavyöhyke: Iso-Britannia'
-  :SPECIFIC_LONG: Greenwichin normaaliaika
+  :SPECIFIC_LONG: UTC+00.00
   :SPECIFIC_SHORT: UTC+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10336,9 +10336,9 @@ GB-Eire:
   :LOCALIZED_GMT: UTC+00.00
   :LOCALIZED_GMT_SHORT: UTC+0
   :GENERIC_LOCATION: 'aikavyöhyke: Iso-Britannia'
-  :GENERIC_LONG: 'aikavyöhyke: Iso-Britannia'
+  :GENERIC_LONG: Ison-Britannian aika
   :GENERIC_SHORT: 'aikavyöhyke: Iso-Britannia'
-  :SPECIFIC_LONG: Greenwichin normaaliaika
+  :SPECIFIC_LONG: UTC+00.00
   :SPECIFIC_SHORT: UTC+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10462,9 +10462,9 @@ HST:
   :LOCALIZED_GMT: UTC-10.00
   :LOCALIZED_GMT_SHORT: UTC-10
   :GENERIC_LOCATION: 'aikavyöhyke: Honolulu'
-  :GENERIC_LONG: Havaijin-Aleuttien normaaliaika
+  :GENERIC_LONG: Havaijin normaaliaika
   :GENERIC_SHORT: 'aikavyöhyke: Honolulu'
-  :SPECIFIC_LONG: Havaijin-Aleuttien normaaliaika
+  :SPECIFIC_LONG: Havaijin normaaliaika
   :SPECIFIC_SHORT: UTC-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -10923,10 +10923,10 @@ MST7MDT:
   :offset: -25200000
   :LOCALIZED_GMT: UTC-07.00
   :LOCALIZED_GMT_SHORT: UTC-7
-  :GENERIC_LOCATION: 'aikavyöhyke: Denver'
-  :GENERIC_LONG: Kalliovuorten aika
-  :GENERIC_SHORT: 'aikavyöhyke: Denver'
-  :SPECIFIC_LONG: Kalliovuorten normaaliaika
+  :GENERIC_LOCATION: UTC-07.00
+  :GENERIC_LONG: UTC-07.00
+  :GENERIC_SHORT: UTC-7
+  :SPECIFIC_LONG: UTC-07.00
   :SPECIFIC_SHORT: UTC-7
   :ISO_BASIC_SHORT: "-07"
   :ISO_BASIC_LOCAL_SHORT: "-07"
@@ -10938,8 +10938,8 @@ MST7MDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-07:00"
   :ISO_EXTENDED_FULL: "-07:00"
   :ISO_EXTENDED_LOCAL_FULL: "-07:00"
-  :ZONE_ID_SHORT: usden
-  :EXEMPLAR_LOCATION: Denver
+  :ZONE_ID_SHORT: mst7mdt
+  :EXEMPLAR_LOCATION: tuntematon
 Mexico/BajaNorte:
   :offset: -28800000
   :LOCALIZED_GMT: UTC-08.00
@@ -11091,10 +11091,10 @@ PST8PDT:
   :offset: -28800000
   :LOCALIZED_GMT: UTC-08.00
   :LOCALIZED_GMT_SHORT: UTC-8
-  :GENERIC_LOCATION: 'aikavyöhyke: Los Angeles'
-  :GENERIC_LONG: Yhdysvaltain Tyynenmeren aika
-  :GENERIC_SHORT: 'aikavyöhyke: Los Angeles'
-  :SPECIFIC_LONG: Yhdysvaltain Tyynenmeren normaaliaika
+  :GENERIC_LOCATION: UTC-08.00
+  :GENERIC_LONG: UTC-08.00
+  :GENERIC_SHORT: UTC-8
+  :SPECIFIC_LONG: UTC-08.00
   :SPECIFIC_SHORT: UTC-8
   :ISO_BASIC_SHORT: "-08"
   :ISO_BASIC_LOCAL_SHORT: "-08"
@@ -11106,8 +11106,8 @@ PST8PDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-08:00"
   :ISO_EXTENDED_FULL: "-08:00"
   :ISO_EXTENDED_LOCAL_FULL: "-08:00"
-  :ZONE_ID_SHORT: uslax
-  :EXEMPLAR_LOCATION: Los Angeles
+  :ZONE_ID_SHORT: pst8pdt
+  :EXEMPLAR_LOCATION: tuntematon
 Pacific/Apia:
   :offset: 46800000
   :LOCALIZED_GMT: UTC+14.00
@@ -11428,9 +11428,9 @@ Pacific/Honolulu:
   :LOCALIZED_GMT: UTC-10.00
   :LOCALIZED_GMT_SHORT: UTC-10
   :GENERIC_LOCATION: 'aikavyöhyke: Honolulu'
-  :GENERIC_LONG: Havaijin-Aleuttien normaaliaika
+  :GENERIC_LONG: Havaijin normaaliaika
   :GENERIC_SHORT: 'aikavyöhyke: Honolulu'
-  :SPECIFIC_LONG: Havaijin-Aleuttien normaaliaika
+  :SPECIFIC_LONG: Havaijin normaaliaika
   :SPECIFIC_SHORT: UTC-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -11449,9 +11449,9 @@ Pacific/Johnston:
   :LOCALIZED_GMT: UTC-10.00
   :LOCALIZED_GMT_SHORT: UTC-10
   :GENERIC_LOCATION: 'aikavyöhyke: Honolulu'
-  :GENERIC_LONG: Havaijin-Aleuttien normaaliaika
+  :GENERIC_LONG: Havaijin normaaliaika
   :GENERIC_SHORT: 'aikavyöhyke: Honolulu'
-  :SPECIFIC_LONG: Havaijin-Aleuttien normaaliaika
+  :SPECIFIC_LONG: Havaijin normaaliaika
   :SPECIFIC_SHORT: UTC-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -12310,9 +12310,9 @@ US/Hawaii:
   :LOCALIZED_GMT: UTC-10.00
   :LOCALIZED_GMT_SHORT: UTC-10
   :GENERIC_LOCATION: 'aikavyöhyke: Honolulu'
-  :GENERIC_LONG: Havaijin-Aleuttien normaaliaika
+  :GENERIC_LONG: Havaijin normaaliaika
   :GENERIC_SHORT: 'aikavyöhyke: Honolulu'
-  :SPECIFIC_LONG: Havaijin-Aleuttien normaaliaika
+  :SPECIFIC_LONG: Havaijin normaaliaika
   :SPECIFIC_SHORT: UTC-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"

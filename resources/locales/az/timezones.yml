@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} Vaxtı"
       :daylight: "{0} Yay Vaxtı"
@@ -24,7 +24,7 @@
     :Europe/Tirane:
       :city: Tirana
     :Antarctica/Syowa:
-      :city: Syova
+      :city: Syova stansiyası
     :Antarctica/DumontDUrville:
       :city: Dumont d’Urvil
     :America/Argentina/Rio_Gallegos:
@@ -40,9 +40,9 @@
     :America/Cuiaba:
       :city: Kuyaba
     :America/Santarem:
-      :city: Santarém
+      :city: Santarem
     :America/Belem:
-      :city: Belém
+      :city: Belem
     :America/Araguaina:
       :city: Araguayna
     :America/Sao_Paulo:
@@ -100,7 +100,7 @@
     :Asia/Macau:
       :city: Makao
     :America/Ciudad_Juarez:
-      :city: Ciudad Juárez
+      :city: Siudad Xuares
     :America/Mazatlan:
       :city: Mazaltan
     :America/Bahia_Banderas:
@@ -120,9 +120,9 @@
     :America/Asuncion:
       :city: Asunsion
     :Indian/Reunion:
-      :city: Réunion
+      :city: Reunion
     :Indian/Mahe:
-      :city: Mahé
+      :city: Mahe
     :Atlantic/St_Helena:
       :city: Müqəddəs Yelena
     :Africa/Sao_Tome:
@@ -132,7 +132,7 @@
     :Africa/Ndjamena:
       :city: Ncamena
     :Africa/Lome:
-      :city: Lomé
+      :city: Lome
     :Europe/Kiev:
       :city: Kiyev
     :America/North_Dakota/Beulah:
@@ -177,14 +177,24 @@
       :city: Antiqua
     :America/Anguilla:
       :city: Angilya
+    :Antarctica/Rothera:
+      :city: Rotera stansiyası
+    :Antarctica/Palmer:
+      :city: Palmer torpağı
+    :Antarctica/Troll:
+      :city: Troll stansiyası
     :Antarctica/Mawson:
       :city: Mouson
     :Antarctica/Davis:
       :city: Deyvis
+    :Antarctica/Vostok:
+      :city: Vostok stansiyası
     :Antarctica/Casey:
       :city: Keysi
     :Antarctica/McMurdo:
       :city: Mak Murdo
+    :America/Mendoza:
+      :city: Mendosa
     :America/Argentina/San_Juan:
       :city: San Xuan
     :America/Argentina/Ushuaia:
@@ -359,9 +369,6 @@
       :city: Kosraye
     :Africa/Libreville:
       :city: Librevil
-    :Europe/London:
-      :long:
-        :daylight: Britaniya Yay Vaxtı
     :America/Grenada:
       :city: Qrenada
     :America/Cayenne:
@@ -408,9 +415,6 @@
       :city: Makasar
     :Asia/Jayapura:
       :city: Cayapura
-    :Europe/Dublin:
-      :long:
-        :daylight: İrlandiya Yay Vaxtı
     :Asia/Jerusalem:
       :city: Yerusəlim
     :Europe/Isle_of_Man:
@@ -658,6 +662,19 @@
     :Africa/Johannesburg:
       :city: Yohanesburq
   :metazones:
+    :British:
+      :long:
+        :generic: Britaniya vaxtı
+        :daylight: Britaniya Yay Vaxtı
+    :Irish:
+      :long:
+        :generic: İrlandiya vaxtı
+        :daylight: İrlandiya Yay Vaxtı
+    :Acre:
+      :long:
+        :generic: Əkka
+        :standard: Əkka standart vaxtı
+        :daylight: Əkka yay vaxtı
     :Afghanistan:
       :long:
         :standard: Əfqanıstan Vaxtı
@@ -831,7 +848,7 @@
         :standard: Devis Vaxtı
     :DumontDUrville:
       :long:
-        :standard: Dümon-d’Ürvil Vaxtı
+        :standard: Dümon-d’Urvil Vaxtı
     :East_Timor:
       :long:
         :standard: Şərqi Timor Vaxtı
@@ -894,6 +911,11 @@
     :GMT:
       :long:
         :standard: Qrinviç Orta Vaxtı
+    :Greenland:
+      :long:
+        :generic: Qrenlandiya vaxtı
+        :standard: Qrenlandiya standart vaxtı
+        :daylight: Qrenlandiya yay vaxtı
     :Greenland_Eastern:
       :long:
         :generic: Şərqi Qrenlandiya Vaxtı
@@ -912,7 +934,7 @@
         :standard: Qayana Vaxtı
     :Hawaii:
       :long:
-        :standard: Havay-Aleut Standart Vaxtı
+        :standard: Havay vaxtı
     :Hawaii_Aleutian:
       :long:
         :generic: Havay-Aleut Vaxtı
@@ -966,6 +988,11 @@
         :generic: Yaponiya Vaxtı
         :standard: Yaponiya Standart Vaxtı
         :daylight: Yaponiya Yay Vaxtı
+    :Kamchatka:
+      :long:
+        :generic: Kamçatka vaxtı
+        :standard: Kamçatka standart vaxtı
+        :daylight: Kamçatka yay vaxtı
     :Kazakhstan:
       :long:
         :standard: Qazaxıstan vaxtı
@@ -1147,9 +1174,7 @@
         :daylight: Samara yay vaxtı
     :Samoa:
       :long:
-        :generic: Samoa Vaxtı
         :standard: Samoa Standart Vaxtı
-        :daylight: Samoa Yay Vaxtı
     :Seychelles:
       :long:
         :standard: Seyşel Adaları Vaxtı
@@ -1208,6 +1233,9 @@
         :generic: Uruqvay Vaxtı
         :standard: Uruqvay Standart Vaxtı
         :daylight: Uruqvay Yay Vaxtı
+    :Urumqi:
+      :long:
+        :standard: Urumçi vaxtı
     :Uzbekistan:
       :long:
         :generic: Özbəkistan Vaxtı

@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}時間"
       :daylight: "{0}夏時間"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: リーブルヴィル
     :Europe/London:
-      :long:
-        :daylight: 英国夏時間
       :city: ロンドン
     :America/Grenada:
       :city: グレナダ
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: ジャヤプラ
     :Europe/Dublin:
-      :long:
-        :daylight: アイルランド標準時
       :city: ダブリン
     :Asia/Jerusalem:
       :city: エルサレム
@@ -864,6 +860,14 @@
     :Africa/Harare:
       :city: ハラレ
   :metazones:
+    :British:
+      :long:
+        :generic: 英国時間
+        :daylight: 英国夏時間
+    :Irish:
+      :long:
+        :generic: アイルランド時間
+        :daylight: アイルランド標準時
     :Acre:
       :long:
         :generic: アクレ時間
@@ -889,11 +893,6 @@
         :generic: アラスカ時間
         :standard: アラスカ標準時
         :daylight: アラスカ夏時間
-    :Almaty:
-      :long:
-        :generic: アルトマイ時間
-        :standard: アルトマイ標準時
-        :daylight: アルマトイ夏時間
     :Amazon:
       :long:
         :generic: アマゾン時間
@@ -912,8 +911,8 @@
     :America_Mountain:
       :long:
         :generic: 米国山岳部時間
-        :standard: 米国山岳標準時
-        :daylight: 米国山岳夏時間
+        :standard: 米国山岳部標準時
+        :daylight: 米国山岳部夏時間
     :America_Pacific:
       :long:
         :generic: 米国太平洋時間
@@ -926,19 +925,9 @@
         :daylight: アナディリ夏時間
     :Apia:
       :long:
-        :generic: サモア時間
-        :standard: サモア標準時
-        :daylight: サモア夏時間
-    :Aqtau:
-      :long:
-        :generic: アクタウ時間
-        :standard: アクタウ標準時
-        :daylight: アクタウ夏時間
-    :Aqtobe:
-      :long:
-        :generic: アクトベ時間
-        :standard: アクトベ標準時
-        :daylight: アクトベ夏時間
+        :generic: 西サモア時間
+        :standard: 西サモア標準時
+        :daylight: 西サモア夏時間
     :Arabian:
       :long:
         :generic: アラビア時間
@@ -1128,6 +1117,11 @@
     :GMT:
       :long:
         :standard: グリニッジ標準時
+    :Greenland:
+      :long:
+        :generic: グリーンランド時間
+        :standard: グリーンランド標準時
+        :daylight: グリーンランド夏時間
     :Greenland_Eastern:
       :long:
         :generic: グリーンランド東部時間
@@ -1138,9 +1132,6 @@
         :generic: グリーンランド西部時間
         :standard: グリーンランド西部標準時
         :daylight: グリーンランド西部夏時間
-    :Guam:
-      :long:
-        :standard: グアム時間
     :Gulf:
       :long:
         :standard: 湾岸標準時
@@ -1149,7 +1140,7 @@
         :standard: ガイアナ時間
     :Hawaii:
       :long:
-        :standard: ハワイ・アリューシャン標準時
+        :standard: ハワイ時間
     :Hawaii_Aleutian:
       :long:
         :generic: ハワイ・アリューシャン時間
@@ -1208,9 +1199,9 @@
         :daylight: JDT
     :Kamchatka:
       :long:
-        :generic: ペトロパブロフスク・カムチャツキー時間
-        :standard: ペトロパブロフスク・カムチャツキー標準時
-        :daylight: ペトロパブロフスク・カムチャツキー夏時間
+        :generic: カムチャッカ時間
+        :standard: カムチャッカ標準時
+        :daylight: カムチャッカ夏時間
     :Kazakhstan:
       :long:
         :standard: カザフスタン時間
@@ -1236,9 +1227,6 @@
     :Kyrgystan:
       :long:
         :standard: キルギス時間
-    :Lanka:
-      :long:
-        :standard: ランカ時間
     :Line_Islands:
       :long:
         :standard: ライン諸島時間
@@ -1247,11 +1235,6 @@
         :generic: ロードハウ時間
         :standard: ロードハウ標準時
         :daylight: ロードハウ夏時間
-    :Macau:
-      :long:
-        :generic: マカオ時間
-        :standard: マカオ標準時
-        :daylight: マカオ夏時間
     :Magadan:
       :long:
         :generic: マガダン時間
@@ -1329,9 +1312,6 @@
         :generic: フェルナンド・デ・ノローニャ時間
         :standard: フェルナンド・デ・ノローニャ標準時
         :daylight: フェルナンド・デ・ノローニャ夏時間
-    :North_Mariana:
-      :long:
-        :standard: 北マリアナ諸島時間
     :Novosibirsk:
       :long:
         :generic: ノヴォシビルスク時間
@@ -1385,11 +1365,6 @@
     :Pyongyang:
       :long:
         :standard: 北朝鮮時間
-    :Qyzylorda:
-      :long:
-        :generic: クズロルダ時間
-        :standard: クズロルダ標準時
-        :daylight: クズロルダ夏時間
     :Reunion:
       :long:
         :standard: レユニオン時間
@@ -1408,9 +1383,7 @@
         :daylight: サマラ夏時間
     :Samoa:
       :long:
-        :generic: 米領サモア時間
         :standard: 米領サモア標準時
-        :daylight: 米領サモア夏時間
     :Seychelles:
       :long:
         :standard: セーシェル時間
@@ -1469,6 +1442,9 @@
         :generic: ウルグアイ時間
         :standard: ウルグアイ標準時
         :daylight: ウルグアイ夏時間
+    :Urumqi:
+      :long:
+        :standard: ウルムチ時間
     :Uzbekistan:
       :long:
         :generic: ウズベキスタン時間

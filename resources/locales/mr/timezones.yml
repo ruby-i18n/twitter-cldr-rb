@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: "[GMT]{0}"
-    :gmt_zero_formats:
-      :generic: "[GMT]"
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} वेळ"
       :daylight: "{0} सूर्यप्रकाश वेळ"
@@ -84,7 +84,7 @@
     :Asia/Calcutta:
       :city: कोलकाता
     :Pacific/Enderbury:
-      :city: कँटन
+      :city: कँटॉन बेट
     :Indian/Comoro:
       :city: कोमोरो
     :America/St_Kitts:
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: लिबरव्हिल
     :Europe/London:
-      :long:
-        :daylight: ब्रिटिश उन्हाळी वेळ
       :city: लंडन
     :America/Grenada:
       :city: ग्रेनेडा
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: जयापुरा
     :Europe/Dublin:
-      :long:
-        :daylight: आयरिश प्रमाण वेळ
       :city: डब्लिन
     :Asia/Jerusalem:
       :city: जेरुसलेम
@@ -864,11 +860,19 @@
     :Africa/Harare:
       :city: हरारे
   :metazones:
+    :British:
+      :long:
+        :generic: ब्रिटिश वेळ
+        :daylight: ब्रिटिश उन्हाळी वेळ
+    :Irish:
+      :long:
+        :generic: आयरिश वेळ
+        :daylight: आयरिश प्रमाण वेळ
     :Acre:
       :long:
         :generic: एकर वेळ
         :standard: एकर प्रमाणवेळ
-        :daylight: ऐकर ग्रीष्म वेळ
+        :daylight: एकर उन्हाळी वेळ
     :Afghanistan:
       :long:
         :standard: अफगाणिस्तान वेळ
@@ -889,11 +893,6 @@
         :generic: अलास्का वेळ
         :standard: अलास्का प्रमाण वेळ
         :daylight: अलास्का सूर्यप्रकाश वेळ
-    :Almaty:
-      :long:
-        :generic: अल्माटी वेळ
-        :standard: अल्माटी प्रमाणवेळ
-        :daylight: अल्माटी ग्रीष्मकालीन वेळ
     :Amazon:
       :long:
         :generic: अ‍ॅमेझॉन वेळ
@@ -929,16 +928,6 @@
         :generic: एपिया वेळ
         :standard: एपिया प्रमाण वेळ
         :daylight: एपिया सूर्यप्रकाश वेळ
-    :Aqtau:
-      :long:
-        :generic: अ‍ॅक्ताउ वेळ
-        :standard: अ‍ॅक्ताउ प्रमाणवेळ
-        :daylight: अ‍ॅक्ताउ ग्रीष्मकालीन वेळ
-    :Aqtobe:
-      :long:
-        :generic: अ‍ॅक्टोबे वेळ
-        :standard: अ‍ॅक्टोबे प्रमाणवेळ
-        :daylight: अ‍ॅक्टोबे ग्रीष्मकालीन वेळ
     :Arabian:
       :long:
         :generic: अरेबियन वेळ
@@ -1125,6 +1114,11 @@
     :GMT:
       :long:
         :standard: ग्रीनिच प्रमाण वेळ
+    :Greenland:
+      :long:
+        :generic: ग्रीनलँड वेळ
+        :standard: ग्रीनलँड प्रमाणवेळ
+        :daylight: ग्रीनलँड उन्हाळी वेळ
     :Greenland_Eastern:
       :long:
         :generic: पूर्व ग्रीनलँड वेळ
@@ -1135,9 +1129,6 @@
         :generic: पश्चिम ग्रीनलँड वेळ
         :standard: पश्चिम ग्रीनलँड प्रमाण वेळ
         :daylight: पश्चिम ग्रीनलँड उन्हाळी वेळ
-    :Guam:
-      :long:
-        :standard: गुआम प्रमाणवेळ
     :Gulf:
       :long:
         :standard: खाडी प्रमाण वेळ
@@ -1146,12 +1137,12 @@
         :standard: गयाना वेळ
     :Hawaii:
       :long:
-        :standard: हवाई-अलूशन प्रमाण वेळ
+        :standard: हवाई प्रमाणवेळ
     :Hawaii_Aleutian:
       :long:
-        :generic: हवाई-अलूशन वेळ
-        :standard: हवाई-अलूशन प्रमाण वेळ
-        :daylight: हवाई-अलूशन सूर्यप्रकाश वेळ
+        :generic: हवाई-अल्यूशन वेळ
+        :standard: हवाई-अल्यूशन प्रमाणवेळ
+        :daylight: हवाई-अल्यूशन सूर्यप्रकाश वेळ
     :Hong_Kong:
       :long:
         :generic: हाँग काँग वेळ
@@ -1204,9 +1195,9 @@
         :daylight: जपान सूर्यप्रकाश वेळ
     :Kamchatka:
       :long:
-        :generic: पेट्रोपाव्हलोस्क- कामचाट्स्की वेळ
-        :standard: पेट्रोपाव्हलोस्क- कामचाट्स्की प्रमाणवेळ
-        :daylight: पेट्रोपाव्हलोस्क- कामचाट्स्की ग्रीष्मकालीन वेळ
+        :generic: कॅमचॅटका वेळ
+        :standard: कॅमचॅटका प्रमाणवेळ
+        :daylight: कॅमचॅटका उन्हाळी वेळ
     :Kazakhstan:
       :long:
         :standard: कझाकस्तान वेळ
@@ -1232,9 +1223,6 @@
     :Kyrgystan:
       :long:
         :standard: किरगिस्तान वेळ
-    :Lanka:
-      :long:
-        :standard: लंका वेळ
     :Line_Islands:
       :long:
         :standard: लाइन बेटे वेळ
@@ -1243,11 +1231,6 @@
         :generic: लॉर्ड होवे वेळ
         :standard: लॉर्ड होवे प्रमाण वेळ
         :daylight: लॉर्ड होवे सूर्यप्रकाश वेळ
-    :Macau:
-      :long:
-        :generic: मकाऊ वेळ
-        :standard: मकाऊ प्रमाणवेळ
-        :daylight: मकाऊ ग्रीष्मकालीन वेळ
     :Magadan:
       :long:
         :generic: मॅगाडन वेळ
@@ -1276,7 +1259,7 @@
     :Mexico_Pacific:
       :long:
         :generic: मेक्सिको पॅसिफिक वेळ
-        :standard: मेक्सिको पॅसिफिक प्रमाण वेळ
+        :standard: मेक्सिको पॅसिफिक प्रमाणवेळ
         :daylight: मेक्सिको पॅसिफिक सूर्यप्रकाश वेळ
     :Mongolia:
       :long:
@@ -1325,9 +1308,6 @@
         :generic: फर्नांडो दी नोरोन्हा वेळ
         :standard: फर्नांडो दी नोरोन्हा प्रमाण वेळ
         :daylight: फर्नांडो दी नोरोन्हा उन्हाळी प्रमाणवेळ
-    :North_Mariana:
-      :long:
-        :standard: उत्तर मरिना बेटे वेळ
     :Novosibirsk:
       :long:
         :generic: नोवोसिबिर्स्क वेळ
@@ -1381,11 +1361,6 @@
     :Pyongyang:
       :long:
         :standard: प्योंगयांग वेळ
-    :Qyzylorda:
-      :long:
-        :generic: क़िझीलोर्डा वेळ
-        :standard: क़िझीलोर्डा प्रमाणवेळ
-        :daylight: क़िझीलोर्डा ग्रीष्मकालीन वेळ
     :Reunion:
       :long:
         :standard: रियुनियन वेळ
@@ -1401,12 +1376,10 @@
       :long:
         :generic: समारा वेळ
         :standard: सामरा प्रमाणवेळ
-        :daylight: सामरा ग्रीष्मकालीन वेळ
+        :daylight: सामरा उन्हाळी वेळ
     :Samoa:
       :long:
-        :generic: सामोआ वेळ
         :standard: सामोआ प्रमाण वेळ
-        :daylight: सामोआ सूर्यप्रकाश वेळ
     :Seychelles:
       :long:
         :standard: सेशेल्स वेळ
@@ -1449,9 +1422,9 @@
         :standard: चूक वेळ
     :Turkey:
       :long:
-        :generic: तुर्की वेळ
-        :standard: तुर्की प्रमाणवेळ
-        :daylight: तुर्की ग्रीष्मकालीन वेळ
+        :generic: तुर्किये वेळ
+        :standard: तुर्किये प्रमाणवेळ
+        :daylight: तुर्किये उन्हाळी वेळ
     :Turkmenistan:
       :long:
         :generic: तुर्कमेनिस्तान वेळ
@@ -1465,6 +1438,9 @@
         :generic: उरुग्वे वेळ
         :standard: उरुग्वे प्रमाण वेळ
         :daylight: उरुग्वे उन्हाळी प्रमाणवेळ
+    :Urumqi:
+      :long:
+        :standard: ऊरम्की वेळ
     :Uzbekistan:
       :long:
         :generic: उझबेकिस्तान वेळ

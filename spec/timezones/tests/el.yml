@@ -2079,7 +2079,7 @@ America/Costa_Rica:
   :ZONE_ID_SHORT: crsjo
   :EXEMPLAR_LOCATION: Κόστα Ρίκα
 America/Coyhaique:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: Ώρα (Κοϊάικε)
@@ -3948,13 +3948,13 @@ America/Puerto_Rico:
   :ZONE_ID_SHORT: prsju
   :EXEMPLAR_LOCATION: Πουέρτο Ρίκο
 America/Punta_Arenas:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: Ώρα (Πούντα Αρένας)
-  :GENERIC_LONG: Ώρα (Πούντα Αρένας)
+  :GENERIC_LONG: Ώρα Χιλής
   :GENERIC_SHORT: Ώρα (Πούντα Αρένας)
-  :SPECIFIC_LONG: GMT-03:00
+  :SPECIFIC_LONG: Θερινή ώρα Χιλής
   :SPECIFIC_SHORT: GMT-3
   :ISO_BASIC_SHORT: "-03"
   :ISO_BASIC_LOCAL_SHORT: "-03"
@@ -5023,9 +5023,9 @@ Asia/Anadyr:
   :LOCALIZED_GMT: GMT+12:00
   :LOCALIZED_GMT_SHORT: GMT+12
   :GENERIC_LOCATION: Ώρα (Αναντίρ)
-  :GENERIC_LONG: Χειμερινή ώρα Πετροπαβλόβσκ-Καμτσάτσκι
+  :GENERIC_LONG: Χειμερινή ώρα Πετροπαβλόβσκ-Καμτσάτκα
   :GENERIC_SHORT: Ώρα (Αναντίρ)
-  :SPECIFIC_LONG: Χειμερινή ώρα Πετροπαβλόβσκ-Καμτσάτσκι
+  :SPECIFIC_LONG: Χειμερινή ώρα Πετροπαβλόβσκ-Καμτσάτκα
   :SPECIFIC_SHORT: GMT+12
   :ISO_BASIC_SHORT: "+12"
   :ISO_BASIC_LOCAL_SHORT: "+12"
@@ -5842,9 +5842,9 @@ Asia/Kamchatka:
   :LOCALIZED_GMT: GMT+12:00
   :LOCALIZED_GMT_SHORT: GMT+12
   :GENERIC_LOCATION: Ώρα (Καμτσάτκα)
-  :GENERIC_LONG: Χειμερινή ώρα Πετροπαβλόβσκ-Καμτσάτσκι
+  :GENERIC_LONG: Χειμερινή ώρα Πετροπαβλόβσκ-Καμτσάτκα
   :GENERIC_SHORT: Ώρα (Καμτσάτκα)
-  :SPECIFIC_LONG: Χειμερινή ώρα Πετροπαβλόβσκ-Καμτσάτσκι
+  :SPECIFIC_LONG: Χειμερινή ώρα Πετροπαβλόβσκ-Καμτσάτκα
   :SPECIFIC_SHORT: GMT+12
   :ISO_BASIC_SHORT: "+12"
   :ISO_BASIC_LOCAL_SHORT: "+12"
@@ -5884,9 +5884,9 @@ Asia/Kashgar:
   :LOCALIZED_GMT: GMT+06:00
   :LOCALIZED_GMT_SHORT: GMT+6
   :GENERIC_LOCATION: Ώρα (Ουρούμτσι)
-  :GENERIC_LONG: Ώρα (Ουρούμτσι)
+  :GENERIC_LONG: Ώρα Ουρουμτσί
   :GENERIC_SHORT: Ώρα (Ουρούμτσι)
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: Ώρα Ουρουμτσί
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -6871,9 +6871,9 @@ Asia/Urumqi:
   :LOCALIZED_GMT: GMT+06:00
   :LOCALIZED_GMT_SHORT: GMT+6
   :GENERIC_LOCATION: Ώρα (Ουρούμτσι)
-  :GENERIC_LONG: Ώρα (Ουρούμτσι)
+  :GENERIC_LONG: Ώρα Ουρουμτσί
   :GENERIC_SHORT: Ώρα (Ουρούμτσι)
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: Ώρα Ουρουμτσί
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -7878,10 +7878,10 @@ CST6CDT:
   :offset: -21600000
   :LOCALIZED_GMT: GMT-06:00
   :LOCALIZED_GMT_SHORT: GMT-6
-  :GENERIC_LOCATION: Ώρα (Σικάγο)
-  :GENERIC_LONG: Κεντρική ώρα Βόρειας Αμερικής
-  :GENERIC_SHORT: Ώρα (Σικάγο)
-  :SPECIFIC_LONG: Κεντρική χειμερινή ώρα Βόρειας Αμερικής
+  :GENERIC_LOCATION: GMT-06:00
+  :GENERIC_LONG: GMT-06:00
+  :GENERIC_SHORT: GMT-6
+  :SPECIFIC_LONG: GMT-06:00
   :SPECIFIC_SHORT: GMT-6
   :ISO_BASIC_SHORT: "-06"
   :ISO_BASIC_LOCAL_SHORT: "-06"
@@ -7893,8 +7893,8 @@ CST6CDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-06:00"
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
-  :ZONE_ID_SHORT: uschi
-  :EXEMPLAR_LOCATION: Σικάγο
+  :ZONE_ID_SHORT: cst6cdt
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Canada/Atlantic:
   :offset: -14400000
   :LOCALIZED_GMT: GMT-04:00
@@ -8172,10 +8172,10 @@ EST5EDT:
   :offset: -18000000
   :LOCALIZED_GMT: GMT-05:00
   :LOCALIZED_GMT_SHORT: GMT-5
-  :GENERIC_LOCATION: Ώρα (Νέα Υόρκη)
-  :GENERIC_LONG: Ανατολική ώρα Βόρειας Αμερικής
-  :GENERIC_SHORT: Ώρα (Νέα Υόρκη)
-  :SPECIFIC_LONG: Ανατολική χειμερινή ώρα Βόρειας Αμερικής
+  :GENERIC_LOCATION: GMT-05:00
+  :GENERIC_LONG: GMT-05:00
+  :GENERIC_SHORT: GMT-5
+  :SPECIFIC_LONG: GMT-05:00
   :SPECIFIC_SHORT: GMT-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -8187,8 +8187,8 @@ EST5EDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-05:00"
   :ISO_EXTENDED_FULL: "-05:00"
   :ISO_EXTENDED_LOCAL_FULL: "-05:00"
-  :ZONE_ID_SHORT: usnyc
-  :EXEMPLAR_LOCATION: Νέα Υόρκη
+  :ZONE_ID_SHORT: est5edt
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Egypt:
   :offset: 7200000
   :LOCALIZED_GMT: GMT+02:00
@@ -8215,9 +8215,9 @@ Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ώρα (Ιρλανδία)
-  :GENERIC_LONG: Ώρα (Ιρλανδία)
+  :GENERIC_LONG: Ώρα Ιρλανδίας
   :GENERIC_SHORT: Ώρα (Ιρλανδία)
-  :SPECIFIC_LONG: Μέση ώρα Γκρίνουιτς
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -8251,7 +8251,7 @@ Etc/GMT:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: gmt
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+0:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -8272,7 +8272,7 @@ Etc/GMT+0:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: gmt
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+1:
   :offset: -3600000
   :LOCALIZED_GMT: GMT-01:00
@@ -8293,7 +8293,7 @@ Etc/GMT+1:
   :ISO_EXTENDED_FULL: "-01:00"
   :ISO_EXTENDED_LOCAL_FULL: "-01:00"
   :ZONE_ID_SHORT: utcw01
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+10:
   :offset: -36000000
   :LOCALIZED_GMT: GMT-10:00
@@ -8314,7 +8314,7 @@ Etc/GMT+10:
   :ISO_EXTENDED_FULL: "-10:00"
   :ISO_EXTENDED_LOCAL_FULL: "-10:00"
   :ZONE_ID_SHORT: utcw10
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+11:
   :offset: -39600000
   :LOCALIZED_GMT: GMT-11:00
@@ -8335,7 +8335,7 @@ Etc/GMT+11:
   :ISO_EXTENDED_FULL: "-11:00"
   :ISO_EXTENDED_LOCAL_FULL: "-11:00"
   :ZONE_ID_SHORT: utcw11
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+12:
   :offset: -43200000
   :LOCALIZED_GMT: GMT-12:00
@@ -8356,7 +8356,7 @@ Etc/GMT+12:
   :ISO_EXTENDED_FULL: "-12:00"
   :ISO_EXTENDED_LOCAL_FULL: "-12:00"
   :ZONE_ID_SHORT: utcw12
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+2:
   :offset: -7200000
   :LOCALIZED_GMT: GMT-02:00
@@ -8377,7 +8377,7 @@ Etc/GMT+2:
   :ISO_EXTENDED_FULL: "-02:00"
   :ISO_EXTENDED_LOCAL_FULL: "-02:00"
   :ZONE_ID_SHORT: utcw02
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+3:
   :offset: -10800000
   :LOCALIZED_GMT: GMT-03:00
@@ -8398,7 +8398,7 @@ Etc/GMT+3:
   :ISO_EXTENDED_FULL: "-03:00"
   :ISO_EXTENDED_LOCAL_FULL: "-03:00"
   :ZONE_ID_SHORT: utcw03
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+4:
   :offset: -14400000
   :LOCALIZED_GMT: GMT-04:00
@@ -8419,7 +8419,7 @@ Etc/GMT+4:
   :ISO_EXTENDED_FULL: "-04:00"
   :ISO_EXTENDED_LOCAL_FULL: "-04:00"
   :ZONE_ID_SHORT: utcw04
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+5:
   :offset: -18000000
   :LOCALIZED_GMT: GMT-05:00
@@ -8440,7 +8440,7 @@ Etc/GMT+5:
   :ISO_EXTENDED_FULL: "-05:00"
   :ISO_EXTENDED_LOCAL_FULL: "-05:00"
   :ZONE_ID_SHORT: utcw05
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+6:
   :offset: -21600000
   :LOCALIZED_GMT: GMT-06:00
@@ -8461,7 +8461,7 @@ Etc/GMT+6:
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
   :ZONE_ID_SHORT: utcw06
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+7:
   :offset: -25200000
   :LOCALIZED_GMT: GMT-07:00
@@ -8482,7 +8482,7 @@ Etc/GMT+7:
   :ISO_EXTENDED_FULL: "-07:00"
   :ISO_EXTENDED_LOCAL_FULL: "-07:00"
   :ZONE_ID_SHORT: utcw07
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+8:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
@@ -8503,7 +8503,7 @@ Etc/GMT+8:
   :ISO_EXTENDED_FULL: "-08:00"
   :ISO_EXTENDED_LOCAL_FULL: "-08:00"
   :ZONE_ID_SHORT: utcw08
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT+9:
   :offset: -32400000
   :LOCALIZED_GMT: GMT-09:00
@@ -8524,7 +8524,7 @@ Etc/GMT+9:
   :ISO_EXTENDED_FULL: "-09:00"
   :ISO_EXTENDED_LOCAL_FULL: "-09:00"
   :ZONE_ID_SHORT: utcw09
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-0:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -8545,7 +8545,7 @@ Etc/GMT-0:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: gmt
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-1:
   :offset: 3600000
   :LOCALIZED_GMT: GMT+01:00
@@ -8566,7 +8566,7 @@ Etc/GMT-1:
   :ISO_EXTENDED_FULL: "+01:00"
   :ISO_EXTENDED_LOCAL_FULL: "+01:00"
   :ZONE_ID_SHORT: utce01
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-10:
   :offset: 36000000
   :LOCALIZED_GMT: GMT+10:00
@@ -8587,7 +8587,7 @@ Etc/GMT-10:
   :ISO_EXTENDED_FULL: "+10:00"
   :ISO_EXTENDED_LOCAL_FULL: "+10:00"
   :ZONE_ID_SHORT: utce10
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-11:
   :offset: 39600000
   :LOCALIZED_GMT: GMT+11:00
@@ -8608,7 +8608,7 @@ Etc/GMT-11:
   :ISO_EXTENDED_FULL: "+11:00"
   :ISO_EXTENDED_LOCAL_FULL: "+11:00"
   :ZONE_ID_SHORT: utce11
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-12:
   :offset: 43200000
   :LOCALIZED_GMT: GMT+12:00
@@ -8629,7 +8629,7 @@ Etc/GMT-12:
   :ISO_EXTENDED_FULL: "+12:00"
   :ISO_EXTENDED_LOCAL_FULL: "+12:00"
   :ZONE_ID_SHORT: utce12
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-13:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+13:00
@@ -8650,7 +8650,7 @@ Etc/GMT-13:
   :ISO_EXTENDED_FULL: "+13:00"
   :ISO_EXTENDED_LOCAL_FULL: "+13:00"
   :ZONE_ID_SHORT: utce13
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-14:
   :offset: 50400000
   :LOCALIZED_GMT: GMT+14:00
@@ -8671,7 +8671,7 @@ Etc/GMT-14:
   :ISO_EXTENDED_FULL: "+14:00"
   :ISO_EXTENDED_LOCAL_FULL: "+14:00"
   :ZONE_ID_SHORT: utce14
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-2:
   :offset: 7200000
   :LOCALIZED_GMT: GMT+02:00
@@ -8692,7 +8692,7 @@ Etc/GMT-2:
   :ISO_EXTENDED_FULL: "+02:00"
   :ISO_EXTENDED_LOCAL_FULL: "+02:00"
   :ZONE_ID_SHORT: utce02
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-3:
   :offset: 10800000
   :LOCALIZED_GMT: GMT+03:00
@@ -8713,7 +8713,7 @@ Etc/GMT-3:
   :ISO_EXTENDED_FULL: "+03:00"
   :ISO_EXTENDED_LOCAL_FULL: "+03:00"
   :ZONE_ID_SHORT: utce03
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-4:
   :offset: 14400000
   :LOCALIZED_GMT: GMT+04:00
@@ -8734,7 +8734,7 @@ Etc/GMT-4:
   :ISO_EXTENDED_FULL: "+04:00"
   :ISO_EXTENDED_LOCAL_FULL: "+04:00"
   :ZONE_ID_SHORT: utce04
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-5:
   :offset: 18000000
   :LOCALIZED_GMT: GMT+05:00
@@ -8755,7 +8755,7 @@ Etc/GMT-5:
   :ISO_EXTENDED_FULL: "+05:00"
   :ISO_EXTENDED_LOCAL_FULL: "+05:00"
   :ZONE_ID_SHORT: utce05
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-6:
   :offset: 21600000
   :LOCALIZED_GMT: GMT+06:00
@@ -8776,7 +8776,7 @@ Etc/GMT-6:
   :ISO_EXTENDED_FULL: "+06:00"
   :ISO_EXTENDED_LOCAL_FULL: "+06:00"
   :ZONE_ID_SHORT: utce06
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-7:
   :offset: 25200000
   :LOCALIZED_GMT: GMT+07:00
@@ -8797,7 +8797,7 @@ Etc/GMT-7:
   :ISO_EXTENDED_FULL: "+07:00"
   :ISO_EXTENDED_LOCAL_FULL: "+07:00"
   :ZONE_ID_SHORT: utce07
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-8:
   :offset: 28800000
   :LOCALIZED_GMT: GMT+08:00
@@ -8818,7 +8818,7 @@ Etc/GMT-8:
   :ISO_EXTENDED_FULL: "+08:00"
   :ISO_EXTENDED_LOCAL_FULL: "+08:00"
   :ZONE_ID_SHORT: utce08
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT-9:
   :offset: 32400000
   :LOCALIZED_GMT: GMT+09:00
@@ -8839,7 +8839,7 @@ Etc/GMT-9:
   :ISO_EXTENDED_FULL: "+09:00"
   :ISO_EXTENDED_LOCAL_FULL: "+09:00"
   :ZONE_ID_SHORT: utce09
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/GMT0:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -8860,7 +8860,7 @@ Etc/GMT0:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: gmt
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/Greenwich:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -8881,7 +8881,7 @@ Etc/Greenwich:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: gmt
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/UCT:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -8902,7 +8902,7 @@ Etc/UCT:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: utc
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/UTC:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -8923,7 +8923,7 @@ Etc/UTC:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: utc
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/Universal:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -8944,7 +8944,7 @@ Etc/Universal:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: utc
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Etc/Zulu:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -8965,7 +8965,7 @@ Etc/Zulu:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: utc
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Europe/Amsterdam:
   :offset: 3600000
   :LOCALIZED_GMT: GMT+01:00
@@ -9013,9 +9013,9 @@ Europe/Astrakhan:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: Ώρα (Αστραχάν)
-  :GENERIC_LONG: Χειμερινή ώρα Σάμαρας
+  :GENERIC_LONG: Χειμερινή ώρα Σαμάρας
   :GENERIC_SHORT: Ώρα (Αστραχάν)
-  :SPECIFIC_LONG: Χειμερινή ώρα Σάμαρας
+  :SPECIFIC_LONG: Χειμερινή ώρα Σαμάρας
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -9055,9 +9055,9 @@ Europe/Belfast:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ώρα (Ηνωμένο Βασίλειο)
-  :GENERIC_LONG: Ώρα (Ηνωμένο Βασίλειο)
+  :GENERIC_LONG: Ώρα Βρετανίας
   :GENERIC_SHORT: Ώρα (Ηνωμένο Βασίλειο)
-  :SPECIFIC_LONG: Μέση ώρα Γκρίνουιτς
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9265,9 +9265,9 @@ Europe/Dublin:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ώρα (Ιρλανδία)
-  :GENERIC_LONG: Ώρα (Ιρλανδία)
+  :GENERIC_LONG: Ώρα Ιρλανδίας
   :GENERIC_SHORT: Ώρα (Ιρλανδία)
-  :SPECIFIC_LONG: Μέση ώρα Γκρίνουιτς
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9307,9 +9307,9 @@ Europe/Guernsey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ώρα (Γκέρνζι)
-  :GENERIC_LONG: Ώρα (Γκέρνζι)
+  :GENERIC_LONG: Ώρα Βρετανίας
   :GENERIC_SHORT: Ώρα (Γκέρνζι)
-  :SPECIFIC_LONG: Μέση ώρα Γκρίνουιτς
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9349,9 +9349,9 @@ Europe/Isle_of_Man:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ώρα (Νήσος του Μαν)
-  :GENERIC_LONG: Ώρα (Νήσος του Μαν)
+  :GENERIC_LONG: Ώρα Βρετανίας
   :GENERIC_SHORT: Ώρα (Νήσος του Μαν)
-  :SPECIFIC_LONG: Μέση ώρα Γκρίνουιτς
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9391,9 +9391,9 @@ Europe/Jersey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ώρα (Τζέρζι)
-  :GENERIC_LONG: Ώρα (Τζέρζι)
+  :GENERIC_LONG: Ώρα Βρετανίας
   :GENERIC_SHORT: Ώρα (Τζέρζι)
-  :SPECIFIC_LONG: Μέση ώρα Γκρίνουιτς
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9538,9 +9538,9 @@ Europe/London:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ώρα (Ηνωμένο Βασίλειο)
-  :GENERIC_LONG: Ώρα (Ηνωμένο Βασίλειο)
+  :GENERIC_LONG: Ώρα Βρετανίας
   :GENERIC_SHORT: Ώρα (Ηνωμένο Βασίλειο)
-  :SPECIFIC_LONG: Μέση ώρα Γκρίνουιτς
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9853,9 +9853,9 @@ Europe/Samara:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: Ώρα (Σαμάρα)
-  :GENERIC_LONG: Χειμερινή ώρα Σάμαρας
+  :GENERIC_LONG: Χειμερινή ώρα Σαμάρας
   :GENERIC_SHORT: Ώρα (Σαμάρα)
-  :SPECIFIC_LONG: Χειμερινή ώρα Σάμαρας
+  :SPECIFIC_LONG: Χειμερινή ώρα Σαμάρας
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -9916,9 +9916,9 @@ Europe/Saratov:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: Ώρα (Σαράτοφ)
-  :GENERIC_LONG: Χειμερινή ώρα Σάμαρας
+  :GENERIC_LONG: Χειμερινή ώρα Σαμάρας
   :GENERIC_SHORT: Ώρα (Σαράτοφ)
-  :SPECIFIC_LONG: Χειμερινή ώρα Σάμαρας
+  :SPECIFIC_LONG: Χειμερινή ώρα Σαμάρας
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -10084,9 +10084,9 @@ Europe/Ulyanovsk:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: Ώρα (Ουλιάνοφσκ)
-  :GENERIC_LONG: Χειμερινή ώρα Σάμαρας
+  :GENERIC_LONG: Χειμερινή ώρα Σαμάρας
   :GENERIC_SHORT: Ώρα (Ουλιάνοφσκ)
-  :SPECIFIC_LONG: Χειμερινή ώρα Σάμαρας
+  :SPECIFIC_LONG: Χειμερινή ώρα Σαμάρας
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -10315,9 +10315,9 @@ GB:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ώρα (Ηνωμένο Βασίλειο)
-  :GENERIC_LONG: Ώρα (Ηνωμένο Βασίλειο)
+  :GENERIC_LONG: Ώρα Βρετανίας
   :GENERIC_SHORT: Ώρα (Ηνωμένο Βασίλειο)
-  :SPECIFIC_LONG: Μέση ώρα Γκρίνουιτς
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10336,9 +10336,9 @@ GB-Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ώρα (Ηνωμένο Βασίλειο)
-  :GENERIC_LONG: Ώρα (Ηνωμένο Βασίλειο)
+  :GENERIC_LONG: Ώρα Βρετανίας
   :GENERIC_SHORT: Ώρα (Ηνωμένο Βασίλειο)
-  :SPECIFIC_LONG: Μέση ώρα Γκρίνουιτς
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10372,7 +10372,7 @@ GMT:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: gmt
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 GMT+0:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -10393,7 +10393,7 @@ GMT+0:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: gmt
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 GMT-0:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -10414,7 +10414,7 @@ GMT-0:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: gmt
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 GMT0:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -10435,7 +10435,7 @@ GMT0:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: gmt
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Greenwich:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -10456,15 +10456,15 @@ Greenwich:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: gmt
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 HST:
   :offset: -36000000
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Ώρα (Χονολουλού)
-  :GENERIC_LONG: Χειμερινή ώρα Χαβάης-Αλεούτιων Νήσων
+  :GENERIC_LONG: Χειμερινή ώρα Χαβάης
   :GENERIC_SHORT: Ώρα (Χονολουλού)
-  :SPECIFIC_LONG: Χειμερινή ώρα Χαβάης-Αλεούτιων Νήσων
+  :SPECIFIC_LONG: Χειμερινή ώρα Χαβάης
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -10923,10 +10923,10 @@ MST7MDT:
   :offset: -25200000
   :LOCALIZED_GMT: GMT-07:00
   :LOCALIZED_GMT_SHORT: GMT-7
-  :GENERIC_LOCATION: Ώρα (Ντένβερ)
-  :GENERIC_LONG: Ορεινή ώρα Βόρειας Αμερικής
-  :GENERIC_SHORT: Ώρα (Ντένβερ)
-  :SPECIFIC_LONG: Ορεινή χειμερινή ώρα Βόρειας Αμερικής
+  :GENERIC_LOCATION: GMT-07:00
+  :GENERIC_LONG: GMT-07:00
+  :GENERIC_SHORT: GMT-7
+  :SPECIFIC_LONG: GMT-07:00
   :SPECIFIC_SHORT: GMT-7
   :ISO_BASIC_SHORT: "-07"
   :ISO_BASIC_LOCAL_SHORT: "-07"
@@ -10938,8 +10938,8 @@ MST7MDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-07:00"
   :ISO_EXTENDED_FULL: "-07:00"
   :ISO_EXTENDED_LOCAL_FULL: "-07:00"
-  :ZONE_ID_SHORT: usden
-  :EXEMPLAR_LOCATION: Ντένβερ
+  :ZONE_ID_SHORT: mst7mdt
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Mexico/BajaNorte:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
@@ -11091,10 +11091,10 @@ PST8PDT:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
   :LOCALIZED_GMT_SHORT: GMT-8
-  :GENERIC_LOCATION: Ώρα (Λος Άντζελες)
-  :GENERIC_LONG: Ώρα Ειρηνικού
-  :GENERIC_SHORT: Ώρα (Λος Άντζελες)
-  :SPECIFIC_LONG: Χειμερινή ώρα Ειρηνικού
+  :GENERIC_LOCATION: GMT-08:00
+  :GENERIC_LONG: GMT-08:00
+  :GENERIC_SHORT: GMT-8
+  :SPECIFIC_LONG: GMT-08:00
   :SPECIFIC_SHORT: GMT-8
   :ISO_BASIC_SHORT: "-08"
   :ISO_BASIC_LOCAL_SHORT: "-08"
@@ -11106,8 +11106,8 @@ PST8PDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-08:00"
   :ISO_EXTENDED_FULL: "-08:00"
   :ISO_EXTENDED_LOCAL_FULL: "-08:00"
-  :ZONE_ID_SHORT: uslax
-  :EXEMPLAR_LOCATION: Λος Άντζελες
+  :ZONE_ID_SHORT: pst8pdt
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Pacific/Apia:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+14:00
@@ -11428,9 +11428,9 @@ Pacific/Honolulu:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Ώρα (Χονολουλού)
-  :GENERIC_LONG: Χειμερινή ώρα Χαβάης-Αλεούτιων Νήσων
+  :GENERIC_LONG: Χειμερινή ώρα Χαβάης
   :GENERIC_SHORT: Ώρα (Χονολουλού)
-  :SPECIFIC_LONG: Χειμερινή ώρα Χαβάης-Αλεούτιων Νήσων
+  :SPECIFIC_LONG: Χειμερινή ώρα Χαβάης
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -11449,9 +11449,9 @@ Pacific/Johnston:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Ώρα (Χονολουλού)
-  :GENERIC_LONG: Χειμερινή ώρα Χαβάης-Αλεούτιων Νήσων
+  :GENERIC_LONG: Χειμερινή ώρα Χαβάης
   :GENERIC_SHORT: Ώρα (Χονολουλού)
-  :SPECIFIC_LONG: Χειμερινή ώρα Χαβάης-Αλεούτιων Νήσων
+  :SPECIFIC_LONG: Χειμερινή ώρα Χαβάης
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -12178,7 +12178,7 @@ UCT:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: utc
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 US/Alaska:
   :offset: -32400000
   :LOCALIZED_GMT: GMT-09:00
@@ -12310,9 +12310,9 @@ US/Hawaii:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Ώρα (Χονολουλού)
-  :GENERIC_LONG: Χειμερινή ώρα Χαβάης-Αλεούτιων Νήσων
+  :GENERIC_LONG: Χειμερινή ώρα Χαβάης
   :GENERIC_SHORT: Ώρα (Χονολουλού)
-  :SPECIFIC_LONG: Χειμερινή ώρα Χαβάης-Αλεούτιων Νήσων
+  :SPECIFIC_LONG: Χειμερινή ώρα Χαβάης
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -12451,7 +12451,7 @@ UTC:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: utc
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 Universal:
   :offset: 0
   :LOCALIZED_GMT: GMT+00:00
@@ -12472,7 +12472,7 @@ Universal:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: utc
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία
 W-SU:
   :offset: 10800000
   :LOCALIZED_GMT: GMT+03:00
@@ -12535,4 +12535,4 @@ Zulu:
   :ISO_EXTENDED_FULL: Z
   :ISO_EXTENDED_LOCAL_FULL: "+00:00"
   :ZONE_ID_SHORT: utc
-  :EXEMPLAR_LOCATION: Άγνωστη πόλη
+  :EXEMPLAR_LOCATION: Άγνωστη τοποθεσία

@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: 'czas: {0}'
       :daylight: "{0} (czas letni)"
@@ -248,8 +248,6 @@
     :Europe/Paris:
       :city: Paryż
     :Europe/London:
-      :long:
-        :daylight: Brytyjski czas letni
       :city: Londyn
     :America/Cayenne:
       :city: Kajenna
@@ -279,9 +277,6 @@
       :city: Budapeszt
     :Asia/Jakarta:
       :city: Dżakarta
-    :Europe/Dublin:
-      :long:
-        :daylight: Irlandia (czas letni)
     :Asia/Jerusalem:
       :city: Jerozolima
     :Europe/Isle_of_Man:
@@ -459,6 +454,19 @@
     :Indian/Mayotte:
       :city: Majotta
   :metazones:
+    :British:
+      :long:
+        :generic: czas Wielka Brytania
+        :daylight: brytyjski czas letni
+    :Irish:
+      :long:
+        :generic: czas irlandzki
+        :daylight: Irlandia (czas letni)
+    :Acre:
+      :long:
+        :generic: czas Acre
+        :standard: Acre (czas standardowy)
+        :daylight: Acre (czas letni)
     :Afghanistan:
       :long:
         :standard: czas Afganistan
@@ -712,6 +720,11 @@
     :GMT:
       :long:
         :standard: czas uniwersalny
+    :Greenland:
+      :long:
+        :generic: czas Grenlandia
+        :standard: Grenlandia (czas standardowy)
+        :daylight: Grenlandia (czas letni)
     :Greenland_Eastern:
       :long:
         :generic: czas Grenlandia Wschodnia
@@ -730,7 +743,7 @@
         :standard: czas Gujana
     :Hawaii:
       :long:
-        :standard: Hawaje-Aleuty (czas standardowy)
+        :standard: Hawaje (czas standardowy)
     :Hawaii_Aleutian:
       :long:
         :generic: czas Hawaje-Aleuty
@@ -786,9 +799,9 @@
         :daylight: Japonia (czas letni)
     :Kamchatka:
       :long:
-        :generic: czas Pietropawłowsk Kamczacki
-        :standard: czas standardowy Pietropawłowsk Kamczacki
-        :daylight: czas Pietropawłowsk Kamczacki letni
+        :generic: czas Kamczatka
+        :standard: Kamczatka (czas standardowy)
+        :daylight: Kamczatka (czas letni)
     :Kazakhstan:
       :long:
         :standard: czas Kazachstan
@@ -966,13 +979,11 @@
     :Samara:
       :long:
         :generic: czas Samara
-        :standard: czas standardowy Samara
-        :daylight: czas Samara letni
+        :standard: Samara (czas standardowy)
+        :daylight: Samara (czas letni)
     :Samoa:
       :long:
-        :generic: czas Samoa
         :standard: Samoa (czas standardowy)
-        :daylight: Samoa (czas letni)
     :Seychelles:
       :long:
         :standard: czas Seszele
@@ -1013,6 +1024,11 @@
     :Truk:
       :long:
         :standard: czas Chuuk
+    :Turkey:
+      :long:
+        :generic: czas Turcja
+        :standard: Turcja (czas standardowy)
+        :daylight: Turcja (czas letni)
     :Turkmenistan:
       :long:
         :generic: czas Turkmenistan
@@ -1026,6 +1042,9 @@
         :generic: czas Urugwaj
         :standard: Urugwaj (czas standardowy)
         :daylight: Urugwaj (czas letni)
+    :Urumqi:
+      :long:
+        :standard: czas Urumczi
     :Uzbekistan:
       :long:
         :generic: czas Uzbekistan

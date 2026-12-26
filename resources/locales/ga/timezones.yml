@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: MAG{0}
-    :gmt_zero_formats:
-      :generic: MAG
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}"
       :daylight: "{0} (+1)"
@@ -18,7 +18,7 @@
   :timezones:
     :Etc/UTC:
       :short:
-        :standard: UTC
+        :standard: AUL
       :long:
         :standard: Am Uilíoch Lárnach
     :Europe/Tirane:
@@ -258,8 +258,6 @@
     :Europe/Paris:
       :city: Páras
     :Europe/London:
-      :long:
-        :daylight: Am Samhraidh na Breataine
       :short:
         :daylight: ASB
       :city: Londain
@@ -294,8 +292,6 @@
     :Asia/Makassar:
       :city: Macasar
     :Europe/Dublin:
-      :long:
-        :daylight: Am Caighdéanach na hÉireann
       :short:
         :daylight: ACÉ
       :city: Baile Átha Cliath
@@ -438,6 +434,14 @@
     :Asia/Aden:
       :city: Áidin
   :metazones:
+    :British:
+      :long:
+        :generic: Am na Breataine
+        :daylight: Am Samhraidh na Breataine
+    :Irish:
+      :long:
+        :generic: Am na hÉireann
+        :daylight: Am Caighdéanach na hÉireann
     :Acre:
       :long:
         :generic: Am Acre
@@ -463,11 +467,6 @@
         :generic: Am Alasca
         :standard: Am Caighdeánach Alasca
         :daylight: Am Samhraidh Alasca
-    :Almaty:
-      :long:
-        :generic: Am Almaty
-        :standard: Am Caighdeánach Almaty
-        :daylight: Am Samhraidh Almaty
     :Amazon:
       :long:
         :generic: Am na hAmasóine
@@ -493,10 +492,6 @@
         :generic: Am an Aigéin Chiúin
         :standard: Am Caighdeánach an Aigéin Chiúin
         :daylight: Am Samhraidh an Aigéin Chiúin
-      :short:
-        :generic: AAC
-        :standard: ACAC
-        :daylight: ASAC
     :Anadyr:
       :long:
         :generic: Am Anadyr
@@ -507,16 +502,6 @@
         :generic: Am Shamó
         :standard: Am Caighdeánach Shamó
         :daylight: Am Samhraidh Shamó
-    :Aqtau:
-      :long:
-        :generic: Am Aqtau
-        :standard: Am Caighdeánach Aqtau
-        :daylight: Am Samhraidh Aqtau
-    :Aqtobe:
-      :long:
-        :generic: Am Aqtobe
-        :standard: Am Caighdeánach Aqtobe
-        :daylight: Am Samhraidh Aqtobe
     :Arabian:
       :long:
         :generic: Am na hAraibe
@@ -720,6 +705,11 @@
         :standard: Meán-Am Greenwich
       :short:
         :standard: MAG
+    :Greenland:
+      :long:
+        :generic: Am na Graonlainne
+        :standard: Am Caighdeánach na Graonlainne
+        :daylight: Am Samhraidh na Graonlainne
     :Greenland_Eastern:
       :long:
         :generic: Am Oirthear na Graonlainne
@@ -730,9 +720,6 @@
         :generic: Am Iarthar na Graonlainne
         :standard: Am Caighdeánach Iarthar na Graonlainne
         :daylight: Am Samhraidh Iarthar na Graonlainne
-    :Guam:
-      :long:
-        :standard: Am Caighdeánach Ghuam
     :Gulf:
       :long:
         :standard: Am Caighdeánach na Murascaille
@@ -741,7 +728,7 @@
         :standard: Am na Guáine
     :Hawaii:
       :long:
-        :standard: Am Caighdeánach Haváí-Ailiúit
+        :standard: Am Caighdeánach Haváí
     :Hawaii_Aleutian:
       :long:
         :generic: Am Haváí-Ailiúit
@@ -798,8 +785,8 @@
     :Kamchatka:
       :long:
         :generic: Am Phetropavlovsk-Kamchatski
-        :standard: Am Caighdeánach Phetropavlovsk-Kamchatski
-        :daylight: Am Samhraidh Phetropavlovsk-Kamchatski
+        :standard: Am Caighdeánach Kamchatka
+        :daylight: Am Samhraidh Kamchatka
     :Kazakhstan:
       :long:
         :standard: Am na Casacstáine
@@ -825,9 +812,6 @@
     :Kyrgystan:
       :long:
         :standard: Am na Cirgeastáine
-    :Lanka:
-      :long:
-        :standard: Am Shrí Lanca
     :Line_Islands:
       :long:
         :standard: Am Oileáin na Líne
@@ -836,11 +820,6 @@
         :generic: Am Lord Howe
         :standard: Am Caighdeánach Lord Howe
         :daylight: Am Samhraidh Lord Howe
-    :Macau:
-      :long:
-        :generic: Am Mhacao
-        :standard: Am Caighdeánach Mhacao
-        :daylight: Am Samhraidh Mhacao
     :Magadan:
       :long:
         :generic: Am Mhagadan
@@ -918,9 +897,6 @@
         :generic: Am Fernando de Noronha
         :standard: Am Caighdeánach Fernando de Noronha
         :daylight: Am Samhraidh Fernando de Noronha
-    :North_Mariana:
-      :long:
-        :standard: Am na nOileán Máirianach Thuaidh
     :Novosibirsk:
       :long:
         :generic: Am Novosibirsk
@@ -974,11 +950,6 @@
     :Pyongyang:
       :long:
         :standard: Am Pyongyang
-    :Qyzylorda:
-      :long:
-        :generic: Am Qyzylorda
-        :standard: Am Caighdeánach Qyzylorda
-        :daylight: Am Samhraidh Qyzylorda
     :Reunion:
       :long:
         :standard: Am Réunion
@@ -997,9 +968,7 @@
         :daylight: Am Samhraidh Shamara
     :Samoa:
       :long:
-        :generic: Am Shamó Mheiriceá
         :standard: Am Caighdeánach Shamó Mheiriceá
-        :daylight: Am Samhraidh Shamó Mheiriceá
     :Seychelles:
       :long:
         :standard: Am na Séiséal
@@ -1040,6 +1009,11 @@
     :Truk:
       :long:
         :standard: Am Chuuk
+    :Turkey:
+      :long:
+        :generic: Am na Tuirce
+        :standard: Am Caighdeánach na Tuirce
+        :daylight: Am Samhraidh na Tuirce
     :Turkmenistan:
       :long:
         :generic: Am na Tuircméanastáine
@@ -1053,6 +1027,9 @@
         :generic: Am Uragua
         :standard: Am Caighdeánach Uragua
         :daylight: Am Samhraidh Uragua
+    :Urumqi:
+      :long:
+        :standard: Am Ürümqi
     :Uzbekistan:
       :long:
         :generic: Am na hÚisbéiceastáine

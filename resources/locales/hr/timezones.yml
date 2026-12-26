@@ -5,10 +5,10 @@
       :generic: "+HH:mm; -HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}"
       :daylight: "{0}, ljetno vrijeme"
@@ -213,9 +213,6 @@
       :city: Fidži
     :Europe/Paris:
       :city: Pariz
-    :Europe/London:
-      :long:
-        :daylight: britansko ljetno vrijeme
     :America/Guadeloupe:
       :city: Guadalupe
     :Europe/Athens:
@@ -230,9 +227,6 @@
       :city: Budimpešta
     :Asia/Jakarta:
       :city: Džakarta
-    :Europe/Dublin:
-      :long:
-        :daylight: irsko standardno vrijeme
     :Asia/Jerusalem:
       :city: Jeruzalem
     :Europe/Isle_of_Man:
@@ -342,11 +336,19 @@
     :Europe/Vatican:
       :city: Vatikan
   :metazones:
+    :British:
+      :long:
+        :generic: britansko vrijeme
+        :daylight: britansko ljetno vrijeme
+    :Irish:
+      :long:
+        :generic: irsko vrijeme
+        :daylight: irsko standardno vrijeme
     :Acre:
       :long:
-        :generic: Acre vrijeme
-        :standard: Acre standardno vrijeme
-        :daylight: Acre ljetno vrijeme
+        :generic: vrijeme Akre
+        :standard: standardno vrijeme Akre
+        :daylight: ljetno vrijeme Akre
     :Afghanistan:
       :long:
         :standard: afganistansko vrijeme
@@ -367,11 +369,6 @@
         :generic: aljaško vrijeme
         :standard: aljaško standardno vrijeme
         :daylight: aljaško ljetno vrijeme
-    :Almaty:
-      :long:
-        :generic: altmajsko vrijeme
-        :standard: altmajsko standardno vrijeme
-        :daylight: altmajsko ljetno vrijeme
     :Amazon:
       :long:
         :generic: amazonsko vrijeme
@@ -407,16 +404,6 @@
         :generic: vrijeme Apije
         :standard: standardno vrijeme Apije
         :daylight: ljetno vrijeme Apije
-    :Aqtau:
-      :long:
-        :generic: vrijeme grada Aktau
-        :standard: standardno vrijeme grada Aktau
-        :daylight: ljetno vrijeme grada Aktau
-    :Aqtobe:
-      :long:
-        :generic: vrijeme grada Aktobe
-        :standard: standardno vrijeme grada Aktobe
-        :daylight: ljetno vrijeme grada Aktobe
     :Arabian:
       :long:
         :generic: arapsko vrijeme
@@ -620,6 +607,11 @@
         :standard: univerzalno vrijeme
       :short:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: grenlandsko vrijeme
+        :standard: grenlandsko standardno vrijeme
+        :daylight: grenlandsko ljetno vrijeme
     :Greenland_Eastern:
       :long:
         :generic: istočnogrenlandsko vrijeme
@@ -630,9 +622,6 @@
         :generic: zapadnogrenlandsko vrijeme
         :standard: zapadnogrenlandsko standardno vrijeme
         :daylight: zapadnogrenlandsko ljetno vrijeme
-    :Guam:
-      :long:
-        :standard: guamsko standardno vrijeme
     :Gulf:
       :long:
         :standard: zaljevsko standardno vrijeme
@@ -641,7 +630,7 @@
         :standard: gvajansko vrijeme
     :Hawaii:
       :long:
-        :standard: havajsko-aleutsko standardno vrijeme
+        :standard: havajsko vrijeme
     :Hawaii_Aleutian:
       :long:
         :generic: havajsko-aleutsko vrijeme
@@ -697,9 +686,9 @@
         :daylight: japansko ljetno vrijeme
     :Kamchatka:
       :long:
-        :generic: Petropavlovsk-kamčatsko vrijeme
-        :standard: Petropavlovsk-kamčatsko standardno vrijeme
-        :daylight: Petropavlovsk-kamčatsko ljetno vrijeme
+        :generic: kamčatsko vrijeme
+        :standard: kamčatsko standardno vrijeme
+        :daylight: kamčatsko ljetno vrijeme
     :Kazakhstan:
       :long:
         :standard: kazahstansko vrijeme
@@ -725,9 +714,6 @@
     :Kyrgystan:
       :long:
         :standard: kirgistansko vrijeme
-    :Lanka:
-      :long:
-        :standard: lankansko vrijeme
     :Line_Islands:
       :long:
         :standard: vrijeme Ekvatorskih otoka
@@ -736,11 +722,6 @@
         :generic: vrijeme otoka Lord Howe
         :standard: standardno vrijeme otoka Lord Howe
         :daylight: ljetno vrijeme otoka Lord Howe
-    :Macau:
-      :long:
-        :generic: makaosko vrijeme
-        :standard: standardno makaosko vrijeme
-        :daylight: ljetno makaosko vrijeme
     :Magadan:
       :long:
         :generic: magadansko vrijeme
@@ -818,9 +799,6 @@
         :generic: vrijeme grada Fernando de Noronha
         :standard: standardno vrijeme grada Fernando de Noronha
         :daylight: ljetno vrijeme grada Fernando de Noronha
-    :North_Mariana:
-      :long:
-        :standard: vrijeme Sjevernomarijanskih Otoka
     :Novosibirsk:
       :long:
         :generic: novosibirsko vrijeme
@@ -874,11 +852,6 @@
     :Pyongyang:
       :long:
         :standard: pjongjanško vrijeme
-    :Qyzylorda:
-      :long:
-        :generic: vrijeme grada Kizilorde
-        :standard: standardno vrijeme grada Kizilorde
-        :daylight: ljetno vrijeme grada Kizilorde
     :Reunion:
       :long:
         :standard: vrijeme Reuniona
@@ -897,9 +870,7 @@
         :daylight: samarsko ljetno vrijeme
     :Samoa:
       :long:
-        :generic: samoansko vrijeme
         :standard: samoansko standardno vrijeme
-        :daylight: samoansko ljetno vrijeme
     :Seychelles:
       :long:
         :standard: sejšelsko vrijeme
@@ -958,6 +929,9 @@
         :generic: urugvajsko vrijeme
         :standard: urugvajsko standardno vrijeme
         :daylight: urugvajsko ljetno vrijeme
+    :Urumqi:
+      :long:
+        :standard: vrijeme Urumqija
     :Uzbekistan:
       :long:
         :generic: uzbekistansko vrijeme

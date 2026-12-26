@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: غرينتش{0}
-    :gmt_zero_formats:
-      :generic: غرينتش
     :gmt_unknown_formats:
       :generic: غرينتش+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: توقيت {0}
       :daylight: توقيت {0} الصيفي
@@ -18,7 +18,7 @@
   :timezones:
     :Etc/UTC:
       :short:
-        :standard: UTC
+        :standard: التوقيت العالمي
       :long:
         :standard: التوقيت العالمي المنسق
     :Europe/Tirane:
@@ -362,7 +362,7 @@
     :Pacific/Rarotonga:
       :city: راروتونغا
     :Pacific/Easter:
-      :city: استر
+      :city: جزيرة إيستر
     :America/Coyhaique:
       :city: كويهايكيو
     :America/Punta_Arenas:
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: ليبرفيل
     :Europe/London:
-      :long:
-        :daylight: توقيت بريطانيا الصيفي
       :city: لندن
     :America/Grenada:
       :city: غرينادا
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: جايابيورا
     :Europe/Dublin:
-      :long:
-        :daylight: توقيت أيرلندا الرسمي
       :city: دبلن
     :Asia/Jerusalem:
       :city: القدس
@@ -864,6 +860,19 @@
     :Africa/Harare:
       :city: هراري
   :metazones:
+    :British:
+      :long:
+        :generic: توقيت بريطانيا
+        :daylight: توقيت بريطانيا الصيفي
+    :Irish:
+      :long:
+        :generic: توقيت أيرلندا
+        :daylight: توقيت أيرلندا الرسمي
+    :Acre:
+      :long:
+        :generic: توقيت أكري
+        :standard: توقيت أكري الرسمي
+        :daylight: توقيت أكري الصيفي
     :Afghanistan:
       :long:
         :standard: توقيت أفغانستان
@@ -916,9 +925,9 @@
         :daylight: التوقيت الصيفي لأنادير
     :Apia:
       :long:
-        :generic: توقيت آبيا
-        :standard: التوقيت الرسمي لآبيا
-        :daylight: التوقيت الصيفي لأبيا
+        :generic: توقيت ساموا الغربية
+        :standard: توقيت ساموا الغربية الرسمي
+        :daylight: توقيت ساموا الغربية الصيفي
     :Arabian:
       :long:
         :generic: التوقيت العربي
@@ -1105,6 +1114,11 @@
     :GMT:
       :long:
         :standard: توقيت غرينتش
+    :Greenland:
+      :long:
+        :generic: توقيت غرينلاند
+        :standard: توقيت غرينلاند الرسمي
+        :daylight: توقيت غرينلاند الصيفي
     :Greenland_Eastern:
       :long:
         :generic: توقيت شرق غرينلاند
@@ -1115,9 +1129,6 @@
         :generic: توقيت غرب غرينلاند
         :standard: توقيت غرب غرينلاند الرسمي
         :daylight: توقيت غرب غرينلاند الصيفي
-    :Guam:
-      :long:
-        :standard: توقيت غوام
     :Gulf:
       :long:
         :standard: توقيت الخليج
@@ -1126,7 +1137,7 @@
         :standard: توقيت غيانا
     :Hawaii:
       :long:
-        :standard: توقيت هاواي ألوتيان الرسمي
+        :standard: توقيت هاواي
     :Hawaii_Aleutian:
       :long:
         :generic: توقيت هاواي ألوتيان
@@ -1182,9 +1193,9 @@
         :daylight: توقيت اليابان الصيفي
     :Kamchatka:
       :long:
-        :generic: توقيت كامشاتكا
-        :standard: توقيت بيتروبافلوفسك-كامتشاتسكي
-        :daylight: توقيت بيتروبافلوفسك-كامتشاتسكي الصيفي
+        :generic: توقيت كامتشاتكا
+        :standard: توقيت كامتشاتكا الرسمي
+        :daylight: توقيت كامتشاتكا الصيفي
     :Kazakhstan:
       :long:
         :standard: توقيت كازاخستان
@@ -1295,9 +1306,6 @@
         :generic: توقيت فيرناندو دي نورونها
         :standard: توقيت فرناندو دي نورونها الرسمي
         :daylight: توقيت فرناندو دي نورونها الصيفي
-    :North_Mariana:
-      :long:
-        :standard: توقيت جزر ماريانا الشمالية
     :Novosibirsk:
       :long:
         :generic: توقيت نوفوسيبيرسك
@@ -1365,13 +1373,11 @@
     :Samara:
       :long:
         :generic: توقيت سامارا
-        :standard: توقيت سمارا
-        :daylight: توقيت سمارا الصيفي
+        :standard: توقيت سامارا الرسمي
+        :daylight: توقيت سامارا الصيفي
     :Samoa:
       :long:
-        :generic: توقيت ساموا
         :standard: توقيت ساموا الرسمي
-        :daylight: توقيت ساموا الصيفي
     :Seychelles:
       :long:
         :standard: توقيت سيشل
@@ -1412,6 +1418,11 @@
     :Truk:
       :long:
         :standard: توقيت شوك
+    :Turkey:
+      :long:
+        :generic: توقيت تركيا
+        :standard: توقيت تركيا الرسمي
+        :daylight: توقيت تركيا الصيفي
     :Turkmenistan:
       :long:
         :generic: توقيت تركمانستان
@@ -1425,6 +1436,9 @@
         :generic: توقيت أوروغواي
         :standard: توقيت أوروغواي الرسمي
         :daylight: توقيت أوروغواي الصيفي
+    :Urumqi:
+      :long:
+        :standard: توقيت أورومتشي
     :Uzbekistan:
       :long:
         :generic: توقيت أوزبكستان

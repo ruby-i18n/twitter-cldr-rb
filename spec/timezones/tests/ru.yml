@@ -2079,7 +2079,7 @@ America/Costa_Rica:
   :ZONE_ID_SHORT: crsjo
   :EXEMPLAR_LOCATION: Коста-Рика
 America/Coyhaique:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: Койайке
@@ -2314,9 +2314,9 @@ America/Eirunepe:
   :LOCALIZED_GMT: GMT-05:00
   :LOCALIZED_GMT_SHORT: GMT-5
   :GENERIC_LOCATION: Эйрунепе
-  :GENERIC_LONG: Акри стандартное время
+  :GENERIC_LONG: Акри, стандартное время
   :GENERIC_SHORT: Эйрунепе
-  :SPECIFIC_LONG: Акри стандартное время
+  :SPECIFIC_LONG: Акри, стандартное время
   :SPECIFIC_SHORT: GMT-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -3889,9 +3889,9 @@ America/Porto_Acre:
   :LOCALIZED_GMT: GMT-05:00
   :LOCALIZED_GMT_SHORT: GMT-5
   :GENERIC_LOCATION: Риу-Бранку
-  :GENERIC_LONG: Акри стандартное время
+  :GENERIC_LONG: Акри, стандартное время
   :GENERIC_SHORT: Риу-Бранку
-  :SPECIFIC_LONG: Акри стандартное время
+  :SPECIFIC_LONG: Акри, стандартное время
   :SPECIFIC_SHORT: GMT-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -3948,13 +3948,13 @@ America/Puerto_Rico:
   :ZONE_ID_SHORT: prsju
   :EXEMPLAR_LOCATION: Пуэрто-Рико
 America/Punta_Arenas:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: Пунта-Аренас
-  :GENERIC_LONG: Пунта-Аренас
+  :GENERIC_LONG: Чили
   :GENERIC_SHORT: Пунта-Аренас
-  :SPECIFIC_LONG: GMT-03:00
+  :SPECIFIC_LONG: Чили, летнее время
   :SPECIFIC_SHORT: GMT-3
   :ISO_BASIC_SHORT: "-03"
   :ISO_BASIC_LOCAL_SHORT: "-03"
@@ -4078,9 +4078,9 @@ America/Rio_Branco:
   :LOCALIZED_GMT: GMT-05:00
   :LOCALIZED_GMT_SHORT: GMT-5
   :GENERIC_LOCATION: Риу-Бранку
-  :GENERIC_LONG: Акри стандартное время
+  :GENERIC_LONG: Акри, стандартное время
   :GENERIC_SHORT: Риу-Бранку
-  :SPECIFIC_LONG: Акри стандартное время
+  :SPECIFIC_LONG: Акри, стандартное время
   :SPECIFIC_SHORT: GMT-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -5737,9 +5737,9 @@ Asia/Istanbul:
   :LOCALIZED_GMT: GMT+03:00
   :LOCALIZED_GMT_SHORT: GMT+3
   :GENERIC_LOCATION: Турция
-  :GENERIC_LONG: Турецкое стандартное время
+  :GENERIC_LONG: Турция, стандартное время
   :GENERIC_SHORT: Турция
-  :SPECIFIC_LONG: Турецкое стандартное время
+  :SPECIFIC_LONG: Турция, стандартное время
   :SPECIFIC_SHORT: GMT+3
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
@@ -5886,7 +5886,7 @@ Asia/Kashgar:
   :GENERIC_LOCATION: Урумчи
   :GENERIC_LONG: Урумчи
   :GENERIC_SHORT: Урумчи
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: Урумчи
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -6873,7 +6873,7 @@ Asia/Urumqi:
   :GENERIC_LOCATION: Урумчи
   :GENERIC_LONG: Урумчи
   :GENERIC_SHORT: Урумчи
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: Урумчи
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -7774,9 +7774,9 @@ Brazil/Acre:
   :LOCALIZED_GMT: GMT-05:00
   :LOCALIZED_GMT_SHORT: GMT-5
   :GENERIC_LOCATION: Риу-Бранку
-  :GENERIC_LONG: Акри стандартное время
+  :GENERIC_LONG: Акри, стандартное время
   :GENERIC_SHORT: Риу-Бранку
-  :SPECIFIC_LONG: Акри стандартное время
+  :SPECIFIC_LONG: Акри, стандартное время
   :SPECIFIC_SHORT: GMT-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -7878,10 +7878,10 @@ CST6CDT:
   :offset: -21600000
   :LOCALIZED_GMT: GMT-06:00
   :LOCALIZED_GMT_SHORT: GMT-6
-  :GENERIC_LOCATION: Чикаго
-  :GENERIC_LONG: Центральная Америка
-  :GENERIC_SHORT: Чикаго
-  :SPECIFIC_LONG: Центральная Америка, стандартное время
+  :GENERIC_LOCATION: GMT-06:00
+  :GENERIC_LONG: GMT-06:00
+  :GENERIC_SHORT: GMT-6
+  :SPECIFIC_LONG: GMT-06:00
   :SPECIFIC_SHORT: GMT-6
   :ISO_BASIC_SHORT: "-06"
   :ISO_BASIC_LOCAL_SHORT: "-06"
@@ -7893,8 +7893,8 @@ CST6CDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-06:00"
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
-  :ZONE_ID_SHORT: uschi
-  :EXEMPLAR_LOCATION: Чикаго
+  :ZONE_ID_SHORT: cst6cdt
+  :EXEMPLAR_LOCATION: Неизвестный город
 Canada/Atlantic:
   :offset: -14400000
   :LOCALIZED_GMT: GMT-04:00
@@ -8172,10 +8172,10 @@ EST5EDT:
   :offset: -18000000
   :LOCALIZED_GMT: GMT-05:00
   :LOCALIZED_GMT_SHORT: GMT-5
-  :GENERIC_LOCATION: Нью-Йорк
-  :GENERIC_LONG: Восточная Америка
-  :GENERIC_SHORT: Нью-Йорк
-  :SPECIFIC_LONG: Восточная Америка, стандартное время
+  :GENERIC_LOCATION: GMT-05:00
+  :GENERIC_LONG: GMT-05:00
+  :GENERIC_SHORT: GMT-5
+  :SPECIFIC_LONG: GMT-05:00
   :SPECIFIC_SHORT: GMT-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -8187,8 +8187,8 @@ EST5EDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-05:00"
   :ISO_EXTENDED_FULL: "-05:00"
   :ISO_EXTENDED_LOCAL_FULL: "-05:00"
-  :ZONE_ID_SHORT: usnyc
-  :EXEMPLAR_LOCATION: Нью-Йорк
+  :ZONE_ID_SHORT: est5edt
+  :EXEMPLAR_LOCATION: Неизвестный город
 Egypt:
   :offset: 7200000
   :LOCALIZED_GMT: GMT+02:00
@@ -8215,9 +8215,9 @@ Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ирландия
-  :GENERIC_LONG: Ирландия
+  :GENERIC_LONG: Ирландское время
   :GENERIC_SHORT: Ирландия
-  :SPECIFIC_LONG: Среднее время по Гринвичу
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9013,9 +9013,9 @@ Europe/Astrakhan:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: Астрахань
-  :GENERIC_LONG: Самарское стандартное время
+  :GENERIC_LONG: Самара, стандартное время
   :GENERIC_SHORT: Астрахань
-  :SPECIFIC_LONG: Самарское стандартное время
+  :SPECIFIC_LONG: Самара, стандартное время
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -9055,9 +9055,9 @@ Europe/Belfast:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Великобритания
-  :GENERIC_LONG: Великобритания
+  :GENERIC_LONG: Британское время
   :GENERIC_SHORT: Великобритания
-  :SPECIFIC_LONG: Среднее время по Гринвичу
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9265,9 +9265,9 @@ Europe/Dublin:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Ирландия
-  :GENERIC_LONG: Ирландия
+  :GENERIC_LONG: Ирландское время
   :GENERIC_SHORT: Ирландия
-  :SPECIFIC_LONG: Среднее время по Гринвичу
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9307,9 +9307,9 @@ Europe/Guernsey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Гернси
-  :GENERIC_LONG: Гернси
+  :GENERIC_LONG: Британское время
   :GENERIC_SHORT: Гернси
-  :SPECIFIC_LONG: Среднее время по Гринвичу
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9349,9 +9349,9 @@ Europe/Isle_of_Man:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: о-в Мэн
-  :GENERIC_LONG: о-в Мэн
+  :GENERIC_LONG: Британское время
   :GENERIC_SHORT: о-в Мэн
-  :SPECIFIC_LONG: Среднее время по Гринвичу
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9370,9 +9370,9 @@ Europe/Istanbul:
   :LOCALIZED_GMT: GMT+03:00
   :LOCALIZED_GMT_SHORT: GMT+3
   :GENERIC_LOCATION: Турция
-  :GENERIC_LONG: Турецкое стандартное время
+  :GENERIC_LONG: Турция, стандартное время
   :GENERIC_SHORT: Турция
-  :SPECIFIC_LONG: Турецкое стандартное время
+  :SPECIFIC_LONG: Турция, стандартное время
   :SPECIFIC_SHORT: GMT+3
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
@@ -9391,9 +9391,9 @@ Europe/Jersey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Джерси
-  :GENERIC_LONG: Джерси
+  :GENERIC_LONG: Британское время
   :GENERIC_SHORT: Джерси
-  :SPECIFIC_LONG: Среднее время по Гринвичу
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9538,9 +9538,9 @@ Europe/London:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Великобритания
-  :GENERIC_LONG: Великобритания
+  :GENERIC_LONG: Британское время
   :GENERIC_SHORT: Великобритания
-  :SPECIFIC_LONG: Среднее время по Гринвичу
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9853,9 +9853,9 @@ Europe/Samara:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: Самара
-  :GENERIC_LONG: Самарское стандартное время
+  :GENERIC_LONG: Самара, стандартное время
   :GENERIC_SHORT: Самара
-  :SPECIFIC_LONG: Самарское стандартное время
+  :SPECIFIC_LONG: Самара, стандартное время
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -9916,9 +9916,9 @@ Europe/Saratov:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: Саратов
-  :GENERIC_LONG: Самарское стандартное время
+  :GENERIC_LONG: Самара, стандартное время
   :GENERIC_SHORT: Саратов
-  :SPECIFIC_LONG: Самарское стандартное время
+  :SPECIFIC_LONG: Самара, стандартное время
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -10084,9 +10084,9 @@ Europe/Ulyanovsk:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: Ульяновск
-  :GENERIC_LONG: Самарское стандартное время
+  :GENERIC_LONG: Самара, стандартное время
   :GENERIC_SHORT: Ульяновск
-  :SPECIFIC_LONG: Самарское стандартное время
+  :SPECIFIC_LONG: Самара, стандартное время
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -10315,9 +10315,9 @@ GB:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Великобритания
-  :GENERIC_LONG: Великобритания
+  :GENERIC_LONG: Британское время
   :GENERIC_SHORT: Великобритания
-  :SPECIFIC_LONG: Среднее время по Гринвичу
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10336,9 +10336,9 @@ GB-Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: Великобритания
-  :GENERIC_LONG: Великобритания
+  :GENERIC_LONG: Британское время
   :GENERIC_SHORT: Великобритания
-  :SPECIFIC_LONG: Среднее время по Гринвичу
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10462,9 +10462,9 @@ HST:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Гонолулу
-  :GENERIC_LONG: Гавайско-алеутское стандартное время
+  :GENERIC_LONG: Гавайское стандартное время
   :GENERIC_SHORT: Гонолулу
-  :SPECIFIC_LONG: Гавайско-алеутское стандартное время
+  :SPECIFIC_LONG: Гавайское стандартное время
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -10923,10 +10923,10 @@ MST7MDT:
   :offset: -25200000
   :LOCALIZED_GMT: GMT-07:00
   :LOCALIZED_GMT_SHORT: GMT-7
-  :GENERIC_LOCATION: Денвер
-  :GENERIC_LONG: Горное время (Северная Америка)
-  :GENERIC_SHORT: Денвер
-  :SPECIFIC_LONG: Стандартное горное время (Северная Америка)
+  :GENERIC_LOCATION: GMT-07:00
+  :GENERIC_LONG: GMT-07:00
+  :GENERIC_SHORT: GMT-7
+  :SPECIFIC_LONG: GMT-07:00
   :SPECIFIC_SHORT: GMT-7
   :ISO_BASIC_SHORT: "-07"
   :ISO_BASIC_LOCAL_SHORT: "-07"
@@ -10938,8 +10938,8 @@ MST7MDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-07:00"
   :ISO_EXTENDED_FULL: "-07:00"
   :ISO_EXTENDED_LOCAL_FULL: "-07:00"
-  :ZONE_ID_SHORT: usden
-  :EXEMPLAR_LOCATION: Денвер
+  :ZONE_ID_SHORT: mst7mdt
+  :EXEMPLAR_LOCATION: Неизвестный город
 Mexico/BajaNorte:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
@@ -11091,10 +11091,10 @@ PST8PDT:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
   :LOCALIZED_GMT_SHORT: GMT-8
-  :GENERIC_LOCATION: Лос-Анджелес
-  :GENERIC_LONG: Тихоокеанское время
-  :GENERIC_SHORT: Лос-Анджелес
-  :SPECIFIC_LONG: Тихоокеанское стандартное время
+  :GENERIC_LOCATION: GMT-08:00
+  :GENERIC_LONG: GMT-08:00
+  :GENERIC_SHORT: GMT-8
+  :SPECIFIC_LONG: GMT-08:00
   :SPECIFIC_SHORT: GMT-8
   :ISO_BASIC_SHORT: "-08"
   :ISO_BASIC_LOCAL_SHORT: "-08"
@@ -11106,8 +11106,8 @@ PST8PDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-08:00"
   :ISO_EXTENDED_FULL: "-08:00"
   :ISO_EXTENDED_LOCAL_FULL: "-08:00"
-  :ZONE_ID_SHORT: uslax
-  :EXEMPLAR_LOCATION: Лос-Анджелес
+  :ZONE_ID_SHORT: pst8pdt
+  :EXEMPLAR_LOCATION: Неизвестный город
 Pacific/Apia:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+14:00
@@ -11428,9 +11428,9 @@ Pacific/Honolulu:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Гонолулу
-  :GENERIC_LONG: Гавайско-алеутское стандартное время
+  :GENERIC_LONG: Гавайское стандартное время
   :GENERIC_SHORT: Гонолулу
-  :SPECIFIC_LONG: Гавайско-алеутское стандартное время
+  :SPECIFIC_LONG: Гавайское стандартное время
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -11449,9 +11449,9 @@ Pacific/Johnston:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Гонолулу
-  :GENERIC_LONG: Гавайско-алеутское стандартное время
+  :GENERIC_LONG: Гавайское стандартное время
   :GENERIC_SHORT: Гонолулу
-  :SPECIFIC_LONG: Гавайско-алеутское стандартное время
+  :SPECIFIC_LONG: Гавайское стандартное время
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -12142,9 +12142,9 @@ Turkey:
   :LOCALIZED_GMT: GMT+03:00
   :LOCALIZED_GMT_SHORT: GMT+3
   :GENERIC_LOCATION: Турция
-  :GENERIC_LONG: Турецкое стандартное время
+  :GENERIC_LONG: Турция, стандартное время
   :GENERIC_SHORT: Турция
-  :SPECIFIC_LONG: Турецкое стандартное время
+  :SPECIFIC_LONG: Турция, стандартное время
   :SPECIFIC_SHORT: GMT+3
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
@@ -12310,9 +12310,9 @@ US/Hawaii:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: Гонолулу
-  :GENERIC_LONG: Гавайско-алеутское стандартное время
+  :GENERIC_LONG: Гавайское стандартное время
   :GENERIC_SHORT: Гонолулу
-  :SPECIFIC_LONG: Гавайско-алеутское стандартное время
+  :SPECIFIC_LONG: Гавайское стандартное время
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"

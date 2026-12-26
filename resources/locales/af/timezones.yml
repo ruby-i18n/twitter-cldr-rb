@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}-tyd"
       :daylight: "{0}-dagligtyd"
@@ -228,8 +228,6 @@
     :Europe/Paris:
       :city: Parys
     :Europe/London:
-      :long:
-        :daylight: Britse somertyd
       :city: Londen
     :Europe/Athens:
       :city: Athene
@@ -241,9 +239,6 @@
       :city: Boedapest
     :Asia/Jakarta:
       :city: Djakarta
-    :Europe/Dublin:
-      :long:
-        :daylight: Ierse standaardtyd
     :Europe/Isle_of_Man:
       :city: Eiland Man
     :Asia/Baghdad:
@@ -325,6 +320,19 @@
     :Europe/Vatican:
       :city: Vatikaanstad
   :metazones:
+    :British:
+      :long:
+        :generic: Britse tyd
+        :daylight: Britse somertyd
+    :Irish:
+      :long:
+        :generic: Ierse tyd
+        :daylight: Ierse standaardtyd
+    :Acre:
+      :long:
+        :generic: Acre-tyd
+        :standard: Acre-standaardtyd
+        :daylight: Acre-somertyd
     :Afghanistan:
       :long:
         :standard: Afganistan-tyd
@@ -387,7 +395,7 @@
       :long:
         :generic: Apia-tyd
         :standard: Apia-standaardtyd
-        :daylight: Apia-dagligtyd
+        :daylight: Apia-somertyd
     :Arabian:
       :long:
         :generic: Arabiese tyd
@@ -574,6 +582,11 @@
     :GMT:
       :long:
         :standard: Greenwich-tyd
+    :Greenland:
+      :long:
+        :generic: Groenland-tyd
+        :standard: Groenland-standaardtyd
+        :daylight: Groenland-somertyd
     :Greenland_Eastern:
       :long:
         :generic: Oos-Groenland-tyd
@@ -592,7 +605,7 @@
         :standard: Guiana-tyd
     :Hawaii:
       :long:
-        :standard: Hawaii-Aleoete-standaardtyd
+        :standard: Hawaii-standaardtyd
     :Hawaii_Aleutian:
       :long:
         :generic: Hawaii-Aleoete-tyd
@@ -648,9 +661,9 @@
         :daylight: Japan-dagligtyd
     :Kamchatka:
       :long:
-        :generic: Petropavlovsk-Kamchatski-tyd
-        :standard: Petropavlovsk-Kamchatski-standaardtyd
-        :daylight: Petropavlovsk-Kamchatski-somertyd
+        :generic: Kamchatski-tyd
+        :standard: Kamchatski-standaardtyd
+        :daylight: Kamchatski-somertyd
     :Kazakhstan:
       :long:
         :standard: Kazakstan-tyd
@@ -829,12 +842,10 @@
       :long:
         :generic: Samara-tyd
         :standard: Samara-standaardtyd
-        :daylight: Samara-dagligtyd
+        :daylight: Samara-somertyd
     :Samoa:
       :long:
-        :generic: Samoa-tyd
         :standard: Samoa-standaardtyd
-        :daylight: Samoa-dagligtyd
     :Seychelles:
       :long:
         :standard: Seychelle-tyd
@@ -875,6 +886,11 @@
     :Truk:
       :long:
         :standard: Chuuk-tyd
+    :Turkey:
+      :long:
+        :generic: Türkiye-tyd
+        :standard: Türkiye-standaardtyd
+        :daylight: Türkiye-somertyd
     :Turkmenistan:
       :long:
         :generic: Turkmenistan-tyd
@@ -888,6 +904,9 @@
         :generic: Uruguay-tyd
         :standard: Uruguay-standaardtyd
         :daylight: Uruguay-somertyd
+    :Urumqi:
+      :long:
+        :standard: Ürümqi-tyd
     :Uzbekistan:
       :long:
         :generic: Oesbekistan-tyd

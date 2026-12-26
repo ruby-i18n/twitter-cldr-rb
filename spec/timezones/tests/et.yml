@@ -1620,9 +1620,9 @@ America/Bahia_Banderas:
   :offset: -21600000
   :LOCALIZED_GMT: GMT −06:00
   :LOCALIZED_GMT_SHORT: GMT −6
-  :GENERIC_LOCATION: "(Bahia Banderas)"
+  :GENERIC_LOCATION: "(Bahía de Banderas)"
   :GENERIC_LONG: Kesk-Ameerika aeg
-  :GENERIC_SHORT: "(Bahia Banderas)"
+  :GENERIC_SHORT: "(Bahía de Banderas)"
   :SPECIFIC_LONG: Kesk-Ameerika standardaeg
   :SPECIFIC_SHORT: GMT −6
   :ISO_BASIC_SHORT: "-06"
@@ -1636,7 +1636,7 @@ America/Bahia_Banderas:
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
   :ZONE_ID_SHORT: mxpvr
-  :EXEMPLAR_LOCATION: Bahia Banderas
+  :EXEMPLAR_LOCATION: Bahía de Banderas
 America/Barbados:
   :offset: -14400000
   :LOCALIZED_GMT: GMT −04:00
@@ -2079,7 +2079,7 @@ America/Costa_Rica:
   :ZONE_ID_SHORT: crsjo
   :EXEMPLAR_LOCATION: Costa Rica
 America/Coyhaique:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT −03:00
   :LOCALIZED_GMT_SHORT: GMT −3
   :GENERIC_LOCATION: "(Coyhaique)"
@@ -3948,13 +3948,13 @@ America/Puerto_Rico:
   :ZONE_ID_SHORT: prsju
   :EXEMPLAR_LOCATION: Puerto Rico
 America/Punta_Arenas:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT −03:00
   :LOCALIZED_GMT_SHORT: GMT −3
   :GENERIC_LOCATION: "(Punta Arenas)"
-  :GENERIC_LONG: "(Punta Arenas)"
+  :GENERIC_LONG: Tšiili aeg
   :GENERIC_SHORT: "(Punta Arenas)"
-  :SPECIFIC_LONG: GMT −03:00
+  :SPECIFIC_LONG: Tšiili suveaeg
   :SPECIFIC_SHORT: GMT −3
   :ISO_BASIC_SHORT: "-03"
   :ISO_BASIC_LOCAL_SHORT: "-03"
@@ -5694,9 +5694,9 @@ Asia/Hovd:
   :offset: 25200000
   :LOCALIZED_GMT: GMT +07:00
   :LOCALIZED_GMT_SHORT: GMT +7
-  :GENERIC_LOCATION: "(Khovd)"
+  :GENERIC_LOCATION: "(Hovd)"
   :GENERIC_LONG: Hovdi standardaeg
-  :GENERIC_SHORT: "(Khovd)"
+  :GENERIC_SHORT: "(Hovd)"
   :SPECIFIC_LONG: Hovdi standardaeg
   :SPECIFIC_SHORT: GMT +7
   :ISO_BASIC_SHORT: "+07"
@@ -5710,7 +5710,7 @@ Asia/Hovd:
   :ISO_EXTENDED_FULL: "+07:00"
   :ISO_EXTENDED_LOCAL_FULL: "+07:00"
   :ZONE_ID_SHORT: mnhvd
-  :EXEMPLAR_LOCATION: Khovd
+  :EXEMPLAR_LOCATION: Hovd
 Asia/Irkutsk:
   :offset: 28800000
   :LOCALIZED_GMT: GMT +08:00
@@ -5884,9 +5884,9 @@ Asia/Kashgar:
   :LOCALIZED_GMT: GMT +06:00
   :LOCALIZED_GMT_SHORT: GMT +6
   :GENERIC_LOCATION: "(Ürümqi)"
-  :GENERIC_LONG: "(Ürümqi)"
+  :GENERIC_LONG: Ürümqi aeg
   :GENERIC_SHORT: "(Ürümqi)"
-  :SPECIFIC_LONG: GMT +06:00
+  :SPECIFIC_LONG: Ürümqi aeg
   :SPECIFIC_SHORT: GMT +6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -6781,7 +6781,7 @@ Asia/Tokyo:
   :ISO_EXTENDED_FULL: "+09:00"
   :ISO_EXTENDED_LOCAL_FULL: "+09:00"
   :ZONE_ID_SHORT: jptyo
-  :EXEMPLAR_LOCATION: Tōkyō
+  :EXEMPLAR_LOCATION: Tokyo
 Asia/Tomsk:
   :offset: 25200000
   :LOCALIZED_GMT: GMT +07:00
@@ -6871,9 +6871,9 @@ Asia/Urumqi:
   :LOCALIZED_GMT: GMT +06:00
   :LOCALIZED_GMT_SHORT: GMT +6
   :GENERIC_LOCATION: "(Ürümqi)"
-  :GENERIC_LONG: "(Ürümqi)"
+  :GENERIC_LONG: Ürümqi aeg
   :GENERIC_SHORT: "(Ürümqi)"
-  :SPECIFIC_LONG: GMT +06:00
+  :SPECIFIC_LONG: Ürümqi aeg
   :SPECIFIC_SHORT: GMT +6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -7878,10 +7878,10 @@ CST6CDT:
   :offset: -21600000
   :LOCALIZED_GMT: GMT −06:00
   :LOCALIZED_GMT_SHORT: GMT −6
-  :GENERIC_LOCATION: "(Chicago)"
-  :GENERIC_LONG: Kesk-Ameerika aeg
-  :GENERIC_SHORT: "(Chicago)"
-  :SPECIFIC_LONG: Kesk-Ameerika standardaeg
+  :GENERIC_LOCATION: GMT −06:00
+  :GENERIC_LONG: GMT −06:00
+  :GENERIC_SHORT: GMT −6
+  :SPECIFIC_LONG: GMT −06:00
   :SPECIFIC_SHORT: GMT −6
   :ISO_BASIC_SHORT: "-06"
   :ISO_BASIC_LOCAL_SHORT: "-06"
@@ -7893,8 +7893,8 @@ CST6CDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-06:00"
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
-  :ZONE_ID_SHORT: uschi
-  :EXEMPLAR_LOCATION: Chicago
+  :ZONE_ID_SHORT: cst6cdt
+  :EXEMPLAR_LOCATION: määramata linn
 Canada/Atlantic:
   :offset: -14400000
   :LOCALIZED_GMT: GMT −04:00
@@ -8172,10 +8172,10 @@ EST5EDT:
   :offset: -18000000
   :LOCALIZED_GMT: GMT −05:00
   :LOCALIZED_GMT_SHORT: GMT −5
-  :GENERIC_LOCATION: "(New York)"
-  :GENERIC_LONG: Idaranniku aeg
-  :GENERIC_SHORT: "(New York)"
-  :SPECIFIC_LONG: Idaranniku standardaeg
+  :GENERIC_LOCATION: GMT −05:00
+  :GENERIC_LONG: GMT −05:00
+  :GENERIC_SHORT: GMT −5
+  :SPECIFIC_LONG: GMT −05:00
   :SPECIFIC_SHORT: GMT −5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -8187,8 +8187,8 @@ EST5EDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-05:00"
   :ISO_EXTENDED_FULL: "-05:00"
   :ISO_EXTENDED_LOCAL_FULL: "-05:00"
-  :ZONE_ID_SHORT: usnyc
-  :EXEMPLAR_LOCATION: New York
+  :ZONE_ID_SHORT: est5edt
+  :EXEMPLAR_LOCATION: määramata linn
 Egypt:
   :offset: 7200000
   :LOCALIZED_GMT: GMT +02:00
@@ -8215,9 +8215,9 @@ Eire:
   :LOCALIZED_GMT: GMT +00:00
   :LOCALIZED_GMT_SHORT: GMT +0
   :GENERIC_LOCATION: "(Iirimaa)"
-  :GENERIC_LONG: "(Iirimaa)"
+  :GENERIC_LONG: Iiri aeg
   :GENERIC_SHORT: "(Iirimaa)"
-  :SPECIFIC_LONG: Greenwichi aeg
+  :SPECIFIC_LONG: GMT +00:00
   :SPECIFIC_SHORT: GMT +0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9055,9 +9055,9 @@ Europe/Belfast:
   :LOCALIZED_GMT: GMT +00:00
   :LOCALIZED_GMT_SHORT: GMT +0
   :GENERIC_LOCATION: "(Ühendkuningriik)"
-  :GENERIC_LONG: "(Ühendkuningriik)"
+  :GENERIC_LONG: Briti aeg
   :GENERIC_SHORT: "(Ühendkuningriik)"
-  :SPECIFIC_LONG: Greenwichi aeg
+  :SPECIFIC_LONG: GMT +00:00
   :SPECIFIC_SHORT: GMT +0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9265,9 +9265,9 @@ Europe/Dublin:
   :LOCALIZED_GMT: GMT +00:00
   :LOCALIZED_GMT_SHORT: GMT +0
   :GENERIC_LOCATION: "(Iirimaa)"
-  :GENERIC_LONG: "(Iirimaa)"
+  :GENERIC_LONG: Iiri aeg
   :GENERIC_SHORT: "(Iirimaa)"
-  :SPECIFIC_LONG: Greenwichi aeg
+  :SPECIFIC_LONG: GMT +00:00
   :SPECIFIC_SHORT: GMT +0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9307,9 +9307,9 @@ Europe/Guernsey:
   :LOCALIZED_GMT: GMT +00:00
   :LOCALIZED_GMT_SHORT: GMT +0
   :GENERIC_LOCATION: "(Guernsey)"
-  :GENERIC_LONG: "(Guernsey)"
+  :GENERIC_LONG: Briti aeg
   :GENERIC_SHORT: "(Guernsey)"
-  :SPECIFIC_LONG: Greenwichi aeg
+  :SPECIFIC_LONG: GMT +00:00
   :SPECIFIC_SHORT: GMT +0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9349,9 +9349,9 @@ Europe/Isle_of_Man:
   :LOCALIZED_GMT: GMT +00:00
   :LOCALIZED_GMT_SHORT: GMT +0
   :GENERIC_LOCATION: "(Mani saar)"
-  :GENERIC_LONG: "(Mani saar)"
+  :GENERIC_LONG: Briti aeg
   :GENERIC_SHORT: "(Mani saar)"
-  :SPECIFIC_LONG: Greenwichi aeg
+  :SPECIFIC_LONG: GMT +00:00
   :SPECIFIC_SHORT: GMT +0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9391,9 +9391,9 @@ Europe/Jersey:
   :LOCALIZED_GMT: GMT +00:00
   :LOCALIZED_GMT_SHORT: GMT +0
   :GENERIC_LOCATION: "(Jersey)"
-  :GENERIC_LONG: "(Jersey)"
+  :GENERIC_LONG: Briti aeg
   :GENERIC_SHORT: "(Jersey)"
-  :SPECIFIC_LONG: Greenwichi aeg
+  :SPECIFIC_LONG: GMT +00:00
   :SPECIFIC_SHORT: GMT +0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9538,9 +9538,9 @@ Europe/London:
   :LOCALIZED_GMT: GMT +00:00
   :LOCALIZED_GMT_SHORT: GMT +0
   :GENERIC_LOCATION: "(Ühendkuningriik)"
-  :GENERIC_LONG: "(Ühendkuningriik)"
+  :GENERIC_LONG: Briti aeg
   :GENERIC_SHORT: "(Ühendkuningriik)"
-  :SPECIFIC_LONG: Greenwichi aeg
+  :SPECIFIC_LONG: GMT +00:00
   :SPECIFIC_SHORT: GMT +0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10315,9 +10315,9 @@ GB:
   :LOCALIZED_GMT: GMT +00:00
   :LOCALIZED_GMT_SHORT: GMT +0
   :GENERIC_LOCATION: "(Ühendkuningriik)"
-  :GENERIC_LONG: "(Ühendkuningriik)"
+  :GENERIC_LONG: Briti aeg
   :GENERIC_SHORT: "(Ühendkuningriik)"
-  :SPECIFIC_LONG: Greenwichi aeg
+  :SPECIFIC_LONG: GMT +00:00
   :SPECIFIC_SHORT: GMT +0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10336,9 +10336,9 @@ GB-Eire:
   :LOCALIZED_GMT: GMT +00:00
   :LOCALIZED_GMT_SHORT: GMT +0
   :GENERIC_LOCATION: "(Ühendkuningriik)"
-  :GENERIC_LONG: "(Ühendkuningriik)"
+  :GENERIC_LONG: Briti aeg
   :GENERIC_SHORT: "(Ühendkuningriik)"
-  :SPECIFIC_LONG: Greenwichi aeg
+  :SPECIFIC_LONG: GMT +00:00
   :SPECIFIC_SHORT: GMT +0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10462,9 +10462,9 @@ HST:
   :LOCALIZED_GMT: GMT −10:00
   :LOCALIZED_GMT_SHORT: GMT −10
   :GENERIC_LOCATION: "(Honolulu)"
-  :GENERIC_LONG: Hawaii-Aleuudi standardaeg
+  :GENERIC_LONG: Hawaii aeg
   :GENERIC_SHORT: "(Honolulu)"
-  :SPECIFIC_LONG: Hawaii-Aleuudi standardaeg
+  :SPECIFIC_LONG: Hawaii aeg
   :SPECIFIC_SHORT: GMT −10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -10834,7 +10834,7 @@ Japan:
   :ISO_EXTENDED_FULL: "+09:00"
   :ISO_EXTENDED_LOCAL_FULL: "+09:00"
   :ZONE_ID_SHORT: jptyo
-  :EXEMPLAR_LOCATION: Tōkyō
+  :EXEMPLAR_LOCATION: Tokyo
 Kwajalein:
   :offset: 43200000
   :LOCALIZED_GMT: GMT +12:00
@@ -10923,10 +10923,10 @@ MST7MDT:
   :offset: -25200000
   :LOCALIZED_GMT: GMT −07:00
   :LOCALIZED_GMT_SHORT: GMT −7
-  :GENERIC_LOCATION: "(Denver)"
-  :GENERIC_LONG: Mäestikuvööndi aeg
-  :GENERIC_SHORT: "(Denver)"
-  :SPECIFIC_LONG: Mäestikuvööndi standardaeg
+  :GENERIC_LOCATION: GMT −07:00
+  :GENERIC_LONG: GMT −07:00
+  :GENERIC_SHORT: GMT −7
+  :SPECIFIC_LONG: GMT −07:00
   :SPECIFIC_SHORT: GMT −7
   :ISO_BASIC_SHORT: "-07"
   :ISO_BASIC_LOCAL_SHORT: "-07"
@@ -10938,8 +10938,8 @@ MST7MDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-07:00"
   :ISO_EXTENDED_FULL: "-07:00"
   :ISO_EXTENDED_LOCAL_FULL: "-07:00"
-  :ZONE_ID_SHORT: usden
-  :EXEMPLAR_LOCATION: Denver
+  :ZONE_ID_SHORT: mst7mdt
+  :EXEMPLAR_LOCATION: määramata linn
 Mexico/BajaNorte:
   :offset: -28800000
   :LOCALIZED_GMT: GMT −08:00
@@ -11091,10 +11091,10 @@ PST8PDT:
   :offset: -28800000
   :LOCALIZED_GMT: GMT −08:00
   :LOCALIZED_GMT_SHORT: GMT −8
-  :GENERIC_LOCATION: "(Los Angeles)"
-  :GENERIC_LONG: Vaikse ookeani aeg
-  :GENERIC_SHORT: "(Los Angeles)"
-  :SPECIFIC_LONG: Vaikse ookeani standardaeg
+  :GENERIC_LOCATION: GMT −08:00
+  :GENERIC_LONG: GMT −08:00
+  :GENERIC_SHORT: GMT −8
+  :SPECIFIC_LONG: GMT −08:00
   :SPECIFIC_SHORT: GMT −8
   :ISO_BASIC_SHORT: "-08"
   :ISO_BASIC_LOCAL_SHORT: "-08"
@@ -11106,8 +11106,8 @@ PST8PDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-08:00"
   :ISO_EXTENDED_FULL: "-08:00"
   :ISO_EXTENDED_LOCAL_FULL: "-08:00"
-  :ZONE_ID_SHORT: uslax
-  :EXEMPLAR_LOCATION: Los Angeles
+  :ZONE_ID_SHORT: pst8pdt
+  :EXEMPLAR_LOCATION: määramata linn
 Pacific/Apia:
   :offset: 46800000
   :LOCALIZED_GMT: GMT +14:00
@@ -11428,9 +11428,9 @@ Pacific/Honolulu:
   :LOCALIZED_GMT: GMT −10:00
   :LOCALIZED_GMT_SHORT: GMT −10
   :GENERIC_LOCATION: "(Honolulu)"
-  :GENERIC_LONG: Hawaii-Aleuudi standardaeg
+  :GENERIC_LONG: Hawaii aeg
   :GENERIC_SHORT: "(Honolulu)"
-  :SPECIFIC_LONG: Hawaii-Aleuudi standardaeg
+  :SPECIFIC_LONG: Hawaii aeg
   :SPECIFIC_SHORT: GMT −10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -11449,9 +11449,9 @@ Pacific/Johnston:
   :LOCALIZED_GMT: GMT −10:00
   :LOCALIZED_GMT_SHORT: GMT −10
   :GENERIC_LOCATION: "(Honolulu)"
-  :GENERIC_LONG: Hawaii-Aleuudi standardaeg
+  :GENERIC_LONG: Hawaii aeg
   :GENERIC_SHORT: "(Honolulu)"
-  :SPECIFIC_LONG: Hawaii-Aleuudi standardaeg
+  :SPECIFIC_LONG: Hawaii aeg
   :SPECIFIC_SHORT: GMT −10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -12310,9 +12310,9 @@ US/Hawaii:
   :LOCALIZED_GMT: GMT −10:00
   :LOCALIZED_GMT_SHORT: GMT −10
   :GENERIC_LOCATION: "(Honolulu)"
-  :GENERIC_LONG: Hawaii-Aleuudi standardaeg
+  :GENERIC_LONG: Hawaii aeg
   :GENERIC_SHORT: "(Honolulu)"
-  :SPECIFIC_LONG: Hawaii-Aleuudi standardaeg
+  :SPECIFIC_LONG: Hawaii aeg
   :SPECIFIC_SHORT: GMT −10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"

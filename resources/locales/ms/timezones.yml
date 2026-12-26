@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: Waktu {0}
       :daylight: Waktu Siang {0}
@@ -177,12 +177,6 @@
       :city: Teluk Glace
     :Africa/Cairo:
       :city: Kaherah
-    :Europe/London:
-      :long:
-        :daylight: Waktu Musim Panas British
-    :Europe/Dublin:
-      :long:
-        :daylight: Waktu Piawai Ireland
     :Asia/Jerusalem:
       :city: Baitulmuqaddis
     :Asia/Qostanay:
@@ -192,6 +186,14 @@
     :Asia/Damascus:
       :city: Damsyik
   :metazones:
+    :British:
+      :long:
+        :generic: Waktu British
+        :daylight: Waktu Musim Panas British
+    :Irish:
+      :long:
+        :generic: Waktu Ireland
+        :daylight: Waktu Piawai Ireland
     :Acre:
       :long:
         :generic: Waktu Acre
@@ -217,11 +219,6 @@
         :generic: Waktu Alaska
         :standard: Waktu Piawai Alaska
         :daylight: Waktu Siang Alaska
-    :Almaty:
-      :long:
-        :generic: Waktu Almaty
-        :standard: Waktu Piawai Almaty
-        :daylight: Waktu Musim Panas Almaty
     :Amazon:
       :long:
         :generic: Waktu Amazon
@@ -254,19 +251,9 @@
         :daylight: Waktu Musim Panas Anadyr
     :Apia:
       :long:
-        :generic: Waktu Apia
-        :standard: Waktu Piawai Apia
-        :daylight: Waktu Siang Apia
-    :Aqtau:
-      :long:
-        :generic: Waktu Aqtau
-        :standard: Waktu Standard Aqtau
-        :daylight: Waktu Musim Panas Aqtau
-    :Aqtobe:
-      :long:
-        :generic: Waktu Aqtobe
-        :standard: Waktu Piawai Aqtobe
-        :daylight: Waktu Musim Panas Aqtobe
+        :generic: Waktu Samoa
+        :standard: Waktu Piawai Samoa
+        :daylight: Waktu Siang Samoa
     :Arabian:
       :long:
         :generic: Waktu Arab
@@ -455,6 +442,11 @@
         :standard: Waktu Min Greenwich
       :short:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: Waktu Greenland
+        :standard: Waktu Piawai Greenland
+        :daylight: Waktu Musim Panas Greenland
     :Greenland_Eastern:
       :long:
         :generic: Waktu Greenland Timur
@@ -473,7 +465,7 @@
         :standard: Waktu Guyana
     :Hawaii:
       :long:
-        :standard: Waktu Piawai Hawaii-Aleutian
+        :standard: Waktu Hawaii
     :Hawaii_Aleutian:
       :long:
         :generic: Waktu Hawaii-Aleutian
@@ -529,9 +521,9 @@
         :daylight: Waktu Siang Jepun
     :Kamchatka:
       :long:
-        :generic: Waktu Petropavlovsk-Kamchatski
-        :standard: Waktu Piawai Petropavlovsk-Kamchatski
-        :daylight: Waktu Musim Panas Petropavlovsk-Kamchatski
+        :generic: Waktu Kamchatka
+        :standard: Waktu Piawai Kamchatka
+        :daylight: Waktu Musim Panas Kamchatka
     :Kazakhstan:
       :long:
         :standard: Waktu Kazakhstan
@@ -565,11 +557,6 @@
         :generic: Waktu Lord Howe
         :standard: Waktu Piawai Lord Howe
         :daylight: Waktu Siang Lord Howe
-    :Macau:
-      :long:
-        :generic: Waktu Macao
-        :standard: Waktu Piawai Macao
-        :daylight: Waktu Musim Panas Macao
     :Magadan:
       :long:
         :generic: Waktu Magadan
@@ -649,9 +636,6 @@
         :generic: Waktu Fernando de Noronha
         :standard: Waktu Piawai Fernando de Noronha
         :daylight: Waktu Musim Panas Fernando de Noronha
-    :North_Mariana:
-      :long:
-        :standard: Waktu Kepulauan Mariana Utara
     :Novosibirsk:
       :long:
         :generic: Waktu Novosibirsk
@@ -705,11 +689,6 @@
     :Pyongyang:
       :long:
         :standard: Waktu Pyongyang
-    :Qyzylorda:
-      :long:
-        :generic: Waktu Qyzylorda
-        :standard: Waktu Piawai Qyzylorda
-        :daylight: Waktu Musim Panas Qyzylorda
     :Reunion:
       :long:
         :standard: Waktu Reunion
@@ -728,9 +707,7 @@
         :daylight: Waktu Musim Panas Samara
     :Samoa:
       :long:
-        :generic: Waktu Samoa
-        :standard: Waktu Piawai Samoa
-        :daylight: Waktu Musim Panas Samoa
+        :standard: Waktu Samoa Amerika
     :Seychelles:
       :long:
         :standard: Waktu Seychelles
@@ -773,6 +750,11 @@
     :Truk:
       :long:
         :standard: Waktu Chuuk
+    :Turkey:
+      :long:
+        :generic: Waktu Turkiye
+        :standard: Waktu Piawai Turkiye
+        :daylight: Waktu Musim Panas Turkiye
     :Turkmenistan:
       :long:
         :generic: Waktu Turkmenistan
@@ -786,6 +768,9 @@
         :generic: Waktu Uruguay
         :standard: Waktu Piawai Uruguay
         :daylight: Waktu Musim Panas Uruguay
+    :Urumqi:
+      :long:
+        :standard: Waktu Urumqi
     :Uzbekistan:
       :long:
         :generic: Waktu Uzbekistan

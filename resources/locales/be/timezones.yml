@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: 'Час: {0}'
       :daylight: 'Летні час: {0}'
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: Лібрэвіль
     :Europe/London:
-      :long:
-        :daylight: Брытанскі летні час
       :city: Лондан
     :America/Grenada:
       :city: Грэнада
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: Джаяпура
     :Europe/Dublin:
-      :long:
-        :daylight: Ірландскі стандартны час
       :city: Дублін
     :Asia/Jerusalem:
       :city: Іерусалім
@@ -864,6 +860,19 @@
     :Africa/Harare:
       :city: Харарэ
   :metazones:
+    :British:
+      :long:
+        :generic: Брытанскі час
+        :daylight: Брытанскі летні час
+    :Irish:
+      :long:
+        :generic: Ірландскі час
+        :daylight: Ірландскі стандартны час
+    :Acre:
+      :long:
+        :generic: Час Акры
+        :standard: Стандартны час Акры
+        :daylight: Летні час Акры
     :Afghanistan:
       :long:
         :standard: Афганістанскі час
@@ -1100,6 +1109,11 @@
     :GMT:
       :long:
         :standard: Час па Грынвічы
+    :Greenland:
+      :long:
+        :generic: Грэнландскі час
+        :standard: Грэнландскі стандартны час
+        :daylight: Грэнландскі летні час
     :Greenland_Eastern:
       :long:
         :generic: Час Усходняй Грэнландыі
@@ -1118,7 +1132,7 @@
         :standard: Час Гаяны
     :Hawaii:
       :long:
-        :standard: Гавайска-Алеуцкі стандартны час
+        :standard: Гавайскі час
     :Hawaii_Aleutian:
       :long:
         :generic: Гавайска-Алеуцкі час
@@ -1172,6 +1186,11 @@
         :generic: Час Японіі
         :standard: Стандартны час Японіі
         :daylight: Летні час Японіі
+    :Kamchatka:
+      :long:
+        :generic: Камчацкі час
+        :standard: Камчацкі стандартны час
+        :daylight: Камчацкі летні час
     :Kazakhstan:
       :long:
         :standard: Казахстанскі час
@@ -1346,11 +1365,14 @@
         :generic: Сахалінскі час
         :standard: Сахалінскі стандартны час
         :daylight: Сахалінскі летні час
+    :Samara:
+      :long:
+        :generic: Самарскі час
+        :standard: Самарскі стандартны час
+        :daylight: Самарскі летні час
     :Samoa:
       :long:
-        :generic: Час Самоа
         :standard: Стандартны час Самоа
-        :daylight: Летні час Самоа
     :Seychelles:
       :long:
         :standard: Час Сейшэльскіх астравоў
@@ -1391,6 +1413,11 @@
     :Truk:
       :long:
         :standard: Час Трука
+    :Turkey:
+      :long:
+        :generic: Турэцкі час
+        :standard: Турэцкі стандартны час
+        :daylight: Турэцкі летні час
     :Turkmenistan:
       :long:
         :generic: Час Туркменістана
@@ -1404,6 +1431,9 @@
         :generic: Уругвайскі час
         :standard: Уругвайскі стандартны час
         :daylight: Уругвайскі летні час
+    :Urumqi:
+      :long:
+        :standard: Час Урумчы
     :Uzbekistan:
       :long:
         :generic: Час Узбекістана

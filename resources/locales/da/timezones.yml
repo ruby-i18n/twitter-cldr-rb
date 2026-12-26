@@ -5,10 +5,10 @@
       :generic: "+HH.mm;-HH.mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}-tid"
       :daylight: "{0}-sommertid"
@@ -24,7 +24,7 @@
     :Europe/Tirane:
       :city: Tirana
     :Antarctica/Syowa:
-      :city: Showa
+      :city: Syowa
     :Antarctica/DumontDUrville:
       :city: Dumont-d’Urville
     :America/Argentina/Rio_Gallegos:
@@ -191,16 +191,10 @@
       :city: Algier
     :Africa/Addis_Ababa:
       :city: Addis Abeba
-    :Europe/London:
-      :long:
-        :daylight: Britisk sommertid
     :Europe/Athens:
       :city: Athen
     :Asia/Hong_Kong:
       :city: Hongkong
-    :Europe/Dublin:
-      :long:
-        :daylight: Irsk normaltid
     :Asia/Baghdad:
       :city: Bagdad
     :Asia/Tehran:
@@ -258,6 +252,14 @@
     :Europe/Vatican:
       :city: Vatikanet
   :metazones:
+    :British:
+      :long:
+        :generic: Britisk tid
+        :daylight: Britisk sommertid
+    :Irish:
+      :long:
+        :generic: Irsk tid
+        :daylight: Irsk normaltid
     :Acre:
       :long:
         :generic: Acre-tid
@@ -283,11 +285,6 @@
         :generic: Alaska-tid
         :standard: Alaska-normaltid
         :daylight: Alaska-sommertid
-    :Almaty:
-      :long:
-        :generic: Almaty-tid
-        :standard: Almaty-normaltid
-        :daylight: Almaty-sommertid
     :Amazon:
       :long:
         :generic: Amazonas-tid
@@ -320,19 +317,9 @@
         :daylight: Anadyr-sommertid
     :Apia:
       :long:
-        :generic: Apia-tid
-        :standard: Apia-normaltid
-        :daylight: Apia-sommertid
-    :Aqtau:
-      :long:
-        :generic: Aqtau-tid
-        :standard: Aqtau-normaltid
-        :daylight: Aqtau-sommertid
-    :Aqtobe:
-      :long:
-        :generic: Aqtobe-tid
-        :standard: Aqtobe-normaltid
-        :daylight: Aqtobe-sommertid
+        :generic: Vest-Samoa-tid
+        :standard: Vest-Samoa-normaltid
+        :daylight: Vest-Samoa-sommertid
     :Arabian:
       :long:
         :generic: Arabisk tid
@@ -531,6 +518,11 @@
     :GMT:
       :long:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: Grønlandsk tid
+        :standard: Grønlandsk normaltid
+        :daylight: Grønlandsk sommertid
     :Greenland_Eastern:
       :long:
         :generic: Østgrønlandsk tid
@@ -541,9 +533,6 @@
         :generic: Vestgrønlandsk tid
         :standard: Vestgrønlandsk normaltid
         :daylight: Vestgrønlandsk sommertid
-    :Guam:
-      :long:
-        :standard: Guam-normaltid
     :Gulf:
       :long:
         :standard: Golflandene-normaltid
@@ -552,7 +541,7 @@
         :standard: Guyana-tid
     :Hawaii:
       :long:
-        :standard: Hawaii-Aleutian-normaltid
+        :standard: Hawaii-tid
     :Hawaii_Aleutian:
       :long:
         :generic: Hawaii-Aleutian-tid
@@ -608,9 +597,9 @@
         :daylight: Japansk sommertid
     :Kamchatka:
       :long:
-        :generic: Petropavlovsk-Kamchatski tid
-        :standard: Petropavlovsk-Kamchatski normaltid
-        :daylight: Petropavlovsk-Kamchatski sommertid
+        :generic: Kamchatski-tid
+        :standard: Kamchatski-normaltid
+        :daylight: Kamchatski-sommertid
     :Kazakhstan:
       :long:
         :standard: Kasakhstansk tid
@@ -636,9 +625,6 @@
     :Kyrgystan:
       :long:
         :standard: Kirgisisk tid
-    :Lanka:
-      :long:
-        :standard: Langa tid
     :Line_Islands:
       :long:
         :standard: Linjeøerne-tid
@@ -647,11 +633,6 @@
         :generic: Lord Howe-tid
         :standard: Lord Howe-normaltid
         :daylight: Lord Howe-sommertid
-    :Macau:
-      :long:
-        :generic: Macao-tid
-        :standard: Macao-normaltid
-        :daylight: Macao-sommertid
     :Magadan:
       :long:
         :generic: Magadan-tid
@@ -729,9 +710,6 @@
         :generic: Fernando de Noronha-tid
         :standard: Fernando de Noronha-normaltid
         :daylight: Fernando de Noronha-sommertid
-    :North_Mariana:
-      :long:
-        :standard: Nordmarianerne-tid
     :Novosibirsk:
       :long:
         :generic: Novosibirsk-tid
@@ -785,11 +763,6 @@
     :Pyongyang:
       :long:
         :standard: Pyongyang-tid
-    :Qyzylorda:
-      :long:
-        :generic: Qyzylorda-tid
-        :standard: Qyzylorda-normaltid
-        :daylight: Qyzylorda-sommertid
     :Reunion:
       :long:
         :standard: Reunion-tid
@@ -808,9 +781,7 @@
         :daylight: Samara-sommertid
     :Samoa:
       :long:
-        :generic: Samoansk tid
         :standard: Samoansk normaltid
-        :daylight: Samoansk sommertid
     :Seychelles:
       :long:
         :standard: Seychellisk tid
@@ -869,6 +840,9 @@
         :generic: Uruguayansk tid
         :standard: Uruguayansk normaltid
         :daylight: Uruguayansk sommertid
+    :Urumqi:
+      :long:
+        :standard: Ürümqi-tid
     :Uzbekistan:
       :long:
         :generic: Usbekisk tid

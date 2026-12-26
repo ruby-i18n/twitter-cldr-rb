@@ -2079,7 +2079,7 @@ America/Costa_Rica:
   :ZONE_ID_SHORT: crsjo
   :EXEMPLAR_LOCATION: คอสตาริกา
 America/Coyhaique:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: เวลาโกไยเก
@@ -3948,13 +3948,13 @@ America/Puerto_Rico:
   :ZONE_ID_SHORT: prsju
   :EXEMPLAR_LOCATION: เปอโตริโก
 America/Punta_Arenas:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: เวลาปุนตาอาเรนัส
-  :GENERIC_LONG: เวลาปุนตาอาเรนัส
+  :GENERIC_LONG: เวลาชิลี
   :GENERIC_SHORT: เวลาปุนตาอาเรนัส
-  :SPECIFIC_LONG: GMT-03:00
+  :SPECIFIC_LONG: เวลาฤดูร้อนชิลี
   :SPECIFIC_SHORT: GMT-3
   :ISO_BASIC_SHORT: "-03"
   :ISO_BASIC_LOCAL_SHORT: "-03"
@@ -5023,9 +5023,9 @@ Asia/Anadyr:
   :LOCALIZED_GMT: GMT+12:00
   :LOCALIZED_GMT_SHORT: GMT+12
   :GENERIC_LOCATION: เวลาอานาดีร์
-  :GENERIC_LONG: เวลาเปโตรปัฟลอฟสค์-คัมชัตสกี
+  :GENERIC_LONG: เวลามาตรฐานคัมชัตคา
   :GENERIC_SHORT: เวลาอานาดีร์
-  :SPECIFIC_LONG: เวลาเปโตรปัฟลอฟสค์-คัมชัตสกี
+  :SPECIFIC_LONG: เวลามาตรฐานคัมชัตคา
   :SPECIFIC_SHORT: GMT+12
   :ISO_BASIC_SHORT: "+12"
   :ISO_BASIC_LOCAL_SHORT: "+12"
@@ -5842,9 +5842,9 @@ Asia/Kamchatka:
   :LOCALIZED_GMT: GMT+12:00
   :LOCALIZED_GMT_SHORT: GMT+12
   :GENERIC_LOCATION: เวลาคามชัตกา
-  :GENERIC_LONG: เวลาเปโตรปัฟลอฟสค์-คัมชัตสกี
+  :GENERIC_LONG: เวลามาตรฐานคัมชัตคา
   :GENERIC_SHORT: เวลาคามชัตกา
-  :SPECIFIC_LONG: เวลาเปโตรปัฟลอฟสค์-คัมชัตสกี
+  :SPECIFIC_LONG: เวลามาตรฐานคัมชัตคา
   :SPECIFIC_SHORT: GMT+12
   :ISO_BASIC_SHORT: "+12"
   :ISO_BASIC_LOCAL_SHORT: "+12"
@@ -5886,7 +5886,7 @@ Asia/Kashgar:
   :GENERIC_LOCATION: เวลาอุรุมชี
   :GENERIC_LONG: เวลาอุรุมชี
   :GENERIC_SHORT: เวลาอุรุมชี
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: เวลาอุรุมชี
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -6873,7 +6873,7 @@ Asia/Urumqi:
   :GENERIC_LOCATION: เวลาอุรุมชี
   :GENERIC_LONG: เวลาอุรุมชี
   :GENERIC_SHORT: เวลาอุรุมชี
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: เวลาอุรุมชี
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -7878,10 +7878,10 @@ CST6CDT:
   :offset: -21600000
   :LOCALIZED_GMT: GMT-06:00
   :LOCALIZED_GMT_SHORT: GMT-6
-  :GENERIC_LOCATION: เวลาชิคาโก
-  :GENERIC_LONG: เวลาตอนกลางในอเมริกาเหนือ
-  :GENERIC_SHORT: เวลาชิคาโก
-  :SPECIFIC_LONG: เวลามาตรฐานตอนกลางในอเมริกาเหนือ
+  :GENERIC_LOCATION: GMT-06:00
+  :GENERIC_LONG: GMT-06:00
+  :GENERIC_SHORT: GMT-6
+  :SPECIFIC_LONG: GMT-06:00
   :SPECIFIC_SHORT: GMT-6
   :ISO_BASIC_SHORT: "-06"
   :ISO_BASIC_LOCAL_SHORT: "-06"
@@ -7893,8 +7893,8 @@ CST6CDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-06:00"
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
-  :ZONE_ID_SHORT: uschi
-  :EXEMPLAR_LOCATION: ชิคาโก
+  :ZONE_ID_SHORT: cst6cdt
+  :EXEMPLAR_LOCATION: ไม่ทราบชื่อเมือง
 Canada/Atlantic:
   :offset: -14400000
   :LOCALIZED_GMT: GMT-04:00
@@ -8172,10 +8172,10 @@ EST5EDT:
   :offset: -18000000
   :LOCALIZED_GMT: GMT-05:00
   :LOCALIZED_GMT_SHORT: GMT-5
-  :GENERIC_LOCATION: เวลานิวยอร์ก
-  :GENERIC_LONG: เวลาทางตะวันออกในอเมริกาเหนือ
-  :GENERIC_SHORT: เวลานิวยอร์ก
-  :SPECIFIC_LONG: เวลามาตรฐานทางตะวันออกในอเมริกาเหนือ
+  :GENERIC_LOCATION: GMT-05:00
+  :GENERIC_LONG: GMT-05:00
+  :GENERIC_SHORT: GMT-5
+  :SPECIFIC_LONG: GMT-05:00
   :SPECIFIC_SHORT: GMT-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -8187,8 +8187,8 @@ EST5EDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-05:00"
   :ISO_EXTENDED_FULL: "-05:00"
   :ISO_EXTENDED_LOCAL_FULL: "-05:00"
-  :ZONE_ID_SHORT: usnyc
-  :EXEMPLAR_LOCATION: นิวยอร์ก
+  :ZONE_ID_SHORT: est5edt
+  :EXEMPLAR_LOCATION: ไม่ทราบชื่อเมือง
 Egypt:
   :offset: 7200000
   :LOCALIZED_GMT: GMT+02:00
@@ -8217,7 +8217,7 @@ Eire:
   :GENERIC_LOCATION: เวลาไอร์แลนด์
   :GENERIC_LONG: เวลาไอร์แลนด์
   :GENERIC_SHORT: เวลาไอร์แลนด์
-  :SPECIFIC_LONG: เวลามาตรฐานกรีนิช
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9055,9 +9055,9 @@ Europe/Belfast:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: เวลาสหราชอาณาจักร
-  :GENERIC_LONG: เวลาสหราชอาณาจักร
+  :GENERIC_LONG: เวลาอังกฤษ
   :GENERIC_SHORT: เวลาสหราชอาณาจักร
-  :SPECIFIC_LONG: เวลามาตรฐานกรีนิช
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9267,7 +9267,7 @@ Europe/Dublin:
   :GENERIC_LOCATION: เวลาไอร์แลนด์
   :GENERIC_LONG: เวลาไอร์แลนด์
   :GENERIC_SHORT: เวลาไอร์แลนด์
-  :SPECIFIC_LONG: เวลามาตรฐานกรีนิช
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9307,9 +9307,9 @@ Europe/Guernsey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: เวลาเกิร์นซีย์
-  :GENERIC_LONG: เวลาเกิร์นซีย์
+  :GENERIC_LONG: เวลาอังกฤษ
   :GENERIC_SHORT: เวลาเกิร์นซีย์
-  :SPECIFIC_LONG: เวลามาตรฐานกรีนิช
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9349,9 +9349,9 @@ Europe/Isle_of_Man:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: เวลาเกาะแมน
-  :GENERIC_LONG: เวลาเกาะแมน
+  :GENERIC_LONG: เวลาอังกฤษ
   :GENERIC_SHORT: เวลาเกาะแมน
-  :SPECIFIC_LONG: เวลามาตรฐานกรีนิช
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9391,9 +9391,9 @@ Europe/Jersey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: เวลาเจอร์ซีย์
-  :GENERIC_LONG: เวลาเจอร์ซีย์
+  :GENERIC_LONG: เวลาอังกฤษ
   :GENERIC_SHORT: เวลาเจอร์ซีย์
-  :SPECIFIC_LONG: เวลามาตรฐานกรีนิช
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9538,9 +9538,9 @@ Europe/London:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: เวลาสหราชอาณาจักร
-  :GENERIC_LONG: เวลาสหราชอาณาจักร
+  :GENERIC_LONG: เวลาอังกฤษ
   :GENERIC_SHORT: เวลาสหราชอาณาจักร
-  :SPECIFIC_LONG: เวลามาตรฐานกรีนิช
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10315,9 +10315,9 @@ GB:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: เวลาสหราชอาณาจักร
-  :GENERIC_LONG: เวลาสหราชอาณาจักร
+  :GENERIC_LONG: เวลาอังกฤษ
   :GENERIC_SHORT: เวลาสหราชอาณาจักร
-  :SPECIFIC_LONG: เวลามาตรฐานกรีนิช
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10336,9 +10336,9 @@ GB-Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: เวลาสหราชอาณาจักร
-  :GENERIC_LONG: เวลาสหราชอาณาจักร
+  :GENERIC_LONG: เวลาอังกฤษ
   :GENERIC_SHORT: เวลาสหราชอาณาจักร
-  :SPECIFIC_LONG: เวลามาตรฐานกรีนิช
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10462,9 +10462,9 @@ HST:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: เวลาโฮโนลูลู
-  :GENERIC_LONG: เวลามาตรฐานฮาวาย-อะลูเชียน
+  :GENERIC_LONG: เวลาฮาวาย
   :GENERIC_SHORT: เวลาโฮโนลูลู
-  :SPECIFIC_LONG: เวลามาตรฐานฮาวาย-อะลูเชียน
+  :SPECIFIC_LONG: เวลาฮาวาย
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -10923,10 +10923,10 @@ MST7MDT:
   :offset: -25200000
   :LOCALIZED_GMT: GMT-07:00
   :LOCALIZED_GMT_SHORT: GMT-7
-  :GENERIC_LOCATION: เวลาเดนเวอร์
-  :GENERIC_LONG: เวลาแถบภูเขาในอเมริกาเหนือ
-  :GENERIC_SHORT: เวลาเดนเวอร์
-  :SPECIFIC_LONG: เวลามาตรฐานแถบภูเขาในอเมริกาเหนือ
+  :GENERIC_LOCATION: GMT-07:00
+  :GENERIC_LONG: GMT-07:00
+  :GENERIC_SHORT: GMT-7
+  :SPECIFIC_LONG: GMT-07:00
   :SPECIFIC_SHORT: GMT-7
   :ISO_BASIC_SHORT: "-07"
   :ISO_BASIC_LOCAL_SHORT: "-07"
@@ -10938,8 +10938,8 @@ MST7MDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-07:00"
   :ISO_EXTENDED_FULL: "-07:00"
   :ISO_EXTENDED_LOCAL_FULL: "-07:00"
-  :ZONE_ID_SHORT: usden
-  :EXEMPLAR_LOCATION: เดนเวอร์
+  :ZONE_ID_SHORT: mst7mdt
+  :EXEMPLAR_LOCATION: ไม่ทราบชื่อเมือง
 Mexico/BajaNorte:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
@@ -11091,10 +11091,10 @@ PST8PDT:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
   :LOCALIZED_GMT_SHORT: GMT-8
-  :GENERIC_LOCATION: เวลาลอสแองเจลิส
-  :GENERIC_LONG: เวลาแปซิฟิกในอเมริกาเหนือ
-  :GENERIC_SHORT: เวลาลอสแองเจลิส
-  :SPECIFIC_LONG: เวลามาตรฐานแปซิฟิกในอเมริกาเหนือ
+  :GENERIC_LOCATION: GMT-08:00
+  :GENERIC_LONG: GMT-08:00
+  :GENERIC_SHORT: GMT-8
+  :SPECIFIC_LONG: GMT-08:00
   :SPECIFIC_SHORT: GMT-8
   :ISO_BASIC_SHORT: "-08"
   :ISO_BASIC_LOCAL_SHORT: "-08"
@@ -11106,8 +11106,8 @@ PST8PDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-08:00"
   :ISO_EXTENDED_FULL: "-08:00"
   :ISO_EXTENDED_LOCAL_FULL: "-08:00"
-  :ZONE_ID_SHORT: uslax
-  :EXEMPLAR_LOCATION: ลอสแองเจลิส
+  :ZONE_ID_SHORT: pst8pdt
+  :EXEMPLAR_LOCATION: ไม่ทราบชื่อเมือง
 Pacific/Apia:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+14:00
@@ -11259,9 +11259,9 @@ Pacific/Enderbury:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+13:00
   :LOCALIZED_GMT_SHORT: GMT+13
-  :GENERIC_LOCATION: เวลาแคนทอน
+  :GENERIC_LOCATION: เวลาเกาะแคนทอน
   :GENERIC_LONG: เวลาหมู่เกาะฟินิกซ์
-  :GENERIC_SHORT: เวลาแคนทอน
+  :GENERIC_SHORT: เวลาเกาะแคนทอน
   :SPECIFIC_LONG: เวลาหมู่เกาะฟินิกซ์
   :SPECIFIC_SHORT: GMT+13
   :ISO_BASIC_SHORT: "+13"
@@ -11275,7 +11275,7 @@ Pacific/Enderbury:
   :ISO_EXTENDED_FULL: "+13:00"
   :ISO_EXTENDED_LOCAL_FULL: "+13:00"
   :ZONE_ID_SHORT: kipho
-  :EXEMPLAR_LOCATION: แคนทอน
+  :EXEMPLAR_LOCATION: เกาะแคนทอน
 Pacific/Fakaofo:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+13:00
@@ -11428,9 +11428,9 @@ Pacific/Honolulu:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: เวลาโฮโนลูลู
-  :GENERIC_LONG: เวลามาตรฐานฮาวาย-อะลูเชียน
+  :GENERIC_LONG: เวลาฮาวาย
   :GENERIC_SHORT: เวลาโฮโนลูลู
-  :SPECIFIC_LONG: เวลามาตรฐานฮาวาย-อะลูเชียน
+  :SPECIFIC_LONG: เวลาฮาวาย
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -11449,9 +11449,9 @@ Pacific/Johnston:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: เวลาโฮโนลูลู
-  :GENERIC_LONG: เวลามาตรฐานฮาวาย-อะลูเชียน
+  :GENERIC_LONG: เวลาฮาวาย
   :GENERIC_SHORT: เวลาโฮโนลูลู
-  :SPECIFIC_LONG: เวลามาตรฐานฮาวาย-อะลูเชียน
+  :SPECIFIC_LONG: เวลาฮาวาย
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -11469,9 +11469,9 @@ Pacific/Kanton:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+13:00
   :LOCALIZED_GMT_SHORT: GMT+13
-  :GENERIC_LOCATION: เวลาแคนทอน
+  :GENERIC_LOCATION: เวลาเกาะแคนทอน
   :GENERIC_LONG: เวลาหมู่เกาะฟินิกซ์
-  :GENERIC_SHORT: เวลาแคนทอน
+  :GENERIC_SHORT: เวลาเกาะแคนทอน
   :SPECIFIC_LONG: เวลาหมู่เกาะฟินิกซ์
   :SPECIFIC_SHORT: GMT+13
   :ISO_BASIC_SHORT: "+13"
@@ -11485,7 +11485,7 @@ Pacific/Kanton:
   :ISO_EXTENDED_FULL: "+13:00"
   :ISO_EXTENDED_LOCAL_FULL: "+13:00"
   :ZONE_ID_SHORT: kipho
-  :EXEMPLAR_LOCATION: แคนทอน
+  :EXEMPLAR_LOCATION: เกาะแคนทอน
 Pacific/Kiritimati:
   :offset: 50400000
   :LOCALIZED_GMT: GMT+14:00
@@ -12310,9 +12310,9 @@ US/Hawaii:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: เวลาโฮโนลูลู
-  :GENERIC_LONG: เวลามาตรฐานฮาวาย-อะลูเชียน
+  :GENERIC_LONG: เวลาฮาวาย
   :GENERIC_SHORT: เวลาโฮโนลูลู
-  :SPECIFIC_LONG: เวลามาตรฐานฮาวาย-อะลูเชียน
+  :SPECIFIC_LONG: เวลาฮาวาย
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"

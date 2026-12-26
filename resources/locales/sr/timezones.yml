@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}"
       :daylight: "{0}, летње време"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: Либревил
     :Europe/London:
-      :long:
-        :daylight: Британија, летње време
       :city: Лондон
     :America/Grenada:
       :city: Гренада
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: Џајапура
     :Europe/Dublin:
-      :long:
-        :daylight: Ирска, стандардно време
       :city: Даблин
     :Asia/Jerusalem:
       :city: Јерусалим
@@ -864,6 +860,14 @@
     :Africa/Harare:
       :city: Хараре
   :metazones:
+    :British:
+      :long:
+        :generic: Британија време
+        :daylight: Британија, летње време
+    :Irish:
+      :long:
+        :generic: Ирска време
+        :daylight: Ирска, стандардно време
     :Acre:
       :long:
         :generic: Акре време
@@ -889,11 +893,6 @@
         :generic: Аљаска
         :standard: Аљаска, стандардно време
         :daylight: Аљаска, летње време
-    :Almaty:
-      :long:
-        :generic: Алмати време
-        :standard: Алмати стандардно време
-        :daylight: Алмати летње рачунање времена
     :Amazon:
       :long:
         :generic: Амазон време
@@ -929,16 +928,6 @@
         :generic: Апија време
         :standard: Апија, стандардно време
         :daylight: Апија, летње време
-    :Aqtau:
-      :long:
-        :generic: Акватау време
-        :standard: Акватау стандардно време
-        :daylight: Акватау летње рачунање времена
-    :Aqtobe:
-      :long:
-        :generic: Акутобе време
-        :standard: Акутобе стандардно време
-        :daylight: Акутобе летње рачунање времена
     :Arabian:
       :long:
         :generic: Арабијско време
@@ -1139,6 +1128,11 @@
         :standard: Средње време по Гриничу
       :short:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: Гренланд
+        :standard: Гренланд, стандардно време
+        :daylight: Гренланд, летње време
     :Greenland_Eastern:
       :long:
         :generic: Источни Гренланд
@@ -1149,9 +1143,6 @@
         :generic: Западни Гренланд
         :standard: Западни Гренланд, стандардно време
         :daylight: Западни Гренланд, летње време
-    :Guam:
-      :long:
-        :standard: Гуам стандардно време
     :Gulf:
       :long:
         :standard: Заливско време
@@ -1160,12 +1151,12 @@
         :standard: Гвајана време
     :Hawaii:
       :long:
-        :standard: Хавајско-алеутско стандардно време
+        :standard: Хаваји, стандардно време
     :Hawaii_Aleutian:
       :long:
-        :generic: Хавајско-алеутско време
-        :standard: Хавајско-алеутско стандардно време
-        :daylight: Хавајско-алеутско летње време
+        :generic: Хаваји и Алеутска острва, време
+        :standard: Хаваји и Алеутска острва, стандардно време
+        :daylight: Хаваји и Алеутска острва, летње време
     :Hong_Kong:
       :long:
         :generic: Хонг Конг време
@@ -1216,9 +1207,9 @@
         :daylight: Јапанско летње време
     :Kamchatka:
       :long:
-        :generic: Петропавловско-камчатско време
-        :standard: Петропавловско-камчатско стандардно време
-        :daylight: Петропавловско-камчатско летње рачунање времена
+        :generic: Камчатка, време
+        :standard: Камчатка, стандардно време
+        :daylight: Камчатка, летње време
     :Kazakhstan:
       :long:
         :standard: Казахстанско време
@@ -1244,9 +1235,6 @@
     :Kyrgystan:
       :long:
         :standard: Киргистан време
-    :Lanka:
-      :long:
-        :standard: Шри Ланка време
     :Line_Islands:
       :long:
         :standard: Острва Лајн време
@@ -1255,11 +1243,6 @@
         :generic: Лорд Хов време
         :standard: Лорд Хов, стандардно време
         :daylight: Лорд Хов, летње време
-    :Macau:
-      :long:
-        :generic: Макао време
-        :standard: Макао стандардно време
-        :daylight: Макао летње рачунање времена
     :Magadan:
       :long:
         :generic: Магадан време
@@ -1337,9 +1320,6 @@
         :generic: Фернандо де Нороња време
         :standard: Фернандо де Нороња, стандардно време
         :daylight: Фернандо де Нороња, летње време
-    :North_Mariana:
-      :long:
-        :standard: Северна Маријанска Острва време
     :Novosibirsk:
       :long:
         :generic: Новосибирск време
@@ -1393,11 +1373,6 @@
     :Pyongyang:
       :long:
         :standard: Пјонгјаншко време
-    :Qyzylorda:
-      :long:
-        :generic: Кизилорда време
-        :standard: Кизилорда стандардно време
-        :daylight: Кизилорда летње рачунање времена
     :Reunion:
       :long:
         :standard: Реинион време
@@ -1416,9 +1391,7 @@
         :daylight: Самара летње рачунање времена
     :Samoa:
       :long:
-        :generic: Самоа време
         :standard: Самоа, стандардно време
-        :daylight: Самоа, летње време
     :Seychelles:
       :long:
         :standard: Сејшели време
@@ -1477,6 +1450,9 @@
         :generic: Уругвај време
         :standard: Уругвај, стандардно време
         :daylight: Уругвај, летње време
+    :Urumqi:
+      :long:
+        :standard: Урумчи време
     :Uzbekistan:
       :long:
         :generic: Узбекистан време

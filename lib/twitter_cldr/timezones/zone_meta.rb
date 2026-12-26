@@ -36,7 +36,7 @@ module TwitterCldr
     end
 
     class TimezoneMetazone
-      attr_reader :tz_id, :mz_id, :from, :to
+      attr_reader :tz_id, :mz_id, :from, :to, :utc_offset, :dst_offset
 
       def includes?(date)
         ts = date.strftime('%s').to_i
@@ -47,13 +47,21 @@ module TwitterCldr
         @metazone ||= Metazone.new(mz_id)
       end
 
+      def relative_dst_offset
+        return unless utc_offset && dst_offset
+
+        (utc_offset - dst_offset).abs
+      end
+
       private
 
-      def initialize(tz_id, mz_id, from, to)
+      def initialize(tz_id, mz_id, from, to, utc_offset, dst_offset)
         @tz_id = tz_id
         @mz_id = mz_id
         @from = from
         @to = to
+        @utc_offset = utc_offset
+        @dst_offset = dst_offset
       end
 
       def from_ts
@@ -137,7 +145,9 @@ module TwitterCldr
                 tz_id,
                 mz[:metazone],
                 mz[:from] ? Time.parse(mz[:from]) : nil,
-                mz[:to] ? Time.parse(mz[:to]) : nil
+                mz[:to] ? Time.parse(mz[:to]) : nil,
+                mz[:utc_offset],
+                mz[:dst_offset],
               )
             end
           end

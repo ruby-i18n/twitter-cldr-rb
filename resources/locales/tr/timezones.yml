@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} Saati"
       :daylight: "{0} Yaz Saati"
@@ -222,8 +222,6 @@
     :Africa/Libreville:
       :city: Librevil
     :Europe/London:
-      :long:
-        :daylight: İngiltere Yaz Saati
       :city: Londra
     :Asia/Tbilisi:
       :city: Tiflis
@@ -241,9 +239,6 @@
       :city: Budapeşte
     :Asia/Jakarta:
       :city: Cakarta
-    :Europe/Dublin:
-      :long:
-        :daylight: İrlanda Standart Saati
     :Asia/Jerusalem:
       :city: Kudüs
     :Europe/Isle_of_Man:
@@ -361,12 +356,20 @@
     :Africa/Dar_es_Salaam:
       :city: Darüsselam
     :Asia/Samarkand:
-      :city: Semerkand
+      :city: Semerkant
     :Asia/Tashkent:
       :city: Taşkent
     :Europe/Vatican:
       :city: Vatikan
   :metazones:
+    :British:
+      :long:
+        :generic: İngiltere Saati
+        :daylight: İngiltere Yaz Saati
+    :Irish:
+      :long:
+        :generic: İrlanda Saati
+        :daylight: İrlanda Standart Saati
     :Acre:
       :long:
         :generic: Acre Saati
@@ -392,11 +395,6 @@
         :generic: Alaska Saati
         :standard: Alaska Standart Saati
         :daylight: Alaska Yaz Saati
-    :Almaty:
-      :long:
-        :generic: Almatı Saati
-        :standard: Almatı Standart Saati
-        :daylight: Almatı Yaz Saati
     :Amazon:
       :long:
         :generic: Amazon Saati
@@ -432,16 +430,6 @@
         :generic: Apia Saati
         :standard: Apia Standart Saati
         :daylight: Apia Yaz Saati
-    :Aqtau:
-      :long:
-        :generic: Aktav Saati
-        :standard: Aktav Standart Saati
-        :daylight: Aktav Yaz Saati
-    :Aqtobe:
-      :long:
-        :generic: Aktöbe Saati
-        :standard: Aktöbe Standart Saati
-        :daylight: Aktöbe Yaz Saati
     :Arabian:
       :long:
         :generic: Arabistan Saati
@@ -631,6 +619,11 @@
     :GMT:
       :long:
         :standard: Greenwich Ortalama Saati
+    :Greenland:
+      :long:
+        :generic: Grönland Saati
+        :standard: Grönland Standart Saati
+        :daylight: Grönland Yaz Saati
     :Greenland_Eastern:
       :long:
         :generic: Doğu Grönland Saati
@@ -641,9 +634,6 @@
         :generic: Batı Grönland Saati
         :standard: Batı Grönland Standart Saati
         :daylight: Batı Grönland Yaz Saati
-    :Guam:
-      :long:
-        :standard: Guam Standart Saati
     :Gulf:
       :long:
         :standard: Körfez Saati
@@ -652,7 +642,7 @@
         :standard: Guyana Saati
     :Hawaii:
       :long:
-        :standard: Hawaii-Aleut Standart Saati
+        :standard: Hawaii Standart Saati
     :Hawaii_Aleutian:
       :long:
         :generic: Hawaii-Aleut Saati
@@ -736,9 +726,6 @@
     :Kyrgystan:
       :long:
         :standard: Kırgızistan Saati
-    :Lanka:
-      :long:
-        :standard: Lanka Saati
     :Line_Islands:
       :long:
         :standard: Line Adaları Saati
@@ -747,11 +734,6 @@
         :generic: Lord Howe Saati
         :standard: Lord Howe Standart Saati
         :daylight: Lord Howe Yaz Saati
-    :Macau:
-      :long:
-        :generic: Makao Saati
-        :standard: Makao Standart Saati
-        :daylight: Makao Yaz Saati
     :Magadan:
       :long:
         :generic: Magadan Saati
@@ -829,9 +811,6 @@
         :generic: Fernando de Noronha Saati
         :standard: Fernando de Noronha Standart Saati
         :daylight: Fernando de Noronha Yaz Saati
-    :North_Mariana:
-      :long:
-        :standard: Kuzey Mariana Adaları Saati
     :Novosibirsk:
       :long:
         :generic: Novosibirsk Saati
@@ -885,11 +864,6 @@
     :Pyongyang:
       :long:
         :standard: Pyongyang Saati
-    :Qyzylorda:
-      :long:
-        :generic: Kızılorda Saati
-        :standard: Kızılorda Standart Saati
-        :daylight: Kızılorda Yaz Saati
     :Reunion:
       :long:
         :standard: Reunion Saati
@@ -908,9 +882,7 @@
         :daylight: Samara Yaz Saati
     :Samoa:
       :long:
-        :generic: Samoa Saati
         :standard: Samoa Standart Saati
-        :daylight: Samoa Yaz Saati
     :Seychelles:
       :long:
         :standard: Seyşeller Saati
@@ -958,6 +930,8 @@
         :daylight: Türkiye Yaz Saati
       :short:
         :generic: TSİ
+        :standard: TSİ
+        :daylight: TSİ Yaz
     :Turkmenistan:
       :long:
         :generic: Türkmenistan Saati
@@ -971,6 +945,9 @@
         :generic: Uruguay Saati
         :standard: Uruguay Standart Saati
         :daylight: Uruguay Yaz Saati
+    :Urumqi:
+      :long:
+        :standard: Urumçi Saati
     :Uzbekistan:
       :long:
         :generic: Özbekistan Saati

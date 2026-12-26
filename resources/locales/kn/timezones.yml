@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} ಸಮಯ"
       :daylight: "{0} ದಿನದ ಸಮಯ"
@@ -386,7 +386,7 @@
     :Asia/Famagusta:
       :city: ಫಮಾಗುಸ್ತಾ
     :Europe/Prague:
-      :city: ಪ್ರಾಗ್ವೆ
+      :city: ಪ್ರಾಗ್
     :Europe/Berlin:
       :city: ಬರ್ಲಿನ್
     :Africa/Djibouti:
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: ಲಿಬ್ರೆವೀಲ್
     :Europe/London:
-      :long:
-        :daylight: ಬ್ರಿಟಿಷ್ ಬೇಸಿಗೆ ಸಮಯ
       :city: ಲಂಡನ್
     :America/Grenada:
       :city: ಗ್ರೆನಾಡ
@@ -482,9 +480,7 @@
     :Asia/Jayapura:
       :city: ಜಯಪುರ
     :Europe/Dublin:
-      :long:
-        :daylight: ಐರಿಷ್ ಪ್ರಮಾಣಿತ ಸಮಯ
-      :city: ಡುಬ್ಲಿನ್
+      :city: ಡಬ್ಲಿನ್
     :Asia/Jerusalem:
       :city: ಜೆರುಸಲೆಮ್
     :Europe/Isle_of_Man:
@@ -864,6 +860,14 @@
     :Africa/Harare:
       :city: ಹರಾರೆ
   :metazones:
+    :British:
+      :long:
+        :generic: ಬ್ರಿಟಿಷ್ ಸಮಯ
+        :daylight: ಬ್ರಿಟಿಷ್ ಬೇಸಿಗೆ ಸಮಯ
+    :Irish:
+      :long:
+        :generic: ಐರಿಷ್ ಸಮಯ
+        :daylight: ಐರಿಷ್ ಪ್ರಮಾಣಿತ ಸಮಯ
     :Acre:
       :long:
         :generic: ಏಕರ್ ಸಮಯ
@@ -889,11 +893,6 @@
         :generic: ಅಲಾಸ್ಕಾ ಸಮಯ
         :standard: ಅಲಾಸ್ಕಾ ಪ್ರಮಾಣಿತ ಸಮಯ
         :daylight: ‌ಅಲಾಸ್ಕಾ ಹಗಲು ಸಮಯ
-    :Almaty:
-      :long:
-        :generic: ಆಲ್ಮೇಟಿ ಸಮಯ
-        :standard: ಆಲ್ಮೇಟಿ ಪ್ರಮಾಣಿತ ಸಮಯ
-        :daylight: ಆಲ್ಮೇಟಿ ಬೇಸಿಗೆ ಸಮಯ
     :Amazon:
       :long:
         :generic: ಅಮೆಜಾನ್ ಸಮಯ
@@ -929,16 +928,6 @@
         :generic: ಅಪಿಯಾ ಸಮಯ
         :standard: ಅಪಿಯಾ ಪ್ರಮಾಣಿತ ಸಮಯ
         :daylight: ಅಪಿಯಾ ಹಗಲು ಸಮಯ
-    :Aqtau:
-      :long:
-        :generic: ಅಕ್ಟೌ ಸಮಯ
-        :standard: ಅಕ್ಟೌ ಪ್ರಮಾಣಿತ ಸಮಯ
-        :daylight: ಅಕ್ಟೌ ಬೇಸಿಗೆ ಸಮಯ
-    :Aqtobe:
-      :long:
-        :generic: ಅಕ್ಟೋಬೆ ಸಮಯ
-        :standard: ಅಕ್ಟೋಬೆ ಪ್ರಮಾಣಿತ ಸಮಯ
-        :daylight: ಅಕ್ಟೋಬೆ ಬೇಸಿಗೆ ಸಮಯ
     :Arabian:
       :long:
         :generic: ಅರೇಬಿಯನ್ ಸಮಯ
@@ -1125,6 +1114,11 @@
     :GMT:
       :long:
         :standard: ಗ್ರೀನ್‌ವಿಚ್ ಸರಾಸರಿ ಕಾಲಮಾನ
+    :Greenland:
+      :long:
+        :generic: ಗ್ರೀನ್‌ಲ್ಯಾಂಡ್ ಸಮಯ
+        :standard: ಗ್ರೀನ್‌ಲ್ಯಾಂಡ್ ಪ್ರಮಾಣಿತ ಸಮಯ
+        :daylight: ಗ್ರೀನ್‌ಲ್ಯಾಂಡ್ ಬೇಸಿಗೆ ಸಮಯ
     :Greenland_Eastern:
       :long:
         :generic: ಪೂರ್ವ ಗ್ರೀನ್‌ಲ್ಯಾಂಡ್ ಸಮಯ
@@ -1135,9 +1129,6 @@
         :generic: ಪಶ್ಚಿಮ ಗ್ರೀನ್‌ಲ್ಯಾಂಡ್ ಸಮಯ
         :standard: ಪಶ್ಚಿಮ ಗ್ರೀನ್‌ಲ್ಯಾಂಡ್ ಪ್ರಮಾಣಿತ ಸಮಯ
         :daylight: ಪಶ್ಚಿಮ ಗ್ರೀನ್‌ಲ್ಯಾಂಡ್ ಬೇಸಿಗೆ ಸಮಯ
-    :Guam:
-      :long:
-        :standard: ಗುವಾಮ್ ಪ್ರಮಾಣಿತ ಸಮಯ
     :Gulf:
       :long:
         :standard: ಗಲ್ಫ್ ಪ್ರಮಾಣಿತ ಸಮಯ
@@ -1146,7 +1137,7 @@
         :standard: ಗಯಾನಾ ಸಮಯ
     :Hawaii:
       :long:
-        :standard: ಹವಾಯಿ-ಅಲ್ಯುಟಿಯನ್ ಪ್ರಮಾಣಿತ ಸಮಯ
+        :standard: ಹವಾಯಿ ಸಮಯ
     :Hawaii_Aleutian:
       :long:
         :generic: ಹವಾಯಿ-ಅಲ್ಯುಟಿಯನ್ ಸಮಯ
@@ -1204,9 +1195,9 @@
         :daylight: ಜಪಾನ್ ಹಗಲು ಸಮಯ
     :Kamchatka:
       :long:
-        :generic: ಪೆತ್ರೋಪಾವ್ಲೋಸ್ಕ್‌‌-ಕಮ್ಚತ್ಸ್‌ಕೀ ಸಮಯ
-        :standard: ಪೆತ್ರೋಪಾವ್ಲೋಸ್ಕ್‌‌-ಕಮ್ಚತ್ಸ್‌ಕೀ ಪ್ರಮಾಣಿತ ಸಮಯ
-        :daylight: ಪೆತ್ರೋಪಾವ್ಲೋಸ್ಕ್‌‌-ಕಮ್ಚತ್ಸ್‌ಕೀ ಬೇಸಿಗೆ ಸಮಯ
+        :generic: ಕಾಮ್‌ಚಾಟ್ಕಾ ಸಮಯ
+        :standard: ಕಾಮ್‌ಚಾಟ್ಕಾ ಪ್ರಮಾಣಿತ ಸಮಯ
+        :daylight: ಕಾಮ್‌ಚಾಟ್ಕಾ ಬೇಸಿಗೆ ಸಮಯ
     :Kazakhstan:
       :long:
         :standard: ಕಝಾಖ್‌ಸ್ತಾನ್ ಸಮಯ
@@ -1232,9 +1223,6 @@
     :Kyrgystan:
       :long:
         :standard: ಕಿರ್ಗಿಸ್ತಾನ್ ಸಮಯ
-    :Lanka:
-      :long:
-        :standard: ಲಂಕಾ ಸಮಯ
     :Line_Islands:
       :long:
         :standard: ಲೈನ್ ದ್ವೀಪಗಳ ಸಮಯ
@@ -1243,11 +1231,6 @@
         :generic: ಲಾರ್ಡ್ ಹೋವ್ ಸಮಯ
         :standard: ಲಾರ್ಡ್ ಹೋವ್ ಪ್ರಮಾಣಿತ ಸಮಯ
         :daylight: ಲಾರ್ಡ್ ಹೋವ್ ಬೆಳಗಿನ ಸಮಯ
-    :Macau:
-      :long:
-        :generic: ಮಕಾವ್ ಸಮಯ
-        :standard: ಮಕಾವ್ ಪ್ರಮಾಣಿತ ಸಮಯ
-        :daylight: ಮಕಾವ್ ಬೇಸಿಗೆ ಸಮಯ
     :Magadan:
       :long:
         :generic: ಮಗಡಾನ್ ಸಮಯ
@@ -1325,9 +1308,6 @@
         :generic: ಫೆರ್ನಾಂಡೋ ಡೆ ನೊರೊನ್ಹಾ ಸಮಯ
         :standard: ಫೆರ್ನಾಂಡೋ ಡೆ ನೊರೊನ್ಹಾ ಪ್ರಮಾಣಿತ ಸಮಯ
         :daylight: ಫರ್ನಾಂಡೋ ದೆ ನೊರೊನ್ಹಾ ಬೇಸಿಗೆ ಸಮಯ
-    :North_Mariana:
-      :long:
-        :standard: ಉತ್ತರ ಮರಿಯಾನಾ ದ್ವೀಪಗಳ ಸಮಯ
     :Novosibirsk:
       :long:
         :generic: ನೊವೊಸಿಬಿರ್‌ಸ್ಕ್ ಸಮಯ
@@ -1381,11 +1361,6 @@
     :Pyongyang:
       :long:
         :standard: ಪ್ಯೊಂಗ್ಯಾಂಗ್ ಸಮಯ
-    :Qyzylorda:
-      :long:
-        :generic: ಕೋಜಿಲೋರ್ಡಾ ಸಮಯ
-        :standard: ಕೋಜಿಲೋರ್ಡಾ ಪ್ರಮಾಣಿತ ಸಮಯ
-        :daylight: ಕೋಜಿಲೋರ್ಡಾ ಬೇಸಿಗೆ ಸಮಯ
     :Reunion:
       :long:
         :standard: ರಿಯೂನಿಯನ್ ಸಮಯ
@@ -1399,14 +1374,12 @@
         :daylight: ಸ್ಯಾಕ್‌ಹಲಿನ್ ಬೇಸಿಗೆ ಸಮಯ
     :Samara:
       :long:
-        :generic: ಸಮರ ಸಮಯ
-        :standard: ಸಮರ ಪ್ರಮಾಣಿತ ಸಮಯ
-        :daylight: ಸಮರ ಬೇಸಿಗೆ ಸಮಯ
+        :generic: ಸಮಾರ ಸಮಯ
+        :standard: ಸಮಾರ ಪ್ರಮಾಣಿತ ಸಮಯ
+        :daylight: ಸಮಾರ ಬೇಸಿಗೆ ಸಮಯ
     :Samoa:
       :long:
-        :generic: ಸಮೋವಾ ಸಮಯ
         :standard: ಸಮೋವಾ ಪ್ರಮಾಣಿತ ಸಮಯ
-        :daylight: ಸಮೋವಾ ಬೇಸಿಗೆ ಸಮಯ
     :Seychelles:
       :long:
         :standard: ಸೀಷೆಲ್ಸ್ ಸಮಯ
@@ -1447,6 +1420,11 @@
     :Truk:
       :long:
         :standard: ಚುಕ್ ಸಮಯ
+    :Turkey:
+      :long:
+        :generic: ತುರ್ಕಿಯೇ ಸಮಯ
+        :standard: ತುರ್ಕಿಯೇ ಪ್ರಮಾಣಿತ ಸಮಯ
+        :daylight: ತುರ್ಕಿಯೇ ಬೇಸಿಗೆ ಸಮಯ
     :Turkmenistan:
       :long:
         :generic: ತುರ್ಕ್‌ಮೇನಿಸ್ತಾನ್ ಸಮಯ
@@ -1460,6 +1438,9 @@
         :generic: ಉರುಗ್ವೇ ಸಮಯ
         :standard: ಉರುಗ್ವೇ ಪ್ರಮಾಣಿತ ಸಮಯ
         :daylight: ಉರುಗ್ವೇ ಬೇಸಿಗೆ ಸಮಯ
+    :Urumqi:
+      :long:
+        :standard: ಉರುಮ್‌ಕಿ ಸಮಯ
     :Uzbekistan:
       :long:
         :generic: ಉಜ್ಬೇಕಿಸ್ತಾನ್ ಸಮಯ

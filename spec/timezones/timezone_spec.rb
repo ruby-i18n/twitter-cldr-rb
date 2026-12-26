@@ -30,6 +30,8 @@ describe 'Timezones' do
     TwitterCldr.supported_locales
   end
 
+  tz_ids = ENV['TZ_IDS']&.split(',')
+
   locales.each do |locale|
     # ICU does not format timezones correctly for this locale
     next if locale == :'sr-Cyrl-ME'
@@ -54,6 +56,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in long generic format' do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -66,6 +70,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in short generic format' do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -77,7 +83,25 @@ describe 'Timezones' do
       end
 
       it 'correctly outputs in long specific format' do
+        # BROKEN IN ICU
+        tz_ids_to_skip = {
+          mt: [
+            "Eire",
+            "Europe/Belfast",
+            "Europe/Dublin",
+            "Europe/Guernsey",
+            "Europe/Isle_of_Man",
+            "Europe/Jersey",
+            "Europe/London",
+            "GB",
+            "GB-Eire"
+          ]
+        }
+
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+          next if tz_ids_to_skip.include?(locale) && tz_ids_to_skip[locale].include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -90,6 +114,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in short specific format' do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -102,6 +128,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in long GMT format' do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -114,6 +142,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in short GMT format' do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -126,6 +156,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in ISO basic short format', slow: true do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -138,6 +170,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in ISO basic local short format', slow: true do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -150,6 +184,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in ISO basic fixed format', slow: true do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -162,6 +198,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in ISO basic local fixed format', slow: true do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -174,6 +212,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in ISO basic full format', slow: true do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -186,6 +226,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in ISO basic local full format', slow: true do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -198,6 +240,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in ISO extended fixed format', slow: true do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -210,6 +254,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in ISO extended local fixed format', slow: true do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -222,6 +268,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in ISO extended full format', slow: true do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -234,6 +282,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in ISO extended local full format', slow: true do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -246,6 +296,8 @@ describe 'Timezones' do
 
       it 'correctly outputs in short timezone ID format' do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(
@@ -258,6 +310,8 @@ describe 'Timezones' do
 
       it 'correctly outputs the exemplar location' do
         tests.each do |tz_id, tz_tests|
+          next if tz_ids && !tz_ids.include?(tz_id)
+
           tz = TwitterCldr::Timezones::Timezone.instance(tz_id, locale)
 
           compare(

@@ -64,7 +64,6 @@ module TwitterCldr
         numbering_systems
         territories_containment
         likely_subtags
-        metazones
       ]
 
       private

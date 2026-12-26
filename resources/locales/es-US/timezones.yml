@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: hora de {0}
       :daylight: hora de verano de {0}
@@ -94,7 +94,7 @@
     :Europe/Chisinau:
       :city: Chisináu
     :Asia/Rangoon:
-      :city: Yangón (Rangún)
+      :city: Rangún
     :Asia/Hovd:
       :city: Khovd
     :Asia/Macau:
@@ -164,7 +164,7 @@
     :Asia/Saigon:
       :city: Ciudad Ho Chi Minh
     :Pacific/Wallis:
-      :city: Wallis & Futuna
+      :city: Wallis y Futuna
     :Pacific/Honolulu:
       :city: Honolulu
     :Etc/Unknown:
@@ -194,7 +194,7 @@
     :Asia/Bahrain:
       :city: Baréin
     :Africa/Porto-Novo:
-      :city: Portonovo
+      :city: Porto Novo
     :Atlantic/Bermuda:
       :city: Bermudas
     :Asia/Brunei:
@@ -248,8 +248,6 @@
     :Europe/Paris:
       :city: París
     :Europe/London:
-      :long:
-        :daylight: hora de verano británica
       :city: Londres
     :America/Grenada:
       :city: Granada
@@ -262,7 +260,7 @@
     :Africa/Accra:
       :city: Acra
     :Africa/Conakry:
-      :city: Conakry
+      :city: Conakri
     :America/Guadeloupe:
       :city: Guadalupe
     :Europe/Athens:
@@ -278,8 +276,6 @@
     :Asia/Makassar:
       :city: Makasar
     :Europe/Dublin:
-      :long:
-        :daylight: hora estándar de Irlanda
       :city: Dublín
     :Asia/Jerusalem:
       :city: Jerusalén
@@ -439,16 +435,30 @@
       :city: Nassau
     :America/Fort_Nelson:
       :city: Fort Nelson
+    :Africa/Kinshasa:
+      :city: Kinsasa
+    :Asia/Bishkek:
+      :city: Biskek
+    :Africa/Mbabane:
+      :city: Babane
     :Pacific/Wake:
       :city: Wake
     :Asia/Pyongyang:
       :city: Pionyang
   :metazones:
+    :British:
+      :long:
+        :generic: hora británica
+        :daylight: hora de verano británica
+    :Irish:
+      :long:
+        :generic: hora de Irlanda
+        :daylight: hora estándar de Irlanda
     :Acre:
       :long:
-        :generic: Hora de Acre
-        :standard: Hora estándar de Acre
-        :daylight: Hora de verano de Acre
+        :generic: hora de Acre
+        :standard: hora estándar de Acre
+        :daylight: hora de verano de Acre
     :Afghanistan:
       :long:
         :standard: hora de Afganistán
@@ -460,7 +470,7 @@
         :standard: hora de África oriental
     :Africa_Southern:
       :long:
-        :standard: hora de Sudáfrica
+        :standard: hora estándar de Sudáfrica
     :Africa_Western:
       :long:
         :standard: hora de África occidental
@@ -524,16 +534,6 @@
         :generic: hora de Apia
         :standard: hora estándar de Apia
         :daylight: hora de verano de Apia
-    :Aqtau:
-      :long:
-        :generic: Hora de Aktau
-        :standard: Hora estándar de Aktau
-        :daylight: Hora de verano de Aktau
-    :Aqtobe:
-      :long:
-        :generic: Hora de Aktobe
-        :standard: Hora estándar de Aktobe
-        :daylight: Hora de verano de Aktobe
     :Arabian:
       :long:
         :generic: hora de Arabia
@@ -724,6 +724,11 @@
     :GMT:
       :long:
         :standard: hora del meridiano de Greenwich
+    :Greenland:
+      :long:
+        :generic: hora de Groenlandia
+        :standard: hora estándar de Groenlandia
+        :daylight: hora de verano de Groenlandia
     :Greenland_Eastern:
       :long:
         :generic: hora de Groenlandia oriental
@@ -734,9 +739,6 @@
         :generic: hora de Groenlandia occidental
         :standard: hora estándar de Groenlandia occidental
         :daylight: hora de verano de Groenlandia occidental
-    :Guam:
-      :long:
-        :standard: Hora estándar de Guam
     :Gulf:
       :long:
         :standard: hora estándar del Golfo
@@ -745,7 +747,7 @@
         :standard: hora de Guyana
     :Hawaii:
       :long:
-        :standard: hora estándar de Hawái-Aleutianas
+        :standard: hora de Hawái
       :short:
         :standard: HST
     :Hawaii_Aleutian:
@@ -769,7 +771,7 @@
         :daylight: hora de verano de Hovd
     :India:
       :long:
-        :standard: hora de India
+        :standard: hora estándar de la India
     :Indian_Ocean:
       :long:
         :standard: hora del Océano Índico
@@ -835,9 +837,6 @@
     :Kyrgystan:
       :long:
         :standard: hora de Kirguistán
-    :Lanka:
-      :long:
-        :standard: Hora de Sri Lanka
     :Line_Islands:
       :long:
         :standard: hora de las Espóradas Ecuatoriales
@@ -846,11 +845,6 @@
         :generic: hora de Lord Howe
         :standard: hora estándar de Lord Howe
         :daylight: hora de verano de Lord Howe
-    :Macau:
-      :long:
-        :generic: Hora de Macao
-        :standard: Hora estándar de Macao
-        :daylight: Hora de verano de Macao
     :Magadan:
       :long:
         :generic: hora de Magadán
@@ -928,9 +922,6 @@
         :generic: hora de Fernando de Noronha
         :standard: hora estándar de Fernando de Noronha
         :daylight: hora de verano de Fernando de Noronha
-    :North_Mariana:
-      :long:
-        :standard: Hora de las Islas Marianas del Norte
     :Novosibirsk:
       :long:
         :generic: hora de Novosibirsk
@@ -984,11 +975,6 @@
     :Pyongyang:
       :long:
         :standard: hora de Pyongyang
-    :Qyzylorda:
-      :long:
-        :generic: Hora de Qyzylorda
-        :standard: Hora estándar de Qyzylorda
-        :daylight: Hora de verano de Qyzylorda
     :Reunion:
       :long:
         :standard: hora de Reunión
@@ -1007,15 +993,13 @@
         :daylight: hora de verano de Samara
     :Samoa:
       :long:
-        :generic: hora de Samoa
-        :standard: hora estándar de Samoa
-        :daylight: hora de verano de Samoa
+        :standard: hora de Samoa Americana
     :Seychelles:
       :long:
         :standard: hora de Seychelles
     :Singapore:
       :long:
-        :standard: hora de Singapur
+        :standard: hora estándar de Singapur
     :Solomon:
       :long:
         :standard: hora de las Islas Salomón
@@ -1052,9 +1036,9 @@
         :standard: hora de Chuuk
     :Turkey:
       :long:
-        :generic: Hora de Turquía
-        :standard: Hora estándar de Turquía
-        :daylight: Hora de verano de Turquía
+        :generic: hora de Turquía
+        :standard: hora estándar de Turquía
+        :daylight: hora de verano de Turquía
     :Turkmenistan:
       :long:
         :generic: hora de Turkmenistán
@@ -1068,6 +1052,9 @@
         :generic: hora de Uruguay
         :standard: hora estándar de Uruguay
         :daylight: hora de verano de Uruguay
+    :Urumqi:
+      :long:
+        :standard: hora de Urumqi
     :Uzbekistan:
       :long:
         :generic: hora de Uzbekistán

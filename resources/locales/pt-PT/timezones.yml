@@ -4,11 +4,11 @@
     :hour_formats:
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
-      :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
+      :generic: "{0} GMT"
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: Hora de {0}
       :daylight: Hora padrão de {0}
@@ -138,7 +138,7 @@
     :America/North_Dakota/Beulah:
       :city: Beulah, Dakota do Norte
     :America/North_Dakota/New_Salem:
-      :city: New Salen, Dakota do Norte
+      :city: New Salem, Dakota do Norte
     :America/North_Dakota/Center:
       :city: Center, Dakota do Norte
     :America/Indiana/Vincennes:
@@ -164,7 +164,7 @@
     :Asia/Saigon:
       :city: Cidade de Ho Chi Minh
     :Pacific/Wallis:
-      :city: Wallis & Futuna
+      :city: Wallis e Futuna
     :Pacific/Honolulu:
       :city: Honolulu
     :Etc/Unknown:
@@ -220,8 +220,6 @@
     :Europe/Helsinki:
       :city: Helsínquia
     :Europe/London:
-      :long:
-        :daylight: Hora de verão Britânica
       :city: Londres
     :America/Grenada:
       :city: Granada
@@ -245,9 +243,6 @@
       :city: Budapeste
     :Asia/Jakarta:
       :city: Jacarta
-    :Europe/Dublin:
-      :long:
-        :daylight: Hora de verão da Irlanda
     :Asia/Jerusalem:
       :city: Jerusalém
     :Europe/Isle_of_Man:
@@ -451,6 +446,14 @@
     :Africa/Lusaka:
       :city: Lusaca
   :metazones:
+    :British:
+      :long:
+        :generic: Hora britânica
+        :daylight: Hora de verão britânica
+    :Irish:
+      :long:
+        :generic: Hora da Irlanda
+        :daylight: Hora de verão da Irlanda
     :Acre:
       :long:
         :generic: Hora do Acre
@@ -476,11 +479,6 @@
         :generic: Hora do Alasca
         :standard: Hora padrão do Alasca
         :daylight: Hora de verão do Alasca
-    :Almaty:
-      :long:
-        :generic: Hora de Almaty
-        :standard: Hora padrão de Almaty
-        :daylight: Hora de verão de Almaty
     :Amazon:
       :long:
         :generic: Hora do Amazonas
@@ -516,16 +514,6 @@
         :generic: Hora de Samoa
         :standard: Hora padrão de Samoa
         :daylight: Hora de verão de Samoa
-    :Aqtau:
-      :long:
-        :generic: Hora de Aqtau
-        :standard: Hora padrão de Aqtau
-        :daylight: Hora de verão de Aqtau
-    :Aqtobe:
-      :long:
-        :generic: Hora de Aqtobe
-        :standard: Hora padrão de Aqtobe
-        :daylight: Hora de verão de Aqtobe
     :Arabian:
       :long:
         :generic: Hora da Arábia
@@ -728,6 +716,11 @@
     :GMT:
       :long:
         :standard: Hora de Greenwich
+    :Greenland:
+      :long:
+        :generic: Hora da Gronelândia
+        :standard: Hora padrão da Gronelândia
+        :daylight: Hora de verão da Gronelândia
     :Greenland_Eastern:
       :long:
         :generic: Hora da Gronelândia Oriental
@@ -738,9 +731,6 @@
         :generic: Hora da Gronelândia Ocidental
         :standard: Hora padrão da Gronelândia Ocidental
         :daylight: Hora de verão da Gronelândia Ocidental
-    :Guam:
-      :long:
-        :standard: Hora padrão de Guam
     :Gulf:
       :long:
         :standard: Hora padrão do Golfo
@@ -749,7 +739,7 @@
         :standard: Hora da Guiana
     :Hawaii:
       :long:
-        :standard: Hora padrão do Havai e Aleutas
+        :standard: Hora do Havai
     :Hawaii_Aleutian:
       :long:
         :generic: Hora do Havai e Aleutas
@@ -833,9 +823,6 @@
     :Kyrgystan:
       :long:
         :standard: Hora do Quirguistão
-    :Lanka:
-      :long:
-        :standard: Hora do Sri Lanka
     :Line_Islands:
       :long:
         :standard: Hora das Ilhas Line
@@ -844,11 +831,6 @@
         :generic: Hora de Lord Howe
         :standard: Hora padrão de Lord Howe
         :daylight: Hora de verão de Lord Howe
-    :Macau:
-      :long:
-        :generic: Hora de Macau
-        :standard: Hora padrão de Macau
-        :daylight: Hora de verão de Macau
     :Magadan:
       :long:
         :generic: Hora de Magadan
@@ -926,9 +908,6 @@
         :generic: Hora de Fernando de Noronha
         :standard: Hora padrão de Fernando de Noronha
         :daylight: Hora de verão de Fernando de Noronha
-    :North_Mariana:
-      :long:
-        :standard: Hora das Ilhas Mariana do Norte
     :Novosibirsk:
       :long:
         :generic: Hora de Novosibirsk
@@ -982,11 +961,6 @@
     :Pyongyang:
       :long:
         :standard: Hora da Coreia do Norte
-    :Qyzylorda:
-      :long:
-        :generic: Hora de Qyzylorda
-        :standard: Hora padrão de Qyzylorda
-        :daylight: Hora de verão de Qyzylorda
     :Reunion:
       :long:
         :standard: Hora de Reunião
@@ -1005,9 +979,7 @@
         :daylight: Hora de verão de Samara
     :Samoa:
       :long:
-        :generic: Hora de Samoa Americana
         :standard: Hora padrão de Samoa Americana
-        :daylight: Hora de verão de Samoa Americana
     :Seychelles:
       :long:
         :standard: Hora das Seicheles
@@ -1051,8 +1023,8 @@
     :Turkey:
       :long:
         :generic: Hora da Turquia
-        :standard: Hora Padrão da Turquia
-        :daylight: Hora de Verão da Turquia
+        :standard: Hora padrão da Turquia
+        :daylight: Hora de verão da Turquia
     :Turkmenistan:
       :long:
         :generic: Hora do Turquemenistão
@@ -1066,6 +1038,9 @@
         :generic: Hora do Uruguai
         :standard: Hora padrão do Uruguai
         :daylight: Hora de verão do Uruguai
+    :Urumqi:
+      :long:
+        :standard: Hora de Ürümqi
     :Uzbekistan:
       :long:
         :generic: Hora do Uzbequistão

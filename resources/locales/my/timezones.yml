@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} အချိန်"
       :daylight: "{0} နွေရာသီ စံတော်ချိန်"
@@ -82,7 +82,7 @@
     :America/Scoresbysund:
       :city: အစ်တာကာ တိုးမိရက်တ်
     :Asia/Calcutta:
-      :city: ကိုလျကတ်တား
+      :city: ကိုလ်ကတ္တား
     :Pacific/Enderbury:
       :city: ကန်တွန်
     :Indian/Comoro:
@@ -106,7 +106,7 @@
     :America/Bahia_Banderas:
       :city: ဘာဟီအာ ဘန်ဒရက်စ်
     :America/Mexico_City:
-      :city: မက်ကဆီကို စီးတီး
+      :city: မက္ကဆီကို စီးတီး
     :America/Merida:
       :city: မီရီဒါ
     :America/Cancun:
@@ -114,7 +114,7 @@
     :Pacific/Noumea:
       :city: နူမယ်အာ
     :Asia/Katmandu:
-      :city: ခတ်တမန်ဒူ
+      :city: ခတ္တမန်ဒူ
     :America/Miquelon:
       :city: မီကွီလွန်
     :America/Asuncion:
@@ -256,7 +256,7 @@
     :America/Barbados:
       :city: ဘာဘေးဒိုးစ်
     :Asia/Dhaka:
-      :city: ဒက်ကာ
+      :city: ဒက္ကား
     :Europe/Brussels:
       :city: ဘရပ်ဆဲလ်
     :Africa/Ouagadougou:
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: လီဗရာဗီးလ်
     :Europe/London:
-      :long:
-        :daylight: ဗြိတိန် နွေရာသီ အချိန်
       :city: လန်ဒန်
     :America/Grenada:
       :city: ဂရီနေဒါ
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: ဂျာရာပူရာ
     :Europe/Dublin:
-      :long:
-        :daylight: အိုင်းရစ်ရှ် စံတော်ချိန်
       :city: ဒတ်ဘလင်
     :Asia/Jerusalem:
       :city: ဂျေရုဆလင်
@@ -518,7 +514,7 @@
     :Pacific/Tarawa:
       :city: တာရာဝါ
     :Asia/Pyongyang:
-      :city: ပြုံယန်း
+      :city: ပြုံယမ်း
     :Asia/Seoul:
       :city: ဆိုးလ်
     :Asia/Kuwait:
@@ -728,7 +724,7 @@
     :Asia/Srednekolymsk:
       :city: ဆရစ်နစ်ကာလင်မ်စ်
     :Asia/Kamchatka:
-      :city: ခမ်ချာ့ခါ
+      :city: ကမ်ချတ်ကာ
     :Asia/Anadyr:
       :city: အန်အာဒီအာ
     :Africa/Kigali:
@@ -804,11 +800,11 @@
     :Pacific/Wake:
       :city: ဝိတ်ခ်
     :America/Adak:
-      :city: အာဒချ
+      :city: အာဒတ်
     :America/Nome:
       :city: နိုမီ
     :America/Anchorage:
-      :city: အန်ကာရေ့ဂျ်
+      :city: အန်ကာရေ့
     :America/Yakutat:
       :city: ရာကုတတ်
     :America/Sitka:
@@ -864,6 +860,19 @@
     :Africa/Harare:
       :city: ဟာရားရဲယ်
   :metazones:
+    :British:
+      :long:
+        :generic: ဗြိတိန် အချိန်
+        :daylight: ဗြိတိန် နွေရာသီ အချိန်
+    :Irish:
+      :long:
+        :generic: အိုင်းရစ်ရှ် အချိန်
+        :daylight: အိုင်းရစ်ရှ် စံတော်ချိန်
+    :Acre:
+      :long:
+        :generic: ဧကာ အချိန်
+        :standard: ဧကာ စံတော်ချိန်
+        :daylight: ဧကာ နွေရာသီ စံတော်ချိန်
     :Afghanistan:
       :long:
         :standard: အာဖဂန်နစ္စတန် အချိန်
@@ -911,9 +920,9 @@
         :daylight: ပစိဖိတ် နွေရာသီစံတော်ချိန်
     :Apia:
       :long:
-        :generic: အပီယာ အချိန်
-        :standard: အပီယာ စံတော်ချိန်
-        :daylight: အပီယာ နွေရာသီ အချိန်
+        :generic: အာပီယာ အချိန်
+        :standard: အာပီယာ စံတော်ချိန်
+        :daylight: အာပီယာ နွေရာသီ အချိန်
     :Arabian:
       :long:
         :generic: အာရေဗျ အချိန်
@@ -1100,6 +1109,11 @@
     :GMT:
       :long:
         :standard: ဂရင်းနစ် စံတော်ချိန်
+    :Greenland:
+      :long:
+        :generic: ဂရင်းလန် အချိန်
+        :standard: ဂရင်းလန် စံတော်ချိန်
+        :daylight: ဂရင်းလန် နွေရာသီ စံတော်ချိန်
     :Greenland_Eastern:
       :long:
         :generic: အရှေ့ဂရင်းလန်း အချိန်
@@ -1118,7 +1132,7 @@
         :standard: ဂိုင်ယာနာ အချိန်
     :Hawaii:
       :long:
-        :standard: ဟာဝိုင်ယီ အယ်လူးရှန်း စံတော်ချိန်
+        :standard: ဟာဝိုင်ယီ အယ်လူးရှန်း ဒေသစံတော်ချိန်
     :Hawaii_Aleutian:
       :long:
         :generic: ဟာဝိုင်ယီ အယ်လူးရှန်း အချိန်
@@ -1172,6 +1186,11 @@
         :generic: ဂျပန် အချိန်
         :standard: ဂျပန် စံတော်ချိန်
         :daylight: ဂျပန် နွေရာသီ အချိန်
+    :Kamchatka:
+      :long:
+        :generic: ကမ်ချတ်ကာ အချိန်
+        :standard: ကမ်ချတ်ကာ စံတော်ချိန်
+        :daylight: ကမ်ချတ်ကာ နွေရာသီ စံတော်ချိန်
     :Kazakhstan:
       :long:
         :standard: ကာဇက်စတန် အချိန်
@@ -1197,9 +1216,6 @@
     :Kyrgystan:
       :long:
         :standard: ကာဂျစ္စတန် အချိန်
-    :Lanka:
-      :long:
-        :standard: သီရိလင်္ကာ အချိန်
     :Line_Islands:
       :long:
         :standard: လိုင်းကျွန်းစု အချိန်
@@ -1208,11 +1224,6 @@
         :generic: လော့ဒ်ဟောင် အချိန်
         :standard: လော့ဒ်ဟောင် စံတော်ချိန်
         :daylight: လော့ဒ်ဟောင် နွေရာသီ အချိန်
-    :Macau:
-      :long:
-        :generic: မကာအို အချိန်
-        :standard: မကာအို စံတော်ချိန်
-        :daylight: မကာအို နွေရာသီ အချိန်
     :Magadan:
       :long:
         :generic: မာဂါဒန်း အချိန်
@@ -1354,11 +1365,14 @@
         :generic: ဆာခါလင် အချိန်
         :standard: ဆာခါလင် စံတော်ချိန်
         :daylight: ဆာခါလင် နွေရာသီ အချိန်
+    :Samara:
+      :long:
+        :generic: ဆမာရ အချိန်
+        :standard: ဆမာရ စံတော်ချိန်
+        :daylight: စမာရ နွေရာသီ စံတော်ချိန်
     :Samoa:
       :long:
-        :generic: ဆမိုအာ အချိန်
-        :standard: ဆမိုအာ စံတော်ချိန်
-        :daylight: ဆမိုးအား နွေရာသီ အချိန်
+        :standard: အမေရိကန် ဆမိုးအား အချိန်
     :Seychelles:
       :long:
         :standard: ဆေးရှဲ အချိန်
@@ -1417,6 +1431,9 @@
         :generic: ဥရုဂွေး အချိန်
         :standard: ဥရုဂွေး စံတော်ချိန်
         :daylight: ဥရုဂွေး နွေရာသီ အချိန်
+    :Urumqi:
+      :long:
+        :standard: အူရုမ်ချီ အချိန်
     :Uzbekistan:
       :long:
         :generic: ဥဇဘက်ကစ္စတန် အချိန်

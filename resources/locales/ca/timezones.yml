@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: 'Hora de: {0}'
       :daylight: Hora d’estiu, {0}
@@ -204,11 +204,11 @@
     :Europe/Paris:
       :city: París
     :Europe/London:
-      :long:
-        :daylight: Hora d’estiu britànica
       :city: Londres
     :America/Cayenne:
       :city: Caiena
+    :America/Guadeloupe:
+      :city: Guadalupe
     :Europe/Athens:
       :city: Atenes
     :Atlantic/South_Georgia:
@@ -216,8 +216,6 @@
     :Asia/Jayapura:
       :city: Jaipur
     :Europe/Dublin:
-      :long:
-        :daylight: Hora estàndard d’Irlanda
       :city: Dublín
     :Europe/Isle_of_Man:
       :city: Man
@@ -334,6 +332,19 @@
     :Europe/Vatican:
       :city: Vaticà
   :metazones:
+    :British:
+      :long:
+        :generic: Hora del Regne Unit
+        :daylight: Hora d’estiu del Regne Unit
+    :Irish:
+      :long:
+        :generic: Hora d’Irlanda
+        :daylight: Hora estàndard d’Irlanda
+    :Acre:
+      :long:
+        :generic: Hora d’Acre
+        :standard: Hora estàndard d’Acre
+        :daylight: Hora d’estiu d’Acre
     :Afghanistan:
       :long:
         :standard: Hora de l’Afganistan
@@ -401,9 +412,9 @@
         :daylight: Hora d’estiu de l’Argentina
     :Argentina_Western:
       :long:
-        :generic: Hora de l’oest de l’Argentina
-        :standard: Hora estàndard de l’oest de l’Argentina
-        :daylight: Hora d’estiu de l’oest de l’Argentina
+        :generic: Hora de l’Argentina occidental
+        :standard: Hora estàndard de l’Argentina occidental
+        :daylight: Hora d’estiu de l’Argentina occidental
     :Armenia:
       :long:
         :generic: Hora d’Armènia
@@ -515,7 +526,7 @@
         :standard: Hora de Dumont d’Urville
     :East_Timor:
       :long:
-        :standard: Hora de Timor Oriental
+        :standard: Hora de Timor-Leste
     :Easter:
       :long:
         :generic: Hora de l’illa de Pasqua
@@ -589,16 +600,21 @@
         :standard: Hora del meridià de Greenwich
       :short:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: Hora de Groenlàndia
+        :standard: Hora estàndard de Groenlàndia
+        :daylight: Hora d’estiu de Groenlàndia
     :Greenland_Eastern:
       :long:
-        :generic: Hora de l’Est de Groenlàndia
-        :standard: Hora estàndard de l’Est de Groenlàndia
-        :daylight: Hora d’estiu de l’Est de Groenlàndia
+        :generic: Hora de Groenlàndia oriental
+        :standard: Hora estàndard de Groenlàndia oriental
+        :daylight: Hora d’estiu de Groenlàndia oriental
     :Greenland_Western:
       :long:
-        :generic: Hora de l’Oest de Groenlàndia
-        :standard: Hora estàndard de l’Oest de Groenlàndia
-        :daylight: Hora d’estiu de l’Oest de Groenlàndia
+        :generic: Hora de Groenlàndia occidental
+        :standard: Hora estàndard de Groenlàndia occidental
+        :daylight: Hora d’estiu de Groenlàndia occidental
     :Gulf:
       :long:
         :standard: Hora estàndard del Golf
@@ -607,7 +623,7 @@
         :standard: Hora de Guyana
     :Hawaii:
       :long:
-        :standard: Hora estàndard de Hawaii-Aleutianes
+        :standard: Hora estàndard de Hawaii
     :Hawaii_Aleutian:
       :long:
         :generic: Hora de Hawaii-Aleutianes
@@ -637,10 +653,10 @@
         :standard: Hora central d’Indonèsia
     :Indonesia_Eastern:
       :long:
-        :standard: Hora de l’est d’Indonèsia
+        :standard: Hora d’Indonèsia oriental
     :Indonesia_Western:
       :long:
-        :standard: Hora de l’oest d’Indonèsia
+        :standard: Hora d’Indonèsia occidental
     :Iran:
       :long:
         :generic: Hora de l’Iran
@@ -664,17 +680,17 @@
     :Kamchatka:
       :long:
         :generic: Hora de Kamtxatka
-        :standard: Hora estàndard de Petropavlovsk de Kamtxatka
-        :daylight: Horari d’estiu de Petropavlovsk de Kamtxatka
+        :standard: Hora estàndard de Kamtxatka
+        :daylight: Hora d’estiu de Kamtxatka
     :Kazakhstan:
       :long:
         :standard: Hora del Kazakhstan
     :Kazakhstan_Eastern:
       :long:
-        :standard: Hora de l’est del Kazakhstan
+        :standard: Hora del Kazakhstan oriental
     :Kazakhstan_Western:
       :long:
-        :standard: Hora de l’oest del Kazakhstan
+        :standard: Hora del Kazakhstan occidental
     :Korea:
       :long:
         :generic: Hora de Corea
@@ -699,11 +715,6 @@
         :generic: Hora de Lord Howe
         :standard: Hora estàndard de Lord Howe
         :daylight: Horari d’estiu de Lord Howe
-    :Macau:
-      :long:
-        :generic: Hora de Macau
-        :standard: Hora estàndard de Macau
-        :daylight: Hora d’estiu de Macau
     :Magadan:
       :long:
         :generic: Hora de Magadan
@@ -852,9 +863,7 @@
         :daylight: Hora d’estiu de Samara
     :Samoa:
       :long:
-        :generic: Hora de Samoa
         :standard: Hora estàndard de Samoa
-        :daylight: Hora d’estiu de Samoa
     :Seychelles:
       :long:
         :standard: Hora de les Seychelles
@@ -913,6 +922,9 @@
         :generic: Hora de l’Uruguai
         :standard: Hora estàndard de l’Uruguai
         :daylight: Hora d’estiu de l’Uruguai
+    :Urumqi:
+      :long:
+        :standard: Hora d’Ürümchi
     :Uzbekistan:
       :long:
         :generic: Hora de l’Uzbekistan

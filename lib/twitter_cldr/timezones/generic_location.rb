@@ -74,6 +74,17 @@ module TwitterCldr
         format_display_name(date, :specific, :long, dst, &block)
       end
 
+      def dst?(period, metazone)
+        offset = period.utc_total_offset
+
+        if metazone.utc_offset && metazone.dst_offset
+          return false if offset == metazone.utc_offset
+          return true if offset == metazone.dst_offset
+        end
+
+        period.dst?
+      end
+
       # From ICU source, TimeZoneGenericNames.java, formatGenericNonLocationName():
       #
       # 1. If a generic non-location string is available for the zone, return it.
@@ -88,30 +99,44 @@ module TwitterCldr
       #
       def format_display_name(date, type, fmt, dst = TZInfo::Timezone.default_dst, &block)
         date_int = date.strftime('%s').to_i
+
+        tz_metazone = ZoneMeta.tz_metazone_for(tz_id, date)
         period = tz.period_for_local(date, dst, &block)
+        dst = dst?(period, tz_metazone) if tz_metazone && dst.nil?
+
+        utc_offset = tz_metazone&.utc_offset || period.utc_offset
+        dst_offset = dst ? tz_metazone&.relative_dst_offset || period.std_offset : 0
 
         flavor = if type == :generic
           :generic
         elsif type == :specific
-          period.std_offset > 0 ? :daylight : :standard
+          dst ? :daylight : :standard
         end
 
-        if explicit = (timezone_data[fmt] || {})[flavor]
-          return explicit
+        if result = (timezone_data[fmt] || {})[flavor]
+          return result
         end
 
-        if tz_metazone = ZoneMeta.tz_metazone_for(tz_id, date)
-          if use_standard?(date_int, period)
+        if tz_metazone
+          if use_standard?(date_int, period, dst_offset)
             std_name = tz_name_for(fmt, :standard) || mz_name_for(fmt, :standard, tz_metazone.mz_id)
-            mz_generic_name = mz_name_for(fmt, :generic, tz_metazone.mz_id)
 
-            # From ICU source, TimeZoneGenericNames.java, formatGenericNonLocationName():
-            #
-            # In CLDR, the same display name is used for both generic and standard
-            # for some meta zones in some locales. This looks like data bugs. For
-            # now, we check if the standard name is different from its generic name.
-            return std_name if std_name && std_name != mz_generic_name
+            if std_name
+              result = std_name
+              mz_generic_name = mz_name_for(fmt, :generic, tz_metazone.mz_id)
+
+              # From ICU source, TimeZoneGenericNames.java, formatGenericNonLocationName():
+              #
+              # In CLDR, the same display name is used for both generic and standard
+              # for some meta zones in some locales. This looks like data bugs. For
+              # now, we check if the standard name is different from its generic name.
+              if std_name.casecmp?(mz_generic_name)
+                result = nil
+              end
+            end
           end
+
+          return result if result
 
           mz_name = mz_name_for(fmt, flavor, tz_metazone.mz_id)
 
@@ -123,9 +148,9 @@ module TwitterCldr
 
           if golden_zone_id != tz_id
             golden_zone = TZInfo::Timezone.get(golden_zone_id)
-            golden_period = golden_zone.period_for_local(date)
+            golden_period = golden_zone.period_for_local(date + utc_offset + dst_offset, &block)
 
-            if period.utc_offset != golden_period.utc_offset || period.std_offset != golden_period.std_offset
+            if utc_offset != golden_period.utc_offset || dst_offset != golden_period.std_offset
               return nil unless mz_name
               return partial_location_name_for(tz_metazone.metazone, mz_name)
             else
@@ -175,13 +200,14 @@ module TwitterCldr
         Utils.traverse_hash(metazone_data, [mz_id.to_sym, fmt, flavor])
       end
 
-      def use_standard?(date_int, transition_offset)
-        prev_trans = tz.transitions_up_to(Time.at(date_int - DST_CHECK_RANGE)).last
-        next_trans = tz.transitions_up_to(Time.at(date_int + DST_CHECK_RANGE)).last
+      def use_standard?(date_int, period, dst_offset)
+        return false if dst_offset != 0
 
-        return false if transition_offset.std_offset != 0
-        return false if prev_trans && prev_trans.offset.std_offset != 0
-        return false if next_trans && next_trans.offset.std_offset != 0
+        before = period.start_transition
+        return false if before && date_int - before.at.to_i < DST_CHECK_RANGE && before.previous_offset.std_offset != 0
+
+        after = period.end_transition
+        return false if after && after.at.to_i - date_int < DST_CHECK_RANGE && after.previous_offset.std_offset != 0
 
         true
       end

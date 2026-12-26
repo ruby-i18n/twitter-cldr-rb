@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} уақыты"
       :daylight: "{0} жазғы уақыты"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: Либревиль
     :Europe/London:
-      :long:
-        :daylight: Ұлыбритания жазғы уақыты
       :city: Лондон
     :America/Grenada:
       :city: Гренада
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: Джаяпура
     :Europe/Dublin:
-      :long:
-        :daylight: Ирландия стандартты уақыты
       :city: Дублин
     :Asia/Jerusalem:
       :city: Иерусалим
@@ -864,6 +860,19 @@
     :Africa/Harare:
       :city: Хараре
   :metazones:
+    :British:
+      :long:
+        :generic: Ұлыбритания уақыты
+        :daylight: Ұлыбритания жазғы уақыты
+    :Irish:
+      :long:
+        :generic: Ирландия уақыты
+        :daylight: Ирландия стандартты уақыты
+    :Acre:
+      :long:
+        :generic: Акри уақыты
+        :standard: Акри стандартты уақыты
+        :daylight: Акри жазғы уақыты
     :Afghanistan:
       :long:
         :standard: Ауғанстан уақыты
@@ -1104,6 +1113,11 @@
     :GMT:
       :long:
         :standard: Гринвич уақыты
+    :Greenland:
+      :long:
+        :generic: Гренландия уақыты
+        :standard: Гренландия стандартты уақыты
+        :daylight: Гренландия жазғы уақыты
     :Greenland_Eastern:
       :long:
         :generic: Шығыс Гренландия уақыты
@@ -1122,7 +1136,7 @@
         :standard: Гайана уақыты
     :Hawaii:
       :long:
-        :standard: Гавай және Алеут аралдары стандартты уақыты
+        :standard: Гавай уақыты
     :Hawaii_Aleutian:
       :long:
         :generic: Гавай және Алеут аралдары уақыты
@@ -1176,6 +1190,11 @@
         :generic: Жапония уақыты
         :standard: Жапония стандартты уақыты
         :daylight: Жапония жазғы уақыты
+    :Kamchatka:
+      :long:
+        :generic: Камчатка уақыты
+        :standard: Камчатка стандартты уақыты
+        :daylight: Камчатка жазғы уақыты
     :Kazakhstan:
       :long:
         :standard: Қазақстан уақыты
@@ -1350,11 +1369,14 @@
         :generic: Сахалин уақыты
         :standard: Сахалин стандартты уақыты
         :daylight: Сахалин жазғы уақыты
+    :Samara:
+      :long:
+        :generic: Самара уақыты
+        :standard: Самара стандартты уақыты
+        :daylight: Самара жазғы уақыты
     :Samoa:
       :long:
-        :generic: Самоа уақыты
         :standard: Самоа стандартты уақыты
-        :daylight: Самоа жазғы уақыты
     :Seychelles:
       :long:
         :standard: Сейшель аралдары уақыты
@@ -1395,6 +1417,11 @@
     :Truk:
       :long:
         :standard: Трук уақыты
+    :Turkey:
+      :long:
+        :generic: Түркия уақыты
+        :standard: Түркия стандартты уақыты
+        :daylight: Түркия жазғы уақыты
     :Turkmenistan:
       :long:
         :generic: Түрікменстан уақыты
@@ -1408,6 +1435,9 @@
         :generic: Уругвай уақыты
         :standard: Уругвай стандартты уақыты
         :daylight: Уругвай жазғы уақыты
+    :Urumqi:
+      :long:
+        :standard: Үрімжі уақыты
     :Uzbekistan:
       :long:
         :generic: Өзбекстан уақыты

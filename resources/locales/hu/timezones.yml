@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} idő"
       :daylight: "{0} nyári idő"
@@ -229,9 +229,6 @@
       :city: Kosrae-szigetek
     :Europe/Paris:
       :city: Párizs
-    :Europe/London:
-      :long:
-        :daylight: brit nyári idő
     :Asia/Tbilisi:
       :city: Tbiliszi
     :Europe/Gibraltar:
@@ -248,9 +245,6 @@
       :city: Zágráb
     :Asia/Makassar:
       :city: Makasar
-    :Europe/Dublin:
-      :long:
-        :daylight: ír nyári idő
     :Asia/Jerusalem:
       :city: Jeruzsálem
     :Europe/Isle_of_Man:
@@ -426,6 +420,14 @@
     :Asia/Aden:
       :city: Áden
   :metazones:
+    :British:
+      :long:
+        :generic: brit időzóna
+        :daylight: brit nyári idő
+    :Irish:
+      :long:
+        :generic: ír időzóna
+        :daylight: ír nyári idő
     :Acre:
       :long:
         :generic: Acre idő
@@ -451,11 +453,6 @@
         :generic: alaszkai idő
         :standard: alaszkai zónaidő
         :daylight: alaszkai nyári idő
-    :Almaty:
-      :long:
-        :generic: Almati idő
-        :standard: Almati zónaidő
-        :daylight: Almati nyári idő
     :Amazon:
       :long:
         :generic: amazóniai idő
@@ -491,16 +488,6 @@
         :generic: apiai idő
         :standard: apiai téli idő
         :daylight: apiai nyári idő
-    :Aqtau:
-      :long:
-        :generic: Aqtaui idő
-        :standard: Aqtaui zónaidő
-        :daylight: Aqtaui nyári idő
-    :Aqtobe:
-      :long:
-        :generic: Aqtobei idő
-        :standard: Aqtobei zónaidő
-        :daylight: Aqtobei nyári idő
     :Arabian:
       :long:
         :generic: arab idő
@@ -704,6 +691,11 @@
         :standard: greenwichi középidő, téli idő
       :short:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: grönlandi idő
+        :standard: grönlandi téli idő
+        :daylight: grönlandi nyári idő
     :Greenland_Eastern:
       :long:
         :generic: kelet-grönlandi időzóna
@@ -714,9 +706,6 @@
         :generic: nyugat-grönlandi időzóna
         :standard: nyugat-grönlandi téli idő
         :daylight: nyugat-grönlandi nyári idő
-    :Guam:
-      :long:
-        :standard: Guami zónaidő
     :Gulf:
       :long:
         :standard: öbölbeli téli idő
@@ -725,7 +714,7 @@
         :standard: guyanai téli idő
     :Hawaii:
       :long:
-        :standard: hawaii-aleuti téli idő
+        :standard: hawaii idő
     :Hawaii_Aleutian:
       :long:
         :generic: hawaii-aleuti időzóna
@@ -781,9 +770,9 @@
         :daylight: japán nyári idő
     :Kamchatka:
       :long:
-        :generic: Petropavlovszk-kamcsatkai idő
-        :standard: Petropavlovszk-kamcsatkai zónaidő
-        :daylight: Petropavlovszk-kamcsatkai nyári idő
+        :generic: kamcsatkai idő
+        :standard: kamcsatkai téli idő
+        :daylight: kamcsatkai nyári idő
     :Kazakhstan:
       :long:
         :standard: kazahsztáni idő
@@ -809,9 +798,6 @@
     :Kyrgystan:
       :long:
         :standard: kirgizisztáni idő
-    :Lanka:
-      :long:
-        :standard: Lankai idő
     :Line_Islands:
       :long:
         :standard: sor-szigeteki idő
@@ -820,11 +806,6 @@
         :generic: Lord Howe-szigeti idő
         :standard: Lord Howe-szigeti téli idő
         :daylight: Lord Howe-szigeti nyári idő
-    :Macau:
-      :long:
-        :generic: Macaui idő
-        :standard: Macaui zónaidő
-        :daylight: Macaui nyári idő
     :Magadan:
       :long:
         :generic: magadáni idő
@@ -902,9 +883,6 @@
         :generic: Fernando de Noronha-i idő
         :standard: Fernando de Noronha-i téli idő
         :daylight: Fernando de Noronha-i nyári idő
-    :North_Mariana:
-      :long:
-        :standard: Észak-mariana-szigeteki idő
     :Novosibirsk:
       :long:
         :generic: novoszibirszki idő
@@ -958,11 +936,6 @@
     :Pyongyang:
       :long:
         :standard: phenjani idő
-    :Qyzylorda:
-      :long:
-        :generic: Qyzylordai idő
-        :standard: Qyzylordai zónaidő
-        :daylight: Qyzylordai nyári idő
     :Reunion:
       :long:
         :standard: réunioni idő
@@ -981,9 +954,7 @@
         :daylight: Szamarai nyári idő
     :Samoa:
       :long:
-        :generic: szamoai idő
         :standard: szamoai téli idő
-        :daylight: szamoai nyári idő
     :Seychelles:
       :long:
         :standard: seychelle-szigeteki idő
@@ -1042,6 +1013,9 @@
         :generic: uruguayi idő
         :standard: uruguayi téli idő
         :daylight: uruguayi nyári idő
+    :Urumqi:
+      :long:
+        :standard: ürümcsi idő
     :Uzbekistan:
       :long:
         :generic: üzbegisztáni idő

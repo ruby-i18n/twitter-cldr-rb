@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: Isikhathi sase-{0}
       :daylight: "{0} Isikhathi sasemini"
@@ -90,7 +90,7 @@
     :America/St_Kitts:
       :city: i-St. Kitts
     :America/St_Lucia:
-      :city: I-St. Lucia
+      :city: St. Lucia
     :Europe/Chisinau:
       :city: i-Chisinau
     :Asia/Rangoon:
@@ -420,8 +420,6 @@
     :Africa/Libreville:
       :city: i-Libreville
     :Europe/London:
-      :long:
-        :daylight: isikhathi sase-British sasehlobo
       :city: i-London
     :America/Grenada:
       :city: i-Grenada
@@ -478,8 +476,6 @@
     :Asia/Jayapura:
       :city: i-Jayapura
     :Europe/Dublin:
-      :long:
-        :daylight: isikhathi sase-Irish esivamile
       :city: i-Dublin
     :Asia/Jerusalem:
       :city: i-Jerusalem
@@ -858,6 +854,19 @@
     :Africa/Harare:
       :city: i-Harare
   :metazones:
+    :British:
+      :long:
+        :generic: Isikhathi sase-British
+        :daylight: Isikhathi sase-British sasehlobo
+    :Irish:
+      :long:
+        :generic: Isikhathi sase-Irish
+        :daylight: Isikhathi sase-Irish esivamile
+    :Acre:
+      :long:
+        :generic: Acre Time
+        :standard: Acre Standard Time
+        :daylight: Acre Summer Time
     :Afghanistan:
       :long:
         :standard: Isikhathi sase-Afghanistan
@@ -1099,6 +1108,11 @@
     :GMT:
       :long:
         :standard: Isikhathi sase-Greenwich Mean
+    :Greenland:
+      :long:
+        :generic: Isikhathi saseGreenland
+        :standard: Greenland Standard Time
+        :daylight: Greenland Summer Time
     :Greenland_Eastern:
       :long:
         :generic: Isikhathi sase-East Greenland
@@ -1117,11 +1131,11 @@
         :standard: Isikhathi sase-Guyana
     :Hawaii:
       :long:
-        :standard: Isikhathi sase-Hawaii-Aleutia esijwayelekile
+        :standard: Isikhathi saseHawaii
     :Hawaii_Aleutian:
       :long:
         :generic: Isikhathi sase-Hawaii-Aleutia
-        :standard: Isikhathi sase-Hawaii-Aleutia esijwayelekile
+        :standard: Isikhathi saseHawaii-Aleutia Esijwayelekile
         :daylight: Isikhathi sase-Hawaii-Aleutia sasemini
     :Hong_Kong:
       :long:
@@ -1173,9 +1187,9 @@
         :daylight: Isikhathi semini sase-Japan
     :Kamchatka:
       :long:
-        :generic: esase-Petropavlovsk-Kamchatski Time
-        :standard: esase-Petropavlovsk-Kamchatski Standard Time
-        :daylight: esase-Petropavlovsk-Kamchatski Summer Time
+        :generic: Esase-Petropavlovsk-Kamchatski Time
+        :standard: Esase-Petropavlovsk-Kamchatski Standard Time
+        :daylight: Esase-Petropavlovsk-Kamchatski Summer Time
     :Kazakhstan:
       :long:
         :standard: Isikhathi saseKazakhstan
@@ -1354,12 +1368,10 @@
       :long:
         :generic: esase-Samara Time
         :standard: esase-Samara Standard Time
-        :daylight: esase-Samara Summer Time
+        :daylight: Isikhathi Sasehlobo eSamara
     :Samoa:
       :long:
-        :generic: Isikhathi sase-Samoa
         :standard: Isikhathi sase-Samoa esivamile
-        :daylight: Isikhathi sase-Samoa sasemini
     :Seychelles:
       :long:
         :standard: Isikhathi sase-Seychelles
@@ -1400,6 +1412,11 @@
     :Truk:
       :long:
         :standard: Isikhathi sase-Chuuk
+    :Turkey:
+      :long:
+        :generic: Türkiye Time
+        :standard: Türkiye Standard Time
+        :daylight: Türkiye Summer Time
     :Turkmenistan:
       :long:
         :generic: Isikhathi sase-Turkmenistan
@@ -1413,6 +1430,9 @@
         :generic: Isikhathi sase-Uruguay
         :standard: Isikhathi sase-Uruguay esijwayelekile
         :daylight: Isikhathi sase-Uruguay sasehlobo
+    :Urumqi:
+      :long:
+        :standard: Ürümqi Time
     :Uzbekistan:
       :long:
         :generic: Isikhathi sase-Uzbekistan

@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} 시간"
       :daylight: "{0} 하계 표준시"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: 리브르빌
     :Europe/London:
-      :long:
-        :daylight: 영국 하계 표준시
       :city: 런던
     :America/Grenada:
       :city: 그레나다
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: 자야푸라
     :Europe/Dublin:
-      :long:
-        :daylight: 아일랜드 표준시
       :city: 더블린
     :Asia/Jerusalem:
       :city: 예루살렘
@@ -864,6 +860,14 @@
     :Africa/Harare:
       :city: 하라레
   :metazones:
+    :British:
+      :long:
+        :generic: 영국 시간
+        :daylight: 영국 하계 표준시
+    :Irish:
+      :long:
+        :generic: 아일랜드 시간
+        :daylight: 아일랜드 표준시
     :Acre:
       :long:
         :generic: 아크레 시간
@@ -889,11 +893,6 @@
         :generic: 알래스카 시간
         :standard: 알래스카 표준시
         :daylight: 알래스카 하계 표준시
-    :Almaty:
-      :long:
-        :generic: 알마티 표준 시간
-        :standard: 알마티 표준 표준시
-        :daylight: 알마티 하계 표준시
     :Amazon:
       :long:
         :generic: 아마존 시간
@@ -911,7 +910,7 @@
         :daylight: 미 동부 하계 표준시
     :America_Mountain:
       :long:
-        :generic: 미 산지 시간
+        :generic: 미 산악 시간
         :standard: 미 산악 표준시
         :daylight: 미 산지 하계 표준시
     :America_Pacific:
@@ -929,16 +928,6 @@
         :generic: 아피아 시간
         :standard: 아피아 표준시
         :daylight: 아피아 하계 표준시
-    :Aqtau:
-      :long:
-        :generic: 악타우 표준 시간
-        :standard: 악타우 표준 표준시
-        :daylight: 악타우 하계 표준시
-    :Aqtobe:
-      :long:
-        :generic: 악퇴베 표준 시간
-        :standard: 악퇴베 표준 표준시
-        :daylight: 악퇴베 하계 표준시
     :Arabian:
       :long:
         :generic: 아라비아 시간
@@ -1128,6 +1117,11 @@
     :GMT:
       :long:
         :standard: 그리니치 표준시
+    :Greenland:
+      :long:
+        :generic: 그린란드 시간
+        :standard: 그린란드 표준시
+        :daylight: 그린란드 하계 표준시
     :Greenland_Eastern:
       :long:
         :generic: 그린란드 동부 시간
@@ -1146,7 +1140,7 @@
         :standard: 가이아나 시간
     :Hawaii:
       :long:
-        :standard: 하와이 알류샨 표준시
+        :standard: 하와이 시간
     :Hawaii_Aleutian:
       :long:
         :generic: 하와이 알류샨 시간
@@ -1202,9 +1196,9 @@
         :daylight: 일본 하계 표준시
     :Kamchatka:
       :long:
-        :generic: 페트로파블롭스크-캄차츠키 시간
-        :standard: 페트로파블롭스크-캄차츠키 표준시
-        :daylight: 페트로파블롭스크-캄차츠키 하계 표준시
+        :generic: 캄차카 시간
+        :standard: 캄차카 표준시
+        :daylight: 캄차카 하계 표준시
     :Kazakhstan:
       :long:
         :standard: 카자흐스탄 시간
@@ -1238,11 +1232,6 @@
         :generic: 로드 하우 시간
         :standard: 로드 하우 표준시
         :daylight: 로드 하우 하계 표준시
-    :Macau:
-      :long:
-        :generic: 마카오 시간
-        :standard: 마카오 표준 시간
-        :daylight: 마카오 하계 표준시
     :Magadan:
       :long:
         :generic: 마가단 시간
@@ -1373,11 +1362,6 @@
     :Pyongyang:
       :long:
         :standard: 평양 시간
-    :Qyzylorda:
-      :long:
-        :generic: 키질로르다 시간
-        :standard: 키질로르다 표준 시간
-        :daylight: 키질로르다 하계 표준시
     :Reunion:
       :long:
         :standard: 레위니옹 시간
@@ -1396,9 +1380,7 @@
         :daylight: 사마라 하계 표준시
     :Samoa:
       :long:
-        :generic: 사모아 시간
         :standard: 사모아 표준시
-        :daylight: 사모아 하계 표준시
     :Seychelles:
       :long:
         :standard: 세이셸 시간
@@ -1439,6 +1421,11 @@
     :Truk:
       :long:
         :standard: 추크 시간
+    :Turkey:
+      :long:
+        :generic: 튀르키예 시간
+        :standard: 튀르키예 표준시
+        :daylight: 튀르키예 하계 표준시
     :Turkmenistan:
       :long:
         :generic: 투르크메니스탄 시간
@@ -1452,6 +1439,9 @@
         :generic: 우루과이 시간
         :standard: 우루과이 표준시
         :daylight: 우루과이 하계 표준시
+    :Urumqi:
+      :long:
+        :standard: 우루무치 시간
     :Uzbekistan:
       :long:
         :generic: 우즈베키스탄 시간

@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: Ora din {0}
       :daylight: Ora de vară din {0}
@@ -194,8 +194,6 @@
     :Africa/Addis_Ababa:
       :city: Addis Abeba
     :Europe/London:
-      :long:
-        :daylight: Ora de vară britanică
       :city: Londra
     :America/Guadeloupe:
       :city: Guadelupa
@@ -205,9 +203,6 @@
       :city: Georgia de Sud
     :Europe/Budapest:
       :city: Budapesta
-    :Europe/Dublin:
-      :long:
-        :daylight: Ora de vară a Irlandei
     :Asia/Jerusalem:
       :city: Ierusalim
     :Europe/Isle_of_Man:
@@ -305,11 +300,19 @@
     :Asia/Tashkent:
       :city: Tașkent
   :metazones:
+    :British:
+      :long:
+        :generic: Ora Marii Britanii
+        :daylight: Ora de vară a Marii Britanii
+    :Irish:
+      :long:
+        :generic: Ora Irlandei
+        :daylight: Ora de vară a Irlandei
     :Acre:
       :long:
-        :generic: Ora Acre
-        :standard: Ora standard Acre
-        :daylight: Ora de vară Acre
+        :generic: Ora din Acre
+        :standard: Ora standard din Acre
+        :daylight: Ora de vară din Acre
     :Afghanistan:
       :long:
         :standard: Ora Afganistanului
@@ -330,11 +333,6 @@
         :generic: Ora din Alaska
         :standard: Ora standard din Alaska
         :daylight: Ora de vară din Alaska
-    :Almaty:
-      :long:
-        :generic: Ora Almaty
-        :standard: Ora standard Almaty
-        :daylight: Ora de vară Almaty
     :Amazon:
       :long:
         :generic: Ora Amazonului
@@ -367,19 +365,9 @@
         :daylight: Ora de vară din Anadyr
     :Apia:
       :long:
-        :generic: Ora din Samoa
-        :standard: Ora standard din Samoa
-        :daylight: Ora de vară din Samoa
-    :Aqtau:
-      :long:
-        :generic: Ora Aqtau
-        :standard: Ora standard Aqtau
-        :daylight: Ora de vară a zonei Aqtau
-    :Aqtobe:
-      :long:
-        :generic: Ora Aqtobe
-        :standard: Ora standard Aqtobe
-        :daylight: Ora de vară a zonei Aqtobe
+        :generic: Ora din Samoa de Vest
+        :standard: Ora standard din Samoa de Vest
+        :daylight: Ora de vară din Samoa de Vest
     :Arabian:
       :long:
         :generic: Ora arabă
@@ -580,6 +568,11 @@
         :standard: Ora de Greenwich
       :short:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: Ora Groenlandei
+        :standard: Ora standard a Groenlandei
+        :daylight: Ora de vară a Groenlandei
     :Greenland_Eastern:
       :long:
         :generic: Ora Groenlandei orientale
@@ -598,7 +591,7 @@
         :standard: Ora din Guyana
     :Hawaii:
       :long:
-        :standard: Ora standard din Hawaii-Aleutine
+        :standard: Ora din Hawaii
     :Hawaii_Aleutian:
       :long:
         :generic: Ora din Hawaii-Aleutine
@@ -654,9 +647,9 @@
         :daylight: Ora de vară a Japoniei
     :Kamchatka:
       :long:
-        :generic: Ora din Petropavlovsk-Kamciațki
-        :standard: Ora standard din Petropavlovsk-Kamciațki
-        :daylight: Ora de vară din Petropavlovsk-Kamciațki
+        :generic: Ora din Kamceatka
+        :standard: Ora standard din Kamceatka
+        :daylight: Ora de vară din Kamceatka
     :Kazakhstan:
       :long:
         :standard: Ora din Kazahstan
@@ -838,9 +831,7 @@
         :daylight: Ora de vară din Samara
     :Samoa:
       :long:
-        :generic: Ora din Samoa
-        :standard: Ora standard din Samoa
-        :daylight: Ora de vară din Samoa
+        :standard: Ora din Samoa Americană
     :Seychelles:
       :long:
         :standard: Ora din Seychelles
@@ -881,6 +872,11 @@
     :Truk:
       :long:
         :standard: Ora din Chuuk
+    :Turkey:
+      :long:
+        :generic: Ora Turciei
+        :standard: Ora standard a Turciei
+        :daylight: Ora de vară a Turciei
     :Turkmenistan:
       :long:
         :generic: Ora din Turkmenistan
@@ -894,6 +890,9 @@
         :generic: Ora Uruguayului
         :standard: Ora standard a Uruguayului
         :daylight: Ora de vară a Uruguayului
+    :Urumqi:
+      :long:
+        :standard: Ora din Ürümqi
     :Uzbekistan:
       :long:
         :generic: Ora din Uzbekistan

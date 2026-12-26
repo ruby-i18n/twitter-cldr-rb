@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} நேரம்"
       :daylight: "{0} பகலொளி நேரம்"
@@ -56,7 +56,7 @@
     :America/St_Johns:
       :city: செயின்ட் ஜான்ஸ்
     :Asia/Urumqi:
-      :city: உரும்கி
+      :city: உருமுச்சி
     :America/Bogota:
       :city: போகோடா
     :America/Curacao:
@@ -84,7 +84,7 @@
     :Asia/Calcutta:
       :city: கொல்கத்தா
     :Pacific/Enderbury:
-      :city: கேன்டன்
+      :city: கேன்டன் தீவு
     :Indian/Comoro:
       :city: கொமரோ
     :America/St_Kitts:
@@ -116,7 +116,7 @@
     :Asia/Katmandu:
       :city: காத்மாண்டு
     :America/Miquelon:
-      :city: மிக்யூலன்
+      :city: செயின்ட் பியரி
     :America/Asuncion:
       :city: அஸன்சியன்
     :Indian/Reunion:
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: லிப்ரேவில்லே
     :Europe/London:
-      :long:
-        :daylight: பிரிட்டிஷ் கோடை நேரம்
       :city: லண்டன்
     :America/Grenada:
       :city: கிரனடா
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: ஜெயபூரா
     :Europe/Dublin:
-      :long:
-        :daylight: ஐரிஷ் நிலையான நேரம்
       :city: டப்ளின்
     :Asia/Jerusalem:
       :city: ஜெருசலேம்
@@ -822,7 +818,7 @@
     :America/Boise:
       :city: போய்ஸ்
     :America/Phoenix:
-      :city: ஃபோனிக்ஸ்
+      :city: ஃபீனிக்ஸ்
     :America/Denver:
       :city: டென்வர்
     :America/Chicago:
@@ -864,10 +860,18 @@
     :Africa/Harare:
       :city: ஹராரே
   :metazones:
+    :British:
+      :long:
+        :generic: பிரிட்டிஷ் நேரம்
+        :daylight: பிரிட்டிஷ் கோடை நேரம்
+    :Irish:
+      :long:
+        :generic: ஐரிஷ் நேரம்
+        :daylight: ஐரிஷ் நிலையான நேரம்
     :Acre:
       :long:
         :generic: அக்ரே நேரம்
-        :standard: அக்ரே தர நேரம்
+        :standard: அக்ரே நிலையான நேரம்
         :daylight: அக்ரே கோடை நேரம்
     :Afghanistan:
       :long:
@@ -889,11 +893,6 @@
         :generic: அலாஸ்கா நேரம்
         :standard: அலாஸ்கா நிலையான நேரம்
         :daylight: அலாஸ்கா பகலொளி நேரம்
-    :Almaty:
-      :long:
-        :generic: அல்மாடி நேரம்
-        :standard: அல்மாடி தர நேரம்
-        :daylight: அல்மாடி கோடை நேரம்
     :Amazon:
       :long:
         :generic: அமேசான் நேரம்
@@ -929,16 +928,6 @@
         :generic: ஏபியா நேரம்
         :standard: ஏபியா நிலையான நேரம்
         :daylight: ஏபியா பகலொளி நேரம்
-    :Aqtau:
-      :long:
-        :generic: அட்டௌ நேரம்
-        :standard: அட்டௌ தர நேரம்
-        :daylight: அட்டௌ கோடை நேரம்
-    :Aqtobe:
-      :long:
-        :generic: அட்டோபே நேரம்
-        :standard: அட்டோபே தர நேரம்
-        :daylight: அட்டோபே கோடை நேரம்
     :Arabian:
       :long:
         :generic: அரேபிய நேரம்
@@ -1125,6 +1114,11 @@
     :GMT:
       :long:
         :standard: கிரீன்விச் சராசரி நேரம்
+    :Greenland:
+      :long:
+        :generic: கிரீன்லாந்து நேரம்
+        :standard: கிரீன்லாந்து நிலையான நேரம்
+        :daylight: கிரீன்லாந்து கோடைக்கால நேரம்
     :Greenland_Eastern:
       :long:
         :generic: கிழக்கு கிரீன்லாந்து நேரம்
@@ -1135,9 +1129,6 @@
         :generic: மேற்கு கிரீன்லாந்து நேரம்
         :standard: மேற்கு கிரீன்லாந்து நிலையான நேரம்
         :daylight: மேற்கு கிரீன்லாந்து கோடை நேரம்
-    :Guam:
-      :long:
-        :standard: கம் தர நேரம்
     :Gulf:
       :long:
         :standard: வளைகுடா நிலையான நேரம்
@@ -1146,7 +1137,7 @@
         :standard: கயானா நேரம்
     :Hawaii:
       :long:
-        :standard: ஹவாய்-அலேஷியன் நிலையான நேரம்
+        :standard: ஹவாய் நேரம்
     :Hawaii_Aleutian:
       :long:
         :generic: ஹவாய்-அலேஷியன் நேரம்
@@ -1204,9 +1195,9 @@
         :daylight: ஜப்பான் பகலொளி நேரம்
     :Kamchatka:
       :long:
-        :generic: பெட்ரோபவ்லோவ்ஸ்க் கம்சட்ஸ்கி நேரம்
-        :standard: பெட்ரோபவ்லோவ்ஸ்க் கம்சட்ஸ்கி தர நேரம்
-        :daylight: பெட்ரோபவ்லோவ்ஸ்க் கம்சட்ஸ்கி கோடை நேரம்
+        :generic: கம்சத்கா நேரம்
+        :standard: கம்சத்கா நிலையான நேரம்
+        :daylight: கம்சத்கா கோடை நேரம்
     :Kazakhstan:
       :long:
         :standard: கஜகஸ்தான் நேரம்
@@ -1232,9 +1223,6 @@
     :Kyrgystan:
       :long:
         :standard: கிர்கிஸ்தான் நேரம்
-    :Lanka:
-      :long:
-        :standard: லங்கா நேரம்
     :Line_Islands:
       :long:
         :standard: லைன் தீவுகள் நேரம்
@@ -1243,11 +1231,6 @@
         :generic: லார்ட் ஹோவ் நேரம்
         :standard: லார்ட் ஹோவ் நிலையான நேரம்
         :daylight: லார்ட் ஹோவ் பகலொளி நேரம்
-    :Macau:
-      :long:
-        :generic: மக்காவ் நேரம்
-        :standard: மக்காவ் தர நேரம்
-        :daylight: மக்காவ் கோடை நேரம்
     :Magadan:
       :long:
         :generic: மகதன் நேரம்
@@ -1325,9 +1308,6 @@
         :generic: பெர்னாண்டோ டி நோரன்ஹா நேரம்
         :standard: பெர்னான்டோ டி நோரோன்ஹா நிலையான நேரம்
         :daylight: பெர்னான்டோ டி நோரோன்ஹா கோடை நேரம்
-    :North_Mariana:
-      :long:
-        :standard: வடக்கு மரினா தீவுகள் நேரம்
     :Novosibirsk:
       :long:
         :generic: நோவோசிபிரிஸ்க் நேரம்
@@ -1381,11 +1361,6 @@
     :Pyongyang:
       :long:
         :standard: பியாங்யாங் நேரம்
-    :Qyzylorda:
-      :long:
-        :generic: கைஜைலோர்டா நேரம்
-        :standard: கைஜைலோர்டா தர நேரம்
-        :daylight: கைஜைலோர்டா கோடை நேரம்
     :Reunion:
       :long:
         :standard: ரீயூனியன் நேரம்
@@ -1400,13 +1375,11 @@
     :Samara:
       :long:
         :generic: சமரா நேரம்
-        :standard: சமரா தர நேரம்
+        :standard: சமரா நிலையான நேரம்
         :daylight: சமரா கோடை நேரம்
     :Samoa:
       :long:
-        :generic: சமோவா நேரம்
         :standard: சமோவா நிலையான நேரம்
-        :daylight: சமோவா பகலொளி நேரம்
     :Seychelles:
       :long:
         :standard: சீசெல்ஸ் நேரம்
@@ -1449,9 +1422,9 @@
         :standard: சுக் நேரம்
     :Turkey:
       :long:
-        :generic: துருக்கி நேரம்
-        :standard: துருக்கி தர நேரம்
-        :daylight: துருக்கி கோடை நேரம்
+        :generic: துருக்கியே நேரம்
+        :standard: துருக்கியே நிலையான நேரம்
+        :daylight: துருக்கியே கோடை நேரம்
     :Turkmenistan:
       :long:
         :generic: துர்க்மெனிஸ்தான் நேரம்
@@ -1465,6 +1438,9 @@
         :generic: உருகுவே நேரம்
         :standard: உருகுவே நிலையான நேரம்
         :daylight: உருகுவே கோடை நேரம்
+    :Urumqi:
+      :long:
+        :standard: உருமுச்சி நேரம்
     :Uzbekistan:
       :long:
         :generic: உஸ்பெகிஸ்தான் நேரம்

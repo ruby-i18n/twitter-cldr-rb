@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT {0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} وقت"
       :daylight: "{0} ڈے لائٹ ٹائم"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: لبرے ویلے
     :Europe/London:
-      :long:
-        :daylight: برٹش سمر ٹائم
       :city: لندن
     :America/Grenada:
       :city: غرناطہ
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: جے پورہ
     :Europe/Dublin:
-      :long:
-        :daylight: آئرش اسٹینڈرڈ ٹائم
       :city: ڈبلن
     :Asia/Jerusalem:
       :city: یروشلم
@@ -864,6 +860,19 @@
     :Africa/Harare:
       :city: ہرارے
   :metazones:
+    :British:
+      :long:
+        :generic: برطانوی وقت
+        :daylight: برٹش سمر ٹائم
+    :Irish:
+      :long:
+        :generic: آئرش ٹائم
+        :daylight: آئرش اسٹینڈرڈ ٹائم
+    :Acre:
+      :long:
+        :generic: ایکر ٹائم
+        :standard: ایکر اسٹینڈرڈ ٹائم
+        :daylight: ایکر سمر ٹائم
     :Afghanistan:
       :long:
         :standard: افغانستان کا وقت
@@ -878,7 +887,7 @@
         :standard: جنوبی افریقہ سٹینڈرڈ ٹائم
     :Africa_Western:
       :long:
-        :standard: مغربی افریقہ ٹائم
+        :standard: مغربی افریقہ کا وقت
     :Alaska:
       :long:
         :generic: الاسکا ٹائم
@@ -1105,6 +1114,11 @@
     :GMT:
       :long:
         :standard: گرین وچ کا اصل وقت
+    :Greenland:
+      :long:
+        :generic: گرین لینڈ ٹائم
+        :standard: گرین لینڈ اسٹینڈرڈ ٹائم
+        :daylight: گرین لینڈ سمر ٹائم
     :Greenland_Eastern:
       :long:
         :generic: مشرقی گرین لینڈ ٹائم
@@ -1123,7 +1137,7 @@
         :standard: گیانا کا وقت
     :Hawaii:
       :long:
-        :standard: ہوائی الیوٹیئن اسٹینڈرڈ ٹائم
+        :standard: ہوائی کا وقت
     :Hawaii_Aleutian:
       :long:
         :generic: ہوائی الیوٹیئن ٹائم
@@ -1179,9 +1193,9 @@
         :daylight: جاپان ڈے لائٹ ٹائم
     :Kamchatka:
       :long:
-        :generic: پیٹروپاؤلووسک-کیمچسکی ٹائم
-        :standard: پیٹروپاؤلووسک-کیمچسکی اسٹینڈرڈ ٹائم
-        :daylight: پیٹروپاؤلووسک-کیمچسکی سمر ٹائم
+        :generic: کمچٹکا کا وقت
+        :standard: کمچٹکا کا معیاری وقت
+        :daylight: کمچٹکا کا موسم گرما کا وقت
     :Kazakhstan:
       :long:
         :standard: قازقستان کا وقت
@@ -1358,14 +1372,12 @@
         :daylight: سخالین سمر ٹائم
     :Samara:
       :long:
-        :generic: سمارا ٹائم
-        :standard: سمارا اسٹینڈرڈ ٹائم
-        :daylight: سمارا سمر ٹائم
+        :generic: سمارا کا وقت
+        :standard: سمارا کا معیاری وقت
+        :daylight: سمارا کا موسم گرما کا وقت
     :Samoa:
       :long:
-        :generic: ساموآ ٹائم
         :standard: ساموآ سٹینڈرڈ ٹائم
-        :daylight: ساموآ ڈے لائٹ ٹائم
     :Seychelles:
       :long:
         :standard: سیشلیز ٹائم
@@ -1406,6 +1418,11 @@
     :Truk:
       :long:
         :standard: چوک ٹائم
+    :Turkey:
+      :long:
+        :generic: ترکیہ ٹائم
+        :standard: ترکیہ اسٹینڈرڈ ٹائم
+        :daylight: ترکیہ سمر ٹائم
     :Turkmenistan:
       :long:
         :generic: ترکمانستان کا وقت
@@ -1419,6 +1436,9 @@
         :generic: یوروگوئے کا وقت
         :standard: یوروگوئے کا معیاری وقت
         :daylight: یوروگوئے کا موسم گرما کا وقت
+    :Urumqi:
+      :long:
+        :standard: اورومکی کا وقت
     :Uzbekistan:
       :long:
         :generic: ازبکستان کا وقت

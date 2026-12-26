@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: Време во {0}
       :daylight: "{0} (+1)"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: Либрвил
     :Europe/London:
-      :long:
-        :daylight: Британско летно време
       :city: Лондон
     :America/Grenada:
       :city: Гренада
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: Џајапура
     :Europe/Dublin:
-      :long:
-        :daylight: Ирско стандардно време
       :city: Даблин
     :Asia/Jerusalem:
       :city: Ерусалим
@@ -864,11 +860,19 @@
     :Africa/Harare:
       :city: Хараре
   :metazones:
+    :British:
+      :long:
+        :generic: Британско време
+        :daylight: Британско летно време
+    :Irish:
+      :long:
+        :generic: Ирско време
+        :daylight: Ирско стандардно време
     :Acre:
       :long:
-        :generic: Акре време
-        :standard: Акре стандардно време
-        :daylight: Акре летно сметање на времето
+        :generic: Време во Акре
+        :standard: Стандардно време во Акре
+        :daylight: Летно сметање на времето во Акре
     :Afghanistan:
       :long:
         :standard: Време во Авганистан
@@ -1122,6 +1126,11 @@
     :GMT:
       :long:
         :standard: Средно време по Гринич
+    :Greenland:
+      :long:
+        :generic: Време во Гренланд
+        :standard: Стандардно време во Гренланд
+        :daylight: Летно сметање на времето во Гренланд
     :Greenland_Eastern:
       :long:
         :generic: Време во Источен Гренланд
@@ -1140,7 +1149,7 @@
         :standard: Време во Гвајана
     :Hawaii:
       :long:
-        :standard: Стандардно време во Хаваи - Алеутски острови
+        :standard: Стандардно време во Хаваи
     :Hawaii_Aleutian:
       :long:
         :generic: Време во Хаваи - Алеутски острови
@@ -1194,6 +1203,11 @@
         :generic: Време во Јапонија
         :standard: Стандардно време во Јапонија
         :daylight: Летно сметање на времето во Јапонија
+    :Kamchatka:
+      :long:
+        :generic: Време во Камчатка
+        :standard: Стандардно време во Камчатка
+        :daylight: Летно време во Камчатка
     :Kazakhstan:
       :long:
         :standard: Време во Казахстан
@@ -1370,14 +1384,12 @@
         :daylight: Летно време во Сакалин
     :Samara:
       :long:
-        :generic: Самара време
-        :standard: Самара стандардно време
-        :daylight: Самара летно сметање на времето
+        :generic: Време во Самара
+        :standard: Стандардно време во Самара
+        :daylight: Летно сметање на времето во Самара
     :Samoa:
       :long:
-        :generic: Време во Самоа
         :standard: Стандардно време во Самоа
-        :daylight: Летно време во Самоа
     :Seychelles:
       :long:
         :standard: Време во Сејшели
@@ -1420,9 +1432,9 @@
         :standard: Време во Чуук
     :Turkey:
       :long:
-        :generic: Турција време
-        :standard: Турција стандардно време
-        :daylight: Турција летно сметање на времето
+        :generic: Време во Турција
+        :standard: Стандардно време во Турција
+        :daylight: Летно сметање на времето во Турција
     :Turkmenistan:
       :long:
         :generic: Време во Туркменистан
@@ -1436,6 +1448,9 @@
         :generic: Време во Уругвај
         :standard: Стандардно време во Уругвај
         :daylight: Летно сметање на времето во Уругвај
+    :Urumqi:
+      :long:
+        :standard: Време во Урумчи
     :Uzbekistan:
       :long:
         :generic: Време во Узбекистан

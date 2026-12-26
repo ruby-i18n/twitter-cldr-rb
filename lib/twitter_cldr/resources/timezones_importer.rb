@@ -102,9 +102,9 @@ module TwitterCldr
         private
 
         def formats
-          @formats ||= docset.xpath('ldml/dates/timeZoneNames/*').inject({}) do |result, format|
+          @formats ||= docset.xpath('ldml/dates/timeZoneNames/*').each_with_object({}) do |format, result|
             if format.name.end_with?('Format')
-              next if unconfirmed_draft?(format)
+              next if unconfirmed_draft?(format) || alt?(format)
 
               underscored_name = format.name.gsub(/([a-z])([A-Z])/, '\1_\2').downcase + 's'
               result[underscored_name] ||= {}
@@ -117,8 +117,6 @@ module TwitterCldr
 
               result[underscored_name][type] = format.text
             end
-
-            result
           end
         end
 
@@ -151,12 +149,11 @@ module TwitterCldr
         end
 
         def nodes_to_hash(nodes)
-          nodes.inject({}) do |result, node|
-            unless cldr_req.draft?(node)
-              result[node.name.to_sym] ||= node.content
-            end
+          nodes.each_with_object({}) do |node, result|
+            next if cldr_req.draft?(node)
+            next if node.element.name == "alias"
 
-            result
+            result[node.name.to_sym] ||= node.content
           end
         end
 
@@ -164,6 +161,10 @@ module TwitterCldr
           node &&
             node.attributes['draft'] &&
             node.attributes['draft'].value == 'unconfirmed'
+        end
+
+        def alt?(node)
+          node && node.attributes['alt']
         end
 
         def secondary?(node)

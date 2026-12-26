@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: 'Ora: {0}'
       :daylight: 'Ora verore: {0}'
@@ -56,7 +56,7 @@
     :America/St_Johns:
       :city: Shën-Gjon
     :Asia/Urumqi:
-      :city: Ürümqi
+      :city: Urumqi
     :America/Bogota:
       :city: Bogotë
     :America/Curacao:
@@ -96,7 +96,7 @@
     :Asia/Rangoon:
       :city: Rangun
     :Asia/Hovd:
-      :city: Khovd
+      :city: Kovd
     :Asia/Macau:
       :city: Makao
     :America/Ciudad_Juarez:
@@ -354,8 +354,6 @@
     :Africa/Libreville:
       :city: Librevilë
     :Europe/London:
-      :long:
-        :daylight: Ora verore britanike
       :city: Londër
     :America/Grenada:
       :city: Granadë
@@ -401,9 +399,6 @@
       :city: Makasar
     :Asia/Jayapura:
       :city: Xhajapurë
-    :Europe/Dublin:
-      :long:
-        :daylight: Ora strandarde e Irlandës
     :Europe/Isle_of_Man:
       :city: Ishulli i Manit
     :Indian/Chagos:
@@ -633,6 +628,14 @@
     :Africa/Johannesburg:
       :city: Johanesburg
   :metazones:
+    :British:
+      :long:
+        :generic: Ora e Britanisë
+        :daylight: Ora verore e Britanisë
+    :Irish:
+      :long:
+        :generic: Ora e Irlandës
+        :daylight: Ora strandarde e Irlandës
     :Acre:
       :long:
         :generic: Ora e Ejkrit [Ako]
@@ -658,11 +661,6 @@
         :generic: Ora e Alaskës
         :standard: Ora standarde e Alaskës
         :daylight: Ora verore e Alaskës
-    :Almaty:
-      :long:
-        :generic: Ora e Almatit
-        :standard: Ora standarde e Almatit
-        :daylight: Ora verore e Almatit
     :Amazon:
       :long:
         :generic: Ora e Amazonës
@@ -695,19 +693,9 @@
         :daylight: Ora verore e Anadirit
     :Apia:
       :long:
-        :generic: Ora e Apias
-        :standard: Ora standarde e Apias
-        :daylight: Ora verore e Apias
-    :Aqtau:
-      :long:
-        :generic: Ora e Aktaut
-        :standard: Ora standarde e Aktaut
-        :daylight: Ora verore e Aktaut
-    :Aqtobe:
-      :long:
-        :generic: Ora e Aktobit
-        :standard: Ora standarde e Aktobit
-        :daylight: Ora verore e Aktobit
+        :generic: Ora e Samoas Perëndimore
+        :standard: Ora standarde e Samoas Perëndimore
+        :daylight: Ora verore e Samoas Perëndimore
     :Arabian:
       :long:
         :generic: Ora arabe
@@ -897,19 +885,21 @@
     :GMT:
       :long:
         :standard: Ora e Grinuiçit
+    :Greenland:
+      :long:
+        :generic: Ora e Groenlandës
+        :standard: Ora standarde e Groenlandës
+        :daylight: Ora verore e Groenlandës
     :Greenland_Eastern:
       :long:
-        :generic: Ora e Grenlandës Lindore
-        :standard: Ora standarde e Grenlandës Lindore
-        :daylight: Ora verore e Grenlandës Lindore
+        :generic: Ora e Groenlandës Lindore
+        :standard: Ora standarde e Groenlandës Lindore
+        :daylight: Ora verore e Groenlandës Lindore
     :Greenland_Western:
       :long:
-        :generic: Ora e Grënlandës Perëndimore
-        :standard: Ora standarde e Grënlandës Perëndimore
-        :daylight: Ora verore e Grënlandës Perëndimore
-    :Guam:
-      :long:
-        :standard: Ora e Guamit
+        :generic: Ora e Groenlandës Perëndimore
+        :standard: Ora standarde e Groenlandës Perëndimore
+        :daylight: Ora verore e Groenlandës Perëndimore
     :Gulf:
       :long:
         :standard: Ora e Gjirit
@@ -922,7 +912,7 @@
     :Hawaii_Aleutian:
       :long:
         :generic: Ora e Ishujve Hauai-Aleutian
-        :standard: Ora standarde e Ishujve Hauai-Aleutian
+        :standard: Ora standarde e Hauai-Aleutian
         :daylight: Ora verore e Ishujve Hauai-Aleutian
     :Hong_Kong:
       :long:
@@ -1002,9 +992,6 @@
     :Kyrgystan:
       :long:
         :standard: Ora e Kirgizisë
-    :Lanka:
-      :long:
-        :standard: Ora e Lankasë
     :Line_Islands:
       :long:
         :standard: Ora e Ishujve Sporadikë Ekuatorialë
@@ -1013,11 +1000,6 @@
         :generic: Ora e Lord-Houit
         :standard: Ora standarde e Lord-Houit
         :daylight: Ora verore e Lord-Houit
-    :Macau:
-      :long:
-        :generic: Ora e Makaos
-        :standard: Ora standarde e Makaos
-        :daylight: Ora verore e Makaos
     :Magadan:
       :long:
         :generic: Ora e Magadanit
@@ -1095,9 +1077,6 @@
         :generic: Ora e Fernando-de-Noronjës
         :standard: Ora standarde e Fernando-de-Noronjës
         :daylight: Ora verore e Fernando-de-Noronjës
-    :North_Mariana:
-      :long:
-        :standard: Ora e Ishujve të Marianës së Veriut
     :Novosibirsk:
       :long:
         :generic: Ora e Novosibirskut
@@ -1151,11 +1130,6 @@
     :Pyongyang:
       :long:
         :standard: Ora e Penianit
-    :Qyzylorda:
-      :long:
-        :generic: Ora e Kizilordit
-        :standard: Ora standarde e Kizilordit
-        :daylight: Ora verore e Kizilordit
     :Reunion:
       :long:
         :standard: Ora e Reunionit
@@ -1174,9 +1148,7 @@
         :daylight: Ora verore e Samarës
     :Samoa:
       :long:
-        :generic: Ora e Samoas
         :standard: Ora standarde e Samoas
-        :daylight: Ora verore e Samoas
     :Seychelles:
       :long:
         :standard: Ora e Sejshelleve
@@ -1217,6 +1189,11 @@
     :Truk:
       :long:
         :standard: Ora e Çukut
+    :Turkey:
+      :long:
+        :generic: Ora e Turqisë
+        :standard: Ora standarde e Turqisë
+        :daylight: Ora verore e Turqisë
     :Turkmenistan:
       :long:
         :generic: Ora e Turkmenistanit
@@ -1230,6 +1207,9 @@
         :generic: Ora e Uruguait
         :standard: Ora standarde e Uruguait
         :daylight: Ora verore e Uruguait
+    :Urumqi:
+      :long:
+        :standard: Ora e Urumqisë
     :Uzbekistan:
       :long:
         :generic: Ora e Uzbekistanit

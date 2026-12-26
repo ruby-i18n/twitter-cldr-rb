@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: 'Laika josla: {0}'
       :daylight: "{0}: vasaras laiks"
@@ -398,8 +398,6 @@
     :Africa/Libreville:
       :city: Librevila
     :Europe/London:
-      :long:
-        :daylight: Lielbritānijas vasaras laiks
       :city: Londona
     :America/Grenada:
       :city: Grenāda
@@ -452,8 +450,6 @@
     :Asia/Jayapura:
       :city: Džajapura
     :Europe/Dublin:
-      :long:
-        :daylight: Īrijas ziemas laiks
       :city: Dublina
     :Asia/Jerusalem:
       :city: Jeruzaleme
@@ -770,6 +766,19 @@
     :Africa/Johannesburg:
       :city: Johannesburga
   :metazones:
+    :British:
+      :long:
+        :generic: Lielbritānijas laiks
+        :daylight: Lielbritānijas vasaras laiks
+    :Irish:
+      :long:
+        :generic: Īrijas laiks
+        :daylight: Īrijas ziemas laiks
+    :Acre:
+      :long:
+        :generic: Akres laiks
+        :standard: Akres ziemas laiks
+        :daylight: Akres vasaras laiks
     :Afghanistan:
       :long:
         :standard: Afganistānas laiks
@@ -1023,6 +1032,11 @@
     :GMT:
       :long:
         :standard: Griničas laiks
+    :Greenland:
+      :long:
+        :generic: Grenlandes laiks
+        :standard: Grenlandes ziemas laiks
+        :daylight: Grenlandes vasaras laiks
     :Greenland_Eastern:
       :long:
         :generic: Austrumgrenlandes laiks
@@ -1041,7 +1055,7 @@
         :standard: Gajānas laiks
     :Hawaii:
       :long:
-        :standard: Havaju–Aleutu ziemas laiks
+        :standard: Havaju laiks
     :Hawaii_Aleutian:
       :long:
         :generic: Havaju–Aleutu laiks
@@ -1097,9 +1111,9 @@
         :daylight: Japānas vasaras laiks
     :Kamchatka:
       :long:
-        :generic: Petropavlovskas-Kamčatskas laiks
-        :standard: Petropavlovskas-Kamčatskas ziemas laiks
-        :daylight: Petropavlovskas-Kamčatskas vasaras laiks
+        :generic: Kamčatkas laiks
+        :standard: Kamčatkas ziemas laiks
+        :daylight: Kamčatkas vasaras laiks
     :Kazakhstan:
       :long:
         :standard: Kazahstānas laiks
@@ -1281,9 +1295,7 @@
         :daylight: Samaras vasaras laiks
     :Samoa:
       :long:
-        :generic: Samoa laiks
         :standard: Samoa ziemas laiks
-        :daylight: Samoa vasaras laiks
     :Seychelles:
       :long:
         :standard: Seišeļu salu laiks
@@ -1342,6 +1354,9 @@
         :generic: Urugvajas laiks
         :standard: Urugvajas ziemas laiks
         :daylight: Urugvajas vasaras laiks
+    :Urumqi:
+      :long:
+        :standard: Urumči laiks
     :Uzbekistan:
       :long:
         :generic: Uzbekistānas laiks

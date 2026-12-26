@@ -2079,7 +2079,7 @@ America/Costa_Rica:
   :ZONE_ID_SHORT: crsjo
   :EXEMPLAR_LOCATION: Kosta Rika
 America/Coyhaique:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT−03:00
   :LOCALIZED_GMT_SHORT: GMT−3
   :GENERIC_LOCATION: 'Laikas: Kojhaikė'
@@ -2314,9 +2314,9 @@ America/Eirunepe:
   :LOCALIZED_GMT: GMT−05:00
   :LOCALIZED_GMT_SHORT: GMT−5
   :GENERIC_LOCATION: 'Laikas: Eirunepė'
-  :GENERIC_LONG: Ako standartinis laikas
+  :GENERIC_LONG: Akrės žiemos laikas
   :GENERIC_SHORT: 'Laikas: Eirunepė'
-  :SPECIFIC_LONG: Ako standartinis laikas
+  :SPECIFIC_LONG: Akrės žiemos laikas
   :SPECIFIC_SHORT: GMT−5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -3889,9 +3889,9 @@ America/Porto_Acre:
   :LOCALIZED_GMT: GMT−05:00
   :LOCALIZED_GMT_SHORT: GMT−5
   :GENERIC_LOCATION: 'Laikas: Rio Brankas'
-  :GENERIC_LONG: Ako standartinis laikas
+  :GENERIC_LONG: Akrės žiemos laikas
   :GENERIC_SHORT: 'Laikas: Rio Brankas'
-  :SPECIFIC_LONG: Ako standartinis laikas
+  :SPECIFIC_LONG: Akrės žiemos laikas
   :SPECIFIC_SHORT: GMT−5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -3948,13 +3948,13 @@ America/Puerto_Rico:
   :ZONE_ID_SHORT: prsju
   :EXEMPLAR_LOCATION: Puerto Rikas
 America/Punta_Arenas:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT−03:00
   :LOCALIZED_GMT_SHORT: GMT−3
   :GENERIC_LOCATION: 'Laikas: Punta Arenasas'
-  :GENERIC_LONG: 'Laikas: Punta Arenasas'
+  :GENERIC_LONG: Čilės laikas
   :GENERIC_SHORT: 'Laikas: Punta Arenasas'
-  :SPECIFIC_LONG: GMT−03:00
+  :SPECIFIC_LONG: Čilės vasaros laikas
   :SPECIFIC_SHORT: GMT−3
   :ISO_BASIC_SHORT: "-03"
   :ISO_BASIC_LOCAL_SHORT: "-03"
@@ -4078,9 +4078,9 @@ America/Rio_Branco:
   :LOCALIZED_GMT: GMT−05:00
   :LOCALIZED_GMT_SHORT: GMT−5
   :GENERIC_LOCATION: 'Laikas: Rio Brankas'
-  :GENERIC_LONG: Ako standartinis laikas
+  :GENERIC_LONG: Akrės žiemos laikas
   :GENERIC_SHORT: 'Laikas: Rio Brankas'
-  :SPECIFIC_LONG: Ako standartinis laikas
+  :SPECIFIC_LONG: Akrės žiemos laikas
   :SPECIFIC_SHORT: GMT−5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -5884,9 +5884,9 @@ Asia/Kashgar:
   :LOCALIZED_GMT: GMT+06:00
   :LOCALIZED_GMT_SHORT: GMT+6
   :GENERIC_LOCATION: 'Laikas: Urumči'
-  :GENERIC_LONG: 'Laikas: Urumči'
+  :GENERIC_LONG: Urumčio laikas
   :GENERIC_SHORT: 'Laikas: Urumči'
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: Urumčio laikas
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -6871,9 +6871,9 @@ Asia/Urumqi:
   :LOCALIZED_GMT: GMT+06:00
   :LOCALIZED_GMT_SHORT: GMT+6
   :GENERIC_LOCATION: 'Laikas: Urumči'
-  :GENERIC_LONG: 'Laikas: Urumči'
+  :GENERIC_LONG: Urumčio laikas
   :GENERIC_SHORT: 'Laikas: Urumči'
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: Urumčio laikas
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -7774,9 +7774,9 @@ Brazil/Acre:
   :LOCALIZED_GMT: GMT−05:00
   :LOCALIZED_GMT_SHORT: GMT−5
   :GENERIC_LOCATION: 'Laikas: Rio Brankas'
-  :GENERIC_LONG: Ako standartinis laikas
+  :GENERIC_LONG: Akrės žiemos laikas
   :GENERIC_SHORT: 'Laikas: Rio Brankas'
-  :SPECIFIC_LONG: Ako standartinis laikas
+  :SPECIFIC_LONG: Akrės žiemos laikas
   :SPECIFIC_SHORT: GMT−5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -7878,10 +7878,10 @@ CST6CDT:
   :offset: -21600000
   :LOCALIZED_GMT: GMT−06:00
   :LOCALIZED_GMT_SHORT: GMT−6
-  :GENERIC_LOCATION: 'Laikas: Čikaga'
-  :GENERIC_LONG: Šiaurės Amerikos centro laikas
-  :GENERIC_SHORT: 'Laikas: Čikaga'
-  :SPECIFIC_LONG: Šiaurės Amerikos centro žiemos laikas
+  :GENERIC_LOCATION: GMT−06:00
+  :GENERIC_LONG: GMT−06:00
+  :GENERIC_SHORT: GMT−6
+  :SPECIFIC_LONG: GMT−06:00
   :SPECIFIC_SHORT: GMT−6
   :ISO_BASIC_SHORT: "-06"
   :ISO_BASIC_LOCAL_SHORT: "-06"
@@ -7893,8 +7893,8 @@ CST6CDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-06:00"
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
-  :ZONE_ID_SHORT: uschi
-  :EXEMPLAR_LOCATION: Čikaga
+  :ZONE_ID_SHORT: cst6cdt
+  :EXEMPLAR_LOCATION: nežinomas miestas
 Canada/Atlantic:
   :offset: -14400000
   :LOCALIZED_GMT: GMT−04:00
@@ -8172,10 +8172,10 @@ EST5EDT:
   :offset: -18000000
   :LOCALIZED_GMT: GMT−05:00
   :LOCALIZED_GMT_SHORT: GMT−5
-  :GENERIC_LOCATION: 'Laikas: Niujorkas'
-  :GENERIC_LONG: Šiaurės Amerikos rytų laikas
-  :GENERIC_SHORT: 'Laikas: Niujorkas'
-  :SPECIFIC_LONG: Šiaurės Amerikos rytų žiemos laikas
+  :GENERIC_LOCATION: GMT−05:00
+  :GENERIC_LONG: GMT−05:00
+  :GENERIC_SHORT: GMT−5
+  :SPECIFIC_LONG: GMT−05:00
   :SPECIFIC_SHORT: GMT−5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -8187,8 +8187,8 @@ EST5EDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-05:00"
   :ISO_EXTENDED_FULL: "-05:00"
   :ISO_EXTENDED_LOCAL_FULL: "-05:00"
-  :ZONE_ID_SHORT: usnyc
-  :EXEMPLAR_LOCATION: Niujorkas
+  :ZONE_ID_SHORT: est5edt
+  :EXEMPLAR_LOCATION: nežinomas miestas
 Egypt:
   :offset: 7200000
   :LOCALIZED_GMT: GMT+02:00
@@ -8215,9 +8215,9 @@ Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'Laikas: Airija'
-  :GENERIC_LONG: 'Laikas: Airija'
+  :GENERIC_LONG: Airijos laikas
   :GENERIC_SHORT: 'Laikas: Airija'
-  :SPECIFIC_LONG: Grinvičo laikas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9055,9 +9055,9 @@ Europe/Belfast:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'Laikas: Jungtinė Karalystė'
-  :GENERIC_LONG: 'Laikas: Jungtinė Karalystė'
+  :GENERIC_LONG: Britų laikas
   :GENERIC_SHORT: 'Laikas: Jungtinė Karalystė'
-  :SPECIFIC_LONG: Grinvičo laikas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9265,9 +9265,9 @@ Europe/Dublin:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'Laikas: Airija'
-  :GENERIC_LONG: 'Laikas: Airija'
+  :GENERIC_LONG: Airijos laikas
   :GENERIC_SHORT: 'Laikas: Airija'
-  :SPECIFIC_LONG: Grinvičo laikas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9307,9 +9307,9 @@ Europe/Guernsey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'Laikas: Gernsis'
-  :GENERIC_LONG: 'Laikas: Gernsis'
+  :GENERIC_LONG: Britų laikas
   :GENERIC_SHORT: 'Laikas: Gernsis'
-  :SPECIFIC_LONG: Grinvičo laikas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9349,9 +9349,9 @@ Europe/Isle_of_Man:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'Laikas: Meno Sala'
-  :GENERIC_LONG: 'Laikas: Meno Sala'
+  :GENERIC_LONG: Britų laikas
   :GENERIC_SHORT: 'Laikas: Meno Sala'
-  :SPECIFIC_LONG: Grinvičo laikas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9391,9 +9391,9 @@ Europe/Jersey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'Laikas: Džersis'
-  :GENERIC_LONG: 'Laikas: Džersis'
+  :GENERIC_LONG: Britų laikas
   :GENERIC_SHORT: 'Laikas: Džersis'
-  :SPECIFIC_LONG: Grinvičo laikas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -9538,9 +9538,9 @@ Europe/London:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'Laikas: Jungtinė Karalystė'
-  :GENERIC_LONG: 'Laikas: Jungtinė Karalystė'
+  :GENERIC_LONG: Britų laikas
   :GENERIC_SHORT: 'Laikas: Jungtinė Karalystė'
-  :SPECIFIC_LONG: Grinvičo laikas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10315,9 +10315,9 @@ GB:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'Laikas: Jungtinė Karalystė'
-  :GENERIC_LONG: 'Laikas: Jungtinė Karalystė'
+  :GENERIC_LONG: Britų laikas
   :GENERIC_SHORT: 'Laikas: Jungtinė Karalystė'
-  :SPECIFIC_LONG: Grinvičo laikas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10336,9 +10336,9 @@ GB-Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'Laikas: Jungtinė Karalystė'
-  :GENERIC_LONG: 'Laikas: Jungtinė Karalystė'
+  :GENERIC_LONG: Britų laikas
   :GENERIC_SHORT: 'Laikas: Jungtinė Karalystė'
-  :SPECIFIC_LONG: Grinvičo laikas
+  :SPECIFIC_LONG: GMT+00:00
   :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
@@ -10462,9 +10462,9 @@ HST:
   :LOCALIZED_GMT: GMT−10:00
   :LOCALIZED_GMT_SHORT: GMT−10
   :GENERIC_LOCATION: 'Laikas: Honolulu'
-  :GENERIC_LONG: Havajų–Aleutų žiemos laikas
+  :GENERIC_LONG: Havajų ir Aleutų žiemos laikas
   :GENERIC_SHORT: 'Laikas: Honolulu'
-  :SPECIFIC_LONG: Havajų–Aleutų žiemos laikas
+  :SPECIFIC_LONG: Havajų ir Aleutų žiemos laikas
   :SPECIFIC_SHORT: GMT−10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -10923,10 +10923,10 @@ MST7MDT:
   :offset: -25200000
   :LOCALIZED_GMT: GMT−07:00
   :LOCALIZED_GMT_SHORT: GMT−7
-  :GENERIC_LOCATION: 'Laikas: Denveris'
-  :GENERIC_LONG: Šiaurės Amerikos kalnų laikas
-  :GENERIC_SHORT: 'Laikas: Denveris'
-  :SPECIFIC_LONG: Šiaurės Amerikos kalnų žiemos laikas
+  :GENERIC_LOCATION: GMT−07:00
+  :GENERIC_LONG: GMT−07:00
+  :GENERIC_SHORT: GMT−7
+  :SPECIFIC_LONG: GMT−07:00
   :SPECIFIC_SHORT: GMT−7
   :ISO_BASIC_SHORT: "-07"
   :ISO_BASIC_LOCAL_SHORT: "-07"
@@ -10938,8 +10938,8 @@ MST7MDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-07:00"
   :ISO_EXTENDED_FULL: "-07:00"
   :ISO_EXTENDED_LOCAL_FULL: "-07:00"
-  :ZONE_ID_SHORT: usden
-  :EXEMPLAR_LOCATION: Denveris
+  :ZONE_ID_SHORT: mst7mdt
+  :EXEMPLAR_LOCATION: nežinomas miestas
 Mexico/BajaNorte:
   :offset: -28800000
   :LOCALIZED_GMT: GMT−08:00
@@ -11091,10 +11091,10 @@ PST8PDT:
   :offset: -28800000
   :LOCALIZED_GMT: GMT−08:00
   :LOCALIZED_GMT_SHORT: GMT−8
-  :GENERIC_LOCATION: 'Laikas: Los Andželas'
-  :GENERIC_LONG: Šiaurės Amerikos Ramiojo vandenyno laikas
-  :GENERIC_SHORT: 'Laikas: Los Andželas'
-  :SPECIFIC_LONG: Šiaurės Amerikos Ramiojo vandenyno žiemos laikas
+  :GENERIC_LOCATION: GMT−08:00
+  :GENERIC_LONG: GMT−08:00
+  :GENERIC_SHORT: GMT−8
+  :SPECIFIC_LONG: GMT−08:00
   :SPECIFIC_SHORT: GMT−8
   :ISO_BASIC_SHORT: "-08"
   :ISO_BASIC_LOCAL_SHORT: "-08"
@@ -11106,8 +11106,8 @@ PST8PDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-08:00"
   :ISO_EXTENDED_FULL: "-08:00"
   :ISO_EXTENDED_LOCAL_FULL: "-08:00"
-  :ZONE_ID_SHORT: uslax
-  :EXEMPLAR_LOCATION: Los Andželas
+  :ZONE_ID_SHORT: pst8pdt
+  :EXEMPLAR_LOCATION: nežinomas miestas
 Pacific/Apia:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+14:00
@@ -11428,9 +11428,9 @@ Pacific/Honolulu:
   :LOCALIZED_GMT: GMT−10:00
   :LOCALIZED_GMT_SHORT: GMT−10
   :GENERIC_LOCATION: 'Laikas: Honolulu'
-  :GENERIC_LONG: Havajų–Aleutų žiemos laikas
+  :GENERIC_LONG: Havajų ir Aleutų žiemos laikas
   :GENERIC_SHORT: 'Laikas: Honolulu'
-  :SPECIFIC_LONG: Havajų–Aleutų žiemos laikas
+  :SPECIFIC_LONG: Havajų ir Aleutų žiemos laikas
   :SPECIFIC_SHORT: GMT−10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -11449,9 +11449,9 @@ Pacific/Johnston:
   :LOCALIZED_GMT: GMT−10:00
   :LOCALIZED_GMT_SHORT: GMT−10
   :GENERIC_LOCATION: 'Laikas: Honolulu'
-  :GENERIC_LONG: Havajų–Aleutų žiemos laikas
+  :GENERIC_LONG: Havajų ir Aleutų žiemos laikas
   :GENERIC_SHORT: 'Laikas: Honolulu'
-  :SPECIFIC_LONG: Havajų–Aleutų žiemos laikas
+  :SPECIFIC_LONG: Havajų ir Aleutų žiemos laikas
   :SPECIFIC_SHORT: GMT−10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -12310,9 +12310,9 @@ US/Hawaii:
   :LOCALIZED_GMT: GMT−10:00
   :LOCALIZED_GMT_SHORT: GMT−10
   :GENERIC_LOCATION: 'Laikas: Honolulu'
-  :GENERIC_LONG: Havajų–Aleutų žiemos laikas
+  :GENERIC_LONG: Havajų ir Aleutų žiemos laikas
   :GENERIC_SHORT: 'Laikas: Honolulu'
-  :SPECIFIC_LONG: Havajų–Aleutų žiemos laikas
+  :SPECIFIC_LONG: Havajų ir Aleutų žiemos laikas
   :SPECIFIC_SHORT: GMT−10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"

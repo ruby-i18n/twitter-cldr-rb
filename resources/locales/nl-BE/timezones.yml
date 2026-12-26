@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: tijd in {0}
       :daylight: zomertijd in {0}
@@ -204,8 +204,6 @@
     :Europe/Paris:
       :city: Parijs
     :Europe/London:
-      :long:
-        :daylight: Britse zomertijd
       :city: Londen
     :Europe/Athens:
       :city: Athene
@@ -215,9 +213,6 @@
       :city: Hongkong
     :Europe/Budapest:
       :city: Boedapest
-    :Europe/Dublin:
-      :long:
-        :daylight: Ierse standaardtijd
     :Asia/Jerusalem:
       :city: Jeruzalem
     :Indian/Chagos:
@@ -291,6 +286,14 @@
     :Europe/Vatican:
       :city: Vaticaanstad
   :metazones:
+    :British:
+      :long:
+        :generic: Britse tijd
+        :daylight: Britse zomertijd
+    :Irish:
+      :long:
+        :generic: Ierse tijd
+        :daylight: Ierse standaardtijd
     :Acre:
       :long:
         :generic: Acre-tijd
@@ -316,15 +319,6 @@
         :generic: Alaska-tijd
         :standard: Alaska-standaardtijd
         :daylight: Alaska-zomertijd
-      :short:
-        :generic: AKT
-        :standard: AKST
-        :daylight: AKDT
-    :Almaty:
-      :long:
-        :generic: Alma-Ata-tijd
-        :standard: Alma-Ata-standaardtijd
-        :daylight: Alma-Ata-zomertijd
     :Amazon:
       :long:
         :generic: Amazone-tijd
@@ -335,37 +329,21 @@
         :generic: Central-tijd
         :standard: Central-standaardtijd
         :daylight: Central-zomertijd
-      :short:
-        :generic: CT
-        :standard: CST
-        :daylight: CDT
     :America_Eastern:
       :long:
         :generic: Eastern-tijd
         :standard: Eastern-standaardtijd
         :daylight: Eastern-zomertijd
-      :short:
-        :generic: ET
-        :standard: EST
-        :daylight: EDT
     :America_Mountain:
       :long:
         :generic: Mountain-tijd
         :standard: Mountain-standaardtijd
         :daylight: Mountain-zomertijd
-      :short:
-        :generic: MT
-        :standard: MST
-        :daylight: MDT
     :America_Pacific:
       :long:
         :generic: Pacific-tijd
         :standard: Pacific-standaardtijd
         :daylight: Pacific-zomertijd
-      :short:
-        :generic: PT
-        :standard: PST
-        :daylight: PDT
     :Anadyr:
       :long:
         :generic: Anadyr-tijd
@@ -376,16 +354,6 @@
         :generic: Apia-tijd
         :standard: Apia-standaardtijd
         :daylight: Apia-zomertijd
-    :Aqtau:
-      :long:
-        :generic: Aqtau-tijd
-        :standard: Aqtau-standaardtijd
-        :daylight: Aqtau-zomertijd
-    :Aqtobe:
-      :long:
-        :generic: Aqtöbe-tijd
-        :standard: Aqtöbe-standaardtijd
-        :daylight: Aqtöbe-zomertijd
     :Arabian:
       :long:
         :generic: Arabische tijd
@@ -411,10 +379,6 @@
         :generic: Atlantic-tijd
         :standard: Atlantic-standaardtijd
         :daylight: Atlantic-zomertijd
-      :short:
-        :generic: AT
-        :standard: AST
-        :daylight: ADT
     :Australia_Central:
       :long:
         :generic: Midden-Australische tijd
@@ -608,9 +572,6 @@
         :generic: West-Groenlandse tijd
         :standard: West-Groenlandse standaardtijd
         :daylight: West-Groenlandse zomertijd
-    :Guam:
-      :long:
-        :standard: Guamese standaardtijd
     :Gulf:
       :long:
         :standard: Golf-standaardtijd
@@ -619,18 +580,12 @@
         :standard: Guyaanse tijd
     :Hawaii:
       :long:
-        :standard: Hawaii-Aleoetische standaardtijd
-      :short:
-        :standard: HAST
+        :standard: Hawaii-standaardtijd
     :Hawaii_Aleutian:
       :long:
         :generic: Hawaii-Aleoetische tijd
         :standard: Hawaii-Aleoetische standaardtijd
         :daylight: Hawaii-Aleoetische zomertijd
-      :short:
-        :generic: HAT
-        :standard: HAST
-        :daylight: HADT
     :Hong_Kong:
       :long:
         :generic: Hongkongse tijd
@@ -681,9 +636,9 @@
         :daylight: Japanse zomertijd
     :Kamchatka:
       :long:
-        :generic: Petropavlovsk-Kamtsjatski-tijd
-        :standard: Petropavlovsk-Kamtsjatski-standaardtijd
-        :daylight: Petropavlovsk-Kamtsjatski-zomertijd
+        :generic: Kamtsjatka-tijd
+        :standard: Kamtsjatka-standaardtijd
+        :daylight: Kamtsjatka-zomertijd
     :Kazakhstan:
       :long:
         :standard: Kazachse tijd
@@ -709,9 +664,6 @@
     :Kyrgystan:
       :long:
         :standard: Kirgizische tijd
-    :Lanka:
-      :long:
-        :standard: Lanka-tijd
     :Line_Islands:
       :long:
         :standard: Line-eilandse tijd
@@ -720,11 +672,6 @@
         :generic: Lord Howe-eilandse tijd
         :standard: Lord Howe-eilandse standaardtijd
         :daylight: Lord Howe-eilandse zomertijd
-    :Macau:
-      :long:
-        :generic: Macause tijd
-        :standard: Macause standaardtijd
-        :daylight: Macause zomertijd
     :Magadan:
       :long:
         :generic: Magadan-tijd
@@ -802,9 +749,6 @@
         :generic: Fernando de Noronha-tijd
         :standard: Fernando de Noronha-standaardtijd
         :daylight: Fernando de Noronha-zomertijd
-    :North_Mariana:
-      :long:
-        :standard: Noordelijk Mariaanse tijd
     :Novosibirsk:
       :long:
         :generic: Novosibirsk-tijd
@@ -858,11 +802,6 @@
     :Pyongyang:
       :long:
         :standard: Pyongyang-tijd
-    :Qyzylorda:
-      :long:
-        :generic: Qyzylorda-tijd
-        :standard: Qyzylorda-standaardtijd
-        :daylight: Qyzylorda-zomertijd
     :Reunion:
       :long:
         :standard: Réunionse tijd
@@ -881,9 +820,7 @@
         :daylight: Samara-zomertijd
     :Samoa:
       :long:
-        :generic: Samoaanse tijd
         :standard: Samoaanse standaardtijd
-        :daylight: Samoaanse zomertijd
     :Seychelles:
       :long:
         :standard: Seychelse tijd
@@ -942,6 +879,9 @@
         :generic: Uruguayaanse tijd
         :standard: Uruguayaanse standaardtijd
         :daylight: Uruguayaanse zomertijd
+    :Urumqi:
+      :long:
+        :standard: Ürümqi-tijd
     :Uzbekistan:
       :long:
         :generic: Oezbeekse tijd

@@ -5,10 +5,10 @@
       :generic: "+HH:mm;−HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: 'Laikas: {0}'
       :daylight: 'Vasaros laikas: {0}'
@@ -408,8 +408,6 @@
     :Africa/Libreville:
       :city: Librevilis
     :Europe/London:
-      :long:
-        :daylight: Britanijos vasaros laikas
       :city: Londonas
     :Asia/Tbilisi:
       :city: Tbilisis
@@ -464,8 +462,6 @@
     :Asia/Jayapura:
       :city: Džajapura
     :Europe/Dublin:
-      :long:
-        :daylight: Airijos vasaros laikas
       :city: Dublinas
     :Asia/Jerusalem:
       :city: Jeruzalė
@@ -806,11 +802,19 @@
     :Africa/Harare:
       :city: Hararė
   :metazones:
+    :British:
+      :long:
+        :generic: Britų laikas
+        :daylight: Britanijos vasaros laikas
+    :Irish:
+      :long:
+        :generic: Airijos laikas
+        :daylight: Airijos vasaros laikas
     :Acre:
       :long:
-        :generic: Ako laikas
-        :standard: Ako standartinis laikas
-        :daylight: Ako vasaros laikas
+        :generic: Akrės laikas
+        :standard: Akrės žiemos laikas
+        :daylight: Akrės vasaros laikas
     :Afghanistan:
       :long:
         :standard: Afganistano laikas
@@ -831,11 +835,6 @@
         :generic: Aliaskos laikas
         :standard: Aliaskos žiemos laikas
         :daylight: Aliaskos vasaros laikas
-    :Almaty:
-      :long:
-        :generic: Almatos laikas
-        :standard: Almatos žiemos laikas
-        :daylight: Almatos vasaros laikas
     :Amazon:
       :long:
         :generic: Amazonės laikas
@@ -871,16 +870,6 @@
         :generic: Apijos laikas
         :standard: Apijos žiemos laikas
         :daylight: Apijos vasaros laikas
-    :Aqtau:
-      :long:
-        :generic: Aktau laikas
-        :standard: Aktau žiemos laikas
-        :daylight: Aktau vasaros laikas
-    :Aqtobe:
-      :long:
-        :generic: Aktobės laikas
-        :standard: Aktobės žiemos laikas
-        :daylight: Aktobės vasaros laikas
     :Arabian:
       :long:
         :generic: Arabijos laikas
@@ -1070,6 +1059,11 @@
     :GMT:
       :long:
         :standard: Grinvičo laikas
+    :Greenland:
+      :long:
+        :generic: Grenlandijos laikas
+        :standard: Grenlandijos žiemos laikas
+        :daylight: Grenlandijos vasaros laikas
     :Greenland_Eastern:
       :long:
         :generic: Grenlandijos rytų laikas
@@ -1080,9 +1074,6 @@
         :generic: Grenlandijos vakarų laikas
         :standard: Grenlandijos vakarų žiemos laikas
         :daylight: Grenlandijos vakarų vasaros laikas
-    :Guam:
-      :long:
-        :standard: Guamo laikas
     :Gulf:
       :long:
         :standard: Persijos įlankos laikas
@@ -1091,7 +1082,7 @@
         :standard: Gajanos laikas
     :Hawaii:
       :long:
-        :standard: Havajų–Aleutų žiemos laikas
+        :standard: Havajų ir Aleutų žiemos laikas
     :Hawaii_Aleutian:
       :long:
         :generic: Havajų-Aleutų laikas
@@ -1175,9 +1166,6 @@
     :Kyrgystan:
       :long:
         :standard: Kirgistano laikas
-    :Lanka:
-      :long:
-        :standard: Lankos laikas
     :Line_Islands:
       :long:
         :standard: Laino Salų laikas
@@ -1186,11 +1174,6 @@
         :generic: Lordo Hau laikas
         :standard: Lordo Hau žiemos laikas
         :daylight: Lordo Hau vasaros laikas
-    :Macau:
-      :long:
-        :generic: Makau laikas
-        :standard: Makau žiemos laikas
-        :daylight: Makau vasaros laikas
     :Magadan:
       :long:
         :generic: Magadano laikas
@@ -1268,9 +1251,6 @@
         :generic: Fernando de Noronjos laikas
         :standard: Fernando de Noronjos žiemos laikas
         :daylight: Fernando de Noronjos vasaros laikas
-    :North_Mariana:
-      :long:
-        :standard: Šiaurės Marianos Salų laikas
     :Novosibirsk:
       :long:
         :generic: Novosibirsko laikas
@@ -1324,11 +1304,6 @@
     :Pyongyang:
       :long:
         :standard: Pchenjano laikas
-    :Qyzylorda:
-      :long:
-        :generic: Kyzylordos laikas
-        :standard: Kyzylordos žiemos laikas
-        :daylight: Kyzylordos vasaros laikas
     :Reunion:
       :long:
         :standard: Reunjono laikas
@@ -1347,9 +1322,7 @@
         :daylight: Samaros vasaros laikas
     :Samoa:
       :long:
-        :generic: Samoa laikas
         :standard: Samoa žiemos laikas
-        :daylight: Samoa vasaros laikas
     :Seychelles:
       :long:
         :standard: Seišelių laikas
@@ -1408,6 +1381,9 @@
         :generic: Urugvajaus laikas
         :standard: Urugvajaus žiemos laikas
         :daylight: Urugvajaus vasaros laikas
+    :Urumqi:
+      :long:
+        :standard: Urumčio laikas
     :Uzbekistan:
       :long:
         :generic: Uzbekistano laikas

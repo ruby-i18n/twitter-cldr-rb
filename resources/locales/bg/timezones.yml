@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: Гринуич{0}
-    :gmt_zero_formats:
-      :generic: Гринуич
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}"
       :daylight: "{0} – лятно часово време"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: Либревил
     :Europe/London:
-      :long:
-        :daylight: Британско лятно часово време
       :city: Лондон
     :America/Grenada:
       :city: Гренада
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: Джаяпура
     :Europe/Dublin:
-      :long:
-        :daylight: Ирландско стандартно време
       :city: Дъблин
     :Asia/Jerusalem:
       :city: Йерусалим
@@ -864,6 +860,19 @@
     :Africa/Harare:
       :city: Хараре
   :metazones:
+    :British:
+      :long:
+        :generic: Британско време
+        :daylight: Британско лятно часово време
+    :Irish:
+      :long:
+        :generic: Ирландско време
+        :daylight: Ирландско стандартно време
+    :Acre:
+      :long:
+        :generic: Акра
+        :standard: Акра – стандартно време
+        :daylight: Акра – лятно часово време
     :Afghanistan:
       :long:
         :standard: Афганистанско време
@@ -1105,6 +1114,11 @@
     :GMT:
       :long:
         :standard: Средно гринуичко време
+    :Greenland:
+      :long:
+        :generic: Гренландско време
+        :standard: Гренландско стандартно време
+        :daylight: Гренландско лятно време
     :Greenland_Eastern:
       :long:
         :generic: Източногренландско време
@@ -1123,7 +1137,7 @@
         :standard: Гаяна
     :Hawaii:
       :long:
-        :standard: Хавайско-алеутско стандартно време
+        :standard: Хавайско стандартно време
     :Hawaii_Aleutian:
       :long:
         :generic: Хавайско-алеутско време
@@ -1179,9 +1193,9 @@
         :daylight: Японско лятно часово време
     :Kamchatka:
       :long:
-        :generic: Петропавловск-Камчатски време
-        :standard: Петропавловск-Камчатски стандартно време
-        :daylight: Петропавловск-Камчатски – лятно часово време
+        :generic: Камчатско време
+        :standard: Камчатско стандартно време
+        :daylight: Камчатско лятно време
     :Kazakhstan:
       :long:
         :standard: Казахстанско време
@@ -1358,14 +1372,12 @@
         :daylight: Сахалинско лятно часово време
     :Samara:
       :long:
-        :generic: Самара време
+        :generic: Самарско време
         :standard: Самара – стандартно време
         :daylight: Самара – лятно часово време
     :Samoa:
       :long:
-        :generic: Самоанско време
         :standard: Самоанско стандартно време
-        :daylight: Самоанско лятно часово време
     :Seychelles:
       :long:
         :standard: Сейшели
@@ -1406,6 +1418,11 @@
     :Truk:
       :long:
         :standard: Чуюк
+    :Turkey:
+      :long:
+        :generic: Турско време
+        :standard: Турско стандартно време
+        :daylight: Турско лятно време
     :Turkmenistan:
       :long:
         :generic: Туркменистанско време
@@ -1419,6 +1436,9 @@
         :generic: Уругвайско време
         :standard: Уругвайско стандартно време
         :daylight: Уругвайско лятно часово време
+    :Urumqi:
+      :long:
+        :standard: Урумчи
     :Uzbekistan:
       :long:
         :generic: Узбекистанско време

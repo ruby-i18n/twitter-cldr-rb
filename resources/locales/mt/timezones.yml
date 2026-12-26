@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: Ħin ta’ {0}
       :daylight: "{0} (+1)"
@@ -222,6 +222,12 @@
     :Europe/Vatican:
       :city: il-Belt tal-Vatikan
   :metazones:
+    :British:
+      :long:
+        :standard: Greenwich Mean Time
+    :Irish:
+      :long:
+        :standard: Greenwich Mean Time
     :Europe_Central:
       :long:
         :generic: Ħin Ċentrali Ewropew

@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: Ώρα ({0})
       :daylight: Θερινή ώρα ({0})
@@ -168,7 +168,7 @@
     :Pacific/Honolulu:
       :city: Χονολουλού
     :Etc/Unknown:
-      :city: Άγνωστη πόλη
+      :city: Άγνωστη τοποθεσία
     :Europe/Andorra:
       :city: Ανδόρα
     :Asia/Dubai:
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: Λιμπρεβίλ
     :Europe/London:
-      :long:
-        :daylight: Θερινή ώρα Βρετανίας
       :city: Λονδίνο
     :America/Grenada:
       :city: Γρενάδα
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: Τζαγιαπούρα
     :Europe/Dublin:
-      :long:
-        :daylight: Χειμερινή ώρα Ιρλανδίας
       :city: Δουβλίνο
     :Asia/Jerusalem:
       :city: Ιερουσαλήμ
@@ -864,6 +860,14 @@
     :Africa/Harare:
       :city: Χαράρε
   :metazones:
+    :British:
+      :long:
+        :generic: Ώρα Βρετανίας
+        :daylight: Θερινή ώρα Βρετανίας
+    :Irish:
+      :long:
+        :generic: Ώρα Ιρλανδίας
+        :daylight: Χειμερινή ώρα Ιρλανδίας
     :Acre:
       :long:
         :generic: Ώρα Άκρε
@@ -1122,6 +1126,11 @@
     :GMT:
       :long:
         :standard: Μέση ώρα Γκρίνουιτς
+    :Greenland:
+      :long:
+        :generic: Ώρα Γροιλανδίας
+        :standard: Χειμερινή ώρα Γροιλανδίας
+        :daylight: Θερινή ώρα Γροιλανδίας
     :Greenland_Eastern:
       :long:
         :generic: Ώρα Ανατολικής Γροιλανδίας
@@ -1132,9 +1141,6 @@
         :generic: Ώρα Δυτικής Γροιλανδίας
         :standard: Χειμερινή ώρα Δυτικής Γροιλανδίας
         :daylight: Θερινή ώρα Δυτικής Γροιλανδίας
-    :Guam:
-      :long:
-        :standard: Ώρα Γκουάμ
     :Gulf:
       :long:
         :standard: Ώρα Κόλπου
@@ -1143,7 +1149,7 @@
         :standard: Ώρα Γουιάνας
     :Hawaii:
       :long:
-        :standard: Χειμερινή ώρα Χαβάης-Αλεούτιων Νήσων
+        :standard: Χειμερινή ώρα Χαβάης
     :Hawaii_Aleutian:
       :long:
         :generic: Ώρα Χαβάης-Αλεούτιων Νήσων
@@ -1200,8 +1206,8 @@
     :Kamchatka:
       :long:
         :generic: Ώρα Καμτσάτκα
-        :standard: Χειμερινή ώρα Πετροπαβλόβσκ-Καμτσάτσκι
-        :daylight: Θερινή ώρα Πετροπαβλόβσκ-Καμτσάτσκι
+        :standard: Χειμερινή ώρα Πετροπαβλόβσκ-Καμτσάτκα
+        :daylight: Θερινή ώρα Πετροπαβλόβσκ-Καμτσάτκα
     :Kazakhstan:
       :long:
         :standard: Ώρα Καζακστάν
@@ -1235,11 +1241,6 @@
         :generic: Ώρα Λορντ Χάου
         :standard: Χειμερινή ώρα Λορντ Χάου
         :daylight: Θερινή ώρα Λορντ Χάου
-    :Macau:
-      :long:
-        :generic: Ώρα Μακάο
-        :standard: Χειμερινή ώρα Μακάο
-        :daylight: Θερινή ώρα Μακάο
     :Magadan:
       :long:
         :generic: Ώρα Μαγκαντάν
@@ -1317,9 +1318,6 @@
         :generic: Ώρα Φερνάρντο ντε Νορόνια
         :standard: Χειμερινή ώρα Φερνάρντο ντε Νορόνια
         :daylight: Θερινή ώρα Φερνάρντο ντε Νορόνια
-    :North_Mariana:
-      :long:
-        :standard: Ώρα Νησιών Βόρειες Μαριάνες
     :Novosibirsk:
       :long:
         :generic: Ώρα Νοβοσιμπίρσκ
@@ -1386,14 +1384,12 @@
         :daylight: Θερινή ώρα Σαχαλίνης
     :Samara:
       :long:
-        :generic: Ώρα Σάμαρας
-        :standard: Χειμερινή ώρα Σάμαρας
+        :generic: Ώρα Σαμάρας
+        :standard: Χειμερινή ώρα Σαμάρας
         :daylight: Θερινή ώρα Σαμάρας
     :Samoa:
       :long:
-        :generic: Ώρα Σαμόα
         :standard: Χειμερινή ώρα Σαμόα
-        :daylight: Θερινή ώρα Σαμόα
     :Seychelles:
       :long:
         :standard: Ώρα Σεϋχελλών
@@ -1452,6 +1448,9 @@
         :generic: Ώρα Ουρουγουάης
         :standard: Χειμερινή ώρα Ουρουγουάης
         :daylight: Θερινή ώρα Ουρουγουάης
+    :Urumqi:
+      :long:
+        :standard: Ώρα Ουρουμτσί
     :Uzbekistan:
       :long:
         :generic: Ώρα Ουζμπεκιστάν

@@ -2079,7 +2079,7 @@ America/Costa_Rica:
   :ZONE_ID_SHORT: crsjo
   :EXEMPLAR_LOCATION: Costa Rica
 America/Coyhaique:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: 'hora de: Coihaique'
@@ -3948,13 +3948,13 @@ America/Puerto_Rico:
   :ZONE_ID_SHORT: prsju
   :EXEMPLAR_LOCATION: Porto Rico
 America/Punta_Arenas:
-  :offset: -10800000
+  :offset: -14400000
   :LOCALIZED_GMT: GMT-03:00
   :LOCALIZED_GMT_SHORT: GMT-3
   :GENERIC_LOCATION: 'hora de: Punta Arenas'
-  :GENERIC_LONG: 'hora de: Punta Arenas'
+  :GENERIC_LONG: hora de Chile
   :GENERIC_SHORT: 'hora de: Punta Arenas'
-  :SPECIFIC_LONG: GMT-03:00
+  :SPECIFIC_LONG: hora de verán de Chile
   :SPECIFIC_SHORT: GMT-3
   :ISO_BASIC_SHORT: "-03"
   :ISO_BASIC_LOCAL_SHORT: "-03"
@@ -5023,9 +5023,9 @@ Asia/Anadyr:
   :LOCALIZED_GMT: GMT+12:00
   :LOCALIZED_GMT_SHORT: GMT+12
   :GENERIC_LOCATION: 'hora de: Anadyr'
-  :GENERIC_LONG: Horario estándar de Petropávlovsk-Kamchatski
+  :GENERIC_LONG: hora estándar de Kamchatka
   :GENERIC_SHORT: 'hora de: Anadyr'
-  :SPECIFIC_LONG: Horario estándar de Petropávlovsk-Kamchatski
+  :SPECIFIC_LONG: hora estándar de Kamchatka
   :SPECIFIC_SHORT: GMT+12
   :ISO_BASIC_SHORT: "+12"
   :ISO_BASIC_LOCAL_SHORT: "+12"
@@ -5737,9 +5737,9 @@ Asia/Istanbul:
   :LOCALIZED_GMT: GMT+03:00
   :LOCALIZED_GMT_SHORT: GMT+3
   :GENERIC_LOCATION: 'hora de: Turquía'
-  :GENERIC_LONG: 'hora de: Turquía'
+  :GENERIC_LONG: hora estándar de Turquía
   :GENERIC_SHORT: 'hora de: Turquía'
-  :SPECIFIC_LONG: GMT+03:00
+  :SPECIFIC_LONG: hora estándar de Turquía
   :SPECIFIC_SHORT: GMT+3
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
@@ -5842,9 +5842,9 @@ Asia/Kamchatka:
   :LOCALIZED_GMT: GMT+12:00
   :LOCALIZED_GMT_SHORT: GMT+12
   :GENERIC_LOCATION: 'hora de: Kamchatka'
-  :GENERIC_LONG: Horario estándar de Petropávlovsk-Kamchatski
+  :GENERIC_LONG: hora estándar de Kamchatka
   :GENERIC_SHORT: 'hora de: Kamchatka'
-  :SPECIFIC_LONG: Horario estándar de Petropávlovsk-Kamchatski
+  :SPECIFIC_LONG: hora estándar de Kamchatka
   :SPECIFIC_SHORT: GMT+12
   :ISO_BASIC_SHORT: "+12"
   :ISO_BASIC_LOCAL_SHORT: "+12"
@@ -5884,9 +5884,9 @@ Asia/Kashgar:
   :LOCALIZED_GMT: GMT+06:00
   :LOCALIZED_GMT_SHORT: GMT+6
   :GENERIC_LOCATION: 'hora de: Ürümqi'
-  :GENERIC_LONG: 'hora de: Ürümqi'
+  :GENERIC_LONG: hora de Ürümqi
   :GENERIC_SHORT: 'hora de: Ürümqi'
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: hora de Ürümqi
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -6871,9 +6871,9 @@ Asia/Urumqi:
   :LOCALIZED_GMT: GMT+06:00
   :LOCALIZED_GMT_SHORT: GMT+6
   :GENERIC_LOCATION: 'hora de: Ürümqi'
-  :GENERIC_LONG: 'hora de: Ürümqi'
+  :GENERIC_LONG: hora de Ürümqi
   :GENERIC_SHORT: 'hora de: Ürümqi'
-  :SPECIFIC_LONG: GMT+06:00
+  :SPECIFIC_LONG: hora de Ürümqi
   :SPECIFIC_SHORT: GMT+6
   :ISO_BASIC_SHORT: "+06"
   :ISO_BASIC_LOCAL_SHORT: "+06"
@@ -7878,10 +7878,10 @@ CST6CDT:
   :offset: -21600000
   :LOCALIZED_GMT: GMT-06:00
   :LOCALIZED_GMT_SHORT: GMT-6
-  :GENERIC_LOCATION: 'hora de: Chicago'
-  :GENERIC_LONG: hora central, Norteamérica
-  :GENERIC_SHORT: 'hora de: Chicago'
-  :SPECIFIC_LONG: hora estándar central, Norteamérica
+  :GENERIC_LOCATION: GMT-06:00
+  :GENERIC_LONG: GMT-06:00
+  :GENERIC_SHORT: GMT-6
+  :SPECIFIC_LONG: GMT-06:00
   :SPECIFIC_SHORT: GMT-6
   :ISO_BASIC_SHORT: "-06"
   :ISO_BASIC_LOCAL_SHORT: "-06"
@@ -7893,8 +7893,8 @@ CST6CDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-06:00"
   :ISO_EXTENDED_FULL: "-06:00"
   :ISO_EXTENDED_LOCAL_FULL: "-06:00"
-  :ZONE_ID_SHORT: uschi
-  :EXEMPLAR_LOCATION: Chicago
+  :ZONE_ID_SHORT: cst6cdt
+  :EXEMPLAR_LOCATION: cidade descoñecida
 Canada/Atlantic:
   :offset: -14400000
   :LOCALIZED_GMT: GMT-04:00
@@ -8172,10 +8172,10 @@ EST5EDT:
   :offset: -18000000
   :LOCALIZED_GMT: GMT-05:00
   :LOCALIZED_GMT_SHORT: GMT-5
-  :GENERIC_LOCATION: 'hora de: Nova York'
-  :GENERIC_LONG: hora do leste, América do Norte
-  :GENERIC_SHORT: 'hora de: Nova York'
-  :SPECIFIC_LONG: hora estándar do leste, América do Norte
+  :GENERIC_LOCATION: GMT-05:00
+  :GENERIC_LONG: GMT-05:00
+  :GENERIC_SHORT: GMT-5
+  :SPECIFIC_LONG: GMT-05:00
   :SPECIFIC_SHORT: GMT-5
   :ISO_BASIC_SHORT: "-05"
   :ISO_BASIC_LOCAL_SHORT: "-05"
@@ -8187,8 +8187,8 @@ EST5EDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-05:00"
   :ISO_EXTENDED_FULL: "-05:00"
   :ISO_EXTENDED_LOCAL_FULL: "-05:00"
-  :ZONE_ID_SHORT: usnyc
-  :EXEMPLAR_LOCATION: Nova York
+  :ZONE_ID_SHORT: est5edt
+  :EXEMPLAR_LOCATION: cidade descoñecida
 Egypt:
   :offset: 7200000
   :LOCALIZED_GMT: GMT+02:00
@@ -8215,10 +8215,10 @@ Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'hora de: Irlanda'
-  :GENERIC_LONG: 'hora de: Irlanda'
+  :GENERIC_LONG: hora irlandesa
   :GENERIC_SHORT: 'hora de: Irlanda'
-  :SPECIFIC_LONG: hora do meridiano de Greenwich
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9013,9 +9013,9 @@ Europe/Astrakhan:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: 'hora de: Astrakán'
-  :GENERIC_LONG: Horario estándar de Samara
+  :GENERIC_LONG: hora estándar de Samara
   :GENERIC_SHORT: 'hora de: Astrakán'
-  :SPECIFIC_LONG: Horario estándar de Samara
+  :SPECIFIC_LONG: hora estándar de Samara
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -9055,10 +9055,10 @@ Europe/Belfast:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'hora de: Reino Unido'
-  :GENERIC_LONG: 'hora de: Reino Unido'
+  :GENERIC_LONG: hora británica
   :GENERIC_SHORT: 'hora de: Reino Unido'
-  :SPECIFIC_LONG: hora do meridiano de Greenwich
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9265,10 +9265,10 @@ Europe/Dublin:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'hora de: Irlanda'
-  :GENERIC_LONG: 'hora de: Irlanda'
+  :GENERIC_LONG: hora irlandesa
   :GENERIC_SHORT: 'hora de: Irlanda'
-  :SPECIFIC_LONG: hora do meridiano de Greenwich
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9307,10 +9307,10 @@ Europe/Guernsey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'hora de: Guernsey'
-  :GENERIC_LONG: 'hora de: Guernsey'
+  :GENERIC_LONG: hora británica
   :GENERIC_SHORT: 'hora de: Guernsey'
-  :SPECIFIC_LONG: hora do meridiano de Greenwich
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9349,10 +9349,10 @@ Europe/Isle_of_Man:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'hora de: Illa de Man'
-  :GENERIC_LONG: 'hora de: Illa de Man'
+  :GENERIC_LONG: hora británica
   :GENERIC_SHORT: 'hora de: Illa de Man'
-  :SPECIFIC_LONG: hora do meridiano de Greenwich
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9370,9 +9370,9 @@ Europe/Istanbul:
   :LOCALIZED_GMT: GMT+03:00
   :LOCALIZED_GMT_SHORT: GMT+3
   :GENERIC_LOCATION: 'hora de: Turquía'
-  :GENERIC_LONG: 'hora de: Turquía'
+  :GENERIC_LONG: hora estándar de Turquía
   :GENERIC_SHORT: 'hora de: Turquía'
-  :SPECIFIC_LONG: GMT+03:00
+  :SPECIFIC_LONG: hora estándar de Turquía
   :SPECIFIC_SHORT: GMT+3
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
@@ -9391,10 +9391,10 @@ Europe/Jersey:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'hora de: Jersey'
-  :GENERIC_LONG: 'hora de: Jersey'
+  :GENERIC_LONG: hora británica
   :GENERIC_SHORT: 'hora de: Jersey'
-  :SPECIFIC_LONG: hora do meridiano de Greenwich
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9538,10 +9538,10 @@ Europe/London:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'hora de: Reino Unido'
-  :GENERIC_LONG: 'hora de: Reino Unido'
+  :GENERIC_LONG: hora británica
   :GENERIC_SHORT: 'hora de: Reino Unido'
-  :SPECIFIC_LONG: hora do meridiano de Greenwich
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -9853,9 +9853,9 @@ Europe/Samara:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: 'hora de: Samara'
-  :GENERIC_LONG: Horario estándar de Samara
+  :GENERIC_LONG: hora estándar de Samara
   :GENERIC_SHORT: 'hora de: Samara'
-  :SPECIFIC_LONG: Horario estándar de Samara
+  :SPECIFIC_LONG: hora estándar de Samara
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -9916,9 +9916,9 @@ Europe/Saratov:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: 'hora de: Saratov'
-  :GENERIC_LONG: Horario estándar de Samara
+  :GENERIC_LONG: hora estándar de Samara
   :GENERIC_SHORT: 'hora de: Saratov'
-  :SPECIFIC_LONG: Horario estándar de Samara
+  :SPECIFIC_LONG: hora estándar de Samara
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -10084,9 +10084,9 @@ Europe/Ulyanovsk:
   :LOCALIZED_GMT: GMT+04:00
   :LOCALIZED_GMT_SHORT: GMT+4
   :GENERIC_LOCATION: 'hora de: Ulianovsk'
-  :GENERIC_LONG: Horario estándar de Samara
+  :GENERIC_LONG: hora estándar de Samara
   :GENERIC_SHORT: 'hora de: Ulianovsk'
-  :SPECIFIC_LONG: Horario estándar de Samara
+  :SPECIFIC_LONG: hora estándar de Samara
   :SPECIFIC_SHORT: GMT+4
   :ISO_BASIC_SHORT: "+04"
   :ISO_BASIC_LOCAL_SHORT: "+04"
@@ -10315,10 +10315,10 @@ GB:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'hora de: Reino Unido'
-  :GENERIC_LONG: 'hora de: Reino Unido'
+  :GENERIC_LONG: hora británica
   :GENERIC_SHORT: 'hora de: Reino Unido'
-  :SPECIFIC_LONG: hora do meridiano de Greenwich
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -10336,10 +10336,10 @@ GB-Eire:
   :LOCALIZED_GMT: GMT+00:00
   :LOCALIZED_GMT_SHORT: GMT+0
   :GENERIC_LOCATION: 'hora de: Reino Unido'
-  :GENERIC_LONG: 'hora de: Reino Unido'
+  :GENERIC_LONG: hora británica
   :GENERIC_SHORT: 'hora de: Reino Unido'
-  :SPECIFIC_LONG: hora do meridiano de Greenwich
-  :SPECIFIC_SHORT: GMT
+  :SPECIFIC_LONG: GMT+00:00
+  :SPECIFIC_SHORT: GMT+0
   :ISO_BASIC_SHORT: Z
   :ISO_BASIC_LOCAL_SHORT: "+00"
   :ISO_BASIC_FIXED: Z
@@ -10462,9 +10462,9 @@ HST:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: 'hora de: Honolulú'
-  :GENERIC_LONG: hora estándar de Hawai-illas Aleutianas
+  :GENERIC_LONG: hora de Hawai
   :GENERIC_SHORT: 'hora de: Honolulú'
-  :SPECIFIC_LONG: hora estándar de Hawai-illas Aleutianas
+  :SPECIFIC_LONG: hora de Hawai
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -10923,10 +10923,10 @@ MST7MDT:
   :offset: -25200000
   :LOCALIZED_GMT: GMT-07:00
   :LOCALIZED_GMT_SHORT: GMT-7
-  :GENERIC_LOCATION: 'hora de: Denver'
-  :GENERIC_LONG: hora da montaña, América do Norte
-  :GENERIC_SHORT: 'hora de: Denver'
-  :SPECIFIC_LONG: hora estándar da montaña, América do Norte
+  :GENERIC_LOCATION: GMT-07:00
+  :GENERIC_LONG: GMT-07:00
+  :GENERIC_SHORT: GMT-7
+  :SPECIFIC_LONG: GMT-07:00
   :SPECIFIC_SHORT: GMT-7
   :ISO_BASIC_SHORT: "-07"
   :ISO_BASIC_LOCAL_SHORT: "-07"
@@ -10938,8 +10938,8 @@ MST7MDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-07:00"
   :ISO_EXTENDED_FULL: "-07:00"
   :ISO_EXTENDED_LOCAL_FULL: "-07:00"
-  :ZONE_ID_SHORT: usden
-  :EXEMPLAR_LOCATION: Denver
+  :ZONE_ID_SHORT: mst7mdt
+  :EXEMPLAR_LOCATION: cidade descoñecida
 Mexico/BajaNorte:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
@@ -11091,10 +11091,10 @@ PST8PDT:
   :offset: -28800000
   :LOCALIZED_GMT: GMT-08:00
   :LOCALIZED_GMT_SHORT: GMT-8
-  :GENERIC_LOCATION: 'hora de: Os Ánxeles'
-  :GENERIC_LONG: hora do Pacífico, América do Norte
-  :GENERIC_SHORT: 'hora de: Os Ánxeles'
-  :SPECIFIC_LONG: hora estándar do Pacífico, América do Norte
+  :GENERIC_LOCATION: GMT-08:00
+  :GENERIC_LONG: GMT-08:00
+  :GENERIC_SHORT: GMT-8
+  :SPECIFIC_LONG: GMT-08:00
   :SPECIFIC_SHORT: GMT-8
   :ISO_BASIC_SHORT: "-08"
   :ISO_BASIC_LOCAL_SHORT: "-08"
@@ -11106,8 +11106,8 @@ PST8PDT:
   :ISO_EXTENDED_LOCAL_FIXED: "-08:00"
   :ISO_EXTENDED_FULL: "-08:00"
   :ISO_EXTENDED_LOCAL_FULL: "-08:00"
-  :ZONE_ID_SHORT: uslax
-  :EXEMPLAR_LOCATION: Os Ánxeles
+  :ZONE_ID_SHORT: pst8pdt
+  :EXEMPLAR_LOCATION: cidade descoñecida
 Pacific/Apia:
   :offset: 46800000
   :LOCALIZED_GMT: GMT+14:00
@@ -11428,9 +11428,9 @@ Pacific/Honolulu:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: 'hora de: Honolulú'
-  :GENERIC_LONG: hora estándar de Hawai-illas Aleutianas
+  :GENERIC_LONG: hora de Hawai
   :GENERIC_SHORT: 'hora de: Honolulú'
-  :SPECIFIC_LONG: hora estándar de Hawai-illas Aleutianas
+  :SPECIFIC_LONG: hora de Hawai
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -11449,9 +11449,9 @@ Pacific/Johnston:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: 'hora de: Honolulú'
-  :GENERIC_LONG: hora estándar de Hawai-illas Aleutianas
+  :GENERIC_LONG: hora de Hawai
   :GENERIC_SHORT: 'hora de: Honolulú'
-  :SPECIFIC_LONG: hora estándar de Hawai-illas Aleutianas
+  :SPECIFIC_LONG: hora de Hawai
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"
@@ -12142,9 +12142,9 @@ Turkey:
   :LOCALIZED_GMT: GMT+03:00
   :LOCALIZED_GMT_SHORT: GMT+3
   :GENERIC_LOCATION: 'hora de: Turquía'
-  :GENERIC_LONG: 'hora de: Turquía'
+  :GENERIC_LONG: hora estándar de Turquía
   :GENERIC_SHORT: 'hora de: Turquía'
-  :SPECIFIC_LONG: GMT+03:00
+  :SPECIFIC_LONG: hora estándar de Turquía
   :SPECIFIC_SHORT: GMT+3
   :ISO_BASIC_SHORT: "+03"
   :ISO_BASIC_LOCAL_SHORT: "+03"
@@ -12310,9 +12310,9 @@ US/Hawaii:
   :LOCALIZED_GMT: GMT-10:00
   :LOCALIZED_GMT_SHORT: GMT-10
   :GENERIC_LOCATION: 'hora de: Honolulú'
-  :GENERIC_LONG: hora estándar de Hawai-illas Aleutianas
+  :GENERIC_LONG: hora de Hawai
   :GENERIC_SHORT: 'hora de: Honolulú'
-  :SPECIFIC_LONG: hora estándar de Hawai-illas Aleutianas
+  :SPECIFIC_LONG: hora de Hawai
   :SPECIFIC_SHORT: GMT-10
   :ISO_BASIC_SHORT: "-10"
   :ISO_BASIC_LOCAL_SHORT: "-10"

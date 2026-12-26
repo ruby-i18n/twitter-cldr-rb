@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}时间"
       :daylight: "{0}夏令时间"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: 利伯维尔
     :Europe/London:
-      :long:
-        :daylight: 英国夏令时间
       :city: 伦敦
     :America/Grenada:
       :city: 格林纳达
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: 查亚普拉
     :Europe/Dublin:
-      :long:
-        :daylight: 爱尔兰标准时间
       :city: 都柏林
     :Asia/Jerusalem:
       :city: 耶路撒冷
@@ -864,6 +860,14 @@
     :Africa/Harare:
       :city: 哈拉雷
   :metazones:
+    :British:
+      :long:
+        :generic: 英国时间
+        :daylight: 英国夏令时间
+    :Irish:
+      :long:
+        :generic: 爱尔兰时间
+        :daylight: 爱尔兰标准时间
     :Acre:
       :long:
         :generic: 阿克里时间
@@ -889,11 +893,6 @@
         :generic: 阿拉斯加时间
         :standard: 阿拉斯加标准时间
         :daylight: 阿拉斯加夏令时间
-    :Almaty:
-      :long:
-        :generic: 阿拉木图时间
-        :standard: 阿拉木图标准时间
-        :daylight: 阿拉木图夏令时间
     :Amazon:
       :long:
         :generic: 亚马逊时间
@@ -929,16 +928,6 @@
         :generic: 阿皮亚时间
         :standard: 阿皮亚标准时间
         :daylight: 阿皮亚夏令时间
-    :Aqtau:
-      :long:
-        :generic: 阿克套时间
-        :standard: 阿克套标准时间
-        :daylight: 阿克套夏令时间
-    :Aqtobe:
-      :long:
-        :generic: 阿克托别时间
-        :standard: 阿克托别标准时间
-        :daylight: 阿克托别夏令时间
     :Arabian:
       :long:
         :generic: 阿拉伯时间
@@ -1128,6 +1117,11 @@
     :GMT:
       :long:
         :standard: 格林尼治标准时间
+    :Greenland:
+      :long:
+        :generic: 格陵兰岛时间
+        :standard: 格陵兰岛标准时间
+        :daylight: 格陵兰岛夏令时间
     :Greenland_Eastern:
       :long:
         :generic: 格陵兰岛东部时间
@@ -1138,9 +1132,6 @@
         :generic: 格陵兰岛西部时间
         :standard: 格陵兰岛西部标准时间
         :daylight: 格陵兰岛西部夏令时间
-    :Guam:
-      :long:
-        :standard: 关岛时间
     :Gulf:
       :long:
         :standard: 海湾标准时间
@@ -1149,7 +1140,7 @@
         :standard: 圭亚那时间
     :Hawaii:
       :long:
-        :standard: 夏威夷-阿留申标准时间
+        :standard: 夏威夷-阿留申标准时
     :Hawaii_Aleutian:
       :long:
         :generic: 夏威夷-阿留申时间
@@ -1233,9 +1224,6 @@
     :Kyrgystan:
       :long:
         :standard: 吉尔吉斯斯坦时间
-    :Lanka:
-      :long:
-        :standard: 兰卡时间
     :Line_Islands:
       :long:
         :standard: 莱恩群岛时间
@@ -1244,11 +1232,6 @@
         :generic: 豪勋爵岛时间
         :standard: 豪勋爵岛标准时间
         :daylight: 豪勋爵岛夏令时间
-    :Macau:
-      :long:
-        :generic: 澳门时间
-        :standard: 澳门标准时间
-        :daylight: 澳门夏令时间
     :Magadan:
       :long:
         :generic: 马加丹时间
@@ -1326,9 +1309,6 @@
         :generic: 费尔南多-迪诺罗尼亚岛时间
         :standard: 费尔南多-迪诺罗尼亚岛标准时间
         :daylight: 费尔南多-迪诺罗尼亚岛夏令时间
-    :North_Mariana:
-      :long:
-        :standard: 北马里亚纳群岛时间
     :Novosibirsk:
       :long:
         :generic: 新西伯利亚时间
@@ -1382,11 +1362,6 @@
     :Pyongyang:
       :long:
         :standard: 平壤时间
-    :Qyzylorda:
-      :long:
-        :generic: 克孜洛尔达时间
-        :standard: 克孜洛尔达标准时间
-        :daylight: 克孜洛尔达夏令时间
     :Reunion:
       :long:
         :standard: 留尼汪时间
@@ -1405,9 +1380,7 @@
         :daylight: 萨马拉夏令时间
     :Samoa:
       :long:
-        :generic: 萨摩亚时间
         :standard: 萨摩亚标准时间
-        :daylight: 萨摩亚夏令时间
     :Seychelles:
       :long:
         :standard: 塞舌尔时间
@@ -1466,6 +1439,9 @@
         :generic: 乌拉圭时间
         :standard: 乌拉圭标准时间
         :daylight: 乌拉圭夏令时间
+    :Urumqi:
+      :long:
+        :standard: 乌鲁木齐时间
     :Uzbekistan:
       :long:
         :generic: 乌兹别克斯坦时间

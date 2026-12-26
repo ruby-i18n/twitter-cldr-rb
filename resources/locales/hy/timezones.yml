@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}"
       :daylight: "{0} (+1)"
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: Լիբրևիլ
     :Europe/London:
-      :long:
-        :daylight: Բրիտանական ամառային ժամանակ
       :city: Լոնդոն
     :America/Grenada:
       :city: Գրենադա
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: Ջայպուրա
     :Europe/Dublin:
-      :long:
-        :daylight: Իռլանդական ստանդարտ ժամանակ
       :city: Դուբլին
     :Asia/Jerusalem:
       :city: Երուսաղեմ
@@ -864,6 +860,19 @@
     :Africa/Harare:
       :city: Հարարե
   :metazones:
+    :British:
+      :long:
+        :generic: Բրիտանական ժամանակ
+        :daylight: Բրիտանական ամառային ժամանակ
+    :Irish:
+      :long:
+        :generic: Իռլանդական ժամանակ
+        :daylight: Իռլանդական ստանդարտ ժամանակ
+    :Acre:
+      :long:
+        :generic: Ակրիի ժամանակ
+        :standard: Ակրիի ստանդարտ ժամանակ
+        :daylight: Ակրիի ամառային ժամանակ
     :Afghanistan:
       :long:
         :standard: Աֆղանստանի ժամանակ
@@ -1100,6 +1109,11 @@
     :GMT:
       :long:
         :standard: Գրինվիչի ժամանակ
+    :Greenland:
+      :long:
+        :generic: Գրենլանդիայի ժամանակ
+        :standard: Գրենլանդիայի ստանդարտ ժամանակ
+        :daylight: Գրենլանդիայի ամառային ժամանակ
     :Greenland_Eastern:
       :long:
         :generic: Արևելյան Գրենլանդիայի ժամանակ
@@ -1118,7 +1132,7 @@
         :standard: Գայանայի ժամանակ
     :Hawaii:
       :long:
-        :standard: Հավայան-ալեության ստանդարտ ժամանակ
+        :standard: Հավայան ժամանակ
     :Hawaii_Aleutian:
       :long:
         :generic: Հավայան-ալեության ժամանակ
@@ -1172,6 +1186,11 @@
         :generic: Ճապոնիայի ժամանակ
         :standard: Ճապոնիայի ստանդարտ ժամանակ
         :daylight: Ճապոնիայի ամառային ժամանակ
+    :Kamchatka:
+      :long:
+        :generic: Կամչատկայի ժամանակ
+        :standard: Կամչատկայի ստանդարտ ժամանակ
+        :daylight: Կամչատկայի ամառային ժամանակ
     :Kazakhstan:
       :long:
         :standard: Ղազախստանի ժամանակ
@@ -1346,11 +1365,14 @@
         :generic: Սախալինի ժամանակ
         :standard: Սախալինի ստանդարտ ժամանակ
         :daylight: Սախալինի ամառային ժամանակ
+    :Samara:
+      :long:
+        :generic: Սամարայի ժամանակ
+        :standard: Սամարայի ստանդարտ ժամանակ
+        :daylight: Սամարայի ամառային ժամանակ
     :Samoa:
       :long:
-        :generic: Սամոայի ժամանակ
         :standard: Սամոայի ստանդարտ ժամանակ
-        :daylight: Սամոայի ամառային ժամանակ
     :Seychelles:
       :long:
         :standard: Սեյշելյան կղզիների ժամանակ
@@ -1391,6 +1413,11 @@
     :Truk:
       :long:
         :standard: Տրուկի ժամանակ
+    :Turkey:
+      :long:
+        :generic: Թուրքիայի ժամանակ
+        :standard: Թուրքիայի ստանդարտ ժամանակ
+        :daylight: Թուրքիայի ամառային ժամանակ
     :Turkmenistan:
       :long:
         :generic: Թուրքմենստանի ժամանակ
@@ -1404,6 +1431,9 @@
         :generic: Ուրուգվայի ժամանակ
         :standard: Ուրուգվայի ստանդարտ ժամանակ
         :daylight: Ուրուգվայի ամառային ժամանակ
+    :Urumqi:
+      :long:
+        :standard: Ուրումչիի ժամանակ
     :Uzbekistan:
       :long:
         :generic: Ուզբեկստանի ժամանակ

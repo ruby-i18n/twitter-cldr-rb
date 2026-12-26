@@ -5,10 +5,10 @@
       :generic: "+HH:mm; -HH:mm"
     :gmt_formats:
       :generic: GMT {0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0}"
       :daylight: "{0}, ljetno vrijeme"
@@ -227,9 +227,6 @@
       :city: Fidži
     :Europe/Paris:
       :city: Pariz
-    :Europe/London:
-      :long:
-        :daylight: Britansko ljetno vrijeme
     :Europe/Guernsey:
       :city: Gernzi
     :America/Guadeloupe:
@@ -247,8 +244,6 @@
     :Asia/Jayapura:
       :city: Džajapura
     :Europe/Dublin:
-      :long:
-        :daylight: Irsko standardno vrijeme
       :city: Dablin
     :Asia/Jerusalem:
       :city: Jeruzalem
@@ -383,6 +378,14 @@
     :Europe/Vatican:
       :city: Vatikan
   :metazones:
+    :British:
+      :long:
+        :generic: Britansko vrijeme
+        :daylight: Britansko ljetno vrijeme
+    :Irish:
+      :long:
+        :generic: Irsko vrijeme
+        :daylight: Irsko standardno vrijeme
     :Acre:
       :long:
         :generic: Acre vreme
@@ -408,11 +411,6 @@
         :generic: Aljaskansko vrijeme
         :standard: Aljaskansko standardno vrijeme
         :daylight: Aljaskansko ljetno vrijeme
-    :Almaty:
-      :long:
-        :generic: Almatu vreme
-        :standard: Almatu standardno vreme
-        :daylight: Almatu letnje računanje vremena
     :Amazon:
       :long:
         :generic: Amazonsko vrijeme
@@ -448,16 +446,6 @@
         :generic: Apijsko vrijeme
         :standard: Apijsko standardno vrijeme
         :daylight: Apijsko ljetno vrijeme
-    :Aqtau:
-      :long:
-        :generic: Akvtau vreme
-        :standard: Akvtau standardno vreme
-        :daylight: Akvtau letnje računanje vremena
-    :Aqtobe:
-      :long:
-        :generic: Akvtobe vreme
-        :standard: Akvtobe standardno vreme
-        :daylight: Akvtobe letnje računanje vremena
     :Arabian:
       :long:
         :generic: Arabijsko vrijeme
@@ -658,6 +646,11 @@
         :standard: Griničko vrijeme
       :short:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: Grenlandsko vrijeme
+        :standard: Grenlandsko standardno vrijeme
+        :daylight: Grenlandsko ljetno vrijeme
     :Greenland_Eastern:
       :long:
         :generic: Istočnogrenlandsko vrijeme
@@ -668,9 +661,6 @@
         :generic: Zapadnogrenlandsko vrijeme
         :standard: Zapadnogrenlandsko standardno vrijeme
         :daylight: Zapadnogrenlandsko ljetno vrijeme
-    :Guam:
-      :long:
-        :standard: Guam standardno vreme
     :Gulf:
       :long:
         :standard: Zalivsko standardno vrijeme
@@ -679,7 +669,7 @@
         :standard: Gvajansko vrijeme
     :Hawaii:
       :long:
-        :standard: Havajsko-aleućansko standardno vrijeme
+        :standard: Havajsko vrijeme
     :Hawaii_Aleutian:
       :long:
         :generic: Havajsko-aleućansko vrijeme
@@ -763,9 +753,6 @@
     :Kyrgystan:
       :long:
         :standard: kirgistansko vrijeme
-    :Lanka:
-      :long:
-        :standard: Lanka vreme
     :Line_Islands:
       :long:
         :standard: Vrijeme na Ostrvima Lajn
@@ -774,11 +761,6 @@
         :generic: Vrijeme na Ostrvu Lord Hau
         :standard: Standardno vrijeme na Ostrvu Lord Hau
         :daylight: Ljetno vrijeme na Ostrvu Lord Hau
-    :Macau:
-      :long:
-        :generic: Makao vreme
-        :standard: Makao standardno vreme
-        :daylight: Makao letnje računanje vremena
     :Magadan:
       :long:
         :generic: Magadansko vrijeme
@@ -856,9 +838,6 @@
         :generic: Vrijeme na ostrvu Fernando di Noronja
         :standard: Standardno vrijeme na ostrvu Fernando di Noronja
         :daylight: Ljetno vrijeme na ostrvu Fernando di Noronja
-    :North_Mariana:
-      :long:
-        :standard: Severna Marijanska Ostrva vreme
     :Novosibirsk:
       :long:
         :generic: Novosibirsko vrijeme
@@ -912,11 +891,6 @@
     :Pyongyang:
       :long:
         :standard: Pjongjanško vrijeme
-    :Qyzylorda:
-      :long:
-        :generic: Kizilorda vreme
-        :standard: Kizilorda standardno vreme
-        :daylight: Kizilorda letnje računanje vremena
     :Reunion:
       :long:
         :standard: Reunionsko vrijeme
@@ -935,9 +909,7 @@
         :daylight: Samara letnje računanje vremena
     :Samoa:
       :long:
-        :generic: Samoansko vrijeme
         :standard: Samoansko standardno vrijeme
-        :daylight: Samoansko ljetno vrijeme
     :Seychelles:
       :long:
         :standard: Sejšelsko vrijeme
@@ -996,6 +968,9 @@
         :generic: Urugvajsko vrijeme
         :standard: Urugvajsko standardno vrijeme
         :daylight: Urugvajsko ljetno vrijeme
+    :Urumqi:
+      :long:
+        :standard: Urumčijsko vrijeme
     :Uzbekistan:
       :long:
         :generic: uzbekistansko vrijeme

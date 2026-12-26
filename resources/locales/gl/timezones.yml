@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: 'hora de: {0}'
       :daylight: 'hora de verán de: {0}'
@@ -232,8 +232,6 @@
     :Europe/Paris:
       :city: París
     :Europe/London:
-      :long:
-        :daylight: hora de verán británica
       :city: Londres
     :America/Grenada:
       :city: Granada
@@ -256,8 +254,6 @@
     :Asia/Jakarta:
       :city: Iacarta
     :Europe/Dublin:
-      :long:
-        :daylight: hora estándar irlandesa
       :city: Dublín
     :Asia/Jerusalem:
       :city: Xerusalén
@@ -388,6 +384,14 @@
     :Africa/Lusaka:
       :city: Lusaca
   :metazones:
+    :British:
+      :long:
+        :generic: hora británica
+        :daylight: hora de verán británica
+    :Irish:
+      :long:
+        :generic: hora irlandesa
+        :daylight: hora estándar irlandesa
     :Acre:
       :long:
         :generic: hora de Acre
@@ -648,6 +652,11 @@
         :standard: hora do meridiano de Greenwich
       :short:
         :standard: GMT
+    :Greenland:
+      :long:
+        :generic: hora de Groenlandia
+        :standard: hora estándar de Groenlandia
+        :daylight: hora de verán de Groenlandia
     :Greenland_Eastern:
       :long:
         :generic: hora de Groenlandia Oriental
@@ -666,7 +675,7 @@
         :standard: hora da Güiana
     :Hawaii:
       :long:
-        :standard: hora estándar de Hawai-illas Aleutianas
+        :standard: hora de Hawai
     :Hawaii_Aleutian:
       :long:
         :generic: hora de Hawai-illas Aleutianas
@@ -722,9 +731,9 @@
         :daylight: hora de verán do Xapón
     :Kamchatka:
       :long:
-        :generic: hora estándar de Petropavlovsk-Kamchatski
-        :standard: Horario estándar de Petropávlovsk-Kamchatski
-        :daylight: Horario de verán de Petropávlovsk-Kamchatski
+        :generic: hora de Kamchatka
+        :standard: hora estándar de Kamchatka
+        :daylight: hora de verán de Kamchatka
     :Kazakhstan:
       :long:
         :standard: hora de Kazakistán
@@ -902,13 +911,11 @@
     :Samara:
       :long:
         :generic: hora de Samara
-        :standard: Horario estándar de Samara
-        :daylight: Horario de verán de Samara
+        :standard: hora estándar de Samara
+        :daylight: hora de verán de Samara
     :Samoa:
       :long:
-        :generic: hora de Samoa
         :standard: hora estándar de Samoa
-        :daylight: hora de verán de Samoa
     :Seychelles:
       :long:
         :standard: hora das Seychelles
@@ -949,6 +956,11 @@
     :Truk:
       :long:
         :standard: hora de Chuuk
+    :Turkey:
+      :long:
+        :generic: hora de Turquía
+        :standard: hora estándar de Turquía
+        :daylight: hora de verán de Turquía
     :Turkmenistan:
       :long:
         :generic: hora de Turkmenistán
@@ -962,6 +974,9 @@
         :generic: hora do Uruguai
         :standard: hora estándar do Uruguai
         :daylight: hora de verán do Uruguai
+    :Urumqi:
+      :long:
+        :standard: hora de Ürümqi
     :Uzbekistan:
       :long:
         :generic: hora de Uzbekistán

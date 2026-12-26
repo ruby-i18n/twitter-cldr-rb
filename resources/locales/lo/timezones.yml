@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT{0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: ເວລາ {0}
       :daylight: ເວລາກາງເວັນ {0}
@@ -422,8 +422,6 @@
     :Africa/Libreville:
       :city: ລິເບຼີວິວ
     :Europe/London:
-      :long:
-        :daylight: ເວ​ລາ​ລະ​ດູ​ຮ້ອນ​ອັງ​ກິດ
       :city: ລອນດອນ
     :America/Grenada:
       :city: ເກຣນາດາ
@@ -480,8 +478,6 @@
     :Asia/Jayapura:
       :city: ຈາຢາປູຣະ
     :Europe/Dublin:
-      :long:
-        :daylight: ເວ​ລາ​ມາດ​ຕະ​ຖານ​ໄອ​ຣິ​ຊ
       :city: ດັບບລິນ
     :Asia/Jerusalem:
       :city: ເຢຣູຊາເລມ
@@ -862,6 +858,14 @@
     :Africa/Harare:
       :city: ຮາຣາເຣ
   :metazones:
+    :British:
+      :long:
+        :generic: ເວລາອັງກິດ
+        :daylight: ເວ​ລາ​ລະ​ດູ​ຮ້ອນ​ອັງ​ກິດ
+    :Irish:
+      :long:
+        :generic: ເວ​ລາ​​ໄອ​ຣິ​ຊ
+        :daylight: ເວ​ລາ​ມາດ​ຕະ​ຖານ​ໄອ​ຣິ​ຊ
     :Acre:
       :long:
         :generic: ເວລາຂອງອາເກຣ
@@ -887,11 +891,6 @@
         :generic: ເວລາອະລັສກາ
         :standard: ເວລາມາດຕະຖານອະລັສກາ
         :daylight: ເວລາກາງເວັນອະລັສກາ
-    :Almaty:
-      :long:
-        :generic: ເວລາອໍມາຕີ
-        :standard: ເວລາມາດຕະຖານອໍມາຕີ
-        :daylight: ເວລາລະດູຮ້ອນອໍມາຕີ
     :Amazon:
       :long:
         :generic: ເວລາຕາມເຂດອາເມຊອນ
@@ -922,16 +921,6 @@
         :generic: ເວລາເອເພຍ
         :standard: ເວລາມາດຕະຖານເອເພຍ
         :daylight: ເວລາກາງເວັນອາເພຍ
-    :Aqtau:
-      :long:
-        :generic: ເວລາອັດຕາອູ
-        :standard: ເວລາມາດຕະຖານອັດຕາອູ
-        :daylight: ເວລາລະດູຮ້ອນອັດຕາອູ
-    :Aqtobe:
-      :long:
-        :generic: ເວລາອັດໂຕເບ
-        :standard: ເວລາມາດຕະຖານອັດໂຕເບ
-        :daylight: ເວລາລະດູຮ້ອນອັດໂຕເບ
     :Arabian:
       :long:
         :generic: ເວ​ລາ​ອາ​ຣາ​ບຽນ
@@ -1121,6 +1110,11 @@
     :GMT:
       :long:
         :standard: ເວ​ລາກຣີນ​ວິ​ຊ
+    :Greenland:
+      :long:
+        :generic: ເວລາກຣີນແລນ
+        :standard: ເວລາມາດຕະຖານກຣີນແລນ
+        :daylight: ເວລາລະດູຮ້ອນກຣີນແລນ
     :Greenland_Eastern:
       :long:
         :generic: ເວລາຕາເວັນອອກຂອງກຣີນແລນ
@@ -1131,9 +1125,6 @@
         :generic: ເວລາກຣີນແລນຕາເວັນຕົກ
         :standard: ເວລາມາດຕະຖານກຣີນແລນຕາເວັນຕົກ
         :daylight: ເວລາຕອນທ່ຽງກຣີນແລນຕາເວັນຕົກ
-    :Guam:
-      :long:
-        :standard: ເວລາກວມ
     :Gulf:
       :long:
         :standard: ເວ​ລາ​ກູ​ລ​໌ຟ
@@ -1142,7 +1133,7 @@
         :standard: ເວລາກາຍອານາ
     :Hawaii:
       :long:
-        :standard: ເວລາມາດຕະຖານຮາວາຍ-ເອລູທຽນ
+        :standard: ເວລາຮາວາຍ
     :Hawaii_Aleutian:
       :long:
         :generic: ເວລາຮາວາຍ-ເອລູທຽນ
@@ -1196,6 +1187,11 @@
         :generic: ເວ​ລາ​ຍີ່​ປຸ່ນ
         :standard: ເວ​ລາ​ມາດ​ຕະ​ຖານ​ຍີ່​ປຸ່ນ
         :daylight: ເວ​ລາ​ຕອນ​ທ່ຽງ​ຍີ່​ປຸ່ນ
+    :Kamchatka:
+      :long:
+        :generic: ເວລາຄຳຊາດຄາ
+        :standard: ເວລາມາດຕະຖານຄຳຊາດຄາ
+        :daylight: ເວລາລະດູຮ້ອນຄຳຊາດຄາ
     :Kazakhstan:
       :long:
         :standard: ເວລາຄາຊັກສຖານ
@@ -1221,9 +1217,6 @@
     :Kyrgystan:
       :long:
         :standard: ເວລາເຄຍກິສຖານ
-    :Lanka:
-      :long:
-        :standard: ເວລາລັງກາ
     :Line_Islands:
       :long:
         :standard: ເວ​ລາ​ໝູ່​ເກາະ​ລາຍ
@@ -1232,11 +1225,6 @@
         :generic: ເວ​ລາ​ລອດ​ເຮົາ
         :standard: ເວ​ລາ​ມາດ​ຕະ​ຖານ​ລອດ​ເຮົາ
         :daylight: "​ເວ​ລ​ສາ​ຕອນ​​ທ່ຽງ​ລອດ​ເຮົາ​"
-    :Macau:
-      :long:
-        :generic: ເວລາມາເກົາ
-        :standard: ເວລາມາດຕະຖານມາເກົາ
-        :daylight: ເວລາລະດູຮ້ອນມາເກົາ
     :Magadan:
       :long:
         :generic: ເວລາເມັກກາເດນ
@@ -1314,9 +1302,6 @@
         :generic: ເວລາເຟນັນໂດເດໂນຮອນຮາ
         :standard: ເວລາມາດຕະຖານເຟນັນໂດເດໂນຮອນຮາ
         :daylight: ເວລາລະດູຮ້ອນເຟນັນໂດເດໂນຮອນຮາ
-    :North_Mariana:
-      :long:
-        :standard: ເວລາຫມູ່ເກາະມາເຣຍນາເຫນືອ
     :Novosibirsk:
       :long:
         :generic: ເວ​ລາ​ໂນ​ໂບ​ຊິ​ບິ​ສ​ຄ໌
@@ -1370,11 +1355,6 @@
     :Pyongyang:
       :long:
         :standard: ເວລາປຽງຢາງ
-    :Qyzylorda:
-      :long:
-        :generic: ເວລາຄີວລໍດາ
-        :standard: ເວລາມາດຕະຖານຄີວລໍດາ
-        :daylight: ເວລາລະດູຮ້ອນຄີວລໍດາ
     :Reunion:
       :long:
         :standard: ເວ​ລາ​ເຣ​ອູ​ນິ​ຢົງ
@@ -1386,11 +1366,14 @@
         :generic: ເວ​ລາ​ຊາ​ຮາ​ລິນ
         :standard: ເວ​ລາ​ມາດ​ຕະ​ຖານຊາ​ຮາ​ລິນ
         :daylight: ເວ​ລາ​ລະ​ດູ​ຮ້ອນຊາ​ຮາ​ລິນ
+    :Samara:
+      :long:
+        :generic: ເວ​ລາ​ຊາມາຣາ
+        :standard: ເວ​ລາ​ມາດ​ຕະ​ຖານຊາມາຣາ
+        :daylight: ເວລາລະດູຮ້ອນຊາມາຣາ
     :Samoa:
       :long:
-        :generic: ເວລາຊາມົວ
         :standard: ເວລາມາດຕະຖານຊາມົວ
-        :daylight: ເວລາລະດູຮ້ອນຊາມົວ
     :Seychelles:
       :long:
         :standard: ເວ​ລາ​ເຊ​ເຊ​ລ​ສ໌
@@ -1431,6 +1414,11 @@
     :Truk:
       :long:
         :standard: ເວລາຊຸກ
+    :Turkey:
+      :long:
+        :generic: ເວລາຕຸຣກີ
+        :standard: ເວລາມາດຕະຖານຕຸຣກີ
+        :daylight: ເວລາລະດູຮ້ອນຕຸຣກີ
     :Turkmenistan:
       :long:
         :generic: ເວລາຕວກເມນິສຖານ
@@ -1444,6 +1432,9 @@
         :generic: "​ເວ​ລາ​ອູ​ຣູ​ກວຍ"
         :standard: ເວ​ລາ​ມາດ​ຕະ​ຖານ​ອູ​ຣູ​ກວຍ
         :daylight: ເວ​ລາ​ລະ​ດູ​ຮ້ອນ​ອູ​ຣູ​ກວຍ
+    :Urumqi:
+      :long:
+        :standard: ເວລາອູຣູມຊີ
     :Uzbekistan:
       :long:
         :generic: ເວລາອຸສເບກິດສະຖານ

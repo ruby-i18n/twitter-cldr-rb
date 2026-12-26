@@ -5,10 +5,10 @@
       :generic: "‎+HH:mm;‎−HH:mm"
     :gmt_formats:
       :generic: "{0} گرینویچ"
-    :gmt_zero_formats:
-      :generic: گرینویچ
     :gmt_unknown_formats:
-      :generic: گرینویچ+؟
+      :generic: GMT+؟
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: وقت {0}
       :daylight: وقت تابستانی {0}
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: لیبرویل
     :Europe/London:
-      :long:
-        :daylight: وقت تابستانی بریتانیا
       :city: لندن
     :America/Grenada:
       :city: گرنادا
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: جایاپورا
     :Europe/Dublin:
-      :long:
-        :daylight: وقت عادی ایرلند
       :city: دوبلین
     :Asia/Jerusalem:
       :city: اورشلیم
@@ -864,6 +860,19 @@
     :Africa/Harare:
       :city: هراره
   :metazones:
+    :British:
+      :long:
+        :generic: وقت بریتانیا
+        :daylight: وقت تابستانی بریتانیا
+    :Irish:
+      :long:
+        :generic: وقت ایرلند
+        :daylight: وقت عادی ایرلند
+    :Acre:
+      :long:
+        :generic: وقت آکری
+        :standard: وقت عادی آکری
+        :daylight: وقت تابستانی آکری
     :Afghanistan:
       :long:
         :standard: وقت افغانستان
@@ -884,11 +893,6 @@
         :generic: وقت آلاسکا
         :standard: وقت عادی آلاسکا
         :daylight: وقت تابستانی آلاسکا
-    :Almaty:
-      :long:
-        :generic: وقت آلماآتا
-        :standard: وقت عادی آلماآتا
-        :daylight: وقت تابستانی آلماآتا
     :Amazon:
       :long:
         :generic: وقت آمازون
@@ -1110,6 +1114,11 @@
     :GMT:
       :long:
         :standard: وقت گرینویچ
+    :Greenland:
+      :long:
+        :generic: وقت گرینلند
+        :standard: وقت عادی گرینلند
+        :daylight: وقت تابستانی گرینلند
     :Greenland_Eastern:
       :long:
         :generic: وقت شرق گرینلند
@@ -1120,9 +1129,6 @@
         :generic: وقت غرب گرینلند
         :standard: وقت عادی غرب گرینلند
         :daylight: وقت تابستانی غرب گرینلند
-    :Guam:
-      :long:
-        :standard: وقت عادی گوام
     :Gulf:
       :long:
         :standard: وقت عادی خلیج فارس
@@ -1131,7 +1137,7 @@
         :standard: وقت گویان
     :Hawaii:
       :long:
-        :standard: وقت عادی هاوایی‐الوشن
+        :standard: وقت عادی هاوایی
     :Hawaii_Aleutian:
       :long:
         :generic: وقت هاوایی‐الوشن
@@ -1187,9 +1193,9 @@
         :daylight: وقت تابستانی ژاپن
     :Kamchatka:
       :long:
-        :generic: وقت پتروپاولوسک‐کامچاتسکی
-        :standard: وقت عادی پتروپاولوسک‐کامچاتسکی
-        :daylight: وقت تابستانی پتروپاولوسک‐کامچاتسکی
+        :generic: وقت کامچاتسکی
+        :standard: وقت عادی کامچاتسکی
+        :daylight: وقت تابستانی کامچاتسکی
     :Kazakhstan:
       :long:
         :standard: وقت قزاقستان
@@ -1215,9 +1221,6 @@
     :Kyrgystan:
       :long:
         :standard: وقت قرقیزستان
-    :Lanka:
-      :long:
-        :standard: وقت لانکا
     :Line_Islands:
       :long:
         :standard: وقت جزایر لاین
@@ -1226,11 +1229,6 @@
         :generic: وقت لردهو
         :standard: وقت عادی لردهو
         :daylight: وقت تابستانی لردهو
-    :Macau:
-      :long:
-        :generic: وقت ماکائو
-        :standard: وقت عادی ماکائو
-        :daylight: وقت تابستانی ماکائو
     :Magadan:
       :long:
         :generic: وقت ماگادان
@@ -1308,9 +1306,6 @@
         :generic: وقت فرناندو دی نورونیا
         :standard: وقت عادی فرناندو دی نورونیا
         :daylight: وقت تابستانی فرناندو دی نورونیا
-    :North_Mariana:
-      :long:
-        :standard: وقت جزایر ماریانای شمالی
     :Novosibirsk:
       :long:
         :generic: وقت نووسیبیرسک
@@ -1364,11 +1359,6 @@
     :Pyongyang:
       :long:
         :standard: وقت پیونگ‌یانگ
-    :Qyzylorda:
-      :long:
-        :generic: وقت قیزیل‌اوردا
-        :standard: وقت عادی قیزیل‌اوردا
-        :daylight: وقت تابستانی قیزیل‌اوردا
     :Reunion:
       :long:
         :standard: وقت رئونیون
@@ -1387,9 +1377,7 @@
         :daylight: وقت تابستانی سامارا
     :Samoa:
       :long:
-        :generic: وقت ساموا
         :standard: وقت عادی ساموا
-        :daylight: وقت تابستانی ساموا
     :Seychelles:
       :long:
         :standard: وقت سیشل
@@ -1448,6 +1436,9 @@
         :generic: وقت اروگوئه
         :standard: وقت عادی اروگوئه
         :daylight: وقت تابستانی اروگوئه
+    :Urumqi:
+      :long:
+        :standard: وقت اورومچی
     :Uzbekistan:
       :long:
         :generic: وقت ازبکستان

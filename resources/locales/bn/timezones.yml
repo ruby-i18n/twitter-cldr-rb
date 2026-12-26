@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: GMT {0}
-    :gmt_zero_formats:
-      :generic: GMT
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: "{0} সময়"
       :daylight: "{0} দিবালোক সময়"
@@ -18,7 +18,7 @@
   :timezones:
     :Etc/UTC:
       :short:
-        :standard: UTC
+        :standard: ইউটিসি
       :long:
         :standard: স্থানাংকিত আন্তর্জাতিক সময়
     :Europe/Tirane:
@@ -168,7 +168,7 @@
     :Pacific/Honolulu:
       :city: হনোলুলু
     :Etc/Unknown:
-      :city: অজানা শহর
+      :city: অচেনা লোকেশন
     :Europe/Andorra:
       :city: অ্যান্ডোরা
     :Asia/Dubai:
@@ -246,7 +246,7 @@
     :Australia/Lord_Howe:
       :city: লর্ড হাও
     :America/Aruba:
-      :city: এরুবা
+      :city: আরুবা
     :Europe/Mariehamn:
       :city: মরিয়েহামেন
     :Asia/Baku:
@@ -264,7 +264,7 @@
     :Europe/Sofia:
       :city: সোফিয়া
     :Asia/Bahrain:
-      :city: বাহারিন
+      :city: বাহরাইন
     :Africa/Bujumbura:
       :city: বুজুমবুরহু
     :Africa/Porto-Novo:
@@ -424,13 +424,11 @@
     :Africa/Libreville:
       :city: লিব্রুভিল
     :Europe/London:
-      :long:
-        :daylight: ব্রিটিশ গ্রীষ্মকালীন সময়
       :city: লন্ডন
     :America/Grenada:
       :city: গ্রেনাডা
     :Asia/Tbilisi:
-      :city: সিবিলিশি
+      :city: তিবিলিসি
     :America/Cayenne:
       :city: কাহেন
     :Europe/Guernsey:
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: জয়াপুরা
     :Europe/Dublin:
-      :long:
-        :daylight: আইরিশ মানক সময়
       :city: ডাবলিন
     :Asia/Jerusalem:
       :city: জেরুজালেম
@@ -542,7 +538,7 @@
     :Asia/Vientiane:
       :city: ভিয়েনতায়েন
     :Asia/Beirut:
-      :city: বেইরুট
+      :city: বৈরুত
     :Europe/Vaduz:
       :city: ভাদুজ
     :Asia/Colombo:
@@ -734,7 +730,7 @@
     :Africa/Kigali:
       :city: কিগালি
     :Asia/Riyadh:
-      :city: রিয়াধ
+      :city: রিয়াদ
     :Pacific/Guadalcanal:
       :city: গোয়াদালকুনাল
     :Africa/Khartoum:
@@ -764,7 +760,7 @@
     :America/El_Salvador:
       :city: এল সালভাদোর
     :Asia/Damascus:
-      :city: দামাস্কাস
+      :city: দামেস্ক
     :Africa/Mbabane:
       :city: অমবাবান
     :America/Grand_Turk:
@@ -864,6 +860,14 @@
     :Africa/Harare:
       :city: হারারে
   :metazones:
+    :British:
+      :long:
+        :generic: ব্রিটিশ সময়
+        :daylight: ব্রিটিশ গ্রীষ্মকালীন সময়
+    :Irish:
+      :long:
+        :generic: আইরিশ সময়
+        :daylight: আইরিশ মানক সময়
     :Acre:
       :long:
         :generic: একর সময়
@@ -921,14 +925,14 @@
         :daylight: অনদ্য্র্ গ্রীষ্মকালীন সময়
     :Apia:
       :long:
-        :generic: অপিয়া সময়
-        :standard: অপিয়া মানক সময়
-        :daylight: অপিয়া দিনের সময়
+        :generic: পশ্চিম সামোয়া সময়
+        :standard: পশ্চিম সামোয়া মানক সময়
+        :daylight: পশ্চিম সামোয়া দিবালোক সময়
     :Arabian:
       :long:
-        :generic: আরবি সময়
-        :standard: আরবি মানক সময়
-        :daylight: আরবি দিবালোক সময়
+        :generic: আরব সময়
+        :standard: আরব মান সময়
+        :daylight: আরব দিবালোক সময়
     :Argentina:
       :long:
         :generic: আর্জেন্টিনা সময়
@@ -1110,16 +1114,21 @@
     :GMT:
       :long:
         :standard: গ্রীনিচ মিন টাইম
+    :Greenland:
+      :long:
+        :generic: গ্রিনল্যান্ড সময়
+        :standard: গ্রিনল্যান্ড মানক সময়
+        :daylight: গ্রিনল্যান্ড গ্রীষ্মকালীন সময়
     :Greenland_Eastern:
       :long:
-        :generic: পূর্ব গ্রীনল্যান্ড সময়
-        :standard: পূর্ব গ্রীনল্যান্ড মানক সময়
-        :daylight: পূর্ব গ্রীনল্যান্ড গ্রীষ্মকালীন সময়
+        :generic: পূর্ব গ্রিনল্যান্ড সময়
+        :standard: পূর্ব গ্রিনল্যান্ড মানক সময়
+        :daylight: পূর্ব গ্রিনল্যান্ড গ্রীষ্মকালীন সময়
     :Greenland_Western:
       :long:
-        :generic: পশ্চিম গ্রীনল্যান্ড সময়
+        :generic: পশ্চিম গ্রিনল্যান্ড সময়
         :standard: পশ্চিম গ্রীনল্যান্ড মানক সময়
-        :daylight: পশ্চিম গ্রীনল্যান্ড গ্রীষ্মকালীন সময়
+        :daylight: পশ্চিম গ্রিনল্যান্ড গ্রীষ্মকালীন সময়
     :Gulf:
       :long:
         :standard: উপসাগরীয় মানক সময়
@@ -1128,12 +1137,12 @@
         :standard: গুয়ানা সময়
     :Hawaii:
       :long:
-        :standard: হাওয়াই-আলেউত মানক সময়
+        :standard: হাওয়াই সময়
     :Hawaii_Aleutian:
       :long:
-        :generic: হাওয়াই-আলেউত সময়
+        :generic: হাওয়াই-অ্যালিউশিয়ান সময়
         :standard: হাওয়াই-আলেউত মানক সময়
-        :daylight: হাওয়াই-আলেউত দিবালোক সময়
+        :daylight: হাওয়াই-অ্যালিউশিয়ান দিবালোক সময়
     :Hong_Kong:
       :long:
         :generic: হং কং সময়
@@ -1186,9 +1195,9 @@
         :daylight: জাপান দিবালোক সময়
     :Kamchatka:
       :long:
-        :generic: পিত্রেপ্যাভলস্ক- ক্যামচ্যাটস্কি সময়
-        :standard: পিত্রেপ্যাভলস্ক- ক্যামচ্যাটস্কি মান সময়
-        :daylight: পিত্রেপ্যাভলস্ক- ক্যামচ্যাটস্কি গৃষ্মকালীন সময়
+        :generic: কামচাটকার সময়
+        :standard: কামচাটকার মানক সময়
+        :daylight: কামচাটকার গৃষ্মকালীন সময়
     :Kazakhstan:
       :long:
         :standard: কাজাখাস্তান সময়
@@ -1370,9 +1379,7 @@
         :daylight: সামারা গৃষ্মকালীন সময়
     :Samoa:
       :long:
-        :generic: সামোয়া সময়
         :standard: সামোয়া মানক সময়
-        :daylight: সামোয়া দিবালোক সময়
     :Seychelles:
       :long:
         :standard: সেশেলস সময়
@@ -1396,9 +1403,9 @@
         :standard: তাহিতি সময়
     :Taipei:
       :long:
-        :generic: তাইপেই সময়
-        :standard: তাইপেই মানক সময়
-        :daylight: তাইপেই দিবালোক সময়
+        :generic: তাইওয়ান সময়
+        :standard: তাইওয়ান মানক সময়
+        :daylight: তাইওয়ান দিবালোক সময়
     :Tajikistan:
       :long:
         :standard: তাজাখাস্তান সময়
@@ -1413,6 +1420,11 @@
     :Truk:
       :long:
         :standard: চুক সময়
+    :Turkey:
+      :long:
+        :generic: তুরস্ক সময়
+        :standard: তুরস্ক মানক সময়
+        :daylight: তুরস্ক গ্রীষ্মকালীন সময়
     :Turkmenistan:
       :long:
         :generic: তুর্কমেনিস্তান সময়
@@ -1426,6 +1438,9 @@
         :generic: উরুগুয়ে সময়
         :standard: উরুগুয়ে মানক সময়
         :daylight: উরুগুয়ে গ্রীষ্মকালীন সময়
+    :Urumqi:
+      :long:
+        :standard: উরুমচি সময়
     :Uzbekistan:
       :long:
         :generic: উজবেকিস্তান সময়

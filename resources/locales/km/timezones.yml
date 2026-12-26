@@ -5,10 +5,10 @@
       :generic: "+HH:mm;-HH:mm"
     :gmt_formats:
       :generic: ម៉ោង​សកល {0}
-    :gmt_zero_formats:
-      :generic: ម៉ោង​សកល
     :gmt_unknown_formats:
       :generic: GMT+?
+    :dual_offset_formats:
+      :generic: "{0}/{1}"
     :region_formats:
       :generic: ម៉ោង​នៅ​ {0}
       :daylight: ម៉ោង​ពេល​ថ្ងៃ​នៅ​ {0}
@@ -176,7 +176,7 @@
     :Asia/Kabul:
       :city: កាប៊ុល
     :America/Antigua:
-      :city: អង់ទីហ្គា
+      :city: អង់ទីហ្កា
     :America/Anguilla:
       :city: អង់ហ្គីឡា
     :Asia/Yerevan:
@@ -246,7 +246,7 @@
     :Australia/Lord_Howe:
       :city: ឡតហូវ៉េ
     :America/Aruba:
-      :city: អារ៉ូបា
+      :city: អារូបា
     :Europe/Mariehamn:
       :city: ម៉ារៀហាំ
     :Asia/Baku:
@@ -424,8 +424,6 @@
     :Africa/Libreville:
       :city: លីប្រីវីល
     :Europe/London:
-      :long:
-        :daylight: ម៉ោង​រដូវ​ក្ដៅ​​នៅ​ចក្រភព​អង់គ្លេស
       :city: ឡុងដ៍
     :America/Grenada:
       :city: ហ្គ្រើណាដ
@@ -482,8 +480,6 @@
     :Asia/Jayapura:
       :city: ចាយ៉ាភូរ៉ា
     :Europe/Dublin:
-      :long:
-        :daylight: ម៉ោង​រដូវ​ក្ដៅ​នៅ​អៀរឡង់​
       :city: ឌុយប្លាំង
     :Asia/Jerusalem:
       :city: ហ្ស៊េរុយសាឡិម
@@ -808,7 +804,7 @@
     :America/Nome:
       :city: ណូម
     :America/Anchorage:
-      :city: អង់ចូរ៉ាក
+      :city: អង់ឃើរេច
     :America/Yakutat:
       :city: យ៉ាគូតាត
     :America/Sitka:
@@ -864,6 +860,19 @@
     :Africa/Harare:
       :city: ហារ៉ារ៉េ
   :metazones:
+    :British:
+      :long:
+        :generic: ម៉ោងអង់គ្លេស
+        :daylight: ម៉ោង​រដូវ​ក្ដៅ​​នៅ​ចក្រភព​អង់គ្លេស
+    :Irish:
+      :long:
+        :generic: ម៉ោងអៀរឡង់
+        :daylight: ម៉ោង​រដូវ​ក្ដៅ​នៅ​អៀរឡង់​
+    :Acre:
+      :long:
+        :generic: ម៉ោងនៅអាក្រឺ
+        :standard: ម៉ោងស្តង់ដានៅអាក្រឺ
+        :daylight: ម៉ោងនារដូវក្ដៅនៅអាក្រឺ
     :Afghanistan:
       :long:
         :standard: ម៉ោង​នៅ​អាហ្វហ្គានីស្ថាន
@@ -887,8 +896,8 @@
     :Amazon:
       :long:
         :generic: ម៉ោង​នៅ​អាម៉ាហ្សូន
-        :standard: ម៉ោងស្តង់ដារ​នៅ​អាម៉ាហ្សូន
-        :daylight: ម៉ោង​នៅ​អាម៉ាហ្សូននារដូវក្តៅ
+        :standard: ម៉ោងស្តង់ដានៅ​អាម៉ាហ្សូន
+        :daylight: ម៉ោង​នារដូវក្តៅនៅ​អាម៉ាហ្សូន
     :America_Central:
       :long:
         :generic: ម៉ោង​​នៅ​ទ្វីបអាមេរិក​ខាង​ជើងភាគកណ្តាល
@@ -1100,16 +1109,21 @@
     :GMT:
       :long:
         :standard: ម៉ោងនៅគ្រីនវិច
+    :Greenland:
+      :long:
+        :generic: ម៉ោងនៅហ្គ្រោអង់ឡង់
+        :standard: ម៉ោងស្តង់ដានៅហ្គ្រោអង់ឡង់
+        :daylight: ម៉ោងនារដូវក្ដៅនៅហ្គ្រោអង់ឡង់
     :Greenland_Eastern:
       :long:
-        :generic: ម៉ោង​​នៅ​ហ្គ្រីនលែន​ខាង​កើត
-        :standard: ម៉ោង​​​ស្តង់ដារ​នៅ​​ហ្គ្រីនលែន​ខាង​កើត
-        :daylight: ម៉ោង​នៅ​ហ្គ្រីនលែនខាង​កើតនា​រដូវ​ក្ដៅ
+        :generic: ម៉ោង​​នៅ​ហ្គ្រោអង់ឡង់​ខាង​កើត
+        :standard: ម៉ោង​​​ស្តង់ដានៅហ្គ្រោអង់ឡង់​ខាង​កើត
+        :daylight: ម៉ោង​នារដូវក្ដៅនៅ​ហ្គ្រោអង់ឡង់ខាង​កើត
     :Greenland_Western:
       :long:
-        :generic: ម៉ោងនៅហ្គ្រីនលែនខាងលិច
-        :standard: ម៉ោងស្តង់ដារនៅហ្គ្រីនលែនខាងលិច
-        :daylight: ម៉ោងនៅហ្គ្រីនលែនខាងលិចនារដូវក្តៅ
+        :generic: ម៉ោងនៅហ្គ្រោអង់ឡង់ខាងលិច
+        :standard: ម៉ោងស្តង់ដានៅហ្គ្រោអង់ឡង់ខាងលិច
+        :daylight: ម៉ោង​នារដូវក្ដៅនៅ​ហ្គ្រោអង់ឡង់ខាង​លិច
     :Gulf:
       :long:
         :standard: ម៉ោង​ស្តង់ដា​នៅ​កាល់
@@ -1118,12 +1132,12 @@
         :standard: ម៉ោង​នៅ​ហ្គីយ៉ាន
     :Hawaii:
       :long:
-        :standard: ម៉ោង​ស្តង់ដារ​​នៅ​ហាវៃ-អាល់ដ្យូសិន
+        :standard: ម៉ោងនៅហាវ៉ៃ
     :Hawaii_Aleutian:
       :long:
-        :generic: ម៉ោង​​នៅ​ហាវៃ-អាល់ដ្យូសិន
-        :standard: ម៉ោង​ស្តង់ដារ​​នៅ​ហាវៃ-អាល់ដ្យូសិន
-        :daylight: ម៉ោង​ពេល​ថ្ងៃ​នៅ​ហាវៃ-អាល់ដ្យូសិន
+        :generic: ម៉ោងនៅហាវ៉ៃ-អាលូសិន
+        :standard: ម៉ោងស្តង់ដានៅហាវ៉ៃ-អាលូសិន
+        :daylight: ម៉ោងពេលថ្ងៃនៅហាវ៉ៃ-អាលូសិន
     :Hong_Kong:
       :long:
         :generic: ម៉ោង​នៅ​ហុងកុង
@@ -1172,6 +1186,11 @@
         :generic: ម៉ោង​នៅ​ជប៉ុន
         :standard: ម៉ោង​ស្តង់ដារ​នៅ​ជប៉ុន
         :daylight: ម៉ោង​ពេល​ថ្ងៃ​នៅជប៉ុន
+    :Kamchatka:
+      :long:
+        :generic: ម៉ោងនៅកាំឆាត់ស្កា
+        :standard: ម៉ោងស្តង់ដានៅកាំឆាត់ស្កា
+        :daylight: ម៉ោងនារដូវក្ដៅនៅកាំឆាត់ស្កា
     :Kazakhstan:
       :long:
         :standard: ពេលវេលានៅកាហ្សាក់ស្ថាន
@@ -1267,7 +1286,7 @@
     :Newfoundland:
       :long:
         :generic: ម៉ោង​​នៅញូវហ្វោនឡែន
-        :standard: ម៉ោង​​ស្តង់ដារ​​នៅ​ញូវហ្វោនឡែន
+        :standard: ម៉ោង​​ស្តង់ដា​នៅ​ញូវហ្វោនឡែន
         :daylight: ម៉ោង​ពេលថ្ងៃ​នៅ​ញូវហ្វោនឡែន
     :Niue:
       :long:
@@ -1323,9 +1342,9 @@
         :standard: ម៉ោង​នៅ​កោះ​ផូនីក
     :Pierre_Miquelon:
       :long:
-        :generic: ម៉ោង​​​នៅសង់​ព្យែរ និង​មីគុយឡុង
-        :standard: ម៉ោង​ស្តង់ដារ​នៅសង់​ព្យែរ និង​មីគុយឡុង
-        :daylight: ម៉ោង​ពេល​ថ្ងៃ​នៅសង់​ព្យែរ និង​មីគុយឡុង
+        :generic: ម៉ោង​​​នៅសាំងព្យែរ និង​មីគីឡុង
+        :standard: ម៉ោង​ស្តង់ដា​នៅសាំងព្យែរ និង​មីគីឡុង
+        :daylight: ម៉ោង​ពេល​ថ្ងៃ​នៅសាំងព្យែរ និង​មីគីឡុង
     :Pitcairn:
       :long:
         :standard: ម៉ោង​នៅ​ភីឃឺន
@@ -1346,11 +1365,14 @@
         :generic: ម៉ោង​នៅ​សាក់ខាលីន
         :standard: ម៉ោង​ស្តង់ដារ​នៅ​សាក់ខាលីន
         :daylight: ម៉ោង​នៅ​សាក់ខាលីននា​រដូវ​ក្ដៅ
+    :Samara:
+      :long:
+        :generic: ម៉ោងនៅសាម៉ារ៉ា
+        :standard: ម៉ោងស្តង់ដានៅសាម៉ារ៉ា
+        :daylight: ម៉ោងនារដូវក្ដៅនៅសាម៉ារ៉ា
     :Samoa:
       :long:
-        :generic: ម៉ោង​នៅ​សាម័រ
         :standard: ម៉ោង​ស្តង់ដារនៅ​សាម័រ
-        :daylight: ម៉ោង​នៅ​សាម័រនារដូវក្តៅ
     :Seychelles:
       :long:
         :standard: ម៉ោង​នៅ​សីស្ហែល
@@ -1391,6 +1413,11 @@
     :Truk:
       :long:
         :standard: ម៉ោង​នៅ​ចូអុក
+    :Turkey:
+      :long:
+        :generic: ម៉ោងនៅតួកគីយេ
+        :standard: ម៉ោងស្តង់ដានៅតួកគីយេ
+        :daylight: ម៉ោងនារដូវក្ដៅនៅតួកគីយេ
     :Turkmenistan:
       :long:
         :generic: ម៉ោង​នៅ​តួកម៉េនីស្ថាន
@@ -1404,6 +1431,9 @@
         :generic: ម៉ោង​នៅ​អ៊ុយរូហ្គាយ
         :standard: ម៉ោង​ស្តង់ដារ​នៅ​អ៊ុយរូហ្គាយ
         :daylight: ម៉ោង​នៅ​អ៊ុយរូហ្គាយនា​​រដូវ​ក្ដៅ
+    :Urumqi:
+      :long:
+        :standard: ម៉ោងនៅអ៊ីរឹមឈិ
     :Uzbekistan:
       :long:
         :generic: ម៉ោង​នៅ​អ៊ូសបេគីស្ថាន
