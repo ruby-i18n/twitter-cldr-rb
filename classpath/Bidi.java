@@ -108,7 +108,7 @@ public final class Bidi
   private byte[] levels;
 
   // A list of indices where a formatting code was found.  These
-  // are indicies into the original text -- not into the text after
+  // are indices into the original text -- not into the text after
   // the codes have been removed.
   private ArrayList formatterIndices;
 

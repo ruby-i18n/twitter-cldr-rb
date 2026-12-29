@@ -21,7 +21,7 @@ module TwitterCldr
         end
       end
 
-      # ellision character
+      # elision character
       THAI_PAIYANNOI = 0x0E2F
 
       # repeat character
