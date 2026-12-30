@@ -16,8 +16,8 @@ module TwitterCldr
         [-1_141, -1_142, -1_143],
         [-100, -75, -50, -24],
         (0..100).to_a,
-        [321, 322, 323, 1_141, 1_142, 1_143, 10_311, 138_400]
-        # [41.0, 5.22, 8.90, 555.1212, -14.90, -999.701]  # decimals really aren't supported yet
+        [321, 322, 323, 1_141, 1_142, 1_143, 10_311, 138_400],
+        [0.4, 21.001, 5.22, 8.90, 555.1212, -14.90, -999.701],
       ].flatten
 
       requirement :icu, Versions.icu_version
@@ -82,7 +82,11 @@ module TwitterCldr
       end
 
       def import_ruleset(locale, formatter, ruleset_name)
+        norm_ruleset_name = ruleset_name.downcase
+
         TEST_NUMBERS.each_with_object({}) do |num, ret|
+          # skip whole-number tests because of TwitterCLDR decimal format bugs
+          next if (norm_ruleset_name.include?("ordinal") || norm_ruleset_name.include?("year") || norm_ruleset_name.include?("days")) && num.is_a?(Float)
           ret[num] = formatter.format(num, ruleset_name)
         end
       end

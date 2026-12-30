@@ -1,8 +1,5 @@
 # encoding: UTF-8
 
-# Copyright 2012 Twitter, Inc
-# http://www.apache.org/licenses/LICENSE-2.0
-
 require 'spec_helper'
 
 # Expected values are ICU4J 76.1's output for the same rule sets.

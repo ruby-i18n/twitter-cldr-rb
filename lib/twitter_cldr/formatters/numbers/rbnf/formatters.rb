@@ -25,9 +25,9 @@ module TwitterCldr
             const = case rule.base_value
               when Rule::MASTER
                 MasterRuleFormatter
-              when Rule::IMPROPER_FRACTION
+              when Rule::IMPROPER_FRACTION, Rule::IMPROPER_FRACTION_ALT
                 ImproperFractionRuleFormatter
-              when Rule::PROPER_FRACTION
+              when Rule::PROPER_FRACTION, Rule::PROPER_FRACTION_ALT
                 ProperFractionRuleFormatter
               when Rule::NEGATIVE
                 NegativeRuleFormatter
@@ -228,18 +228,27 @@ module TwitterCldr
         # A doubled closing arrow ("<%set<<") keeps the leading zeros: 0.001 is "zero zero one"
         # thousandths, as in ICU's NumeratorSubstitution.
         def left_arrow(number, rule, token)
-          numerator = numerator(number, rule)
+          numerator = numerator_for(number, rule)
           words = [generate_replacement(numerator, rule, token)]
-          words.unshift(generate_replacement(0, rule, token)) while token.length == 3 && (numerator *= 10) < rule.base_value
+
+          if token.length == 3
+            loop do
+              numerator *= 10
+              break if numerator >= rule.base_value
+
+              words.unshift(generate_replacement(0, rule, token))
+            end
+          end
+
           words.join(" ")
         end
 
         def plural(number, rule, token)
-          token.render(numerator(number, rule))
+          token.render(numerator_for(number, rule))
         end
 
         def alternation(number, rule, token)
-          if numerator(number, rule) == 1
+          if numerator_for(number, rule) == 1
             token.right.empty? ? "" : format(number, rule, token.right)
           else
             token.left.empty? ? "" : format(number, rule, token.left)
@@ -248,7 +257,7 @@ module TwitterCldr
 
         private
 
-        def numerator(number, rule)
+        def numerator_for(number, rule)
           (number * rule.base_value).round
         end
       end
