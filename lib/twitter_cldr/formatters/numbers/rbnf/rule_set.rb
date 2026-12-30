@@ -128,7 +128,7 @@ module TwitterCldr
           # value, then the first one (the one we found above) is used if
           # the numerator of the fraction is 1 and the second one is used if
           # the numerator of the fraction is anything else (this lets us
-          # do things like "one third"/"two thirds" without haveing to define
+          # do things like "one third"/"two thirds" without having to define
           # a whole bunch of extra rule sets)
           if (winner + 1) < rules.length && rules[winner + 1].base_value == rules[winner].base_value
             if (number * rules[winner].base_value).round < 1 || (number * rules[winner].base_value).round >= 2

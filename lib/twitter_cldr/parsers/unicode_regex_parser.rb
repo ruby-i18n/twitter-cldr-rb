@@ -255,7 +255,7 @@ module TwitterCldr
       end
 
       # Most regular expression engines allow character classes
-      # to contain a literal hyphen caracter as the first character.
+      # to contain a literal hyphen character as the first character.
       # For example, [-abc] is a legal expression. It denotes a
       # character class that contains the letters '-', 'a', 'b',
       # and 'c'. For example, /[-abc]*/.match('-ba') returns 0 in Ruby.
