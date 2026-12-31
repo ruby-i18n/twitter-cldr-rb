@@ -5,7 +5,7 @@
 
 require 'spec_helper'
 
-describe TwitterCldr::Formatters::Rbnf::RbnfFormatter do
+describe TwitterCldr::Rbnf::Formatter do
   failures = {}
 
   TEST_FILE_DIR = File.join(File.dirname(__FILE__), "locales")

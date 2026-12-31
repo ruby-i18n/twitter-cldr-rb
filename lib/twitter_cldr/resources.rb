@@ -21,6 +21,7 @@ module TwitterCldr
     autoload :CurrencySymbolsImporter,                   'twitter_cldr/resources/currency_symbols_importer'
     autoload :DatetimeConformanceTestsImporter,          'twitter_cldr/resources/datetime_conformance_tests_importer'
     autoload :DayPeriodRulesImporter,                    'twitter_cldr/resources/day_period_rules_importer'
+    autoload :GrammaticalFeaturesImporter,               'twitter_cldr/resources/grammatical_features_importer'
     autoload :HyphenationImporter,                       'twitter_cldr/resources/hyphenation_importer'
     autoload :Importer,                                  'twitter_cldr/resources/importer'
     autoload :ImportResolver,                            'twitter_cldr/resources/import_resolver'
@@ -84,6 +85,7 @@ module TwitterCldr
           CurrencySymbolsImporter,
           DatetimeConformanceTestsImporter,
           DayPeriodRulesImporter,
+          GrammaticalFeaturesImporter,
           HyphenationImporter,
           LanguageCodesImporter,
           LanguagesImporter,

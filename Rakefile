@@ -199,6 +199,11 @@ namespace :update do
     TwitterCldr::Resources::TypesImporter.new.import
   end
 
+  desc 'Import grammatical features'
+  task :grammatical_features do
+    TwitterCldr::Resources::GrammaticalFeaturesImporter.new.import
+  end
+
   desc 'Update collation data'
   task :collation_data do
     TwitterCldr::Resources::CollationDataImporter.new.import

@@ -24,6 +24,7 @@ module TwitterCldr
   autoload :Normalization, 'twitter_cldr/normalization'
   autoload :Parsers,       'twitter_cldr/parsers'
   autoload :Patterns,      'twitter_cldr/patterns'
+  autoload :Rbnf,          'twitter_cldr/rbnf'
   autoload :Resources,     'twitter_cldr/resources'
   autoload :Segmentation,  'twitter_cldr/segmentation'
   autoload :Shared,        'twitter_cldr/shared'

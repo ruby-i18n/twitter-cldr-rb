@@ -41,7 +41,7 @@ module TwitterCldr
 
       def spellout
         rbnf.format(
-          base_obj, TwitterCldr::Formatters::Rbnf::RbnfFormatter::DEFAULT_SPELLOUT_OPTIONS
+          base_obj, TwitterCldr::Rbnf::Formatter::DEFAULT_SPELLOUT_OPTIONS
         )
       end
 
@@ -53,7 +53,7 @@ module TwitterCldr
       end
 
       def rbnf
-        @rbnf ||= TwitterCldr::Formatters::Rbnf::RbnfFormatter.new(locale)
+        @rbnf ||= TwitterCldr::Rbnf::Formatter.new(locale)
       end
 
       def to_unit

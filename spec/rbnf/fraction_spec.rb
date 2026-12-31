@@ -3,7 +3,7 @@
 require 'spec_helper'
 
 # Expected values are ICU4J 76.1's output for the same rule sets.
-describe TwitterCldr::Formatters::Rbnf::RbnfFormatter do
+describe TwitterCldr::Rbnf::Formatter do
   def format(locale, number, rule_set)
     described_class.new(locale).format(number, rule_group: 'SpelloutRules', rule_set: rule_set)
   end
